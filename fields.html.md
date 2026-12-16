@@ -28,7 +28,7 @@ My Executive MBA and the ventures I founded turn research into decisions about m
 #### Research Google Scholar citations
 
 1. [The Hidden Net Cost of Data Center Construction and Operation for Household Service PricingBuildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-4)5 cit.
-2. [Cascaded Waste-Heat Valorization for AI Data Centers: An Exergy-Economic Framework Integrating Organic Rankine Cycles, Thermochemical Storage, and Adaptive Business ModelsSustainability, 2026](https://arezoushafaghat.github.io/publications.html#pub-1)1 cit.
+2. [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic FrameworkSustainability, 2026](https://arezoushafaghat.github.io/publications.html#pub-1)1 cit.
 3. [Enhancing Commercialization Level of Academic Research Outputs in Research UniversityJurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-66)37 cit.
 4. [The Status and Characteristics of University-Industry Collaboration in a Research UniversityJurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-65)7 cit.
 5. [Rethinking Construction Corporate Social Responsibility Practices: Construction NeighborhoodIIOAB journal, 2018](https://arezoushafaghat.github.io/publications.html#pub-58)7 cit.
@@ -132,7 +132,7 @@ I trained as an architect. My building research measures comfort, satisfaction a
 
 #### Research Google Scholar citations
 
-1. [User Satisfaction Adaptive Behavior Criteria for Assessing Energy Efficient Building Indoor Cooling and Lighting QualitiesJournal of Renewable & Sustainable Energy Reviews, 2014](https://arezoushafaghat.github.io/publications.html#pub-36)132 cit.
+1. [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting EnvironmentJournal of Renewable & Sustainable Energy Reviews, 2014](https://arezoushafaghat.github.io/publications.html#pub-36)132 cit.
 2. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation OutlooksRenewable & Sustainable Energy Reviews, 2022](https://arezoushafaghat.github.io/publications.html#pub-5)98 cit.
 3. [Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office DesignSustainable Cities and Society, 2015](https://arezoushafaghat.github.io/publications.html#pub-35)72 cit.
 4. [Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building DesignRenewable & Sustainable Energy Reviews, 2016](https://arezoushafaghat.github.io/publications.html#pub-34)28 cit.
@@ -170,7 +170,7 @@ My Ph.D. is in planning. I build assessment models for neighborhoods, waterfront
 2. [Driving Behaviour and Sustainable Mobility—Policies and Approaches RevisitedSustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-47)77 cit.
 3. [A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting TouristsSustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27)63 cit.
 4. [A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) MethodSustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44)44 cit.
-5. [Sustainable Riverscape Preservation Strategy Framework Development: Application of Goal-Oriented Method for Six Malaysian Historical Heritage CitiesInternational Journal of Sustainable Built Environment-, 2016](https://arezoushafaghat.github.io/publications.html#pub-61)35 cit.
+5. [Sustainable Riverscape Preservation Strategy Framework Using Goal-Oriented Method: Case of Historical Heritage Cities in MalaysiaInternational Journal of Sustainable Built Environment-, 2016](https://arezoushafaghat.github.io/publications.html#pub-61)35 cit.
 6. [The Path Walkability Index (PAWDEX) Model: To Measure Built Environment Variables Influencing Residents' Walking BehaviorAdvanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-48)28 cit.
 
 #### Teaching & mentoring

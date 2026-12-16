@@ -56,7 +56,7 @@ The stream along a data center’s life, from design and siting to who pays and 
 ### Published, 2026 (first author)
 
 1. [[1]](https://arezoushafaghat.github.io/#marker-r1)A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery. *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article.
-2. [[2]](https://arezoushafaghat.github.io/#marker-r2)Cascaded waste-heat valorization for AI data centers: an exergy-economic framework integrating organic Rankine cycles, thermochemical storage, and adaptive business models. *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
+2. [[2]](https://arezoushafaghat.github.io/#marker-r2)Cascaded waste-heat valorization in data centers through an exergy-economic framework. *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
 3. [[3]](https://arezoushafaghat.github.io/#marker-r3)Designing data centers for demand response through a construction-phase readiness index. *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar.
 4. [[4]](https://arezoushafaghat.github.io/#marker-r4)Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty. *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar.
 5. [[5]](https://arezoushafaghat.github.io/#marker-r5)The hidden net cost of data center construction and operation for household service pricing. *Buildings*, 16(14), 2813 (2026). With M. Klimenko, D. Hu and A. Keyvanfar.
