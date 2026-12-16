@@ -1,34 +1,27 @@
 # Arezou Shafaghat — website files
 
-Open `index.html` directly, or extract the ZIP into the public folder on any static web host. Keep all relative paths intact. No build, package manager or server code is needed.
+Extract the entire ZIP into one folder and open index.html. To publish, copy the contents into the root of the static site. Keep the assets, files, images and pocket-cities folders intact. No build or installation is needed.
 
-## Site map (version 9)
+## Navigation
 
-The menu reads: Fields · Research · Publications · Special issues · Inventions · Games & platforms · Teaching · About. The logo returns to the home page; the phone menu also lists Home.
+The header offers Research, Publications, Projects, Teaching and About. The logo leads home. Site map is in the header on desktop and inside Menu on phones. The same links at the foot of each main page work without JavaScript.
+
+- index.html opens with selected projects, the linked dashboard and Figure 1. It includes the six fields, platform screenshots, drawings, profile, calls and correspondence.
+- research.html contains the research program and case studies. fields.html has the discipline profiles. scales.html contains the scale viewer, globe and exchange map.
+- publications.html contains the bibliography. Open Visual publication index for the regroupable symbols. On phones, Filters and sort reveals additional controls. special-issues.html lists calls, past issues and editorial roles.
+- projects.html links to collections at #places, #playgrounds and #tools. platforms.html includes descriptions and links to live software. inventions.html lists patent filings and recognition.
+- atlanta-playgrounds.html#models and #playgrounds reach the gallery. #study and #model-notes explain the study and the limits of the reconstructions. The models link to their gallery and adjacent places in gallery order.
+- teaching.html links courses to exchange programs and tools. about.html includes the academic profile, credentials, positions, honors, service and international footprint.
+
+## Maintenance
+
+Keep the header, site map at the end of each page and section finder synchronized. The site map dialog copies its contents from the static map. Keep project thumbnails aligned with the case studies and platform screenshots. Update both copies of Figure 1 if the references change.
+
+The total is nine patents filed. The Inventions table lists selected filings from 2015–2023. It is not the source of the total.
+
+## Files
 
 ```
-index.html           Home: cover with the two illustrations, the band (special issues, exchange, globe), fields
-                     of work (six tiles), the platform showcase, the sketchbook, In brief, open calls, correspondence
-fields.html          Fields of work: one tab per field (business, data science, construction, architecture, urban
-                     planning, urban design). Each shows credentials, research with citation counts, teaching and
-                     achievements, all linked to the full record
-research.html        Research program: statement, the ten most-cited papers, data-center stream (Figure 1), methods,
-                     case-study places, themes, funded research, citation reach, figures from the papers
-publications.html    Every paper as a symbol, then the full list with search, filters, saved papers and an Order menu
-                     (by theme, most cited first, newest first). "Also on Google Scholar" holds 8 items that are on
-                     her Scholar profile but not in her CV list
-special-issues.html  Open calls, completed special issues, editorial boards, review panels and juries
-inventions.html      Patent filings, medals and awards for inventions, the invention community
-platforms.html       Games & platforms: game cards (Risk Hunter, BuildSim, NEXUS-DC, EVNN-DC Decision Lab), then
-                     Risk Hunter, A² Learning Studio, Conitage, NanoLCA-DT and the ventures
-teaching.html        Course timeline, approach, courses, evaluations, AI in the classroom
-about.html           Header map and international footprint timeline, then five tabs: Profile (with Recent news),
-                     Credentials (education, certifications,
-                     professional development, skills), Positions, Honors, Service
-scales.html          From material to planet: the six-scale zoom and the globe. Linked from Fields of work and the
-                     home band rather than the menu
-atlanta-playgrounds.html  The Atlanta playground study (IUPD Playground Analyst, 2023-2025) and its ten models.
-                     Opened from the study's card in research.html#places rather than the menu
 assets/site.css      All styling. Colors and the font are set once at the top (:root)
 assets/site.js       Tabs, zoom, globe, Figure 1 links, paper symbols, search, filters and ordering, index, menu
 assets/globe.js      Outline points for the globe (Natural Earth, public domain); loaded by scales.html only
@@ -42,7 +35,7 @@ images/plates/       Figures from her open-access papers (each .webp has a .json
 pocket-cities/       Nine interactive Pocket City models of the sites where her decision-support models were tested,
                      opened from research.html#places. Each is one self-contained page; "All places" returns to the list
                      The atl-*.html pages are the ten Atlanta playgrounds; "All playgrounds" returns to
-                     atlanta-playgrounds.html
+                     atlanta-playgrounds.html#models
 images/pocket-cities/ Their pictures (*-sm for the cards); each .webp has a .json note recording its source
 ```
 
@@ -57,7 +50,7 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 - On About, select a tab, or use the arrow keys, Home and End. A link to any section inside a tab, such as `about.html#certifications`, opens that tab.
 - On Publications, combine the search with theme, year and author filters, and use Order to list the papers by citations or by year. Adding `?order=cited` to the address opens the list most-cited first. Use the bookmark on a paper to keep it for later; saved papers use local storage in this browser.
 - On the scales page, choose a scale with the dots or arrow controls. On the globe, the inner arrows move between places.
-- In Figure 1 (research page), focus a paper for its title, then follow the link for its reference.
+- In Figure 1 (home and research pages), focus a paper for its title, then follow the link for its reference.
 
 ## Common edits
 
@@ -97,12 +90,6 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 
 ## Web address and hosting
 
-Her address is **dr-shafaghat.com**. The pages already use it: each one names its own address (`<link rel="canonical">`), link previews on LinkedIn, email and messaging apps show `images/share-card.jpg`, and `sitemap.xml` and `robots.txt` point search engines to every page. These only start working once the site is live at https://dr-shafaghat.com/.
+Canonical URLs, social metadata, robots.txt and sitemap.xml use https://arezoushafaghat.github.io/ for this edition. Internal navigation is relative. The original social sharing artwork is unchanged. When switching to a custom domain, update the public address in the metadata, robots.txt and sitemap.xml and check the address in images/share-card.jpg.
 
-1. Register dr-shafaghat.com in her own account at a domain registrar, with auto-renew and the free privacy option on.
-2. Upload everything in this folder to a static host (GitHub Pages, Netlify, Cloudflare Pages or any web host). Keep `index.html` at the top level with the other HTML files and the `assets`, `images` and `files` folders beside it.
-3. Point the domain to the host using the DNS records the host gives you, and turn on HTTPS.
-4. If she also owns other addresses (for example shafaghat.com or arezoushafaghat.com), set them at the registrar to forward permanently (301) to https://dr-shafaghat.com/.
-5. Once it is live: put the address on her Google Scholar profile (Homepage), ORCID record (Websites), LinkedIn contact info, university profile pages, CV and email signature, and submit `https://dr-shafaghat.com/sitemap.xml` in Google Search Console.
-
-If the address ever changes, replace `dr-shafaghat.com` in every `.html` file, `sitemap.xml` and `robots.txt`, and remake `images/share-card.jpg`, which shows the address.
+The supplied CV, screenshots, drawings, figures and map credits are preserved. Keep all credits and license notices when publishing.

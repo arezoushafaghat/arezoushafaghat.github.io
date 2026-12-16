@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dr-shafaghat.com/sitemap.xml
+Sitemap: https://arezoushafaghat.github.io/sitemap.xml
