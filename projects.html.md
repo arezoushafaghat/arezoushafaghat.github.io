@@ -62,7 +62,7 @@ Dynamic façades tilt, slide or tint as the day changes. My reviews map how they
 
 - [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks](https://arezoushafaghat.github.io/publications.html#pub-5)Renewable and Sustainable Energy Reviews · 2022 · First author · 98 citations
 
-  A review of the design types and technologies of dynamic façades, how their performance is measured, and how they perform for heat, daylight, ventilation and power generation.
+  Groups dynamic façades into opaque, transparent and semi-transparent types and compares them across architecture, structure and materials. Their design balances daylight and solar data against occupant comfort, and they can control heat flow and may reduce heating and cooling loads.
 
   [doi:10.1016/j.rser.2022.112647](https://doi.org/10.1016/j.rser.2022.112647)
 - [Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review](https://arezoushafaghat.github.io/publications.html#pub-6)Civil Engineering and Architecture, in press · 2022 · Corresponding author
@@ -83,12 +83,12 @@ People open windows, switch on fans, lower blinds and change the thermostat. We 
 
 - [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting Environment](https://arezoushafaghat.github.io/publications.html#pub-36)Renewable and Sustainable Energy Reviews · 2014 · Corresponding author · 132 citations
 
-  Sets out the adaptive behaviors people use to stay comfortable with cooling and lighting, as criteria for assessing energy-efficient buildings.
+  A systematic review, checked by eight experts over four sessions, established 18 adaptive behaviors for cooling and 18 for lighting in energy-efficient offices, for use in green building assessment tools.
 
   [doi:10.1016/j.rser.2014.07.094](https://doi.org/10.1016/j.rser.2014.07.094)
 - [Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building Design](https://arezoushafaghat.github.io/publications.html#pub-34)Renewable and Sustainable Energy Reviews · 2016 · First author · 28 citations
 
-  Reviews the methods for assessing how satisfied users are with their adaptive behaviors in energy-efficient building design.
+  Sorts the ways of measuring user satisfaction into performance-based and perception-based methods, and finds the Kano method best suited to measuring satisfaction with adaptive behavior at the design stage.
 
   [doi:10.1016/j.rser.2015.12.133](https://doi.org/10.1016/j.rser.2015.12.133)
 - [Correlation Study on User Satisfaction from Adaptive Behavior and Energy Consumption in Office Buildings](https://arezoushafaghat.github.io/publications.html#pub-37)Jurnal Teknologi · 2014 · Co-author · 33 citations
@@ -114,7 +114,7 @@ Open-plan offices save space and money, but they can distract people and wear on
 
 - [Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office Design](https://arezoushafaghat.github.io/publications.html#pub-35)Sustainable Cities and Society · 2015 · First author · 72 citations
 
-  Examines how sustainable open-plan office design can raise staff satisfaction with comfort, as a route to higher productivity.
+  Identified 27 open-plan office design sub-features within eight features and weighted them. Flexible space ranked highest among the positive ones and auditory distraction highest among the negative ones.
 
   [doi:10.1016/j.scs.2015.08.001](https://doi.org/10.1016/j.scs.2015.08.001)
 - [Open Plan Office Design Features Affecting Staff's Health and Well-Being Status](https://arezoushafaghat.github.io/publications.html#pub-38)Jurnal Teknologi · 2014 · First author · 60 citations
