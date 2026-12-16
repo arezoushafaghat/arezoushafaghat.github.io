@@ -95,9 +95,9 @@ Platforms
 
 [All platforms](https://arezoushafaghat.github.io/platforms.html)
 
-Co-developed with Dr. Ali Keyvanfar for construction-management courses.
+A narrated, ten-slide tour of how the A² platforms share one data architecture. Co-developed with Dr. Ali Keyvanfar for construction-management courses.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/)
+[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
 
 Open ID cards drawn from museum, library and archive collections.
 
@@ -111,7 +111,7 @@ Research prototype; no public link yet.
 
 [Project details](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
-Screens from the live platforms, co-developed with Dr. Ali Keyvanfar, captured December 2026. Select a screen to enlarge it.
+Screens from the live platforms and slides from the A² data-ecosystem presentation, co-developed with Dr. Ali Keyvanfar, captured December 2026. Select a screen to enlarge it.
 
 Sketchbook
 

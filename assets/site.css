@@ -1693,7 +1693,7 @@ a:is(:hover, :focus-visible) .crop.has-art img { transform: scale(1.06) rotate(-
 .console__thumbs button:hover { border-color: var(--deep); }
 .console__thumbs button[aria-pressed=true] { border-color: var(--deep); box-shadow: 0 0 0 2px var(--deep); }
 .console__thumbs button:focus-visible { outline: 3px solid #ab5124; outline-offset: 2px; }
-.console__thumbs img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.console__thumbs img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
 .console__thumbs span { display: block; padding: .38rem .55rem; font: 600 .78rem/1.2 var(--f); color: var(--ink-2); }
 .console__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1.4rem; margin-top: 1rem; }
 .console__note { margin: 0; font-size: .92rem; line-height: 1.45; color: var(--ink-3); max-width: 50ch; }
