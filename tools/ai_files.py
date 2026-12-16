@@ -126,6 +126,33 @@ def model_md(rel):
         for dt in dl.find_all('dt'):
             dd = dt.find_next_sibling('dd')
             out += [f'### {dt.get_text(" ", strip=True)}', '', markdownify(dd.decode_contents(), strip=['span']).strip() if dd else '', '']
+    pp = soup.select_one('#paper')
+    if pp:
+        out += ['', '## The paper', '']
+        for sel, fmt in (('.pp-title', '**{}**'), ('.pp-authors', '{}'), ('.pp-venue', '{}')):
+            x = pp.select_one(sel)
+            if x: out.append(fmt.format(x.get_text(' ', strip=True)))
+        sm = pp.select_one('.pp-summary')
+        if sm: out += ['', sm.get_text(' ', strip=True), '']
+        for dt in pp.select('.pp-facts dt'):
+            dd = dt.find_next_sibling('dd'); out.append(f"- {dt.get_text(' ', strip=True)}: {dd.get_text(' ', strip=True) if dd else ''}")
+        out += [''] + [f"- [{x.get_text(' ', strip=True)}]({x.get('href')})" for x in pp.select('.pp-links a')]
+        rel_items = pp.select('.pp-related li')
+        if rel_items:
+            out += ['', '### Also set in this neighborhood', '']
+            for li in rel_items:
+                a_ = li.select_one('.pp-rel-title')
+                out.append(f"- [{a_.get_text(' ', strip=True)}]({a_.get('href')}). " + ' '.join(s.get_text(' ', strip=True) for s in li.select('.pp-rel-meta, .pp-rel-note')))
+        figs = pp.select('.pp-grid figure')
+        if figs:
+            out += ['', '### Figures', '']
+            for fg in figs:
+                b = fg.select_one('.pp-fig'); cap = fg.find('figcaption')
+                full = url_of(os.path.normpath(os.path.join(os.path.dirname(rel), b['data-full'])).replace('\\', '/'))
+                out.append(f"- {cap.get_text(' ', strip=True)} Image: {full}")
+            cr = pp.select_one('.pp-credit')
+            if cr: out += ['', cr.get_text(' ', strip=True)]
+        out += [''] + [f"_{x.get_text(' ', strip=True)}_" for x in pp.select('.pp-note')]
     return clean('\n'.join(out)), title, desc
 
 def main():

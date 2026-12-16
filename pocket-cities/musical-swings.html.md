@@ -39,3 +39,23 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**A Decision Support Toolkit for the Design of the Children-Oriented Urban Outdoor Learning Environments**
+Ali Keyvanfar, Arezou Shafaghat and N. A. Lieana Rosli
+ASCE Journal of Urban Planning and Development 148(3), 04022034 · 2022
+
+Fast urban growth leaves few outdoor places designed for children to learn. This study developed the Children-Oriented Urban Plaza (COUP) toolkit, which helps designers and children’s therapists judge how a plaza’s design, and especially its public art, supports children’s physical, social, emotional and cognitive growth. Using the Analytic Hierarchy Process, it found that the “urban oasis” type of plaza contributes most to children’s skills, and that performance art, interactive instrument art and spatial composition matter most among the toolkit’s 14 design features. The toolkit was validated at the Musical Swings (21 Balançoires) plaza in Montréal.
+
+- Model: Children-Oriented Urban Plaza (COUP) toolkit: 14 design features
+- Method: Analytic Hierarchy Process
+- Place: Musical Swings (21 Balançoires), Montréal
+- Finding: Performance art, interactive instrument art and spatial composition weighed most
+
+- [Read the paper](https://doi.org/10.1061/(ASCE)UP.1943-5444.0000864)
+- [KSU Digital Commons record](https://digitalcommons.kennesaw.edu/facpubs/6139)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-21)
+
+_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
+_Summary written for this site; the paper has the authors’ own abstract._

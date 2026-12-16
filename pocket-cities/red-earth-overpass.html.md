@@ -39,3 +39,22 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**A Decision Support Tool for Evaluating the Wildlife Corridor Design and Conservation Performance using Analytic Network Process (ANP)**
+Arezou Shafaghat, Ali Keyvanfar and C. W. Ket
+Journal for Nature Conservation 70, 126280 · 2022
+
+Wildlife overpasses let animals cross busy highways safely. This study developed the Wildlife Corridor Design and Conservation (WCDC) index, a decision-support tool built with the Analytic Network Process that scores both how a corridor is designed and how well it conserves wildlife. Tested on the Red Earth wildlife overpass on the Trans-Canada Highway in Alberta, Canada, the index rated the crossing Gold. Habitat preservation, control of species variety and the corridor’s role as a movement conduit ranked highest.
+
+- Model: Wildlife Corridor Design and Conservation (WCDC) index
+- Method: Analytic Network Process
+- Place: Red Earth overpass, Trans-Canada Highway, Alberta
+- Finding: Gold rating; habitat preservation ranked highest
+
+- [Read the paper](https://doi.org/10.1016/j.jnc.2022.126280)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-20)
+
+_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
+_Summary written for this site; the paper has the authors’ own abstract._

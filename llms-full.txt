@@ -1470,9 +1470,9 @@ Visit the sites where my co-authors and I tested our research models. Try a clas
 
 [Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/pocket-cities/bishan-park.html)
 
-## Case studies
+## Urban case studies
 
-Choose a site to explore the model and its field notes.
+Choose a site to explore the model, its field notes and the paper behind it.
 
 [Case studies and papers](https://arezoushafaghat.github.io/research.html#places)
 
@@ -2095,6 +2095,31 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
+## The paper
+
+**COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model: Applying Global Sensitivity Analysis (GSA) and Adaptability Analysis Methods**
+Arezou Shafaghat, M. Salim Ferwati and Ali Keyvanfar
+Sustainability 14(17), 10940 · 2022
+
+Corniche streets are among the busiest shared spaces in Gulf cities. This study built a model for judging how well such a street works as a multi-functional public space. It scores five criteria (inclusiveness, desirable activities, safety, comfort and pleasurability) through 42 sub-criteria weighted by experts, and a second version adjusts the weights for conditions during the COVID-19 pandemic. Both versions were tested on the Al Wakrah corniche in Qatar through site observation and expert scoring, and they agreed closely (r = 0.90). A global sensitivity analysis showed which sub-criteria move a street’s score the most.
+
+- Model: COVID-19-adapted multi-functional corniche street design (Ca-MCSD) model: 5 criteria, 42 sub-criteria
+- Method: Expert weighting, regression and global sensitivity analysis
+- Place: Al Wakrah corniche, Qatar
+- Finding: Microclimate comfort mattered most, before and after the pandemic began
+
+- [Read the paper](https://doi.org/10.3390/su141710940)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-19)
+
+### Figures
+
+- Figure 1. Site photographs of the Al Wakrah corniche, arranged by the model’s five criteria: inclusiveness, desirable activities, safety, comfort and pleasurability. Photographs by the authors. Image: https://arezoushafaghat.github.io/images/papers/al-wakrah/fig1.webp
+- Figure 5. How the study frames a multi-functional public space: its values and social role, streets as primary public spaces, and the five quality criteria the model scores. Image: https://arezoushafaghat.github.io/images/papers/al-wakrah/fig5.webp
+
+Figures 1 and 5 from Shafaghat, Ferwati and Keyvanfar (2022), Sustainability 14(17), 10940, doi:10.3390/su141710940 , licensed CC BY 4.0 . Captions written for this site.
+
+_Summary written for this site; the paper has the authors’ own abstract._
+
 
 ---
 
@@ -2556,6 +2581,25 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
+## The paper
+
+**An Urban River Park Restoration Assessment Model using Analytical Network Process (ANP)**
+Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit and Majid Khorami
+Journal of Environmental Treatment Techniques 7(1), 107–117 · 2019
+
+This study built the Urban River Park Restoration (URPR) assessment model, which uses the Analytic Network Process to weigh the factors that make a restored river park perform well. Applied to Bishan–Ang Mo Kio Park in Singapore, where the Kallang River runs through the park, the model graded the park B (good), meaning only minor restoration improvements were needed. Stabilizing the river’s slopes carried the most weight in the model.
+
+- Model: Urban River Park Restoration (URPR) assessment model
+- Method: Analytic Network Process
+- Place: Bishan–Ang Mo Kio Park, Singapore
+- Finding: Grade B (good); river slope stabilization weighed most
+
+- [View the paper record](https://www.researchgate.net/publication/334308541_An_Urban_River_Park_Restoration_Assessment_Model_using_Analytical_Network_Process_ANP)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-24)
+
+_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
+_Summary written for this site; the paper has the authors’ own abstract._
+
 
 ---
 
@@ -2600,6 +2644,32 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**Multifunctional Retention Pond for Stormwater Management: A Decision-Support Model using Analytical Network Process (ANP) and Global Sensitivity Analysis (GSA)**
+Ali Keyvanfar, Arezou Shafaghat, N. Ismail, S. Mohamad and H. Ahmad
+Ecological Indicators 124, 107317 · 2021
+
+Retention ponds hold back and clean a city’s stormwater, and multifunctional ones also serve as landscape and recreation space. This study created the Urban Retention Pond Index (URPI), a decision-support tool that scores how well such a pond manages stormwater. It has three criteria (geotechnical functions, water quality and treatment, and structural and landscape design) and 20 sub-criteria, weighted with the Analytic Network Process; soil investigation, soil retention and infiltration rate weighed most. Applied to the Boneyard Creek pond in Champaign, Illinois, the index gave the site grade A. A global sensitivity analysis then tested how stable the index is when its inputs change.
+
+- Model: Urban Retention Pond Index (URPI): 3 criteria, 20 sub-criteria
+- Method: Analytic Network Process and global sensitivity analysis
+- Place: Boneyard Creek Second Street Basin, Champaign, Illinois
+- Finding: Grade A; soil investigation, soil retention and infiltration rate weighed most
+
+- [Read the paper](https://doi.org/10.1016/j.ecolind.2020.107317)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-18)
+
+### Figures
+
+- Figure 2. The URPI model set up in Analytic Network Process software: three clusters (geotechnical design; water quality and treatment; structural and landscape architectural design) holding the 20 sub-criteria. Image: https://arezoushafaghat.github.io/images/papers/boneyard-creek/fig2.webp
+- Figure 3. Global sensitivity analysis: cumulative distribution of the model’s weighted outputs, with two fitted trend lines. Image: https://arezoushafaghat.github.io/images/papers/boneyard-creek/fig3.webp
+- Figure 6. Sensitivity indices for the sub-criteria of each criterion (C1 to C3), summarized as median, mean, standard deviation and standard error. Image: https://arezoushafaghat.github.io/images/papers/boneyard-creek/fig6.webp
+
+Figures 2, 3 and 6 from Keyvanfar et al. (2021), Ecological Indicators 124, 107317, doi:10.1016/j.ecolind.2020.107317 , licensed CC BY-NC-ND 4.0 and shown unaltered. Captions written for this site.
+
+_Summary written for this site; the paper has the authors’ own abstract._
 
 
 ---
@@ -2646,6 +2716,31 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
+## The paper
+
+**A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists**
+Ali Keyvanfar, Arezou Shafaghat, Sapura Mohamad, Mu’azu Mohammed Abdullahi, Hamidah Ahmad, Nurul Hidayah Mohd Derus and Majid Khorami
+Sustainability 10(2), 215 · 2018
+
+Revitalized waterfronts can draw visitors while protecting a town’s heritage. This study built the Sustainable Waterfront Revitalization (SWR) index, a decision-support tool that uses the Analytic Hierarchy Process to weigh social and cultural, physical and environmental, and economic and functional criteria. Comparing six types of waterfront, it found that the historic waterfront has the most potential to attract tourists. Pollution control, identity, and safety and well-being weighed most among the sub-criteria. Applied to Bandar Maharani in Muar, Malaysia, the index graded the riverfront C: usable, but in need of environmental, social and physical revitalization.
+
+- Model: Sustainable Waterfront Revitalization (SWR) index
+- Method: Analytic Hierarchy Process
+- Place: Bandar Maharani waterfront, Muar, Malaysia
+- Finding: Grade C; the historic waterfront type has the most tourism potential
+
+- [Read the paper](https://doi.org/10.3390/su10020215)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-27)
+
+### Figures
+
+- Figure 1. The decision hierarchy: the goal of revitalizing a waterfront for tourism, three criteria with their sub-criteria, and the six waterfront types compared. Image: https://arezoushafaghat.github.io/images/papers/muar/fig1.webp
+- Figure 2. Weighted scores of the six waterfront types, built up from the sub-criteria; Alt. 4, the historic waterfront, scores highest. Image: https://arezoushafaghat.github.io/images/papers/muar/fig2.webp
+
+Figures 1 and 2 from Keyvanfar et al. (2018), Sustainability 10(2), 215, doi:10.3390/su10020215 , licensed CC BY 4.0 . Captions written for this site.
+
+_Summary written for this site; the paper has the authors’ own abstract._
+
 
 ---
 
@@ -2691,6 +2786,26 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
+## The paper
+
+**A Decision Support Toolkit for the Design of the Children-Oriented Urban Outdoor Learning Environments**
+Ali Keyvanfar, Arezou Shafaghat and N. A. Lieana Rosli
+ASCE Journal of Urban Planning and Development 148(3), 04022034 · 2022
+
+Fast urban growth leaves few outdoor places designed for children to learn. This study developed the Children-Oriented Urban Plaza (COUP) toolkit, which helps designers and children’s therapists judge how a plaza’s design, and especially its public art, supports children’s physical, social, emotional and cognitive growth. Using the Analytic Hierarchy Process, it found that the “urban oasis” type of plaza contributes most to children’s skills, and that performance art, interactive instrument art and spatial composition matter most among the toolkit’s 14 design features. The toolkit was validated at the Musical Swings (21 Balançoires) plaza in Montréal.
+
+- Model: Children-Oriented Urban Plaza (COUP) toolkit: 14 design features
+- Method: Analytic Hierarchy Process
+- Place: Musical Swings (21 Balançoires), Montréal
+- Finding: Performance art, interactive instrument art and spatial composition weighed most
+
+- [Read the paper](https://doi.org/10.1061/(ASCE)UP.1943-5444.0000864)
+- [KSU Digital Commons record](https://digitalcommons.kennesaw.edu/facpubs/6139)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-21)
+
+_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
+_Summary written for this site; the paper has the authors’ own abstract._
+
 
 ---
 
@@ -2731,6 +2846,25 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**A Treatment Wetland Park Assessment Model for Evaluating Urban Ecosystem Stability using Analytical Hierarchy Process (AHP)**
+Arezou Shafaghat, Ooi Jin Ying, Ali Keyvanfar, Amir Jamshidnezhad, M. Salim Ferwati, Hamidah Ahmad, Sapura Mohamad and Majid Khorami
+Journal of Environmental Treatment Techniques 7(1), 96–106 · 2019
+
+This study built the Urban Wetland Park (UWP) index, which uses the Analytic Hierarchy Process to assess how well a treatment wetland park, a park that also treats water, supports a stable urban ecosystem. Validated at the Putrajaya wetland park in Malaysia, the index graded the park B (good). The experts recommended a few minor improvements in site selection, multi-cell and multi-stage design, and water depth.
+
+- Model: Urban Wetland Park (UWP) index
+- Method: Analytic Hierarchy Process
+- Place: Putrajaya Wetlands, Malaysia
+- Finding: Grade B (good), with minor improvements suggested
+
+- [View the paper record](https://civilica.com/doc/992849)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-23)
+
+_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
+_Summary written for this site; the paper has the authors’ own abstract._
 
 
 ---
@@ -2776,6 +2910,25 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**A Decision Support Tool for Evaluating the Wildlife Corridor Design and Conservation Performance using Analytic Network Process (ANP)**
+Arezou Shafaghat, Ali Keyvanfar and C. W. Ket
+Journal for Nature Conservation 70, 126280 · 2022
+
+Wildlife overpasses let animals cross busy highways safely. This study developed the Wildlife Corridor Design and Conservation (WCDC) index, a decision-support tool built with the Analytic Network Process that scores both how a corridor is designed and how well it conserves wildlife. Tested on the Red Earth wildlife overpass on the Trans-Canada Highway in Alberta, Canada, the index rated the crossing Gold. Habitat preservation, control of species variety and the corridor’s role as a movement conduit ranked highest.
+
+- Model: Wildlife Corridor Design and Conservation (WCDC) index
+- Method: Analytic Network Process
+- Place: Red Earth overpass, Trans-Canada Highway, Alberta
+- Finding: Gold rating; habitat preservation ranked highest
+
+- [Read the paper](https://doi.org/10.1016/j.jnc.2022.126280)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-20)
+
+_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
+_Summary written for this site; the paper has the authors’ own abstract._
 
 
 ---
@@ -2823,6 +2976,37 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
+## The paper
+
+**A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) Method**
+Ali Keyvanfar, M. Salim Ferwati, Arezou Shafaghat and Hasanuddin Lamit
+Sustainability 10(4), 1035 · 2018
+
+Planners want more people to walk instead of drive, but most walkability tools cover only a few variables. This study built the Path Walkability Assessment (PWA) index, which follows how pedestrians choose a route step by step (decision-tree making) and scores 92 physical and environmental variables in three layers: features, criteria and sub-criteria. It focuses on walking to shops. In Taman Universiti, Skudai, Malaysia, 120 residents were surveyed about their routes to three shopping centers 400–900 m apart, and the index graded each variable to show where the neighborhood’s paths fall short.
+
+- Model: Path Walkability Assessment (PWA) index: 92 variables
+- Method: Decision-tree making; survey of 120 residents
+- Place: Taman Universiti, Skudai, Malaysia
+- Finding: Each walkability variable graded for the routes to three shopping centers
+
+- [Read the paper](https://doi.org/10.3390/su10041035)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-44)
+
+### Also set in this neighborhood
+
+- [A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method](https://arezoushafaghat.github.io/publications.html#pub-30). Ali Keyvanfar, Arezou Shafaghat and Hasanuddin Lamit (2018). Scientific Journal of Silesian University of Technology. Series Transport 100, 45–68 . doi:10.20858/sjsutst.2018.100.5 Its walkable-neighborhood (WIND) tool scored Taman Universiti 25.22, which it rates as fair.
+- [Application of the Path Walkability Index (PAWDEX) Model: A Case Study of Retail Walking Pattern Recognition in Taman University Skudai, Johor, Malaysia](https://arezoushafaghat.github.io/publications.html#pub-49). H. B. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, Mohd Hamdan Ahmad, T. A. Malik, Rosli Zin and Mohammadreza Yadollahi (2013). Advanced Science Letters 19(10), 3021–3024 . doi:10.1166/asl.2013.5067 An earlier study of retail walking patterns in the same neighborhood.
+
+### Figures
+
+- Figure 2. How route choice is modeled: residents walk from home along alternative paths to three shopping centers (A, B and C), and each path is assessed by decision-tree making. Image: https://arezoushafaghat.github.io/images/papers/taman-universiti/fig2.webp
+- Figure 3. Data collection and analysis: walkability variables sorted into three layers (features, criteria and sub-criteria) and combined into an overall neighborhood walkability score. Image: https://arezoushafaghat.github.io/images/papers/taman-universiti/fig3.webp
+- Figure 6. Regression of overall neighborhood walkability against walkability of the route to Shopping Center A (R² = 0.59). Image: https://arezoushafaghat.github.io/images/papers/taman-universiti/fig6.webp
+
+Figures 2, 3 and 6 from Keyvanfar, Ferwati, Shafaghat and Lamit (2018), Sustainability 10(4), 1035, doi:10.3390/su10041035 , licensed CC BY 4.0 . Captions written for this site.
+
+_Summary written for this site; the paper has the authors’ own abstract._
+
 
 ---
 
@@ -2864,3 +3048,27 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban Plaza**
+Arezou Shafaghat, Ali Keyvanfar and N. A. L. Rosli
+Architecture and Urban Planning 19(1), 17–28 · 2023
+
+Urban plazas can be places where children play, learn and explore, and public art can draw them in. This study developed the Inclusive Urban Plaza Design (IUPD) tool, which scores a plaza on how well its design and public art support children’s growth, with feature weights set by the Analytic Hierarchy Process. Motor skills, the shape and size of spaces, and cognitive development weighed most. Tested at VivoCity’s plaza in Singapore, the tool graded it Gold: varied shapes, colors, textures, sand and water support children’s growth, with minor improvements suggested in creativity, cognitive development, and the timing and program of activities.
+
+- Model: Inclusive Urban Plaza Design (IUPD) tool: 15 sub-criteria
+- Method: Analytic Hierarchy Process
+- Place: VivoCity plaza, Singapore
+- Finding: Gold grade; motor skills weighed most
+
+- [Read the paper](https://doi.org/10.2478/aup-2023-0002)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-203)
+
+### Figures
+
+- Figure 1. The tool’s hierarchy: public-art dimensions that support children’s development (eight sub-criteria, from motor skills to physical development) and public-art features for children (seven sub-criteria, from space shape and size to time and program). Image: https://arezoushafaghat.github.io/images/papers/vivocity/fig1.webp
+
+Figure 1 from Shafaghat, Keyvanfar and Rosli (2023), Architecture and Urban Planning 19(1), 17–28, doi:10.2478/aup-2023-0002 , licensed CC BY 4.0 . Captions written for this site.
+
+_Summary written for this site; the paper has the authors’ own abstract._

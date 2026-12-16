@@ -35,3 +35,22 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**A Treatment Wetland Park Assessment Model for Evaluating Urban Ecosystem Stability using Analytical Hierarchy Process (AHP)**
+Arezou Shafaghat, Ooi Jin Ying, Ali Keyvanfar, Amir Jamshidnezhad, M. Salim Ferwati, Hamidah Ahmad, Sapura Mohamad and Majid Khorami
+Journal of Environmental Treatment Techniques 7(1), 96–106 · 2019
+
+This study built the Urban Wetland Park (UWP) index, which uses the Analytic Hierarchy Process to assess how well a treatment wetland park, a park that also treats water, supports a stable urban ecosystem. Validated at the Putrajaya wetland park in Malaysia, the index graded the park B (good). The experts recommended a few minor improvements in site selection, multi-cell and multi-stage design, and water depth.
+
+- Model: Urban Wetland Park (UWP) index
+- Method: Analytic Hierarchy Process
+- Place: Putrajaya Wetlands, Malaysia
+- Finding: Grade B (good), with minor improvements suggested
+
+- [View the paper record](https://civilica.com/doc/992849)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-23)
+
+_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
+_Summary written for this site; the paper has the authors’ own abstract._

@@ -8,9 +8,9 @@ Visit the sites where my co-authors and I tested our research models. Try a clas
 
 [Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/pocket-cities/bishan-park.html)
 
-## Case studies
+## Urban case studies
 
-Choose a site to explore the model and its field notes.
+Choose a site to explore the model, its field notes and the paper behind it.
 
 [Case studies and papers](https://arezoushafaghat.github.io/research.html#places)
 

@@ -35,3 +35,28 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model: Applying Global Sensitivity Analysis (GSA) and Adaptability Analysis Methods**
+Arezou Shafaghat, M. Salim Ferwati and Ali Keyvanfar
+Sustainability 14(17), 10940 · 2022
+
+Corniche streets are among the busiest shared spaces in Gulf cities. This study built a model for judging how well such a street works as a multi-functional public space. It scores five criteria (inclusiveness, desirable activities, safety, comfort and pleasurability) through 42 sub-criteria weighted by experts, and a second version adjusts the weights for conditions during the COVID-19 pandemic. Both versions were tested on the Al Wakrah corniche in Qatar through site observation and expert scoring, and they agreed closely (r = 0.90). A global sensitivity analysis showed which sub-criteria move a street’s score the most.
+
+- Model: COVID-19-adapted multi-functional corniche street design (Ca-MCSD) model: 5 criteria, 42 sub-criteria
+- Method: Expert weighting, regression and global sensitivity analysis
+- Place: Al Wakrah corniche, Qatar
+- Finding: Microclimate comfort mattered most, before and after the pandemic began
+
+- [Read the paper](https://doi.org/10.3390/su141710940)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-19)
+
+### Figures
+
+- Figure 1. Site photographs of the Al Wakrah corniche, arranged by the model’s five criteria: inclusiveness, desirable activities, safety, comfort and pleasurability. Photographs by the authors. Image: https://arezoushafaghat.github.io/images/papers/al-wakrah/fig1.webp
+- Figure 5. How the study frames a multi-functional public space: its values and social role, streets as primary public spaces, and the five quality criteria the model scores. Image: https://arezoushafaghat.github.io/images/papers/al-wakrah/fig5.webp
+
+Figures 1 and 5 from Shafaghat, Ferwati and Keyvanfar (2022), Sustainability 14(17), 10940, doi:10.3390/su141710940 , licensed CC BY 4.0 . Captions written for this site.
+
+_Summary written for this site; the paper has the authors’ own abstract._

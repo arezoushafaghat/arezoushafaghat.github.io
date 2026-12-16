@@ -39,3 +39,22 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**An Urban River Park Restoration Assessment Model using Analytical Network Process (ANP)**
+Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit and Majid Khorami
+Journal of Environmental Treatment Techniques 7(1), 107–117 · 2019
+
+This study built the Urban River Park Restoration (URPR) assessment model, which uses the Analytic Network Process to weigh the factors that make a restored river park perform well. Applied to Bishan–Ang Mo Kio Park in Singapore, where the Kallang River runs through the park, the model graded the park B (good), meaning only minor restoration improvements were needed. Stabilizing the river’s slopes carried the most weight in the model.
+
+- Model: Urban River Park Restoration (URPR) assessment model
+- Method: Analytic Network Process
+- Place: Bishan–Ang Mo Kio Park, Singapore
+- Finding: Grade B (good); river slope stabilization weighed most
+
+- [View the paper record](https://www.researchgate.net/publication/334308541_An_Urban_River_Park_Restoration_Assessment_Model_using_Analytical_Network_Process_ANP)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-24)
+
+_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
+_Summary written for this site; the paper has the authors’ own abstract._

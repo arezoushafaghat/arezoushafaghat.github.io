@@ -787,7 +787,7 @@
       if(location.search.includes("q=")){
         var url=new URL(location.href);url.searchParams.delete("q");history.replaceState(null,"",url.href);
       }
-      if (/^#(theme-|pub-)/.test(location.hash)) history.replaceState(null,"",location.href.split("#")[0]);
+      if (/^#(theme-|pub-|field-)/.test(location.hash)) history.replaceState(null,"",location.href.split("#")[0]);
     }
     var texts = items.map(function (li) { return norm(li.textContent); });
     var year=$("#year-filter"), savedBtn=$("#saved-only"),saveNote=$("#save-note");
@@ -837,7 +837,7 @@
     function apply() {
       var t = norm(q.value.trim()), r = role.value, shown = 0;
       items.forEach(function (li, i) {
-        var ok = (theme === "all" || li.dataset.theme === theme) && (r === "all" || li.dataset.role === r) && (!t || texts[i].indexOf(t) > -1);
+        var ok = (theme === "all" || li.dataset.theme === theme || (" " + (li.dataset.fields || "") + " ").indexOf(" " + theme + " ") > -1) && (r === "all" || li.dataset.role === r) && (!t || texts[i].indexOf(t) > -1);
         ok=ok && (year.value==="all"||years[i]===year.value) && (!savedOnly||saved.has(($(".ttl",li)||$(".au",li)).textContent));
         li.hidden = !ok; if (ok) shown++;
       });
@@ -858,6 +858,8 @@
         doc.getElementById("theme-" + m[1]).scrollIntoView();
         return;
       }
+      var fm = location.hash.match(/^#field-(arch|cons)$/);
+      if (fm) { clearExtras(); q.value = ""; role.value = "all"; setTheme(fm[1]); apply(); ($(".chips") || q).scrollIntoView(); return; }
       var p = location.hash.match(/^#pub-(\d+)$/), li = p && doc.getElementById("pub-" + p[1]);
       if (li && li.hidden) { clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); apply(); li.scrollIntoView(); }
     }

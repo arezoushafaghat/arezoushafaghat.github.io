@@ -1857,6 +1857,7 @@ html.has-lightbox { overflow: hidden; }
 /* Publications: citation badge, the eighth group, ordering. */
 .badge.cites { border-color: #a9c7b8; background: var(--light); color: var(--blue-deep); }
 .t-H { color: #3d5f74; }
+.t-field { color: var(--ink); }
 .pub-flat .sh { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 
 /* Games & platforms: a gallery of the games before the detail. */

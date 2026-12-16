@@ -39,3 +39,28 @@ Footprints, heights where mapped, streets, trees and shop names come from the 20
 ### Drawing
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+
+## The paper
+
+**A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists**
+Ali Keyvanfar, Arezou Shafaghat, Sapura Mohamad, Mu’azu Mohammed Abdullahi, Hamidah Ahmad, Nurul Hidayah Mohd Derus and Majid Khorami
+Sustainability 10(2), 215 · 2018
+
+Revitalized waterfronts can draw visitors while protecting a town’s heritage. This study built the Sustainable Waterfront Revitalization (SWR) index, a decision-support tool that uses the Analytic Hierarchy Process to weigh social and cultural, physical and environmental, and economic and functional criteria. Comparing six types of waterfront, it found that the historic waterfront has the most potential to attract tourists. Pollution control, identity, and safety and well-being weighed most among the sub-criteria. Applied to Bandar Maharani in Muar, Malaysia, the index graded the riverfront C: usable, but in need of environmental, social and physical revitalization.
+
+- Model: Sustainable Waterfront Revitalization (SWR) index
+- Method: Analytic Hierarchy Process
+- Place: Bandar Maharani waterfront, Muar, Malaysia
+- Finding: Grade C; the historic waterfront type has the most tourism potential
+
+- [Read the paper](https://doi.org/10.3390/su10020215)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-27)
+
+### Figures
+
+- Figure 1. The decision hierarchy: the goal of revitalizing a waterfront for tourism, three criteria with their sub-criteria, and the six waterfront types compared. Image: https://arezoushafaghat.github.io/images/papers/muar/fig1.webp
+- Figure 2. Weighted scores of the six waterfront types, built up from the sub-criteria; Alt. 4, the historic waterfront, scores highest. Image: https://arezoushafaghat.github.io/images/papers/muar/fig2.webp
+
+Figures 1 and 2 from Keyvanfar et al. (2018), Sustainability 10(2), 215, doi:10.3390/su10020215 , licensed CC BY 4.0 . Captions written for this site.
+
+_Summary written for this site; the paper has the authors’ own abstract._
