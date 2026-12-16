@@ -2154,3 +2154,124 @@ html:has(.atlas-pop[open]){overflow:hidden}
 }
 @media print{.filter-options-button{display:none}}
 
+/* ==========================================================================
+   Research explorers (Projects: Architecture, Construction management)
+   An isometric drawing with numbered spots; each spot opens the studies behind it.
+   ========================================================================== */
+.explorer{margin:0 0 clamp(2.5rem,5vw,4rem)}
+.explorer-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.15rem}
+.explorer-tabs [role=tab]{text-decoration:none;display:inline-flex;align-items:center;gap:.55rem;min-height:44px;padding:.4rem 1rem .4rem .42rem;border:1px solid var(--line);border-radius:999px;background:var(--sheet);font:600 .92rem/1.2 var(--f);color:var(--ink-2);cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.explorer-tabs [role=tab]:hover{border-color:var(--blue-deep);color:var(--blue-deep)}
+.explorer-tabs .ex-n{display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;border:1px solid currentColor;font:700 .8rem/1 var(--f);flex:none}
+.explorer-tabs [aria-selected=true]{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.explorer-tabs [aria-selected=true] .ex-n{background:#fff;border-color:#fff;color:var(--blue-deep)}
+.explorer-tabs [role=tab]:focus-visible{outline:3px solid #ad6032;outline-offset:2px}
+.explorer-body{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:clamp(1.25rem,2.8vw,2.75rem);align-items:start}
+.explorer-figure{position:sticky;top:calc(var(--top-h) + 1rem);margin:0}
+.explorer-stage{position:relative;border:1px solid var(--line);border-radius:var(--curve);background:linear-gradient(180deg,#fbfcf8 0%,#f2f6f1 100%);overflow:hidden}
+.explorer-stage .iso{display:block;width:100%;height:auto}
+.explorer-figure figcaption{font:400 .8rem/1.45 var(--f);color:var(--ink-3);margin:.6rem .2rem 0}
+.explorer-hot{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;width:34px;height:34px;padding:0;border-radius:50%;border:1.5px solid var(--blue-deep);background:#fffefa;color:var(--blue-deep);font:700 .88rem/1 var(--f);cursor:pointer;box-shadow:0 3px 10px #14392f26;transition:background-color .2s,color .2s,border-color .2s,transform .25s var(--ease-out)}
+.explorer-hot:hover{transform:translate(-50%,-50%) scale(1.08)}
+.explorer-hot.is-on{background:var(--copper);border-color:var(--copper);color:#fff}
+.explorer-hot.is-on::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:2px solid var(--copper);opacity:.35}
+.iso .ex-part{transition:opacity .4s var(--ease-out)}
+.explorer[data-active] .iso .ex-part:not(.is-on){opacity:.3}
+.explorer-panel{padding:.15rem 0 0}
+.explorer-panel:focus-visible{outline:3px solid #ad6032;outline-offset:6px;border-radius:4px}
+.explorer-panel .ex-kicker{display:block;font:700 .74rem/1.2 var(--f);letter-spacing:.13em;text-transform:uppercase;color:var(--copper)}
+.explorer-panel h3{font:400 clamp(1.45rem,2.1vw,1.95rem)/1.17 var(--title);letter-spacing:-.022em;color:var(--ink);margin:.5rem 0 .75rem}
+.explorer-panel .ex-lede{font:400 1rem/1.6 var(--f);color:var(--ink-2);margin:0 0 .65rem;max-width:62ch}
+.explorer-panel .ex-tally{font:600 .84rem/1.4 var(--f);color:var(--ink-3);margin:0}
+.study-list{list-style:none;margin:1.05rem 0 0;padding:0;border-top:1px solid var(--line)}
+.study-list > li{padding:.95rem 0 1rem;border-bottom:1px solid var(--line)}
+.study-list .st-title{font:600 1rem/1.38 var(--f);color:var(--ink);text-decoration:none}
+.study-list .st-title:hover{color:var(--copper);text-decoration:underline;text-underline-offset:3px}
+.study-list .st-meta{display:block;font:500 .8rem/1.45 var(--f);color:var(--ink-3);margin:.3rem 0 0}
+.study-list .st-badge{display:inline-block;font:700 .66rem/1 var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--copper);border:1px solid currentColor;border-radius:999px;padding:.22rem .45rem;margin-left:.4rem;vertical-align:1px}
+.study-list .st-sum{font:400 .93rem/1.55 var(--f);color:var(--ink-2);margin:.4rem 0 0}
+.study-list .st-doi{font:500 .8rem/1.4 var(--f);color:var(--blue-deep);word-break:break-all}
+.study-list .st-also{font:400 .85rem/1.5 var(--f);color:var(--ink-3);margin:.45rem 0 0}
+.explorer-links{display:flex;flex-wrap:wrap;gap:.35rem 1.4rem;margin:1.1rem 0 0}
+@media (max-width:1040px){
+  .explorer-body{grid-template-columns:minmax(0,1fr)}
+  .explorer-figure{position:static}
+}
+@media (max-width:600px){
+  .explorer-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--gut) * -1);padding:0 var(--gut) .2rem}
+  .explorer-tabs::-webkit-scrollbar{display:none}
+  .explorer-tabs [role=tab]{flex:none}
+  .explorer-hot{width:28px;height:28px;font-size:.76rem}
+  .explorer-hot.is-on::after{inset:-5px}
+}
+@media (prefers-reduced-motion:reduce){
+  .iso .ex-part,.explorer-hot,.explorer-tabs [role=tab]{transition:none}
+  .explorer-hot:hover{transform:translate(-50%,-50%)}
+}
+/* drawing */
+.iso polygon,.iso path,.iso circle,.iso ellipse,.iso rect{stroke:#2b4541;stroke-width:1;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.iso .gd{fill:#edf2ec;stroke:none}
+.iso .gl{fill:none;stroke:#dce6de}
+.iso .shd{fill:#13302c;opacity:.075;stroke:none}
+.iso .site{fill:#e4ebe0;stroke:#adbdb1;stroke-dasharray:4 4}
+.iso .mc.t{fill:#fffefa}.iso .mc.l{fill:#edf2ec}.iso .mc.r{fill:#d9e4dc}
+.iso .mm.t{fill:#f7ecd6}.iso .mm.l{fill:#ecd9b6}.iso .mm.r{fill:#dbc199}
+.iso .mi.t{fill:#fffefa}.iso .mi.l{fill:#f5f2ea}.iso .mi.r{fill:#e7e3d6}
+.iso .fl.t{fill:#f4ecdc}.iso .fl.l{fill:#e2d6bf}.iso .fl.r{fill:#d3c4a8}
+.iso .ms.t{fill:#e5ebe8}.iso .ms.l{fill:#cbd5d0}.iso .ms.r{fill:#b4c1bb}
+.iso .mh.t{fill:#fffaf0}.iso .mh.l{fill:#f3ede1}.iso .mh.r{fill:#e3dbca}
+.iso .rf.t{fill:#cf8a6d}.iso .rf.l{fill:#b15336}
+.iso .rf2.t{fill:#eed7ab}.iso .rf2.l{fill:#d9b375}
+.iso .door{fill:#c9d6cf}
+.iso .win{fill:#cfe3de}
+.iso .win.arch{fill:#bcd6cf}
+.iso .gl2{fill:#d4e7e2}
+.iso .slot{fill:#6d5a43}
+.iso .cw{fill:#efd9c9;stroke:#a9643f}
+.iso .ln{fill:none}
+.iso .ln2{fill:none;stroke:#a3b5ae}
+.iso .fin{fill:#fbf8f1}.iso .fin.a{fill:#e6dfce}
+.iso .pv{fill:#2d5b5f}.iso .pvl{fill:none;stroke:#8db6b2}
+.iso .fn{fill:#a5b5af}
+.iso .mast{fill:none}
+.iso .sensor{fill:#b15336}
+.iso .dm{fill:#f9f2e3}.iso .dsh{fill:#e8dbbf;stroke:none}
+.iso .blind{fill:#f2ecdc}.iso .bl{fill:none;stroke:#b5a789}
+.iso .thermo{fill:#fffefa}.iso .thermo-dial{fill:#b15336}
+.iso .tb{fill:#1f3b37}
+.iso .dk.t{fill:#fbf6ea}.iso .dk.l{fill:#dccfb2}.iso .dk.r{fill:#cbbb98}
+.iso .mon.t,.iso .mon.r{fill:#2c4440}.iso .mon.l{fill:#3f6c65}
+.iso .shlf.t{fill:#f4ecdc}.iso .shlf.l{fill:#dccfb2}.iso .shlf.r{fill:#cbbb98}
+.iso .pot.t,.iso .pot.l,.iso .pot.r{fill:#c98c66}
+.iso .crown{fill:#93b583}.iso .crown2{fill:#7ba26c;stroke:none}
+.iso .trunk{fill:none;stroke:#7a5b3c;stroke-width:2}
+.iso .fanv{fill:#f4f6f4}.iso .hub{fill:#2b4541}
+.iso .louver{fill:#cad4cf}
+.iso .gen.t{fill:#f5f7f5}.iso .gen.l{fill:#d6dfda}.iso .gen.r{fill:#c2cec8}
+.iso .crane.t{fill:#f4d07f}.iso .crane.l{fill:#e7b14a}.iso .crane.r{fill:#c98f2a}
+.iso .lat{fill:none;stroke:#8a5a14}
+.iso .cw2.t,.iso .cw2.l,.iso .cw2.r{fill:#9aa8a3}
+.iso .cable{fill:none}
+.iso .cab.t{fill:#fffefa}.iso .cab.l{fill:#cfe3de}.iso .cab.r{fill:#b9d3cd}
+.iso .slab.t{fill:#f8f7f2}.iso .slab.l{fill:#dbe1dd}.iso .slab.r{fill:#c8d0cb}
+.iso .col.t{fill:#eef0ec}.iso .col.l{fill:#d2d8d4}.iso .col.r{fill:#bac2bd}
+.iso .load.t{fill:#f0dcb6}.iso .load.l{fill:#ddbf8d}.iso .load.r{fill:#c9a46c}
+.iso .scf{fill:none;stroke:#a76e22}
+.iso .plank.t{fill:#ead09f}.iso .plank.l,.iso .plank.r{fill:#d1ae6d}
+.iso .cone{fill:#b15336;fill-opacity:.11;stroke:#b15336;stroke-dasharray:5 4}
+.iso .ftp{fill:#b15336;fill-opacity:.08;stroke:#b15336;stroke-dasharray:5 4}
+.iso .drone.t,.iso .drone.l,.iso .drone.r{fill:#2b4541}
+.iso .arm{fill:none}
+.iso .rotor{fill:#d6e8e3;fill-opacity:.85}
+.iso .cont.t{fill:#e7efeb}.iso .cont.l{fill:#1b7062}.iso .cont.r{fill:#125a4f}
+.iso .rib{fill:none;stroke:#0d4a41}
+.iso .board{fill:#fffefa}
+.iso .gantt{fill:#a9c2bb;stroke:none}.iso .gantt.on{fill:#b15336}
+.iso .pal.t,.iso .pal.l,.iso .pal.r{fill:#c9a46c}
+.iso .mo.t{fill:#f2dfba}.iso .mo.l{fill:#dfc290}.iso .mo.r{fill:#cba76f}
+.iso .rebar.t{fill:#b9a698}.iso .rebar.l{fill:#8d6f5c}.iso .rebar.r{fill:#7a5d4b}
+.iso .paper{fill:#fffefa}.iso .pl{fill:none;stroke:#9fb1aa}
+.iso .stamp{fill:#b15336}
+.iso .cone2{fill:#e07a3c}
+.iso .tape{fill:none;stroke:#b15336;stroke-dasharray:6 4;stroke-width:1.5}
+.iso .tank{fill:#d6e8e3}.iso .tankb.t{fill:#e3efec}.iso .tankb.l{fill:#cfe3de}.iso .tankb.r{fill:#b9d3cd}

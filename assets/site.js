@@ -858,7 +858,7 @@
         doc.getElementById("theme-" + m[1]).scrollIntoView();
         return;
       }
-      var fm = location.hash.match(/^#field-(arch|cons)$/);
+      var fm = location.hash.match(/^#field-(arch|cm)$/);
       if (fm) { clearExtras(); q.value = ""; role.value = "all"; setTheme(fm[1]); apply(); ($(".chips") || q).scrollIntoView(); return; }
       var p = location.hash.match(/^#pub-(\d+)$/), li = p && doc.getElementById("pub-" + p[1]);
       if (li && li.hidden) { clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); apply(); li.scrollIntoView(); }
@@ -1368,4 +1368,63 @@
   pick.addEventListener("change", updateJump);
   window.addEventListener("pageshow", updateJump);
   updateJump();
+})();
+
+/* Research explorers on Projects: a drawing with numbered spots and a tab for each topic. */
+(function () {
+  "use strict";
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var narrow = window.matchMedia("(max-width: 1040px)");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-explorer]"), function (ex) {
+    var tabs = Array.from(ex.querySelectorAll('[role="tab"]'));
+    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
+    if (!tabs.length || panels.indexOf(null) !== -1) return;
+    var hots = Array.from(ex.querySelectorAll(".explorer-hot"));
+    var parts = Array.from(ex.querySelectorAll(".ex-part"));
+    function select(i, focus) {
+      var id = panels[i].id;
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        panels[k].hidden = !on;
+      });
+      hots.forEach(function (h) { h.classList.toggle("is-on", h.getAttribute("data-topic") === id); });
+      parts.forEach(function (p) { p.classList.toggle("is-on", p.getAttribute("data-topic") === id); });
+      ex.setAttribute("data-active", id);
+      if (focus) tabs[i].focus();
+    }
+    function remember(i) {
+      try { history.replaceState(null, "", "#" + panels[i].id); } catch (err) { /* keep the current address */ }
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function (e) { e.preventDefault(); select(i); remember(i); });
+      t.addEventListener("keydown", function (e) {
+        var n = tabs.length, j = null;
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") j = (i + 1) % n;
+        else if (e.key === "ArrowLeft" || e.key === "ArrowUp") j = (i - 1 + n) % n;
+        else if (e.key === "Home") j = 0;
+        else if (e.key === "End") j = n - 1;
+        if (j === null) return;
+        e.preventDefault();
+        select(j, true);
+        remember(j);
+      });
+    });
+    hots.forEach(function (h) {
+      h.addEventListener("click", function () {
+        var i = panels.findIndex(function (p) { return p.id === h.getAttribute("data-topic"); });
+        if (i < 0) return;
+        select(i);
+        remember(i);
+        if (narrow.matches) panels[i].scrollIntoView({block: "nearest", behavior: calm.matches ? "auto" : "smooth"});
+      });
+    });
+    function fromHash() {
+      var i = panels.findIndex(function (p) { return "#" + p.id === location.hash; });
+      if (i > -1 || !ex.hasAttribute("data-active")) select(Math.max(i, 0));
+    }
+    window.addEventListener("hashchange", fromHash);
+    fromHash();
+  });
 })();
