@@ -28,8 +28,8 @@ Lead Guest Editor
 
 ## Completed special issues
 
-- 2024–2026 “Transition Urban Infrastructure: Envisioning Systems for a Sustainable Future,” *Sustainability* (MDPI), special issue. Lead Guest Editor
-- 2021–2024 “Urban Physics and COVID-19 Pandemic Risk Management,” *ASCE Journal of Urban Planning and Development*, special issue. Led and published · ISI Q1
+- 2024–2026“Transition Urban Infrastructure: Envisioning Systems for a Sustainable Future,” *Sustainability* (MDPI), special issue. Lead Guest Editor
+- 2021–2024“Urban Physics and COVID-19 Pandemic Risk Management,” *ASCE Journal of Urban Planning and Development*, special issue. Led and published · ISI Q1
 
 ## Editorial boards
 

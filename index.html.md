@@ -31,7 +31,7 @@ Research and teaching
 
 [In brief](https://arezoushafaghat.github.io/#brief)
 
-[**95+** peer-reviewed articles](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $5.4M** in funded research](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+[**95+** peer-reviewed articles](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $5.4M** in funded research](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
 
 Figure 1 · Data-center research across the lifecycle
 

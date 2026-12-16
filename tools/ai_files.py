@@ -77,7 +77,8 @@ def space_inline(root_el):
         nxt = el.next_sibling
         if nxt is None:
             continue
-        if getattr(nxt, 'name', None) or (isinstance(nxt, str) and nxt[:1].isalnum()):
+        following = nxt.get_text() if getattr(nxt, 'name', None) else str(nxt)
+        if following[:1].isalnum() and not el.get_text()[-1:].isspace():
             el.insert_after(' ')
 
 def clean(md):

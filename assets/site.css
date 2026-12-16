@@ -454,6 +454,7 @@ ul.plain li { margin: 0; padding: 8px 0; border-bottom: 1px solid var(--hair); }
 .pubs li:target { background: var(--mark); }
 .pubs .yr { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; padding-left: 4px; }
 .pubs .ttl { color: var(--ink); font-weight: 500; }
+.pubs .doi { overflow-wrap: anywhere; }
 .badges { display: inline-flex; flex-wrap: wrap; gap: 4px; margin-left: 4px; vertical-align: 1px; }
 .badge { font-size: .6875rem; font-weight: 600; letter-spacing: .02em; padding: 2px 6px; border: 1px solid var(--hair); border-radius: 2px; color: var(--ink-2); white-space: nowrap; }
 .badge--hi { border-color: var(--red-text); color: var(--red-text); }
