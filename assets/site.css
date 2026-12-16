@@ -986,7 +986,7 @@ html:not(.js) :is(.point,.scene-control,.search-icon,.shelf), .finder:not([open]
 .plate,.plate img {border-radius:.65rem}
 .plate a:focus-visible { display:block }
 .profile { display:grid; grid-template-columns:minmax(0,1fr) 29%;align-items:center;gap:8%; margin-bottom:clamp(2.5rem,5vw,4rem) }
-.profile .headshot { width:100%;height:auto; border-radius:49% 49% .8rem .8rem; display:block }
+.profile .headshot { width:100%;height:auto; border-radius:49% 49% .8rem .8rem; display:block; scale:-1 1 /* mirrored so she faces the text beside her */ }
 .profile-photo { position:relative; isolation:isolate }
 .profile-photo::after { content:""; position:absolute; inset:-.9rem .84rem .95rem -.85rem; border-radius:49% 49% .8rem .8rem;border:1px solid #b78856;z-index:-1 }
 .profile .cover__now { font-size:1.25rem; margin-bottom:1.5rem; max-width:53ch; letter-spacing:-.025em }
