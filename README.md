@@ -17,7 +17,7 @@ The header offers Research, Publications, Projects, Teaching and About. The logo
 
 Keep the header, site map at the end of each page and section finder synchronized. The site map dialog copies its contents from the static map. Keep project thumbnails aligned with the case studies and platform screenshots. Update both copies of Figure 1 if the references change.
 
-The total is nine patents filed. The Inventions table lists selected filings from 2015–2023. It is not the source of the total.
+The total is eight patents filed: the eight filings in the Inventions table, from 2015 to 2023.
 
 ## Files
 
