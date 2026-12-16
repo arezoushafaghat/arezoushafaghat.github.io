@@ -1205,3 +1205,36 @@
     if (wanted && ["cited", "new"].indexOf(wanted) > -1) { order.value = wanted; arrange(wanted); }
   }
 })();
+
+
+/* Keep the search box and result count together on a phone. */
+(function(){
+  var shelf=document.querySelector('.filters .shelf');
+  if(!shelf)return;
+  var chips=document.querySelector('.filters .chips'), role=document.getElementById('role');
+  var label=document.querySelector('label[for="role"]');
+  var wrap=document.createElement('div'), toggle=document.createElement('button');
+  var small=window.matchMedia('(max-width:690px)');
+  wrap.className='filter-extras';wrap.id='filter-options';
+  toggle.type='button';toggle.className='filter-options-button';
+  toggle.setAttribute('aria-controls',wrap.id);
+  shelf.before(toggle,wrap);
+  wrap.append(shelf,chips);
+  function render(open){
+    toggle.hidden=!small.matches;
+    wrap.hidden=small.matches&&!open;
+    toggle.setAttribute('aria-expanded',String(!wrap.hidden));
+    toggle.textContent=(open?'Hide filters and sort':'Filters and sort')+(open?' −':' +');
+    if(small.matches){
+      if(!wrap.querySelector('.role-choice')){
+        var row=document.createElement('div');row.className='role-choice';row.append(label,role);wrap.prepend(row);
+      }
+    }else{
+      document.querySelector('.filters__row').append(label,role);
+      var item=wrap.querySelector('.role-choice');if(item)item.remove();
+    }
+  }
+  toggle.addEventListener('click',function(){render(wrap.hidden);});
+  if(small.addEventListener)small.addEventListener('change',function(){render(false);});
+  render(false);
+})();
