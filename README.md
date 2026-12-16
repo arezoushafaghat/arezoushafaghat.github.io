@@ -28,7 +28,7 @@ assets/globe.js      Outline points for the globe (Natural Earth, public domain)
 assets/favicon.svg   Browser-tab icon: the logo mark (square spirals around a void, after her drawing)
 files/               The CV PDF linked from every page
 images/headshot.jpg  Her original portrait
-images/architecture.jpg, images/systems.jpg   AI-generated scenes, used only in the home cover
+images/architecture.webp, images/systems.webp   AI-generated scenes for the home cover and page headings (the .jpg files are the originals)
 images/drawings/     Her ink concept drawings, cleaned from phone photos (paper made white; *-sm for tiles)
 images/platforms/    Real screens of the platforms, captured December 2026 (*-sm for cards and thumbnails)
 images/plates/       Figures from her open-access papers (each .webp has a .json note recording its source)
@@ -88,8 +88,26 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 - Open each case-study place from `research.html#places`: turn it, switch a season, open its field notes, then follow "All places" back.
 - Try the skip link, the phone menu and the page links with a keyboard. Check that the PDF opens from each page.
 
+## Search engines and AI assistants
+
+Most AI crawlers read a page's HTML without running its scripts, so everything important is in the HTML itself.
+
+- `llms.txt` is a short guide for AI assistants: who she is, key facts and a link to a plain Markdown copy of every page.
+- Every page has a Markdown copy next to it (`research.html.md`, `pocket-cities/atl-mlk.html.md`, ...), linked from the page head. `llms-full.txt` joins them in one file.
+- `robots.txt` welcomes search engines and names the main AI crawlers. Google and Bing are asked to index the HTML pages, not the Markdown copies.
+- Each page carries structured data (JSON-LD): the Home page describes her as a Person, with her degrees, certifications and profiles; About is her ProfilePage; the other pages give their breadcrumb trail; the model pages give the place and its coordinates.
+- The Pocket City pages carry their own place card, legend, credits and field notes in the HTML. Their script fills in the same parts when the page opens.
+- `404.html` is the page GitHub shows for a missing address.
+
+After editing any page, rebuild the Markdown copies, `llms.txt`, `llms-full.txt` and `sitemap.xml`:
+
+    pip install beautifulsoup4 markdownify     (once)
+    python tools/ai_files.py
+
+Update the "Key facts" in `tools/ai_files.py` when her role, degrees, patents or citation counts change.
+
 ## Web address and hosting
 
-Canonical URLs, social metadata, robots.txt and sitemap.xml use https://arezoushafaghat.github.io/ for this edition. Internal navigation is relative. The original social sharing artwork is unchanged. When switching to a custom domain, update the public address in the metadata, robots.txt and sitemap.xml and check the address in images/share-card.jpg.
+Canonical URLs, social metadata, robots.txt and sitemap.xml use https://arezoushafaghat.github.io/ for this edition. Internal navigation is relative. The original social sharing artwork is unchanged. When switching to a custom domain, replace https://arezoushafaghat.github.io/ with the new address in every page (canonical, og: and JSON-LD tags), robots.txt and `tools/ai_files.py`, run `python tools/ai_files.py`, and check the address in images/share-card.jpg.
 
 The supplied CV, screenshots, drawings, figures and map credits are preserved. Keep all credits and license notices when publishing.

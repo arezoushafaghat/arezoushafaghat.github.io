@@ -1025,8 +1025,8 @@ html:not(.js) :is(.point,.scene-control,.search-icon,.shelf), .finder:not([open]
 /* Heading art, page index and publication library */
 .phead { background:var(--paper) }
 .page-landscape { position:relative; isolation:isolate; background:var(--ivory);overflow:hidden }
-.page-landscape::before {content:"";position:absolute; inset:0 0 0 auto; z-index:-1; width:51%; background:url("../images/architecture.jpg") center 46%/cover no-repeat; mask-image:linear-gradient(90deg,transparent 0%,#0002 12%,black 62%) }
-:is(.p-research,.p-publications,.p-platforms) .page-landscape::before {background-image:url("../images/systems.jpg");background-position:50% 47%}
+.page-landscape::before {content:"";position:absolute; inset:0 0 0 auto; z-index:-1; width:51%; background:url("../images/architecture.webp") center 46%/cover no-repeat; mask-image:linear-gradient(90deg,transparent 0%,#0002 12%,black 62%) }
+:is(.p-research,.p-publications,.p-platforms) .page-landscape::before {background-image:url("../images/systems.webp");background-position:50% 47%}
 .phead__in {max-width:var(--max-wide); padding-block:clamp(2.7rem,5vw,5.3rem)}
 .page-landscape .phead__in > * { max-width:57% }
 .phead h1 { font-size:clamp(3rem,5.05vw,5.15rem); text-wrap:balance; margin-bottom:1.15rem }
@@ -1422,7 +1422,7 @@ a:is(:hover,:focus-visible) :is(.crop,.artwork):before{transform:translate(-50%,
 .drawing-caption .over{position:absolute;left:7%;top:5.7%}
 .drawing-caption strong{position:absolute;left:7%;top:9.4%}
 .drawing-caption p{inset:auto 4% 15% 4%;margin:0;text-align:center;font-size:.95rem;line-height:1.34;text-wrap:balance;color:var(--ink)}
-.drawing.built:before{background:url(../images/architecture.jpg) center center/cover}
+.drawing.built:before{background:url(../images/architecture.webp) center center/cover}
 .built .drawing-art,.built .drawing-caption strong,.built .over{display:none}
 .built .drawing-caption p{color:white;background:#0b332fef;width:fit-content;margin:auto;padding:.5rem .85rem;border-radius:8px}
 .draft-tabs{position:absolute;bottom:3.8%;left:50%;transform:translateX(-50%);padding:.28rem;display:flex;gap:2px;border-radius:3rem;border:1px solid #b8c8bd;background:var(--sheet)}

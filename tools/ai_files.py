@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Rebuild the files that help search engines and AI assistants read this site.
+
+Run from the site folder after editing any page:
+
+    pip install beautifulsoup4 markdownify     (once)
+    python tools/ai_files.py
+
+It writes:
+  <page>.html.md   a plain Markdown copy of every page (pocket-cities pages too), linked from each page's head
+  llms.txt         a short guide for AI assistants: who she is, key facts, and links to the Markdown copies
+  llms-full.txt    every Markdown copy in one file
+  sitemap.xml      every page, dated by its last change (today for pages changed but not yet committed)
+
+When the site moves to its own domain, change BASE below (and the same address in the pages' canonical,
+og: and JSON-LD tags), then run this again.
+"""
+import datetime, json, os, re, subprocess, sys
+from bs4 import BeautifulSoup
+from markdownify import markdownify
+
+BASE = 'https://arezoushafaghat.github.io/'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TODAY = datetime.date.today().isoformat()
+ORDER = ['index.html', 'about.html', 'research.html', 'fields.html', 'publications.html', 'special-issues.html',
+         'inventions.html', 'projects.html', 'atlanta-playgrounds.html', 'platforms.html', 'teaching.html', 'scales.html']
+GUIDE_HEAD = """# Arezou Shafaghat, Ph.D.
+
+> Research Scientist at Kennesaw State University in Georgia, USA. Trained as an architect and urban designer, she studies the sustainable built environment at every scale, from self-healing concrete to the AI data centers behind today's digital infrastructure.
+
+This file guides AI assistants and other automated readers through her website. Each link below points to a plain Markdown copy of a page; the page itself is at the same address without ".md". The facts on the site come from her CV (December 2026).
+
+## Key facts
+
+- Current role: Research Scientist, Kennesaw State University.
+- Education: Executive MBA, Management of Technology (Georgia Institute of Technology); MicroMasters in Statistics and Data Science (MIT); Ph.D. in Planning and M.Sc. in Urban Design (University of Technology Malaysia); Bachelor of Architecture (Qazvin IAU University).
+- Research: the economics and strategy of AI-era digital infrastructure and data centers; sustainable construction and materials; urban design and planning; decision-making under uncertainty.
+- Patents: 8 filings, 2 international (WIPO-PCT, 2023) and 6 in Malaysia (2015-2016).
+- Citations: more than 3,000 on Google Scholar, h-index 28, i10-index 53 (December 2026).
+- Profiles: [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en), [ORCID](https://orcid.org/0000-0002-6439-936X), [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000), [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/).
+- Contact: arezou.shafaghat@gmail.com
+- CV: [PDF]({base}files/Shafaghat_CV_December_2026.pdf)
+"""
+
+def git_date(rel):
+    try:
+        dirty = subprocess.run(['git', '-C', ROOT, 'status', '--porcelain', '--', rel], capture_output=True, text=True).stdout.strip()
+        if dirty: return TODAY
+        d = subprocess.run(['git', '-C', ROOT, 'log', '-1', '--format=%cs', '--', rel], capture_output=True, text=True).stdout.strip()
+        return d or TODAY
+    except OSError:
+        return TODAY
+
+def url_of(rel): return BASE if rel == 'index.html' else BASE + rel
+
+def absolutize(soup, rel):
+    folder = os.path.dirname(rel)
+    for tag, attr in (('a', 'href'), ('img', 'src')):
+        for el in soup.find_all(tag):
+            v = el.get(attr)
+            if not v or re.match(r'(https?:|mailto:|tel:|data:)', v): continue
+            if v.startswith('#'): el[attr] = url_of(rel) + v; continue
+            path = os.path.normpath(os.path.join(folder, v.split('#')[0])).replace('\\', '/') if v.split('#')[0] else rel
+            frag = ('#' + v.split('#', 1)[1]) if '#' in v else ''
+            el[attr] = url_of(path) + frag
+
+def head_info(soup):
+    title = soup.title.get_text(strip=True)
+    d = soup.find('meta', attrs={'name': 'description'})
+    return title, (d['content'] if d else '')
+
+INLINE = ['span', 'strong', 'b', 'em', 'i', 'small', 'abbr', 'time', 'sup']
+
+def space_inline(root_el):
+    """Pages often set a label and a value side by side (<b>8</b><span>patents filed</span>); keep a space between them."""
+    for el in root_el.find_all(INLINE):
+        nxt = el.next_sibling
+        if nxt is None:
+            continue
+        if getattr(nxt, 'name', None) or (isinstance(nxt, str) and nxt[:1].isalnum()):
+            el.insert_after(' ')
+
+def clean(md):
+    md = re.sub(r'\s*↗', '', md)                      # the "opens elsewhere" arrows are decoration
+    md = re.sub(r'[ \t]+\n', '\n', md)
+    md = re.sub(r'\n{3,}', '\n\n', md)
+    return md.strip() + '\n'
+
+def page_md(rel):
+    soup = BeautifulSoup(open(os.path.join(ROOT, rel), encoding='utf-8').read(), 'lxml')
+    title, desc = head_info(soup)
+    main = soup.find('main') or soup.body
+    for el in main.find_all(['script', 'style', 'svg', 'noscript', 'template', 'button', 'select', 'input', 'textarea', 'form', 'dialog', 'canvas', 'nav']):
+        el.decompose()
+    for el in main.select('[hidden], [aria-hidden="true"], .visually-hidden-decoration'):
+        el.decompose()
+    for img in main.find_all('img'):
+        if not (img.get('alt') or '').strip(): img.decompose()
+    absolutize(main, rel)
+    space_inline(main)
+    body = markdownify(str(main), heading_style='ATX', bullets='-', strip=['span'])
+    return clean(f'> Markdown copy of {url_of(rel)}, from the website of Arezou Shafaghat, Ph.D. Updated {git_date(rel)}.\n\n{body}'), title, desc
+
+def model_md(rel):
+    soup = BeautifulSoup(open(os.path.join(ROOT, rel), encoding='utf-8').read(), 'lxml')
+    title, desc = head_info(soup)
+    city = json.loads(soup.find(id='cityData').string); meta = json.loads(soup.find(id='sceneMeta').string)
+    absolutize(soup, rel)
+    out = [f'# {title}', '', f'> Markdown copy of {url_of(rel)}, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated {git_date(rel)}.', '', desc, '']
+    place = ', '.join(x for x in [city.get('place'), city.get('name'), city.get('region')] if x)
+    out += [f'- Place: {place}', f"- Coordinates: {float(meta['lat']):.5f}, {float(meta['lon']):.5f}"]
+    size = soup.select_one('.metric'); out.append(f'- Model area: {size.get_text(" ", strip=True)}' if size else '')
+    note = soup.select_one('#note')
+    if note and note.get_text(strip=True): out.append(f'- Climate: {note.get_text(" ", strip=True)}')
+    rows = [b for b in soup.select('[data-f]') if not b.has_attr('hidden') and b.get_text(strip=True)]
+    if rows:
+        out += ['', '## Map legend', '']
+        for b in rows:
+            label = b.select_one('.row-label'); src = label.find('small') if label else None
+            name = label.get_text(' ', strip=True).replace(src.get_text(' ', strip=True), '').strip() if label and src else b.get_text(' ', strip=True)
+            out.append(f"- {name}{' (' + src.get_text(' ', strip=True) + ')' if src else ''}")
+    dl = soup.select_one('#notes .dialog-body dl')
+    if dl:
+        out += ['', '## Field notes', '']
+        for dt in dl.find_all('dt'):
+            dd = dt.find_next_sibling('dd')
+            out += [f'### {dt.get_text(" ", strip=True)}', '', markdownify(dd.decode_contents(), strip=['span']).strip() if dd else '', '']
+    return clean('\n'.join(out)), title, desc
+
+def main():
+    os.chdir(ROOT)
+    models = sorted('pocket-cities/' + f for f in os.listdir('pocket-cities') if f.endswith('.html'))
+    extra = sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ORDER and f != '404.html')
+    pages, made = ORDER + extra, {}
+    for rel in pages + models:
+        md, title, desc = (model_md if rel.startswith('pocket-cities/') else page_md)(rel)
+        open(rel + '.md', 'w', encoding='utf-8', newline='\n').write(md)
+        made[rel] = (title, desc, md)
+    guide = [GUIDE_HEAD.format(base=BASE), '## Pages', '']
+    guide += [f'- [{made[r][0]}]({url_of(r)}.md): {made[r][1]}' if r != 'index.html' else f'- [{made[r][0]}]({BASE}index.html.md): {made[r][1]}' for r in pages]
+    guide += ['', '## Optional', '', f'- [Every page in one file]({BASE}llms-full.txt): all the Markdown copies below and above, joined.']
+    guide += [f'- [{made[r][0]}]({BASE}{r}.md): {made[r][1]}' for r in models]
+    open('llms.txt', 'w', encoding='utf-8', newline='\n').write('\n'.join(guide).strip() + '\n')
+    full = [f'# Arezou Shafaghat, Ph.D.: all pages\n\n> Every page of {BASE} as Markdown, joined. Updated {TODAY}.\n']
+    full += [made[r][2] for r in pages + models]
+    open('llms-full.txt', 'w', encoding='utf-8', newline='\n').write('\n\n---\n\n'.join(full))
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm += [f'  <url><loc>{url_of(r)}</loc><lastmod>{git_date(r)}</lastmod></url>' for r in pages + models]
+    sm.append('</urlset>')
+    open('sitemap.xml', 'w', encoding='utf-8', newline='\n').write('\n'.join(sm) + '\n')
+    sizes = {k: os.path.getsize(k) for k in ('llms.txt', 'llms-full.txt', 'sitemap.xml')}
+    print(f'Markdown copies: {len(made)} | ' + ' | '.join(f'{k} {v // 1024} KB' for k, v in sizes.items()))
+
+if __name__ == '__main__':
+    sys.exit(main())

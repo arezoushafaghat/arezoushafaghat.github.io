@@ -1,0 +1,345 @@
+> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-16.
+
+# About
+
+I am a Research Scientist at Kennesaw State University. Trained as an architect and urban designer, I hold a Ph.D. in planning and an Executive MBA in Management of Technology.
+
+[View on the globe](https://arezoushafaghat.github.io/scales.html#planet)
+
+1. **Iran** B.Arch., Qazvin IAU University
+
+   Bachelor of Architecture, School of Architecture, Qazvin IAU University (2000–2004).
+2. **Malaysia** University of Technology Malaysia: M.Sc. to tenured Senior Lecturer
+
+   University of Technology Malaysia (2007–2018): M.Sc. in Urban Design, Ph.D. in Planning, postdoctoral fellow, tenured Senior Lecturer at the Construction Research Centre and Adjunct Associate Professor; Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016).
+3. **Qatar** Research on Doha and Qatar; Qatar Green Building Council nominee
+
+   Co-authored research on Doha and Qatar (2015–2022), including the Qatar Sustainability Assessment System (QSAS) neighborhood-development model (2019) and a path-cyclability index for Doha (2017); Green Research nominee, Qatar Sustainability Award, Qatar Green Building Council (2016).
+4. **Korea** Seoul invention medals; Korea Invention Academy
+
+   Visiting Professor and international jury, Korea Invention Academy (2016–2017); gold medals at the Seoul International Invention Fair (2015) and the Korea Cyber International Genius Inventor Fair (2016); World Scientist Award (2016).
+5. **Canada** iCAN 2017 gold medal and Best Invention
+
+   International Gold Medal and Best Invention award, iCAN 2017, for the Zero Energy Cooling panel (with UTM, UTE, IUST and Qatar University).
+6. **Ecuador** UTE: iCAN 2017 partner; REDU keynote
+
+   Universidad UTE, Quito: partner on the iCAN 2017 Zero Energy Cooling panel; keynote speaker, XIII REDU International Congress (November 2026).
+7. **United States** ABET; CIFAL Atlanta; Kennesaw State; Georgia Tech; MIT
+
+   ABET Program Evaluator (since 2017); CIFAL Atlanta, UNITAR (2020–2021); Kennesaw State University (since 2021); MIT MicroMasters (2022–2025); Georgia Tech Executive MBA and Sustain-X fellowship (2024–2026).
+8. **Bahrain** Kingdom University Bahrain, Co-PI
+
+   Co-PI, intra-hour solar forecasting for the smart built environment, Kingdom University Bahrain (2018–2020).
+9. **Vietnam** Duy Tan University, Visiting Professor
+
+   Visiting Professor, Institute of Research & Development, Duy Tan University, Da Nang (2019–2020); led virtual research clusters spanning the USA, Qatar and Malaysia.
+10. **Middle East & North Africa** Virtual exchange: Tunisia, Jordan, Egypt, Kurdistan Region of Iraq
+
+    Kennesaw State PI, with Dr. Ali Keyvanfar, on two U.S. Department of State virtual-exchange awards (2023–2025): HIVER with the Institute of International Education, and IREX’s Global Solutions Sustainability Challenge, linking Kennesaw State students with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq.
+11. **Sub-Saharan Africa** Mandela Washington Fellowship reviewer
+
+    Application reviewer for the 2027 Mandela Washington Fellowship for Young African Leaders; Certificate of Appreciation from IREX and the U.S. Department of State (2026).
+
+Position or study  Collaboration or program  Event or award Select a place for details.
+
+## Profile
+
+My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure.
+
+I trained as an architect (Qazvin IAU, 2000–2004) and an urban designer (M.Sc., Universiti Teknologi Malaysia, 2007–2009), earned a Ph.D. in planning at UTM (2013) and an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Iran and Malaysia to Qatar, Vietnam, Korea and the United States.
+
+I am a Research Scientist in the Department of Civil and Environmental Engineering at Kennesaw State University (2026–present) and was a Sustain-X Scale Lab Fellow at Georgia Tech’s Scheller College of Business (2025–2026).
+
+Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) · [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) · [Curriculum vitae (PDF)](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf)
+
+## Recent
+
+- Now **Research Scientist at Kennesaw State University**, leading an independent program on the economics and strategy of AI-era digital infrastructure.
+- Dec 2026 **Editor’s Choice Article** in *Buildings* for our fsQCA study of hyperscale data-center project delivery, with D. Hu and A. Keyvanfar.
+- Dec 2026 **NanoLCA-DT**, our AI tool for low-carbon concrete, built with Dr. Ali Keyvanfar and Dr. Da Hu, demonstrated in Dr. Keyvanfar’s invited lecture for Cornell University’s AI4S Initiative.
+- Nov 2026 **Certificate of Appreciation** from IREX and the U.S. Department of State for reviewing applications to the 2027 Mandela Washington Fellowship for Young African Leaders.
+- Nov 2026 **Keynote speaker**, XIII REDU International Congress, UTE University, Ecuador: “Social impact and social ethics for sustainability in AI data center development.”
+- 2026 **Winner, SDG Super Educator**, Global Sustainability Awards 2026, North America Chapter.
+- Jul 2026 **Lead Guest Editor**, special issue “AI-Ready Data Centers as Next-Generation Buildings,” *Buildings* (MDPI).
+- Jun 2026 **Lead Guest Editor**, special collection “Data Centers as Urban Infrastructure in the AI Era,” *ASCE Journal of Urban Planning and Development*.
+- 2026 **Five first-author articles** on AI data centers published; four external proposals totaling $2.79M under review with NSF, Google, GDOT and Digital Promise.
+- Mar 2025 **Selected by Georgia Tech’s CREATE-X** accelerator to develop the ABSiX startup.
+
+## Education
+
+Degrees and graduate training.
+
+| Degree | Institution | Years |
+| --- | --- | --- |
+| Executive MBA, Management of Technology | Georgia Institute of Technology, Scheller College of Business | 2024–2025 |
+| MicroMasters, Statistics and Data Science | Massachusetts Institute of Technology | 2022–2025 |
+| Postdoctoral Fellowship Certificate, Smart Infrastructure Management | University of Technology Malaysia, Construction Research Centre | 2013–2014 |
+| Ph.D. in Planning (urban transportation planning) | University of Technology Malaysia, Construction Research Centre | 2009–2013 |
+| M.Sc. in Urban Design | University of Technology Malaysia, College of Built Environment | 2007–2009 |
+| Bachelor of Architecture | Qazvin IAU University, School of Architecture | 2000–2004 |
+
+## Professional certifications
+
+Each earned by comprehensive examination.
+
+| Certification | Issued by | Year |
+| --- | --- | --- |
+| Google Project Management Certificate | Google | 2026 |
+| LEED AP Operations + Maintenance | U.S. Green Building Council | 2026 |
+| LEED AP Neighborhood Development | U.S. Green Building Council | 2025 |
+| Lean Six Sigma Green Belt and Black Belt | Georgia Tech Scheller College of Business | 2025 |
+| Sustainability Excellence Associate (SEA) | U.S. Green Building Council | 2025 |
+| LEED Green Associate | U.S. Green Building Council | 2024 |
+| ABET Program Evaluator (PEV) | ABET | 2017 |
+
+## Professional development
+
+### Data analytics, AI and digital decision technologies
+
+- Machine Learning with Python: From Linear Models to Deep Learning, MIT (2025)
+- Data Analysis: Statistical Modelling and Computation in Applications, MIT (2024)
+- Business Intelligence, Google (2026)
+- SAP Business Data Cloud, Coursera (2026)
+- Digital Twin, University of Michigan (2026)
+
+### Sustainability strategy and urban systems
+
+- Land Management, Technical University of Munich (2019)
+- Future Cities, ETH Zurich (2019)
+- Smart Cities, ETH Zurich (2014)
+- Environmental Issues: Alternatives & Solutions, Hydro-Québec (2014)
+- Health & Society, Harvard University (2014)
+- Consensus Building for Environmental Sustainability, MIT (2012)
+
+### Leadership and management
+
+- Leadership Coaching Certificate, TalentSage, Georgia Tech (2025)
+- Certified Product Manager, IBM (2026)
+- Supervisory Self-Assessment Course, University of Technology Malaysia (2016)
+- Supervisory Orientation Course, University of Technology Malaysia (2015)
+
+### Teaching, research and intellectual property
+
+- Online Course Facilitation Program, Kennesaw State University (2022)
+- Teaching Academy for Part-Time Faculty, CETL, Kennesaw State University (2022)
+- Online Course Development, University of Technology Malaysia / OpenLearning.com (2017)
+- Patent Drafting, Malaysia Intellectual Property Organization (2015)
+- Valuation of Intellectual Property, University of Technology Malaysia (2013)
+- Journal Publication, Loughborough University (2009)
+
+## Skills and expertise
+
+- **Data science and programming:** Python, R, SQL, Java, MATLAB, Orange, ArcGIS, BI, SAP, n8n
+- **Decision and risk analysis:** AHP, ANP, GGDM, Delphi, Expert Choice
+- **Project management:** Microsoft Project, Agile, Scrum
+- **Building and infrastructure tools:** AutoCAD, Revit, SketchUp, Rhino
+- **Strategy:** GenAI and data-driven managerial decision-making, decision-making under uncertainty, technology commercialization and IP strategy, regulatory strategy, ESG assessment, competitive analysis and market entry
+- **Leadership:** R&D project leadership, cross-functional teams, budgeting and forecasting, risk management, grant acquisition, certified leadership coaching
+
+## Academic positions
+
+### Research Scientist, Department of Civil and Environmental Engineering
+
+Kennesaw State University, Marietta, Georgia · 2026–present
+
+Responsibilities
+
+- Lead an independent research program on the economics and strategy of AI-era digital infrastructure, from research design and modeling to publications, technical reports and sponsor deliverables
+- Authored five first-author articles in 2026 establishing the data-center research stream
+- Submitted four external proposals in 2026 totaling $2.79M to NSF, Google, GDOT and Digital Promise
+- Lead Guest Editor for two international special collections on data centers as infrastructure
+- Direct interdisciplinary teams of faculty, graduate students and external partners
+
+### Sustain-X Scale Lab Fellow, Scheller College of Business
+
+Georgia Institute of Technology, Atlanta · 2025–2026
+
+Responsibilities
+
+- Sustainability and innovation fellow supporting technology commercialization and venture acceleration
+- Lead Pathora Partners and mentor interdisciplinary teams with VentureLab and CREATE-X
+
+### Adjunct Professor, Department of Civil Engineering
+
+Kennesaw State University · 2024–2025
+
+Responsibilities
+
+- Taught ENGR 3305 Data Collection & Analysis in Engineering with Python, R, Excel and real-world cases; 4.8 / 5 in the first semester
+
+### Limited-Term Assistant Professor, College of Architecture & Construction Management
+
+Kennesaw State University · 2022–2024
+
+Responsibilities
+
+- Taught in the departments of construction management and architecture, online, hybrid and face to face
+- Introduced an AI-enabled urban-assessment agent featured in campus and state news; Co-PI on research and teaching grants
+
+### Part-Time Assistant Professor, Department of Construction Management
+
+Kennesaw State University · January 2021–August 2022
+
+Responsibilities
+
+- Taught CM 3400, CM 3910 and ARCH 1000; embedded Lean Six Sigma projects in CM 3400
+
+### Affiliated Faculty, CIFAL Atlanta (UNITAR) and KSU
+
+Atlanta · 2020–2021
+
+Responsibilities
+
+- Co-wrote fundraising proposals for a sustainable-construction hub (more than $750k requested); coordinated workshops between UN agencies and local stakeholders
+
+### Visiting Professor, Institute of Research & Development
+
+Duy Tan University, Da Nang, Vietnam · 2019–2020
+
+Responsibilities
+
+- Led virtual research clusters across the USA, Qatar and Malaysia; published five Scopus-indexed papers on sustainable urbanism
+
+### Adjunct Associate Professor
+
+University of Technology Malaysia · 2017–2018
+
+Responsibilities
+
+- Supervised postgraduate theses; secured two international MoUs for collaborative research
+
+### Visiting Professor, Korea Invention Academy
+
+Seoul · 2016–2017
+
+Responsibilities
+
+- International jury panels; mentored innovators preparing for commercialization
+
+### Managing Editor, MIT–UTM Sustainable Cities Program
+
+Johor Bahru and Kuala Lumpur · 2015–2016
+
+Responsibilities
+
+- Ran the peer-review workflow for a special-issue series and cut decision time to three months
+
+### Senior Lecturer (Assistant Professor, tenured), Construction Research Centre
+
+University of Technology Malaysia · 2014–2017
+
+Responsibilities
+
+- Won about $900k in competitive grants; founded more than 20 award-winning product teams; filed seven patents and licensed three technologies to industry
+
+### Postdoctoral Researcher, Smart Infrastructure Management
+
+University of Technology Malaysia · 2013–2014
+
+Responsibilities
+
+- Secured $130k in research funding; published three journal articles and a special issue; filed a patent
+
+### Visiting Researcher and International Doctoral Fellow, Construction Research Centre
+
+University of Technology Malaysia · 2010–2013
+
+Responsibilities
+
+- Attracted $260k across five grants; produced 12 publications; mentored three master’s students
+
+## Industry positions
+
+### Business Development & Investment Analyst, Sizemore Group
+
+Atlanta · 2023–2024 · combined project value $37M
+
+Responsibilities
+
+- Led investor ROI analysis and land-use assessment for a $25M mixed-use development at Highway 9 and Holcomb Road (2024)
+- Directed site-management planning and tourist-economy feasibility for the $12M North Florida Fairgrounds revitalization (2023)
+
+### Strategic Business Development Manager, GemTech Energy
+
+Atlanta · 2025
+
+Responsibilities
+
+- Led an energy-efficiency market-expansion initiative for commercial-portfolio retrofits; built the segmentation and customer-acquisition strategy
+
+### Lean Six Sigma Operations Consultant, Joulea
+
+Atlanta · 2025
+
+Responsibilities
+
+- Applied green and black belt methods to streamline energy-performance workflows and quantify efficiency gains for client buildings
+
+### Marketing Strategy Contributor, Impacfat (Executive MBA capstone)
+
+Georgia Tech Scheller College of Business · 2024–2025
+
+Responsibilities
+
+- Delivered market analysis, segmentation and go-to-market recommendations for AI-driven product offerings to company leadership
+
+Ventures I founded are listed under [Games & platforms](https://arezoushafaghat.github.io/platforms.html#ventures).
+
+## Awards and honors
+
+- Dec 2026 Editor’s Choice Article, Buildings (MDPI), for the fsQCA study of hyperscale data-center project delivery
+- 2026 Winner, SDG Super Educator, Global Sustainability Awards 2026, North America Chapter
+- Nov 2026 Keynote Speaker, XIII REDU International Congress — “Social impact and social ethics for sustainability in AI data center development,” UTE University, Ecuador
+- Jun 2026 Lead Guest Editor, Special Collection on “Data Centers as Urban Infrastructure in the AI Era,” ASCE Journal of Urban Planning and Development
+- Jul 2026 Lead Guest Editor, Special Collection on “AI-Ready Data Centers as Next-Generation Buildings,” Buildings
+- Mar 2025 Selected by Georgia Tech’s CREATE-X accelerator to develop the ABSiX startup
+- Jan 2025 Nominated for MIT (Massachusetts Institute of Technology) AI Negotiation Competition
+- Aug 2024 Affiliated to NSF-CMMI Game Changer Academy
+- Jan 2024 Dean nominated for KSU Madhuri and Jagdish N. Sheth Faculty Award for Distinguished International Achievement
+- Jan 2023 ABET recognition letter
+- Jan 2020 ABET recognition letter
+- Nov 2016 Green Research Nominee of Qatar Sustainability Award by Qatar Green Building Council, Qatar
+- Jul 2016 Intellectual Award 2015 – Best faculty award, UTM (FKA 2016)
+- Oct 2013 Best Ph.D. student award-Academic college award 2013 at 51st Convocation of UTM
+- Jan 2012 International Doctoral Fellowships, University of Technology Malaysia (2010–2012)
+
+My 14 medals and awards for inventions are listed with the [inventions](https://arezoushafaghat.github.io/inventions.html#medals).
+
+## International exchange programs
+
+Dr. Ali Keyvanfar and I lead Kennesaw State’s work on two U.S. Department of State virtual-exchange awards focused on leadership and entrepreneurship.
+
+In HIVER with the Institute of International Education (IIE) and IREX’s Global Solutions Sustainability Challenge, Kennesaw State students work with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq. Binational teams use design thinking to tackle urban and job-site challenges tied to the UN Sustainable Development Goals.
+
+[View the exchanges on the globe](https://arezoushafaghat.github.io/scales.html#exchange-map) · [International footprint](https://arezoushafaghat.github.io/scales.html#planet) · [My first HIVER cycle on LinkedIn](https://www.linkedin.com/posts/dr-shafaghat_i-am-excited-to-announce-that-the-nominations-activity-7179308911840133120-Pge9)
+
+**March 2025.** I co-hosted a research seminar for the Joachim Herz Foundation at Kennesaw State, presenting eight KSU–IREX binational student research posters.
+
+U.S. Department of State virtual-exchange awards, 2023–2025. Roles and amounts as recorded in the CV.
+
+| Program | Run by | Kennesaw State role | Years | Amount |
+| --- | --- | --- | --- | --- |
+| **HIVER**: Harnessing Innovation through Virtual Exchange for Enhanced Results. Kennesaw State project: HIVER Buddy, a visual-reasoning AI chatbot. | Institute of International Education (IIE), for the U.S. Department of State | KSU PI | 2023–2025 | $1,750,000 |
+| **Global Solutions Sustainability Challenge.** Kennesaw State project: IREX Buddy, a visual-reasoning AI chatbot. | IREX (International Research & Exchanges Board), for the U.S. Department of State | KSU PI; partnered | 2023–2025 | $950,000 |
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Combined | | | | $2,700,000 |
+
+## Professional affiliations
+
+- American Management Association (AMA), member, since 2026
+- American Association for the Advancement of Science (AAAS), member, since 2023
+- U.S. Green Building Council (USGBC), organizational member, since 2022
+- Accreditation Board for Engineering and Technology (ABET), Program Evaluator, since 2017
+- Society of Women Engineers (SWE), professional member, since 2017
+- American Society of Civil Engineers, Construction Institute (ASCE), associate member, since 2014
+- International Federation of Inventors' Associations (IFIA), associate member, since 2014
+- International Association for Travel Behaviour Research (IATBR), member, since 2013
+- International Initiative for a Sustainable Built Environment (iiSBE), associate member, since 2013
+
+## Institutional service
+
+- Part-Time Faculty Representative, College of Architecture & Construction Management, KSU (2020–2022): secured the college’s first professional-development funding line for adjunct faculty and drafted guidelines improving adjunct representation on curriculum committees
+- Digital Learning Advisory Committee, College of Architecture & Construction Management, KSU (2022–2024)
+- Affiliated Faculty, CIFAL Atlanta (UNITAR) and KSU (2020–2021)
+- Kennesaw State PI on two U.S. Department of State virtual-exchange awards on leadership and entrepreneurship, HIVER (with the Institute of International Education) and IREX (2023–2025); see [International exchange programs](https://arezoushafaghat.github.io/about.html#exchange)
