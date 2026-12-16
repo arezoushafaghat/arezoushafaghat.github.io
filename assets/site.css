@@ -1897,3 +1897,19 @@ html.has-lightbox { overflow: hidden; }
   .ptabs__list { display: none; }
   .js .ptab[hidden] { display: block; }
 }
+
+/* places:start Case-study places (research.html#places): Pocket City models of the sites where her decision-support
+   models were tested. Each card is a game card (.game) with a paper-coloured picture and a line of paper links. */
+.studies { margin: 1.4rem 0 1rem; }
+.study .game__shot { background: var(--paper); border-bottom: 1px solid var(--line); }
+.study .game__shot img { object-fit: contain; object-position: 50% 50%; }
+.study .game__kind { letter-spacing: .1em; }
+.study h3 { font-size: clamp(1.25rem, 1.7vw, 1.45rem); }
+.study .study__papers { font-size: .875rem; line-height: 1.55; color: var(--ink-3); }
+.study .study__papers a { color: var(--ink-2); text-underline-offset: 3px; }
+.study .study__papers .nw { white-space: nowrap; }
+.study .game__go .btn { gap: .45rem; }
+.study--about { background: var(--soft); box-shadow: none; }
+.study--about .game__body { padding: 1.25rem 1.35rem; gap: .65rem; }
+.jump .g-place { width: 1.15em; }
+/* places:end */
