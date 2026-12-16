@@ -1238,3 +1238,132 @@
   if(small.addEventListener)small.addEventListener('change',function(){render(false);});
   render(false);
 })();
+
+/* The footer remains a complete map when dialogs are unavailable. */
+(function () {
+  "use strict";
+  var map = document.getElementById("site-map");
+  var dialog = document.createElement("dialog");
+  if (!map || !dialog.showModal) return;
+  dialog.id = "map-dialog";
+  dialog.className = "atlas-pop";
+  dialog.setAttribute("aria-label", "Site map");
+  var copy = map.cloneNode(true);
+  copy.removeAttribute("id");
+  var dismiss = document.createElement("button");
+  dismiss.type = "button";
+  dismiss.className = "atlas-dismiss";
+  dismiss.textContent = "Close";
+  dismiss.autofocus = true;
+  copy.querySelector(".map-head").appendChild(dismiss);
+  dialog.appendChild(copy);
+  document.body.appendChild(dialog);
+  var opener;
+  document.querySelectorAll('a[href="#site-map"]').forEach(function (link) {
+    link.setAttribute("aria-haspopup", "dialog");
+    link.setAttribute("aria-controls", dialog.id);
+    link.addEventListener("click", function (e) {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+      e.preventDefault();
+      var toggle = document.querySelector(".nav__toggle");
+      opener = link.closest(".menu-map") && toggle ? toggle : link;
+      document.documentElement.classList.remove("nav-open");
+      if (toggle) toggle.setAttribute("aria-expanded", "false");
+      dialog.showModal();
+      dialog.scrollTop = 0;
+    });
+  });
+  dialog.addEventListener("click", function (e) {
+    if (e.target === dialog || e.target === dismiss || e.target.closest("a")) dialog.close();
+  });
+  dialog.addEventListener("close", function () {
+    if (opener && (document.activeElement === document.body || dialog.contains(document.activeElement))) {
+      opener.focus({preventScroll:true});
+    }
+  });
+  dialog.addEventListener("keydown", function (e) {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") dialog.close();
+  });
+})();
+
+/* Keep collection links usable from bookmarks, browser history and the keyboard. */
+(function () {
+  "use strict";
+  var nav = document.querySelector(".switch-collection");
+  if (!nav) return;
+  var tabs = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  var panels = tabs.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  if (!tabs.length || panels.indexOf(null) !== -1) return;
+  nav.setAttribute("role", "tablist");
+  function select(index) {
+    tabs.forEach(function (tab, i) {
+      tab.setAttribute("aria-selected", String(i === index));
+      tab.tabIndex = i === index ? 0 : -1;
+      panels[i].hidden = i !== index;
+    });
+  }
+  function fromHash() {
+    var target = document.getElementById(location.hash.slice(1));
+    var i = panels.findIndex(function (p) { return target && p.contains(target); });
+    if (i < 0 && location.hash) return;
+    select(Math.max(i, 0));
+    if (i >= 0) requestAnimationFrame(function () {
+      if (location.hash.slice(1) === target.id) {
+        (panels[i] === target ? nav : target).scrollIntoView({block:"start", behavior:"instant"});
+      }
+    });
+  }
+  function activate(i, replace) {
+    select(i);
+    if (tabs[i].hash !== location.hash) {
+      try { history[replace ? "replaceState" : "pushState"](null, "", tabs[i].hash); }
+      catch (err) { location.hash = tabs[i].hash; }
+    }
+    tabs[i].focus({preventScroll:true});
+    nav.scrollIntoView({block:"nearest", behavior:"instant"});
+  }
+  tabs.forEach(function (tab, i) {
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", panels[i].id);
+    panels[i].setAttribute("role", "tabpanel");
+    panels[i].setAttribute("aria-labelledby", tab.id);
+    panels[i].tabIndex = 0;
+    tab.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+      e.preventDefault();
+      activate(i, false);
+    });
+    tab.addEventListener("keydown", function (e) {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+      var n = tabs.length;
+      var next = {ArrowLeft:(i+n-1)%n, ArrowRight:(i+1)%n, Home:0, End:n-1, " ":i}[e.key];
+      if (typeof next !== "number") return;
+      e.preventDefault();
+      activate(next, true);
+    });
+  });
+  select(0);
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
+})();
+
+/* Choosing an option alone never moves focus. The link jumps to its card. */
+(function () {
+  "use strict";
+  var pick = document.getElementById("place-pick");
+  if (!pick) return;
+  var jump = document.createElement("a");
+  jump.textContent = "Show playground";
+  pick.setAttribute("aria-label", "Jump to a playground");
+  pick.hidden = false;
+  function updateJump() {
+    var target = document.getElementById("site-" + pick.value);
+    if (!target) { jump.remove(); return; }
+    target.tabIndex = -1;
+    jump.href = "#" + target.id;
+    pick.after(jump);
+  }
+  pick.addEventListener("change", updateJump);
+  window.addEventListener("pageshow", updateJump);
+  updateJump();
+})();
