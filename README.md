@@ -27,6 +27,8 @@ about.html           Header map and international footprint timeline, then five 
                      professional development, skills), Positions, Honors, Service
 scales.html          From material to planet: the six-scale zoom and the globe. Linked from Fields of work and the
                      home band rather than the menu
+atlanta-playgrounds.html  The Atlanta playground study (IUPD Playground Analyst, 2023-2025) and its ten models.
+                     Opened from the study's card in research.html#places rather than the menu
 assets/site.css      All styling. Colors and the font are set once at the top (:root)
 assets/site.js       Tabs, zoom, globe, Figure 1 links, paper symbols, search, filters and ordering, index, menu
 assets/globe.js      Outline points for the globe (Natural Earth, public domain); loaded by scales.html only
@@ -39,6 +41,8 @@ images/platforms/    Real screens of the platforms, captured December 2026 (*-sm
 images/plates/       Figures from her open-access papers (each .webp has a .json note recording its source)
 pocket-cities/       Nine interactive Pocket City models of the sites where her decision-support models were tested,
                      opened from research.html#places. Each is one self-contained page; "All places" returns to the list
+                     The atl-*.html pages are the ten Atlanta playgrounds; "All playgrounds" returns to
+                     atlanta-playgrounds.html
 images/pocket-cities/ Their pictures (*-sm for the cards); each .webp has a .json note recording its source
 ```
 
@@ -76,7 +80,7 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 - **Add or change a place on the planet.** Edit the matching `<li class="place">` in the Planet section of `scales.html` and its entry in the `places-data` list just below it (name, longitude, latitude, pin positions, and `kind`: `pos` for a position held or study, blue; `col` for a collaboration or program, ochre). Keep the "13 countries in the record" row in step. Keep the United States entry first: the exchange map draws its arcs from it.
 - **Maps.** The About header has a static SVG summary. Update it alongside the globe if locations change.
 - **Figure 1.** It lives in `research.html#stream`. Check each marker and its reference after editing, and keep the existing fragment IDs so links continue to work.
-- **Case-study places.** The cards are the `<article class="game study">` blocks between `<!-- places:start -->` and `<!-- places:end -->` in `research.html`; each opens a page in `pocket-cities/` and links its papers in `publications.html`. The pages were made with the Pocket City kit by April Zhu (free for non-commercial use, PolyForm Noncommercial 1.0.0) from OpenStreetMap data (ODbL). To change a model, rebuild its page with the kit rather than editing the HTML, and keep the credits and the "All places" link.
+- **Case-study places.** The cards are the `<article class="game study">` blocks between `<!-- places:start -->` and `<!-- places:end -->` in `research.html`; each opens a page in `pocket-cities/` and links its papers in `publications.html`. The pages were made with the Pocket City kit by April Zhu (free for non-commercial use, PolyForm Noncommercial 1.0.0) from OpenStreetMap data (ODbL). To change a model, rebuild its page with the kit rather than editing the HTML, and keep the credits and the "All places" link. The Atlanta playground study has one card there and its own page, `atlanta-playgrounds.html`. The study keeps its results anonymous (PG1 to PG10), so list the ten playgrounds alphabetically, never in the study's order, and show no scores against their names. Their play equipment is illustrative, and two of the play areas (Chastain Park, Atlanta Memorial Park) are placed approximately because OpenStreetMap does not outline them.
 - **Figures from papers.** Keep each figure's credit line (paper, DOI and "Reproduced under CC BY 4.0"). The license requires it.
 - **Change her photo:** replace `images/headshot.jpg` with a square photo of at least 450×450 pixels (larger is sharper).
 - **Change colors or the font:** edit the variables at the top of `assets/site.css`. The classes `.t-A` through `.t-H` set the color of each research theme (H is "Also on Scholar").
