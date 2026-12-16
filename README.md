@@ -76,7 +76,7 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 - **Figure 1.** It lives in `research.html#stream`. Check each marker and its reference after editing, and keep the existing fragment IDs so links continue to work.
 - **Case-study places.** The cards are the `<article class="game study">` blocks between `<!-- places:start -->` and `<!-- places:end -->` in `research.html`; each opens a page in `pocket-cities/` and links its papers in `publications.html`. The pages were made with the Pocket City kit by April Zhu (free for non-commercial use, PolyForm Noncommercial 1.0.0) from OpenStreetMap data (ODbL). To change a model, rebuild its page with the kit rather than editing the HTML, and keep the credits and the "All places" link. The Atlanta playground study has one card there and its own page, `atlanta-playgrounds.html`. The study keeps its results anonymous (PG1 to PG10), so list the ten playgrounds alphabetically, never in the study's order, and show no scores against their names. Their play equipment is illustrative, and two of the play areas (Chastain Park, Atlanta Memorial Park) are placed approximately because OpenStreetMap does not outline them.
 - **Figures from papers.** Keep each figure's credit line (paper, DOI and "Reproduced under CC BY 4.0"). The license requires it.
-- **Change her photo:** replace `images/headshot.jpg` with a square photo of at least 450×450 pixels (larger is sharper).
+- **Change her photo:** replace `images/headshot.jpg` with a square photo of at least 800×800 pixels, then run `python tools/share_card.py` to remake `images/share-card.jpg`, the link-preview image, which shows her photo too.
 - **Change colors or the font:** edit the variables at the top of `assets/site.css`. The classes `.t-A` through `.t-H` set the color of each research theme (H is "Also on Scholar").
 - **Update the CV:** replace `files/Shafaghat_CV_December_2026.pdf` (keep the name, or update the links).
 
@@ -109,6 +109,6 @@ Update the "Key facts" in `tools/ai_files.py` when her role, degrees, patents or
 
 ## Web address and hosting
 
-Canonical URLs, social metadata, robots.txt and sitemap.xml use https://arezoushafaghat.github.io/ for this edition. Internal navigation is relative. The original social sharing artwork is unchanged. When switching to a custom domain, replace https://arezoushafaghat.github.io/ with the new address in every page (canonical, og: and JSON-LD tags), robots.txt and `tools/ai_files.py`, run `python tools/ai_files.py`, and check the address in images/share-card.jpg.
+Canonical URLs, social metadata, robots.txt and sitemap.xml use https://arezoushafaghat.github.io/ for this edition. Internal navigation is relative. The social sharing artwork (`images/share-card.jpg`) keeps its original layout and address; only its portrait was updated with her new photo. When switching to a custom domain, replace https://arezoushafaghat.github.io/ with the new address in every page (canonical, og: and JSON-LD tags), robots.txt and `tools/ai_files.py`, run `python tools/ai_files.py`, and check the address in images/share-card.jpg.
 
 The supplied CV, screenshots, drawings, figures and map credits are preserved. Keep all credits and license notices when publishing.
