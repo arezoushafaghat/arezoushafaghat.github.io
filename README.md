@@ -13,7 +13,7 @@ fields.html          Fields of work: one tab per field (business, data science, 
                      planning, urban design). Each shows credentials, research with citation counts, teaching and
                      achievements, all linked to the full record
 research.html        Research program: statement, the ten most-cited papers, data-center stream (Figure 1), methods,
-                     themes, funded research, citation reach, figures from the papers
+                     case-study places, themes, funded research, citation reach, figures from the papers
 publications.html    Every paper as a symbol, then the full list with search, filters, saved papers and an Order menu
                      (by theme, most cited first, newest first). "Also on Google Scholar" holds 8 items that are on
                      her Scholar profile but not in her CV list
@@ -37,6 +37,9 @@ images/architecture.jpg, images/systems.jpg   AI-generated scenes, used only in 
 images/drawings/     Her ink concept drawings, cleaned from phone photos (paper made white; *-sm for tiles)
 images/platforms/    Real screens of the platforms, captured December 2026 (*-sm for cards and thumbnails)
 images/plates/       Figures from her open-access papers (each .webp has a .json note recording its source)
+pocket-cities/       Nine interactive Pocket City models of the sites where her decision-support models were tested,
+                     opened from research.html#places. Each is one self-contained page; "All places" returns to the list
+images/pocket-cities/ Their pictures (*-sm for the cards); each .webp has a .json note recording its source
 ```
 
 Version 9 merged the former `service.html` and `appointments.html` into `about.html`. If an earlier version was ever published, ask the host to redirect those two addresses to `about.html`.
@@ -73,6 +76,7 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 - **Add or change a place on the planet.** Edit the matching `<li class="place">` in the Planet section of `scales.html` and its entry in the `places-data` list just below it (name, longitude, latitude, pin positions, and `kind`: `pos` for a position held or study, blue; `col` for a collaboration or program, ochre). Keep the "13 countries in the record" row in step. Keep the United States entry first: the exchange map draws its arcs from it.
 - **Maps.** The About header has a static SVG summary. Update it alongside the globe if locations change.
 - **Figure 1.** It lives in `research.html#stream`. Check each marker and its reference after editing, and keep the existing fragment IDs so links continue to work.
+- **Case-study places.** The cards are the `<article class="game study">` blocks between `<!-- places:start -->` and `<!-- places:end -->` in `research.html`; each opens a page in `pocket-cities/` and links its papers in `publications.html`. The pages were made with the Pocket City kit by April Zhu (free for non-commercial use, PolyForm Noncommercial 1.0.0) from OpenStreetMap data (ODbL). To change a model, rebuild its page with the kit rather than editing the HTML, and keep the credits and the "All places" link.
 - **Figures from papers.** Keep each figure's credit line (paper, DOI and "Reproduced under CC BY 4.0"). The license requires it.
 - **Change her photo:** replace `images/headshot.jpg` with a square photo of at least 450×450 pixels (larger is sharper).
 - **Change colors or the font:** edit the variables at the top of `assets/site.css`. The classes `.t-A` through `.t-H` set the color of each research theme (H is "Also on Scholar").
@@ -84,6 +88,7 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 - On Publications, switch Order to "Most cited first" and back, combine a search with a theme and an authorship filter, then clear the filters and check that the full list returns.
 - On the scales page, follow the six scale links, choose a place on the planet and try the exchange map. With reduced motion enabled, the illustration should change without zooming.
 - Follow each numbered marker in Figure 1 on the research page and return from the matching reference.
+- Open each case-study place from `research.html#places`: turn it, switch a season, open its field notes, then follow "All places" back.
 - Try the skip link, the phone menu and the page links with a keyboard. Check that the PDF opens from each page.
 
 ## Web address and hosting
