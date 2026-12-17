@@ -52,7 +52,7 @@ Measured from OpenStreetMap: footprints, roads, lawns, sand arenas, the channel 
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 230 m square is turned 9° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 230 m square is turned 9° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

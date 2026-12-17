@@ -2546,11 +2546,11 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### What is illustrative
 
-The lanes, beach and coastline come from OpenStreetMap, but the souq's buildings are not mapped there: their outlines are drawn from the blocks between the mapped lanes, with storey counts and colours chosen to be plain. Dhows, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/25.1710/51.6107)
+The lanes, beach and coastline come from OpenStreetMap, but the souq's buildings are not mapped there: their outlines are drawn from the blocks between the mapped lanes, with story counts and colors chosen to be plain. Dhows, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/25.1710/51.6107)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned 3° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned 3° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2658,11 +2658,11 @@ Built for universal access in Centennial Olympic Park, the playground has low-re
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.761994/-84.393048)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.761994/-84.393048)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 0° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 0° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2699,11 +2699,11 @@ The playground is fully fenced and built for ages 2 to 5 and 5 to 12, on a wood-
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.790997/-84.402865)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.790997/-84.402865)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 29° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 29° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2740,11 +2740,11 @@ The Chastain Park Conservancy expanded the playground in 2016 from 10,000 to 40,
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model lays out three play pads over about 40,000 square feet at its published location, West Wieuca Road at Dudley Lane. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.87734/-84.38943) · [Rough Draft Atlanta, January 2016](https://roughdraftatlanta.com/2016/01/26/61728/)
+The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model lays out three play pads over about 40,000 square feet at its published location, West Wieuca Road at Dudley Lane. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.87734/-84.38943) · [Rough Draft Atlanta, January 2016](https://roughdraftatlanta.com/2016/01/26/61728/)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 39° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 39° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2783,11 +2783,11 @@ The park’s southern section opened in June 2011 with a playground and a splash
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.766895/-84.365273)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.766895/-84.365273)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 6° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 6° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2825,11 +2825,11 @@ This Boundless playground in Piedmont Park has sensory-rich features so that chi
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.785338/-84.374396)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.785338/-84.374396)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -16° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -16° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2867,11 +2867,11 @@ The playground opened in January 2017, replacing one damaged by flooding the yea
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model places a play area of illustrative size beside the drinking fountain mapped there as “Playground Fountain”. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.81915/-84.4094) · [OpenStreetMap](https://www.openstreetmap.org/node/4485482401)
+The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model places a play area of illustrative size beside the drinking fountain mapped there as “Playground Fountain”. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.81915/-84.4094) · [OpenStreetMap](https://www.openstreetmap.org/node/4485482401)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 40° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 40° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2908,11 +2908,11 @@ This playground replaced the Hope-Hill Martin Luther King Jr. park playground, o
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.757097/-84.373595)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.757097/-84.373595)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -1° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -1° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2950,11 +2950,11 @@ Playscapes was designed by the artist and landscape architect Isamu Noguchi and 
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. Noguchi’s play sculptures are not drawn: generic equipment stands in for them. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.784796/-84.377633)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. Noguchi’s play sculptures are not drawn: generic equipment stands in for them. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.784796/-84.377633)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -20° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -20° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -2987,15 +2987,15 @@ Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 
 
 ### The playground
 
-A neighbourhood playground with a large play area and several swings. [Family Action](https://www.familyaction.com/activity/poncey-highland-playground)
+A neighborhood playground with a large play area and several swings. [Family Action](https://www.familyaction.com/activity/poncey-highland-playground)
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.770697/-84.358588)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.770697/-84.358588)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 2° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 2° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3032,11 +3032,11 @@ The City of Atlanta lists a playground at West End Park, 1111 Oak Street SW. [Ci
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.741186/-84.424315)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.741186/-84.424315)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -1° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -1° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3073,15 +3073,15 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### The river
 
-Under the ABC Waters programme a 2.7 km straight concrete drainage channel was restored into a 3.2 km meandering river through the park. The 62-hectare park lies along Bishan Road and Ang Mo Kio Ave 1; the redeveloped park opened on 17 March 2012. [NParks](https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park) · [Archify](https://archify.com/project/bishan-ang-mo-kio-park) · [NParks Buzz](https://nparks.gov.sg/nparksbuzz/issue-13-vol-2-2012/main-feature/a-river-runs-through-it)
+Under the ABC Waters Programme a 2.7 km straight concrete drainage channel was restored into a 3.2 km meandering river through the park. The 62-hectare park lies along Bishan Road and Ang Mo Kio Ave 1; the redeveloped park opened on 17 March 2012. [NParks](https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park) · [Archify](https://archify.com/project/bishan-ang-mo-kio-park) · [NParks Buzz](https://nparks.gov.sg/nparksbuzz/issue-13-vol-2-2012/main-feature/a-river-runs-through-it)
 
 ### What is illustrative
 
-River, paths, mapped trees and block footprints come from OpenStreetMap. Storey counts of the housing blocks, colours, the trees filling the lawns, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.3628/103.8440)
+River, paths, mapped trees and block footprints come from OpenStreetMap. Story counts of the housing blocks, colors, the trees filling the lawns, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.3628/103.8440)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -5° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -5° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3220,11 +3220,11 @@ Downtown Champaign drains into Boneyard Creek, which feeds the Saline Branch of 
 
 ### What is illustrative
 
-The basin, streets, footprints and street trees (with species) come from OpenStreetMap. Storey counts where unmapped, wall colours, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/40.1138/-88.2375)
+The basin, streets, footprints and street trees (with species) come from OpenStreetMap. Story counts where unmapped, wall colors, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/40.1138/-88.2375)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 260 m square is turned 0° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 260 m square is turned 0° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3381,7 +3381,7 @@ Building outlines, mapped heights, streets, tram tracks and trees come from Open
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 480 m square is turned 0° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 480 m square is turned 0° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3489,11 +3489,11 @@ Tanjung Emas is a recreational park along the Muar River, popular with morning j
 
 ### What is illustrative
 
-The river, park, paths and footprints come from OpenStreetMap. Park trees, boats, roof forms, colours, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/2.0484/102.5540)
+The river, park, paths and footprints come from OpenStreetMap. Park trees, boats, roof forms, colors, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/2.0484/102.5540)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 300 m square is turned -21° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 300 m square is turned -21° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3630,11 +3630,11 @@ Created in 2011 by the studio Daily tous les jours for the Quartier des spectacl
 
 ### What is illustrative
 
-Footprints, streets and trees come from OpenStreetMap. The swings' frames and seat colours, their exact spacing along the promenade, building colours and heights where unmapped, people and cars are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/45.5085/-73.5671)
+Footprints, streets and trees come from OpenStreetMap. The swings' frames and seat colors, their exact spacing along the promenade, building colors and heights where unmapped, people and cars are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/45.5085/-73.5671)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 240 m square is turned -33° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 240 m square is turned -33° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3714,7 +3714,7 @@ The wetland cells are mapped as marsh in OpenStreetMap; here they are drawn as s
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 340 m square is turned -1° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 340 m square is turned -1° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3845,7 +3845,7 @@ The highway and the overpass outline come from OpenStreetMap. The overpass is dr
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -22° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -22° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -3916,7 +3916,7 @@ Interactive Pocket City model of Taman Universiti, Skudai, where walkability mod
 
 ### The case study
 
-Two of her papers use this neighbourhood. The Path Walkability Assessment index surveyed 120 residents about their walking routes to three shopping centres 400–900 m apart (Shopping Centre A was Jusco, now AEON), and a walkable-neighbourhood decision tool scored the neighbourhood 25.22, which it rates as fair. [Sustainability 10(4) 1035 (2018)](https://www.mdpi.com/2071-1050/10/4/1035) · [Sci. J. Silesian Univ. Technol. 100 (2018)](https://doi.org/10.20858/sjsutst.2018.100.5)
+Two of her papers use this neighborhood. The Path Walkability Assessment index surveyed 120 residents about their walking routes to three shopping centers 400–900 m apart (Shopping Center A was Jusco, now AEON), and a walkable-neighborhood decision tool scored the neighborhood 25.22, which it rates as fair. [Sustainability 10(4) 1035 (2018)](https://www.mdpi.com/2071-1050/10/4/1035) · [Sci. J. Silesian Univ. Technol. 100 (2018)](https://doi.org/10.20858/sjsutst.2018.100.5)
 
 ### On her website
 
@@ -3924,15 +3924,15 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### Shop lots and the mall
 
-The first shops in Taman Universiti were two-storey shop lots. JUSCO opened its store here on 31 July 2002, its ninth in Malaysia and the first in Johor; it now trades as AEON. [Wikipedia](https://en.wikipedia.org/wiki/Taman_Universiti)
+The first shops in Taman Universiti were two-story shop lots. JUSCO opened its store here on 31 July 2002, its ninth in Malaysia and the first in Johor; it now trades as AEON. [Wikipedia](https://en.wikipedia.org/wiki/Taman_Universiti)
 
 ### What is illustrative
 
-Footprints, streets and shop names come from OpenStreetMap. Each shop-lot row is mapped as one outline, so storey counts, façade and roof colours, awnings, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.5417/103.6295)
+Footprints, streets and shop names come from OpenStreetMap. Each shop-lot row is mapped as one outline, so story counts, façade and roof colors, awnings, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.5417/103.6295)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -44° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -44° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -4065,7 +4065,7 @@ Measured from OpenStreetMap: footprints, roads, lawns, sand arenas, the channel 
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 230 m square is turned 9° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 230 m square is turned 9° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -4150,7 +4150,7 @@ Interactive Pocket City model of VivoCity plaza, Singapore, where the Inclusive 
 
 ### The case study
 
-Her Inclusive Urban Plaza Design (IUPD) toolkit, a decision support tool for designing urban plazas that work as places of learning for children, was validated at VivoCity's plaza in Singapore, which earned a gold grade. Its varied shapes, colours, textures, sand and water support children's growth; minor improvements were suggested in inventiveness and creativity, cognitive development, and time and programme scheduling. [Architecture and Urban Planning 19(1) 17–28 (2023)](https://doi.org/10.2478/aup-2023-0002)
+Her Inclusive Urban Plaza Design (IUPD) toolkit, a decision support tool for designing urban plazas that work as places of learning for children, was validated at VivoCity's plaza in Singapore, which earned a gold grade. Its varied shapes, colors, textures, sand and water support children's growth; minor improvements were suggested in inventiveness and creativity, cognitive development, and time and program scheduling. [Architecture and Urban Planning 19(1) 17–28 (2023)](https://doi.org/10.2478/aup-2023-0002)
 
 ### On her website
 
@@ -4158,11 +4158,11 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### What is illustrative
 
-Footprints, storey counts, shops and the waterfront come from OpenStreetMap. The mall and HarbourFront Centre are drawn as plain volumes from their mapped parts, not hand-built from plans; colours, boats, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.2645/103.8215)
+Footprints, story counts, shops and the waterfront come from OpenStreetMap. The mall and HarbourFront Centre are drawn as plain volumes from their mapped parts, not hand-built from plans; colors, boats, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.2645/103.8215)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 360 m square is turned 3° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 360 m square is turned 3° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

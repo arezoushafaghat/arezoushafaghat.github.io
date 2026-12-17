@@ -19,7 +19,7 @@ Interactive Pocket City model of VivoCity plaza, Singapore, where the Inclusive 
 
 ### The case study
 
-Her Inclusive Urban Plaza Design (IUPD) toolkit, a decision support tool for designing urban plazas that work as places of learning for children, was validated at VivoCity's plaza in Singapore, which earned a gold grade. Its varied shapes, colours, textures, sand and water support children's growth; minor improvements were suggested in inventiveness and creativity, cognitive development, and time and programme scheduling. [Architecture and Urban Planning 19(1) 17–28 (2023)](https://doi.org/10.2478/aup-2023-0002)
+Her Inclusive Urban Plaza Design (IUPD) toolkit, a decision support tool for designing urban plazas that work as places of learning for children, was validated at VivoCity's plaza in Singapore, which earned a gold grade. Its varied shapes, colors, textures, sand and water support children's growth; minor improvements were suggested in inventiveness and creativity, cognitive development, and time and program scheduling. [Architecture and Urban Planning 19(1) 17–28 (2023)](https://doi.org/10.2478/aup-2023-0002)
 
 ### On her website
 
@@ -27,11 +27,11 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### What is illustrative
 
-Footprints, storey counts, shops and the waterfront come from OpenStreetMap. The mall and HarbourFront Centre are drawn as plain volumes from their mapped parts, not hand-built from plans; colours, boats, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.2645/103.8215)
+Footprints, story counts, shops and the waterfront come from OpenStreetMap. The mall and HarbourFront Centre are drawn as plain volumes from their mapped parts, not hand-built from plans; colors, boats, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.2645/103.8215)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 360 m square is turned 3° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 360 m square is turned 3° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

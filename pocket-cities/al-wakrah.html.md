@@ -26,11 +26,11 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### What is illustrative
 
-The lanes, beach and coastline come from OpenStreetMap, but the souq's buildings are not mapped there: their outlines are drawn from the blocks between the mapped lanes, with storey counts and colours chosen to be plain. Dhows, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/25.1710/51.6107)
+The lanes, beach and coastline come from OpenStreetMap, but the souq's buildings are not mapped there: their outlines are drawn from the blocks between the mapped lanes, with story counts and colors chosen to be plain. Dhows, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/25.1710/51.6107)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned 3° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned 3° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

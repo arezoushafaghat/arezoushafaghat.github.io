@@ -30,11 +30,11 @@ Created in 2011 by the studio Daily tous les jours for the Quartier des spectacl
 
 ### What is illustrative
 
-Footprints, streets and trees come from OpenStreetMap. The swings' frames and seat colours, their exact spacing along the promenade, building colours and heights where unmapped, people and cars are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/45.5085/-73.5671)
+Footprints, streets and trees come from OpenStreetMap. The swings' frames and seat colors, their exact spacing along the promenade, building colors and heights where unmapped, people and cars are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/45.5085/-73.5671)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 240 m square is turned -33° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 240 m square is turned -33° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

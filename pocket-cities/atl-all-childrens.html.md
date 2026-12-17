@@ -27,11 +27,11 @@ Built for universal access in Centennial Olympic Park, the playground has low-re
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.761994/-84.393048)
+The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.761994/-84.393048)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 0° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 0° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

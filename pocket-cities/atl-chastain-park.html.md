@@ -26,11 +26,11 @@ The Chastain Park Conservancy expanded the playground in 2016 from 10,000 to 40,
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model lays out three play pads over about 40,000 square feet at its published location, West Wieuca Road at Dudley Lane. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.87734/-84.38943) · [Rough Draft Atlanta, January 2016](https://roughdraftatlanta.com/2016/01/26/61728/)
+The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model lays out three play pads over about 40,000 square feet at its published location, West Wieuca Road at Dudley Lane. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.87734/-84.38943) · [Rough Draft Atlanta, January 2016](https://roughdraftatlanta.com/2016/01/26/61728/)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 39° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 39° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

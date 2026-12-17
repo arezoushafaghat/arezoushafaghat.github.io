@@ -30,11 +30,11 @@ Tanjung Emas is a recreational park along the Muar River, popular with morning j
 
 ### What is illustrative
 
-The river, park, paths and footprints come from OpenStreetMap. Park trees, boats, roof forms, colours, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/2.0484/102.5540)
+The river, park, paths and footprints come from OpenStreetMap. Park trees, boats, roof forms, colors, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/2.0484/102.5540)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 300 m square is turned -21° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 300 m square is turned -21° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

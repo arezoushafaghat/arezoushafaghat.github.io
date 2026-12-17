@@ -30,11 +30,11 @@ Downtown Champaign drains into Boneyard Creek, which feeds the Saline Branch of 
 
 ### What is illustrative
 
-The basin, streets, footprints and street trees (with species) come from OpenStreetMap. Storey counts where unmapped, wall colours, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/40.1138/-88.2375)
+The basin, streets, footprints and street trees (with species) come from OpenStreetMap. Story counts where unmapped, wall colors, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/40.1138/-88.2375)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 260 m square is turned 0° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 260 m square is turned 0° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

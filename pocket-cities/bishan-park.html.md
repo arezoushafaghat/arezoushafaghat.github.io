@@ -26,15 +26,15 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### The river
 
-Under the ABC Waters programme a 2.7 km straight concrete drainage channel was restored into a 3.2 km meandering river through the park. The 62-hectare park lies along Bishan Road and Ang Mo Kio Ave 1; the redeveloped park opened on 17 March 2012. [NParks](https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park) · [Archify](https://archify.com/project/bishan-ang-mo-kio-park) · [NParks Buzz](https://nparks.gov.sg/nparksbuzz/issue-13-vol-2-2012/main-feature/a-river-runs-through-it)
+Under the ABC Waters Programme a 2.7 km straight concrete drainage channel was restored into a 3.2 km meandering river through the park. The 62-hectare park lies along Bishan Road and Ang Mo Kio Ave 1; the redeveloped park opened on 17 March 2012. [NParks](https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park) · [Archify](https://archify.com/project/bishan-ang-mo-kio-park) · [NParks Buzz](https://nparks.gov.sg/nparksbuzz/issue-13-vol-2-2012/main-feature/a-river-runs-through-it)
 
 ### What is illustrative
 
-River, paths, mapped trees and block footprints come from OpenStreetMap. Storey counts of the housing blocks, colours, the trees filling the lawns, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.3628/103.8440)
+River, paths, mapped trees and block footprints come from OpenStreetMap. Story counts of the housing blocks, colors, the trees filling the lawns, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.3628/103.8440)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -5° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -5° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

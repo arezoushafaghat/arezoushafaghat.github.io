@@ -19,7 +19,7 @@ Interactive Pocket City model of Taman Universiti, Skudai, where walkability mod
 
 ### The case study
 
-Two of her papers use this neighbourhood. The Path Walkability Assessment index surveyed 120 residents about their walking routes to three shopping centres 400–900 m apart (Shopping Centre A was Jusco, now AEON), and a walkable-neighbourhood decision tool scored the neighbourhood 25.22, which it rates as fair. [Sustainability 10(4) 1035 (2018)](https://www.mdpi.com/2071-1050/10/4/1035) · [Sci. J. Silesian Univ. Technol. 100 (2018)](https://doi.org/10.20858/sjsutst.2018.100.5)
+Two of her papers use this neighborhood. The Path Walkability Assessment index surveyed 120 residents about their walking routes to three shopping centers 400–900 m apart (Shopping Center A was Jusco, now AEON), and a walkable-neighborhood decision tool scored the neighborhood 25.22, which it rates as fair. [Sustainability 10(4) 1035 (2018)](https://www.mdpi.com/2071-1050/10/4/1035) · [Sci. J. Silesian Univ. Technol. 100 (2018)](https://doi.org/10.20858/sjsutst.2018.100.5)
 
 ### On her website
 
@@ -27,15 +27,15 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### Shop lots and the mall
 
-The first shops in Taman Universiti were two-storey shop lots. JUSCO opened its store here on 31 July 2002, its ninth in Malaysia and the first in Johor; it now trades as AEON. [Wikipedia](https://en.wikipedia.org/wiki/Taman_Universiti)
+The first shops in Taman Universiti were two-story shop lots. JUSCO opened its store here on 31 July 2002, its ninth in Malaysia and the first in Johor; it now trades as AEON. [Wikipedia](https://en.wikipedia.org/wiki/Taman_Universiti)
 
 ### What is illustrative
 
-Footprints, streets and shop names come from OpenStreetMap. Each shop-lot row is mapped as one outline, so storey counts, façade and roof colours, awnings, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.5417/103.6295)
+Footprints, streets and shop names come from OpenStreetMap. Each shop-lot row is mapped as one outline, so story counts, façade and roof colors, awnings, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.5417/103.6295)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -44° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -44° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

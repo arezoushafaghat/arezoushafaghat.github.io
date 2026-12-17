@@ -27,11 +27,11 @@ The playground opened in January 2017, replacing one damaged by flooding the yea
 
 ### What is illustrative
 
-The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colours and layout, the surfacing colour, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model places a play area of illustrative size beside the drinking fountain mapped there as “Playground Fountain”. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.81915/-84.4094) · [OpenStreetMap](https://www.openstreetmap.org/node/4485482401)
+The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model places a play area of illustrative size beside the drinking fountain mapped there as “Playground Fountain”. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.81915/-84.4094) · [OpenStreetMap](https://www.openstreetmap.org/node/4485482401)
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 40° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 40° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
