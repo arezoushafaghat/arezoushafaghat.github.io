@@ -27,5 +27,6 @@ Architecture and Construction management are picture-tile grids like Urban case 
 - Small labels on drawings and models (view name, scale) sit on a `#fffcf3` chip with `#263c35` text, about 11.5:1.
 - The study drawer (below 1180 px) is one scroll container; only the close button stays fixed, in the top corner.
 - The Move pad is a 3 × 3 grid of 40 px buttons under the camera tools, in the tools’ own border and shadow.
+- The credit line under drawings and models is 11 px mono (10.5 px on phones, wrapping); the page is a flex column of header, workspace and credit line.
 - On phones the Projects tabs sit in two columns, the last across both, and wrap only between words.
 
