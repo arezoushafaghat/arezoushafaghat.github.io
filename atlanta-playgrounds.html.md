@@ -88,7 +88,7 @@ Poncey-Highland
 
 ### Poncey-Highland Playground
 
-A neighbourhood playground with a large play area and several swings.
+A neighborhood playground with a large play area and several swings.
 
 [Explore the model of Poncey-Highland Playground](https://arezoushafaghat.github.io/pocket-cities/atl-poncey-highland.html)
 
@@ -96,7 +96,7 @@ West End
 
 ### West End Park
 
-A neighbourhood playground in West End Park, at 1111 Oak Street SW.
+A neighborhood playground in West End Park, at 1111 Oak Street SW.
 
 [Explore the model of West End Park](https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html)
 
@@ -106,6 +106,6 @@ A neighbourhood playground in West End Park, at 1111 Oak Street SW.
 
 Paths, buildings, water and mapped trees come from OpenStreetMap, and so do the outlines of eight of the play areas. The playgrounds in Chastain Park and Atlanta Memorial Park are not outlined there, so their models place an approximate play area from published descriptions.
 
-The play equipment, its colours and layout, the surfacing, the park trees, building heights, people, cars and weather are illustrative: each model shows a playground of its size, not a survey of it. Noguchi’s play sculptures are not drawn.
+The play equipment, its colors and layout, the surfacing, the park trees, building heights, people, cars and weather are illustrative: each model shows a playground of its size, not a survey of it. Noguchi’s play sculptures are not drawn.
 
 Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.

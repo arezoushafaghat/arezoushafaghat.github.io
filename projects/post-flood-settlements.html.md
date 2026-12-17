@@ -1,8 +1,8 @@
-# Post-flood settlements: a project drawing from Arezou Shafaghat’s research
+# Post-flood settlements: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a post-flood settlement and a construction site beside its neighbors, from Dr. Arezou Shafaghat’s research on construction management after disasters.
+Interactive illustration of a post-flood settlement and a construction site beside its neighbors, from Dr. Arezou Shafaghat’s research on construction management after disasters.
 
 - Field: Construction management
 - Project: Post-flood settlements
@@ -11,9 +11,9 @@ Interactive drawing of a post-flood settlement and a construction site beside it
 - Years: 2018–2021
 - Citations: 12
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -26,11 +26,11 @@ Construction management also answers to people beyond the fence: families rebuil
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The settlement and site are drawn for this site; they are not places from the studies.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The settlement and site are illustrated for this website; they are not places from the studies.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -57,15 +57,15 @@ Construction management also answers to people beyond the fence: families rebuil
 
 - [Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood](https://arezoushafaghat.github.io/publications.html#pub-58): IIOAB Journal, 2018 · Co-author · 7 citations
 
-_The settlement and site are drawn for this site; they are not places from the studies._
+_The settlement and site are illustrated for this website; they are not places from the studies._
 
-### On the drawing
+### On the illustration
 
 Each number marks something the two papers weigh. Select one to read what they found.
 
 1. **After the flood.** The SPS model evaluates construction management performance in post-flood risk reduction and recovery, from social, economic and technical sides. (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
 2. **Layout requirement.** Layout requirement (SQ2) is one of the two indicators the study says should be extensively considered. (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
-3. **Flexible design.** Flexible design (SQ1) is the other. The drawing shows it as houses with room to add on. (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
+3. **Flexible design.** Flexible design (SQ1) is the other. The illustration shows it as houses with room to add on. (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
 4. **The social cluster.** Social indicators weighed more than finance and technology (social cluster sum 2.298). (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
 5. **The construction neighborhood.** Neighbors are a basic stakeholder with a direct effect on work progress. Corporate social responsibility is the main way to manage that risk, but it has not properly considered the neighborhood. (Keyvanfar, Khorami, González Moya, Shafaghat et al. 2018)
 

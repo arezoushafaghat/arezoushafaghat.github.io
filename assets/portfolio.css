@@ -65,3 +65,18 @@
 .rp-tools p.rp-credit{margin:.55em 0 1.3em;color:var(--muted);font-size:1rem;max-width:62ch}
 .rp-lift .glyph{display:inline-block;width:1em;height:1em;margin-left:.28em;vertical-align:-.1em;color:currentColor}
 .rp-tag{text-transform:none;letter-spacing:.01em;font-size:.86rem;font-weight:600}
+
+/* v34: certifications paragraph, paper-figure rows and the monograph shelf */
+.rp-intro p.rp-certs,.rp-intro p.rp-how{font-size:1rem;line-height:1.6;max-width:70ch}
+.rp-intro p.rp-how{color:var(--muted)}
+.rp-intro p a{color:var(--accent);font-weight:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.rp-intro p a:hover{color:var(--deep)}
+.rp-img--fig{background:#f0f2ee}
+.rp-img--fig img{object-fit:contain}
+.rp-doc{flex-direction:column;justify-content:center;align-items:flex-start;gap:.5em;padding:clamp(18px,2.4vw,30px);background:#f4f1e8;border:1px solid var(--line)}
+.rp-doc__kicker{font:700 .78rem/1.4 var(--sf);letter-spacing:.1em;text-transform:uppercase;color:var(--rust)}
+.rp-doc__title{font:normal clamp(1.15rem,1.7vw,1.45rem)/1.25 var(--sc);color:var(--deep);max-width:22ch;text-wrap:balance}
+.rp-doc__src{font-size:.92rem;line-height:1.45;color:var(--muted);max-width:36ch}
+@media(max-width:1050px){.rp-img.rp-doc{aspect-ratio:auto;min-height:15rem}}
+.rp-source p.rp-figcredit{font-size:.84rem;line-height:1.5;color:var(--muted);margin:.9em 0 .4em}
+.rp-figcredit a{color:inherit;font-weight:inherit;text-decoration-thickness:1px}

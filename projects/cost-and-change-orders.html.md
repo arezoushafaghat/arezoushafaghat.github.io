@@ -1,8 +1,8 @@
-# Cost and change orders: a project drawing from Arezou Shafaghat’s research
+# Cost and change orders: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a building site showing the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
+Interactive illustration of a building site showing the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
 
 - Field: Construction management
 - Project: Cost and change orders
@@ -11,9 +11,9 @@ Interactive drawing of a building site showing the causes of variation orders an
 - Years: 2015–2016
 - Citations: 41
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -27,11 +27,11 @@ Estimates made early in a project often miss. With colleagues in Nigeria she ask
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site is drawn for this site; it is not a project from the studies.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site is illustrated for this website; it is not a project from the studies.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -58,9 +58,9 @@ Estimates made early in a project often miss. With colleagues in Nigeria she ask
 - [Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach](https://arezoushafaghat.github.io/publications.html#pub-7): Jurnal Teknologi, 2015 · Co-author · 7 citations
 - [Multifunctional Concrete Material: Construction Management Point of View](https://arezoushafaghat.github.io/publications.html#pub-80): Journal of Environmental Treatment Techniques, 2016 · Corresponding author · 1 citation
 
-_The site is drawn for this site; it is not a project from the studies._
+_The site is illustrated for this website; it is not a project from the studies._
 
-### On the drawing
+### On the illustration
 
 Each number marks a cause the studies measured. Select one to read how often it was reported.
 

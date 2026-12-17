@@ -79,7 +79,7 @@ The stream along a data center’s life, from design and siting to who pays and 
 7. [[12]](https://arezoushafaghat.github.io/#marker-r12)Data center load and the distributional incidence of capacity cost in regulated infrastructure systems. Under review
 8. [[13]](https://arezoushafaghat.github.io/#marker-r13)Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design. Under review
 
-[Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center drawing](https://arezoushafaghat.github.io/projects/data-centers.html)
+[Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center illustration](https://arezoushafaghat.github.io/projects/data-centers.html)
 
 Architecture and beyond
 
@@ -556,13 +556,17 @@ U.S. Department of State virtual-exchange awards, 2023–2025. Roles and amounts
 
 # Research projects
 
-Explore how design and construction decisions shape public spaces, buildings and infrastructure. Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; the other studies are shown as drawings made for this site.
+Sustainability ties my research together, at [every scale](https://arezoushafaghat.github.io/scales.html): the comfort and energy use of a single building; the parks, plazas and streets of a city, including places designed for children of every ability; the cost, safety and progress of a construction site; and the AI data centers whose carbon and costs now reach every household.
+
+My professional certifications back the same focus. In sustainability: [LEED AP Operations + Maintenance and Neighborhood Development](https://www.usgbc.org/credentials/leed-ap), [LEED Green Associate](https://www.usgbc.org/credentials/leed-green-associate) and [Sustainability Excellence Associate](https://usgbc.gitbook.io/sustainability-excellence/sustainability-excellence-associate-candidate-handbook), all from the U.S. Green Building Council. In management and quality: [Lean Six Sigma Green and Black Belts](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/index.html) from Georgia Tech’s Scheller College of Business, the [Google Project Management Certificate](https://grow.google/certificates/project-management/) and [ABET Program Evaluator (PEV)](https://www.abet.org/program-evaluators/) certification. [All my certifications](https://arezoushafaghat.github.io/about.html#certifications).
+
+Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; other studies appear as isometric illustrations made for this site, or through a figure from the paper.
 
 [Research statement](https://arezoushafaghat.github.io/research.html#statement) [Methods](https://arezoushafaghat.github.io/research.html#methods) [Funding](https://arezoushafaghat.github.io/research.html#funding) [Inventions](https://arezoushafaghat.github.io/inventions.html)
 
 ## Project gallery
 
-Construction management  /  2026 · Buildings · AI data centers
+Construction management · Construction business administration  /  2026 · Buildings · AI data centers
 
 ### [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)
 
@@ -578,7 +582,7 @@ Designing Data Centers for Demand Response Through a Construction-Phase Readines
 
 4 more publications
 
-#### Also in the drawing
+#### Also in the illustration
 
 2026 · Buildings
 
@@ -608,7 +612,7 @@ The Hidden Net Cost of Data Center Construction and Operation for Household Serv
 
 [Full series & work under review](https://arezoushafaghat.github.io/research.html#stream)
 
-Urban research  /  2023–2025 · Inclusive playgrounds
+Urban architecture · Accessibility  /  2023–2025 · Inclusive playgrounds
 
 ### [Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html)
 
@@ -624,7 +628,7 @@ Preliminary findings were presented at Emory University in 2024. The study uses 
 
 [Browse the 10 playground models](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)
 
-Architecture  /  2014–2015 · Workplace · Staff well-being
+Building architecture  /  2014–2015 · Workplace · Staff well-being
 
 ### [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html)
 
@@ -674,7 +678,27 @@ Emerging Dimensions of Unmanned Aerial Vehicle's (UAV) 3D Reconstruction Modelin
 
 [Read via DOI](https://doi.org/10.5821/ace.16.48.10492) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-13)
 
-Architecture  /  2020 · Doha, Qatar · Identity and modernity
+Construction business administration  /  2026 · Waste heat · District heating
+
+### [Data-center waste heat](https://doi.org/10.3390/su18147362)
+
+Can the waste heat from liquid-cooled AI servers be sold as electricity and district heating, and pay for itself?
+
+For a 10 MW data center in three climates, a three-stage cascade put 31–39% of the heat’s exergy to use, cut operating costs 15–25% and paid back in 5.8–7.8 years. Standard net present value undervalued the investment by 18–32%.
+
+Publication
+
+2026 · Sustainability
+
+Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework
+
+[Read via DOI](https://doi.org/10.3390/su18147362) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-1)
+
+Image: Figure 3 in Shafaghat, Hu and Keyvanfar, *Sustainability* 18, 7362 (2026), resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Full series & work under review](https://arezoushafaghat.github.io/research.html#stream)
+
+Building architecture  /  2020 · Doha, Qatar · Identity and modernity
 
 ### [Souq Waqif and Msheireb, Doha](https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html)
 
@@ -688,7 +712,7 @@ Emerging Factors Shaping Identity of Indigenous Urbanism Concurrently Adopting M
 
 [Read via DOI](https://doi.org/10.5821/ace.14.42.8362) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-40)
 
-Urban research  /  2023 · Children’s plazas
+Urban architecture · Accessibility  /  2023 · Children’s plazas
 
 ### [VivoCity plaza, Singapore](https://arezoushafaghat.github.io/pocket-cities/vivocity.html)
 
@@ -704,7 +728,7 @@ Urban Plaza as a School for Children: A Decision Support Tool for the Design of 
 
 [Read via DOI](https://doi.org/10.2478/aup-2023-0002) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-203)
 
-Architecture  /  2022–2023 · Reviews · Building envelope
+Building architecture  /  2022–2023 · Reviews · Building envelope
 
 ### [Dynamic façades](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
 
@@ -732,7 +756,7 @@ Information Technology (IT) Impacts to Contemporary Urban Construction and Devel
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-83)
 
-Urban research  /  2022 · Wildlife crossings
+Urban architecture  /  2022 · Wildlife crossings
 
 ### [Red Earth overpass, Banff](https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html)
 
@@ -776,7 +800,27 @@ Information Technology (IT) Impacts to Contemporary Urban Construction and Devel
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-84)
 
-Urban research  /  2022 · Street design
+Construction business administration  /  2026 · Life-cycle cost · Carbon · Circularity
+
+### [Whole-life carbon, cost and circularity](https://doi.org/10.3390/buildings16152961)
+
+Which design choices for a 30 MW hyperscale data center keep whole-life cost, carbon and material circularity in balance?
+
+Across 192 designs, the energy strategy drove most of the carbon outcome. On-site renewables with a full circular-economy strategy stayed the robust choice in 94% of weightings, and more circular designs tended to cost less, not more.
+
+Publication
+
+2026 · Buildings
+
+Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty
+
+[Read via DOI](https://doi.org/10.3390/buildings16152961) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-3)
+
+Image: Figure 2 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2961 (2026), resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Full series & work under review](https://arezoushafaghat.github.io/research.html#stream)
+
+Urban architecture  /  2022 · Street design
 
 ### [Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
 
@@ -792,7 +836,7 @@ COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model: Apply
 
 [Read via DOI](https://doi.org/10.3390/su141710940) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-19)
 
-Architecture  /  2013–2022 · ABSI · Occupants and energy
+Building architecture  /  2013–2022 · ABSI · Occupants and energy
 
 ### [Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html)
 
@@ -838,7 +882,7 @@ The Need for Benchmarking User's Satisfaction from Adaptive Behavior in Energy E
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-87)
 
-Urban research  /  2022 · Children’s plazas
+Urban architecture · Accessibility  /  2022 · Children’s plazas
 
 ### [21 Balançoires, Montréal](https://arezoushafaghat.github.io/pocket-cities/musical-swings.html)
 
@@ -882,7 +926,7 @@ Multifunctional Concrete Material: Construction Management Point of View
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-80)
 
-Urban research  /  2021 · Stormwater
+Urban architecture  /  2021 · Stormwater
 
 ### [Boneyard Creek, Champaign](https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html)
 
@@ -898,7 +942,7 @@ Multifunctional Retention Pond for Stormwater Management: A Decision-Support Mod
 
 [Read via DOI](https://doi.org/10.1016/j.ecolind.2020.107317) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-18)
 
-Architecture  /  2012–2015 · Simulation · Energy and form
+Building architecture  /  2012–2015 · Simulation · Energy and form
 
 ### [Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html)
 
@@ -920,7 +964,27 @@ Conceptual Intelligent Building (IB) Design Framework to Improve the Level of Us
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-39)
 
-Urban research  /  2019 · River restoration
+Construction business administration  /  2026 · Cost pass-through · Equity
+
+### [The household cost of AI infrastructure](https://doi.org/10.3390/buildings16142813)
+
+How do the costs of building and running AI data centers reach household prices for health care, transport, education and banking?
+
+A conceptual model traces four pass-through channels and suggests that low-income, minority, rural, older and disability-affected households may bear disproportionate net burdens. Its parameters are not yet calibrated with data.
+
+Publication
+
+2026 · Buildings
+
+The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing
+
+[Read via DOI](https://doi.org/10.3390/buildings16142813) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-4)
+
+Image: Figure 1 in Shafaghat, Klimenko, Hu and Keyvanfar, *Buildings* 16, 2813 (2026), resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Full series & work under review](https://arezoushafaghat.github.io/research.html#stream)
+
+Urban architecture  /  2019 · River restoration
 
 ### [Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/pocket-cities/bishan-park.html)
 
@@ -952,7 +1016,7 @@ Construction Player's Perception of Training Approach using Serious Game –a Pi
 
 [Try a safety game](https://arezoushafaghat.github.io/teaching.html#tools)
 
-Urban research  /  2019 · Treatment wetlands
+Urban architecture  /  2019 · Treatment wetlands
 
 ### [Putrajaya Wetland Park](https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html)
 
@@ -968,7 +1032,7 @@ A Treatment Wetland Park Assessment Model for Evaluating Urban Ecosystem Stabili
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-23)
 
-Urban research  /  2013–2018 · Walkability
+Urban architecture  /  2013–2018 · Walkability
 
 ### [Taman Universiti, Skudai](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)
 
@@ -1020,7 +1084,7 @@ Rethinking Construction Corporate Social Responsibility Practices: Construction 
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-58)
 
-Urban research  /  2018 · Heritage waterfronts
+Urban architecture  /  2018 · Heritage waterfronts
 
 ### [Tanjung Emas, Muar](https://arezoushafaghat.github.io/pocket-cities/muar.html)
 
@@ -1036,6 +1100,36 @@ A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attra
 
 [Read via DOI](https://doi.org/10.3390/su10020215) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-27)
 
+Construction business administration  /  2025 · Monograph
+
+### [How can MBAs shape the future of sustainable architecture?](https://www.scheller.gatech.edu/news/ray-c-anderson-center-for-sustainable-business/how-can-mbas-shape-the-future-of-sustainable-architecture.html)
+
+A short monograph on the role business leaders can play in the design, planning and success of energy-efficient, sustainable buildings.
+
+I wrote it during my Executive MBA at Georgia Tech, after visiting the Kendeda Building for Innovative Sustainable Design in the Business Strategies for Sustainability course. It was published on the Scheller College of Business website in January 2025.
+
+Manuscripts under review
+
+How constraint proximity and migration shape boundary strategy in AI infrastructure
+
+Household edge versus centralized data-center service: an exploratory cost–benefit and two-sided market analysis
+
+Data center infrastructure concentration analytics using Herfindahl decomposition and Monte Carlo simulation
+
+5 more manuscripts
+
+Non-preemptive priority and the allocation benchmark for decentralized server relocation, with an application to data center construction
+
+Data centers and the transition to LEED v5: threshold fragility in sustainable operations
+
+Stochastic data center total cost of ownership: workload volatility, hardware obsolescence, and energy price uncertainty
+
+Data center load and the distributional incidence of capacity cost in regulated infrastructure systems
+
+Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design
+
+[All manuscripts under review](https://arezoushafaghat.github.io/publications.html#under-review)
+
 [Back to filters ↑](https://arezoushafaghat.github.io/research.html#all-projects) [Find papers](https://arezoushafaghat.github.io/publications.html)
 
 About the models
@@ -1044,7 +1138,7 @@ About the models
 
 Streets, building footprints, water and mapped trees come from OpenStreetMap. Building heights, façades, play equipment, people, traffic and weather are illustrative, and each model’s field notes give its sources.
 
-Two of my *Sustainable Cities and Society* papers, on [comfort in open-plan offices](https://arezoushafaghat.github.io/publications.html#pub-35) (2015) and [street factors in respiratory health](https://arezoushafaghat.github.io/publications.html#pub-59) (2016), do not center on one named site, so they have no 3D model here; the office study is shown as a drawing under Architecture.
+Two of my *Sustainable Cities and Society* papers, on [comfort in open-plan offices](https://arezoushafaghat.github.io/publications.html#pub-35) (2015) and [street factors in respiratory health](https://arezoushafaghat.github.io/publications.html#pub-59) (2016), do not center on one named site, so they have no 3D model here; the office study is shown as an isometric illustration under Building architecture.
 
 Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
@@ -1267,7 +1361,7 @@ The following national and international agencies funded research that cites my 
 
 ## Figures from the papers
 
-Selected figures from my open-access papers in *Buildings*, reproduced under the Creative Commons Attribution 4.0 licence. Select a figure to open it at full size.
+Selected figures from my open-access papers in *Buildings*, reproduced under the Creative Commons Attribution 4.0 license. Select a figure to open it at full size.
 
 [![Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI).](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
 
@@ -1572,10 +1666,10 @@ Showing 97 of 97 publications
 ## AI-Era Digital Transformation, Emerging Technologies, and Operation Performance
 
 1. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery. Buildings, 16(11), 2284. [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284) First author Editor’s Choice Cited by 6 [Project · AI data centers](https://arezoushafaghat.github.io/research.html#site-data-centers)
-2. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework. Sustainability, 18(14), 7362. [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362) First author Cited by 1 [Project · AI data centers](https://arezoushafaghat.github.io/research.html#site-data-centers)
+2. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework. Sustainability, 18(14), 7362. [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362) First author Cited by 1 [Project · Data-center waste heat](https://arezoushafaghat.github.io/research.html#site-waste-heat)
 3. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index. Buildings, 16(14), 2884. [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884) First author [Project · AI data centers](https://arezoushafaghat.github.io/research.html#site-data-centers)
-4. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty. Buildings, 16(15), 2961. [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961) First author [Project · AI data centers](https://arezoushafaghat.github.io/research.html#site-data-centers)
-5. 2026 Shafaghat, A., Klimenko, M., Hu, D., & Keyvanfar, A. (2026). The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing. Buildings, 16(14), 2813. [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813) First author Cited by 5 [Project · AI data centers](https://arezoushafaghat.github.io/research.html#site-data-centers)
+4. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty. Buildings, 16(15), 2961. [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961) First author [Project · Whole-life carbon, cost and circularity](https://arezoushafaghat.github.io/research.html#site-whole-life-carbon)
+5. 2026 Shafaghat, A., Klimenko, M., Hu, D., & Keyvanfar, A. (2026). The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing. Buildings, 16(14), 2813. [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813) First author Cited by 5 [Project · The household cost of AI infrastructure](https://arezoushafaghat.github.io/research.html#site-household-costs)
 6. 2022 Shafaghat A, Keyvanfar A, 2022, Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks, Renewable & Sustainable Energy Reviews. 167. [doi:10.1016/j.rser.2022.112647](https://doi.org/10.1016/j.rser.2022.112647) First author Q1 Cited by 98 [Project · Dynamic façades](https://arezoushafaghat.github.io/research.html#site-dynamic-facades)
 7. 2022 Keyvanfar A, Shafaghat A, 2022, Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review, Civil Engineering and Architecture, in press. Corresponding author [Project · Dynamic façades](https://arezoushafaghat.github.io/research.html#site-dynamic-facades)
 8. 2022 Keyvanfar, A., Shafaghat, A., & Awanghamat, M. A. (2022). Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring. International Journal of Civil Engineering, 20(4), 363-388. [doi:10.1007/s40999-021-00665-1](https://doi.org/10.1007/s40999-021-00665-1) Corresponding author Cited by 29 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/research.html#site-utm-eco-home)
@@ -1705,7 +1799,7 @@ These eight items appear on my Google Scholar profile but not in my CV’s list.
 
 ## Other writing
 
-1. — How Can MBAs Shape the Future of Sustainable Architecture? Short monograph, Ray C. Anderson Center for Sustainable Business, Scheller College of Business, Georgia Institute of Technology. Written after a tour of the Kendeda Building.
+1. 2025 How Can MBAs Shape the Future of Sustainable Architecture? Short monograph, Ray C. Anderson Center for Sustainable Business, Scheller College of Business, Georgia Institute of Technology, January 17, 2025. Written after a tour of the Kendeda Building for Innovative Sustainable Design. [scheller.gatech.edu](https://www.scheller.gatech.edu/news/ray-c-anderson-center-for-sustainable-business/how-can-mbas-shape-the-future-of-sustainable-architecture.html) [Featured · Construction business administration](https://arezoushafaghat.github.io/research.html#site-mba-monograph)
 
 For current citation data, see [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-6439-936X)
 
@@ -1930,7 +2024,7 @@ Poncey-Highland
 
 ### Poncey-Highland Playground
 
-A neighbourhood playground with a large play area and several swings.
+A neighborhood playground with a large play area and several swings.
 
 [Explore the model of Poncey-Highland Playground](https://arezoushafaghat.github.io/pocket-cities/atl-poncey-highland.html)
 
@@ -1938,7 +2032,7 @@ West End
 
 ### West End Park
 
-A neighbourhood playground in West End Park, at 1111 Oak Street SW.
+A neighborhood playground in West End Park, at 1111 Oak Street SW.
 
 [Explore the model of West End Park](https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html)
 
@@ -1948,7 +2042,7 @@ A neighbourhood playground in West End Park, at 1111 Oak Street SW.
 
 Paths, buildings, water and mapped trees come from OpenStreetMap, and so do the outlines of eight of the play areas. The playgrounds in Chastain Park and Atlanta Memorial Park are not outlined there, so their models place an approximate play area from published descriptions.
 
-The play equipment, its colours and layout, the surfacing, the park trees, building heights, people, cars and weather are illustrative: each model shows a playground of its size, not a survey of it. Noguchi’s play sculptures are not drawn.
+The play equipment, its colors and layout, the surfacing, the park trees, building heights, people, cars and weather are illustrative: each model shows a playground of its size, not a survey of it. Noguchi’s play sculptures are not drawn.
 
 Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
@@ -2458,7 +2552,7 @@ The lanes, beach and coastline come from OpenStreetMap, but the souq's buildings
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned 3° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2570,7 +2664,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 0° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2611,7 +2705,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 29° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2652,7 +2746,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap. The play e
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 39° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2695,7 +2789,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 6° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2737,7 +2831,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -16° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2779,7 +2873,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap. The play e
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 40° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2820,7 +2914,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -1° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2862,7 +2956,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -20° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2903,7 +2997,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 2° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2944,7 +3038,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -1° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -2989,7 +3083,7 @@ River, paths, mapped trees and block footprints come from OpenStreetMap. Storey 
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -5° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -3132,7 +3226,7 @@ The basin, streets, footprints and street trees (with species) come from OpenStr
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 260 m square is turned 0° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -3263,7 +3357,7 @@ Her study of identity in Doha surveyed four districts: Pearl-Qatar, Souq Waqif, 
 
 ### On her website
 
-One of twelve architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-40)
+One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Building architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-40)
 
 ### Souq Waqif
 
@@ -3289,7 +3383,7 @@ Building outlines, mapped heights, streets, tram tracks and trees come from Open
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 480 m square is turned 0° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -3354,7 +3448,7 @@ Figures from Ferwati et al. (2020), ACE: Architecture, City and Environment, ope
 
 - [Read the paper](https://doi.org/10.5821/ace.14.42.8362)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-40)
-- [Architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif)
+- [Building architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif)
 
 ### Cite
 
@@ -3401,7 +3495,7 @@ The river, park, paths and footprints come from OpenStreetMap. Park trees, boats
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 300 m square is turned -21° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -3542,7 +3636,7 @@ Footprints, streets and trees come from OpenStreetMap. The swings' frames and se
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 240 m square is turned -33° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -3622,7 +3716,7 @@ The wetland cells are mapped as marsh in OpenStreetMap; here they are drawn as s
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 340 m square is turned -1° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -3753,7 +3847,7 @@ The highway and the overpass outline come from OpenStreetMap. The overpass is dr
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -22° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -3840,7 +3934,7 @@ Footprints, streets and shop names come from OpenStreetMap. Each shop-lot row is
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -44° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -3943,7 +4037,7 @@ Her drone studies used the UTM Eco-Home as their test building: 900 photos of it
 
 ### On her website
 
-One of twelve architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
+One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
 
 ### Where it stands
 
@@ -3973,7 +4067,7 @@ Measured from OpenStreetMap: footprints, roads, lawns, sand arenas, the channel 
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 230 m square is turned 9° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -4070,7 +4164,7 @@ Footprints, storey counts, shops and the waterfront come from OpenStreetMap. The
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 360 m square is turned 3° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
@@ -4170,22 +4264,22 @@ Shafaghat, A., Keyvanfar, A., & Rosli, N. A. L. (2023). Urban plaza as a school 
 
 ---
 
-# Adaptive behavior in offices: a project drawing from Arezou Shafaghat’s research
+# Adaptive behavior in offices: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of an office floor showing the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index (ABSI), from Dr. Arezou Shafaghat’s research.
+Interactive illustration of an office floor showing the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index (ABSI), from Dr. Arezou Shafaghat’s research.
 
-- Field: Architecture
+- Field: Building architecture
 - Project: Adaptive behavior in offices
 - Drawing: An office floor where staff adjust the room to stay comfortable
 - Papers shown: 6
 - Years: 2013–2022
 - Citations: 197
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4202,11 +4296,11 @@ People open windows, switch on fans, lower blinds and change the thermostat. The
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The office is drawn for this site; it is not the LEO building or one of the surveyed offices.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The office is illustrated for this website; it is not the LEO building or one of the surveyed offices.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4237,9 +4331,9 @@ People open windows, switch on fans, lower blinds and change the thermostat. The
 - [Environment Adaptive Behaviors as User Satisfaction Assessment Criteria for Energy Efficient Cooling System Design](https://arezoushafaghat.github.io/publications.html#pub-85): Net Zero Built Environment 2014 Symposium, University of Florida · Second author
 - [The Need for Benchmarking User’s Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication](https://arezoushafaghat.github.io/publications.html#pub-87): First Asia Future Conference, Bangkok, 2013 · Co-author
 
-_The office is drawn for this site; it is not the LEO building or one of the surveyed offices._
+_The office is illustrated for this website; it is not the LEO building or one of the surveyed offices._
 
-### On the drawing
+### On the illustration
 
 Each number marks a way people adapt the room. Select one to read what the studies measured.
 
@@ -4272,22 +4366,22 @@ Keyvanfar, A., Shafaghat, A., & Abd Majid, M. Z. (2022). Adaptive Behavior Satis
 
 ---
 
-# Building form and energy: a project drawing from Arezou Shafaghat’s research
+# Building form and energy: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of H-shaped and rectangular commercial buildings in cold, mixed-humid and hot-humid climates, from a DOE-2 simulation study co-authored by Dr. Arezou Shafaghat.
+Interactive illustration of H-shaped and rectangular commercial buildings in cold, mixed-humid and hot-humid climates, from a DOE-2 simulation study co-authored by Dr. Arezou Shafaghat.
 
-- Field: Architecture
+- Field: Building architecture
 - Project: Building form and energy
 - Drawing: H-shaped and rectangular buildings in three climates
 - Papers shown: 2
 - Years: 2012–2015
 - Citations: 27
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4300,11 +4394,11 @@ Much of a building’s energy use is decided early, by its form and its systems.
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The abstract does not say which shape used less energy, so this page does not either. The buildings are drawn for this site at the same floor area.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The abstract does not say which shape used less energy, so this page does not either. The buildings are illustrated for this website at the same floor area.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4330,14 +4424,14 @@ Much of a building’s energy use is decided early, by its form and its systems.
 
 - [Conceptual Intelligent Building (IB) Design Framework to Improve the Level of User Comfort towards Sustainable Energy Efficient Strategies: Proposal Validation](https://arezoushafaghat.github.io/publications.html#pub-39): International Journal of Sustainable Development, 2012 · Co-author · 12 citations
 
-_The abstract does not say which shape used less energy, so this page does not either. The buildings are drawn for this site at the same floor area._
+_The abstract does not say which shape used less energy, so this page does not either. The buildings are illustrated for this website at the same floor area._
 
-### On the drawing
+### On the illustration
 
 Each number marks one side of the comparison. Select one to read what was simulated.
 
 1. **H-shaped building.** One of the two commercial building shapes the study compares. (Mohammadpour et al. 2015)
-2. **Rectangular building.** The other shape. In the drawing both have the same floor area; the study varied its design parameters across their full range. (Mohammadpour et al. 2015)
+2. **Rectangular building.** The other shape. In the illustration both have the same floor area; the study varied its design parameters across their full range. (Mohammadpour et al. 2015)
 3. **Cold climate.** Each shape was simulated 10,000 times in each of three climate zones. This is the cold one. (Mohammadpour et al. 2015)
 4. **Mixed-humid climate.** The second climate zone. (Mohammadpour et al. 2015)
 5. **Hot-humid climate.** The third climate zone. (Mohammadpour et al. 2015)
@@ -4362,11 +4456,11 @@ Mohammadpour, A., Mottahedi, M., Shams Amiri, S., Asadi, S., Riley, D., & Shafag
 
 ---
 
-# Cost and change orders: a project drawing from Arezou Shafaghat’s research
+# Cost and change orders: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a building site showing the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
+Interactive illustration of a building site showing the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
 
 - Field: Construction management
 - Project: Cost and change orders
@@ -4375,9 +4469,9 @@ Interactive drawing of a building site showing the causes of variation orders an
 - Years: 2015–2016
 - Citations: 41
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4391,11 +4485,11 @@ Estimates made early in a project often miss. With colleagues in Nigeria she ask
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site is drawn for this site; it is not a project from the studies.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site is illustrated for this website; it is not a project from the studies.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4422,9 +4516,9 @@ Estimates made early in a project often miss. With colleagues in Nigeria she ask
 - [Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach](https://arezoushafaghat.github.io/publications.html#pub-7): Jurnal Teknologi, 2015 · Co-author · 7 citations
 - [Multifunctional Concrete Material: Construction Management Point of View](https://arezoushafaghat.github.io/publications.html#pub-80): Journal of Environmental Treatment Techniques, 2016 · Corresponding author · 1 citation
 
-_The site is drawn for this site; it is not a project from the studies._
+_The site is illustrated for this website; it is not a project from the studies._
 
-### On the drawing
+### On the illustration
 
 Each number marks a cause the studies measured. Select one to read how often it was reported.
 
@@ -4472,11 +4566,11 @@ Muhammad, N. Z., Keyvanfar, A., Abd Majid, M. Z., Shafaghat, A., Magana, A. M., 
 
 ---
 
-# AI data centers: a project drawing from Arezou Shafaghat’s research
+# AI data centers: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a hyperscale data center campus showing the construction-phase choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
+Interactive illustration of a hyperscale data center campus showing the construction-phase choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
 
 - Field: Construction management
 - Project: AI data centers
@@ -4485,9 +4579,9 @@ Interactive drawing of a hyperscale data center campus showing the construction-
 - Years: 2026
 - Citations: 6
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4500,7 +4594,7 @@ AI is driving a wave of data center construction: electricity demand is heading 
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The campus is drawn for this site; it is not a project from the papers.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The campus is illustrated for this website; it is not a project from the papers.
 
 ### Figures
 
@@ -4508,7 +4602,7 @@ Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, open access under 
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4536,9 +4630,9 @@ AI is driving a wave of data center construction: electricity demand is heading 
 - [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery](https://arezoushafaghat.github.io/publications.html#pub-0): Buildings, 2026 · First author · Editor’s Choice · 6 citations
 - [Open calls for papers on AI-ready data centers](https://arezoushafaghat.github.io/special-issues.html#open-calls): Two special issues she leads as guest editor
 
-_The campus is drawn for this site; it is not a project from the papers._
+_The campus is illustrated for this website; it is not a project from the papers._
 
-### On the drawing
+### On the illustration
 
 Each number marks a construction choice the readiness index prices, or the contractor who builds it.
 
@@ -4602,22 +4696,22 @@ Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Designing data centers for demand
 
 ---
 
-# Dynamic façades: a project drawing from Arezou Shafaghat’s research
+# Dynamic façades: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a tower with opaque, transparent and semi-transparent dynamic façades, from Dr. Arezou Shafaghat’s 2022 review in Renewable and Sustainable Energy Reviews.
+Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from Dr. Arezou Shafaghat’s 2022 review in Renewable and Sustainable Energy Reviews.
 
-- Field: Architecture
+- Field: Building architecture
 - Project: Dynamic façades
 - Drawing: An office tower dressed in the three kinds of moving façade
 - Papers shown: 3
 - Years: 2022–2023
 - Citations: 98
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4631,11 +4725,11 @@ Dynamic façades tilt, slide or tint as the day changes. Her 2022 review maps ho
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The building is drawn for this site to show the three types side by side; it is not a building from the review.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The building is illustrated for this website to show the three types side by side; it is not a building from the review.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4661,9 +4755,9 @@ Dynamic façades tilt, slide or tint as the day changes. Her 2022 review maps ho
 - [Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort (conference version)](https://arezoushafaghat.github.io/publications.html#pub-83): Global Energy Meet 2023, Boston · First author
 - [Zero Energy Cooling Panel](https://arezoushafaghat.github.io/inventions.html#zec): Her invention, with three Malaysian patent filings, 2015
 
-_The building is drawn for this site to show the three types side by side; it is not a building from the review._
+_The building is illustrated for this website to show the three types side by side; it is not a building from the review._
 
-### On the drawing
+### On the illustration
 
 Each number marks a part of the tower that stands for something the review compares. Select one to read what the paper says.
 
@@ -4696,22 +4790,22 @@ Shafaghat, A., & Keyvanfar, A. (2022). Dynamic façades design typologies, techn
 
 ---
 
-# Open-plan offices: a project drawing from Arezou Shafaghat’s research
+# Open-plan offices: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of an open-plan office floor showing the design features that help or harm staff, from Dr. Arezou Shafaghat’s research.
+Interactive illustration of an open-plan office floor showing the design features that help or harm staff, from Dr. Arezou Shafaghat’s research.
 
-- Field: Architecture
+- Field: Building architecture
 - Project: Open-plan offices
 - Drawing: An open-plan floor with benches, a team table and a busy aisle
 - Papers shown: 2
 - Years: 2014–2015
 - Citations: 132
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4724,11 +4818,11 @@ Open-plan offices save space and money, but they can distract people and wear on
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The floor is drawn for this site; it is not an office from the studies.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The floor is illustrated for this website; it is not an office from the studies.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4754,9 +4848,9 @@ Open-plan offices save space and money, but they can distract people and wear on
 
 - [Open Plan Office Design Features Affecting Staff’s Health and Well-Being Status](https://arezoushafaghat.github.io/publications.html#pub-38): Jurnal Teknologi, 2014 · First author · 60 citations
 
-_The floor is drawn for this site; it is not an office from the studies._
+_The floor is illustrated for this website; it is not an office from the studies._
 
-### On the drawing
+### On the illustration
 
 Each number marks a feature of the floor the studies weigh. Select one to read what they found.
 
@@ -4785,11 +4879,11 @@ Shafaghat, A., Keyvanfar, A., Ferwati, M. S., & Alizadeh, T. (2015). Enhancing s
 
 ---
 
-# Post-flood settlements: a project drawing from Arezou Shafaghat’s research
+# Post-flood settlements: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a post-flood settlement and a construction site beside its neighbors, from Dr. Arezou Shafaghat’s research on construction management after disasters.
+Interactive illustration of a post-flood settlement and a construction site beside its neighbors, from Dr. Arezou Shafaghat’s research on construction management after disasters.
 
 - Field: Construction management
 - Project: Post-flood settlements
@@ -4798,9 +4892,9 @@ Interactive drawing of a post-flood settlement and a construction site beside it
 - Years: 2018–2021
 - Citations: 12
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4813,11 +4907,11 @@ Construction management also answers to people beyond the fence: families rebuil
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The settlement and site are drawn for this site; they are not places from the studies.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The settlement and site are illustrated for this website; they are not places from the studies.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4844,15 +4938,15 @@ Construction management also answers to people beyond the fence: families rebuil
 
 - [Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood](https://arezoushafaghat.github.io/publications.html#pub-58): IIOAB Journal, 2018 · Co-author · 7 citations
 
-_The settlement and site are drawn for this site; they are not places from the studies._
+_The settlement and site are illustrated for this website; they are not places from the studies._
 
-### On the drawing
+### On the illustration
 
 Each number marks something the two papers weigh. Select one to read what they found.
 
 1. **After the flood.** The SPS model evaluates construction management performance in post-flood risk reduction and recovery, from social, economic and technical sides. (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
 2. **Layout requirement.** Layout requirement (SQ2) is one of the two indicators the study says should be extensively considered. (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
-3. **Flexible design.** Flexible design (SQ1) is the other. The drawing shows it as houses with room to add on. (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
+3. **Flexible design.** Flexible design (SQ1) is the other. The illustration shows it as houses with room to add on. (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
 4. **The social cluster.** Social indicators weighed more than finance and technology (social cluster sum 2.298). (Keyvanfar, Shafaghat and Ya’acob Roslan 2021)
 5. **The construction neighborhood.** Neighbors are a basic stakeholder with a direct effect on work progress. Corporate social responsibility is the main way to manage that risk, but it has not properly considered the neighborhood. (Keyvanfar, Khorami, González Moya, Shafaghat et al. 2018)
 
@@ -4878,11 +4972,11 @@ Keyvanfar, A., Shafaghat, A., & Ya’acob Roslan, A. (2021). Sustainable post-di
 
 ---
 
-# Progress monitoring for executives: a project drawing from Arezou Shafaghat’s research
+# Progress monitoring for executives: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a building site, its site meeting and the head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring construction progress.
+Interactive illustration of a building site, its site meeting and the head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring construction progress.
 
 - Field: Construction management
 - Project: Progress monitoring for executives
@@ -4891,9 +4985,9 @@ Interactive drawing of a building site, its site meeting and the head office, fr
 - Years: 2012–2016
 - Citations: 44
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4907,11 +5001,11 @@ Executives monitoring construction need clear, timely information from the site.
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site and offices are drawn for this site; they are not a project from the studies.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site and offices are illustrated for this website; they are not a project from the studies.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4938,9 +5032,9 @@ Executives monitoring construction need clear, timely information from the site.
 - [Executive Information Site Management System for Monitoring Project Performance: System Requirement Study](https://arezoushafaghat.github.io/publications.html#pub-86): OIDA International Journal of Sustainable Development, 2013 · Co-author · 20 citations
 - [Information Technology (IT) Impacts to Contemporary Urban Construction and Development](https://arezoushafaghat.github.io/publications.html#pub-84): SEPKA-ISEED 2016 conference · Second author
 
-_The site and offices are drawn for this site; they are not a project from the studies._
+_The site and offices are illustrated for this website; they are not a project from the studies._
 
-### On the drawing
+### On the illustration
 
 Each number marks a link in the chain from the site to the executives. Select one to read what the studies found.
 
@@ -4968,11 +5062,11 @@ Abd Majid, M. Z., Zakaria, W. Z., Lamit, H., Keyvanfar, A., Shafaghat, A., & Bak
 
 ---
 
-# Safety training games: a project drawing from Arezou Shafaghat’s research
+# Safety training games: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a construction safety course next to a building site, from Dr. Arezou Shafaghat’s co-authored study of serious games for safety training.
+Interactive illustration of a construction safety course next to a building site, from Dr. Arezou Shafaghat’s co-authored study of serious games for safety training.
 
 - Field: Construction management
 - Project: Safety training games
@@ -4981,9 +5075,9 @@ Interactive drawing of a construction safety course next to a building site, fro
 - Years: 2015
 - Citations: 6
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -4995,11 +5089,11 @@ Many site hazards cannot be practiced for real, so safety training stays theory-
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The classroom and site are drawn for this site; they are not the course in the study.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The classroom and site are illustrated for this website; they are not the course in the study.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-safety-training-games) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-safety-training-games) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -5026,9 +5120,9 @@ Many site hazards cannot be practiced for real, so safety training stays theory-
 - [Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter): A construction-safety game she builds with Dr. Ali Keyvanfar
 - [A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2): Construction simulations she builds with Dr. Ali Keyvanfar
 
-_The classroom and site are drawn for this site; they are not the course in the study._
+_The classroom and site are illustrated for this website; they are not the course in the study._
 
-### On the drawing
+### On the illustration
 
 Each number marks part of the training problem the study looks at.
 

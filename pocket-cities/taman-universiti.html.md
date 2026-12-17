@@ -37,7 +37,7 @@ Footprints, streets and shop names come from OpenStreetMap. Each shop-lot row is
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -44° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 

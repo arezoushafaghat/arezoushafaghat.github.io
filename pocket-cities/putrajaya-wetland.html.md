@@ -32,7 +32,7 @@ The wetland cells are mapped as marsh in OpenStreetMap; here they are drawn as s
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 340 m square is turned -1° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 

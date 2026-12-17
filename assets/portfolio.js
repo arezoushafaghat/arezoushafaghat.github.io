@@ -5,6 +5,10 @@
   const demo = document.body.classList.contains('prototype');
   const rows = all('.rp-row');
   const filters = all('[data-filter]');
+  // A row can belong to several fields (data-area="urban accessibility"); a shelf row shows only under its own field.
+  const areas = r => (r.dataset.area||'').split(/\s+/).filter(Boolean);
+  const shelf = r => r.classList.contains('rp-shelf');
+  const fits = (r,f) => f==='research' ? !shelf(r) : areas(r).includes(f);
 
   const program = byId('rp-record');
   const pages = ['research','teaching','papers'];
@@ -25,7 +29,9 @@
       }
       document.title = byId(view).querySelector('h1').textContent+' | Arezou Shafaghat';
     }
-    const filter = jump?.dataset.area || (filters.some(a => a.dataset.filter===id) ? id : 'research');
+    const current = filters.find(a => a.getAttribute('aria-current')==='true')?.dataset.filter;
+    const filter = jump ? (current && fits(jump,current) ? current : areas(jump)[0] || 'research')
+      : (filters.some(a => a.dataset.filter===id) ? id : 'research');
 
     if (program && section && program.contains(section)) {
       program.open = true;
@@ -35,9 +41,9 @@
       if(a.dataset.filter===filter)a.setAttribute('aria-current','true');
       else a.removeAttribute('aria-current');
     }
-    rows.forEach((r,i)=> r.hidden = filter!=='research' && r.dataset.area!==filter);
+    rows.forEach(r => r.hidden = !fits(r,filter));
 
-    byId('rp-status').textContent=rows.filter(r=>!r.hidden).length+' projects shown.';
+    byId('rp-status').textContent=rows.filter(r=>!r.hidden && !shelf(r)).length+' projects shown.';
     if(key==='playgrounds')jump?.querySelector('.rp-models')?.setAttribute('open','');
     if(manual) {
       const target = jump || (section && section.closest('.rp-filters') ? section.parentElement : section) || byId('research');

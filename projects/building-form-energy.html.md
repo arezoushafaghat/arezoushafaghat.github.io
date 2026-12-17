@@ -1,19 +1,19 @@
-# Building form and energy: a project drawing from Arezou Shafaghat’s research
+# Building form and energy: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of H-shaped and rectangular commercial buildings in cold, mixed-humid and hot-humid climates, from a DOE-2 simulation study co-authored by Dr. Arezou Shafaghat.
+Interactive illustration of H-shaped and rectangular commercial buildings in cold, mixed-humid and hot-humid climates, from a DOE-2 simulation study co-authored by Dr. Arezou Shafaghat.
 
-- Field: Architecture
+- Field: Building architecture
 - Project: Building form and energy
 - Drawing: H-shaped and rectangular buildings in three climates
 - Papers shown: 2
 - Years: 2012–2015
 - Citations: 27
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -26,11 +26,11 @@ Much of a building’s energy use is decided early, by its form and its systems.
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The abstract does not say which shape used less energy, so this page does not either. The buildings are drawn for this site at the same floor area.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The abstract does not say which shape used less energy, so this page does not either. The buildings are illustrated for this website at the same floor area.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -56,14 +56,14 @@ Much of a building’s energy use is decided early, by its form and its systems.
 
 - [Conceptual Intelligent Building (IB) Design Framework to Improve the Level of User Comfort towards Sustainable Energy Efficient Strategies: Proposal Validation](https://arezoushafaghat.github.io/publications.html#pub-39): International Journal of Sustainable Development, 2012 · Co-author · 12 citations
 
-_The abstract does not say which shape used less energy, so this page does not either. The buildings are drawn for this site at the same floor area._
+_The abstract does not say which shape used less energy, so this page does not either. The buildings are illustrated for this website at the same floor area._
 
-### On the drawing
+### On the illustration
 
 Each number marks one side of the comparison. Select one to read what was simulated.
 
 1. **H-shaped building.** One of the two commercial building shapes the study compares. (Mohammadpour et al. 2015)
-2. **Rectangular building.** The other shape. In the drawing both have the same floor area; the study varied its design parameters across their full range. (Mohammadpour et al. 2015)
+2. **Rectangular building.** The other shape. In the illustration both have the same floor area; the study varied its design parameters across their full range. (Mohammadpour et al. 2015)
 3. **Cold climate.** Each shape was simulated 10,000 times in each of three climate zones. This is the cold one. (Mohammadpour et al. 2015)
 4. **Mixed-humid climate.** The second climate zone. (Mohammadpour et al. 2015)
 5. **Hot-humid climate.** The third climate zone. (Mohammadpour et al. 2015)

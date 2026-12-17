@@ -1,8 +1,8 @@
-# Progress monitoring for executives: a project drawing from Arezou Shafaghat’s research
+# Progress monitoring for executives: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a building site, its site meeting and the head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring construction progress.
+Interactive illustration of a building site, its site meeting and the head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring construction progress.
 
 - Field: Construction management
 - Project: Progress monitoring for executives
@@ -11,9 +11,9 @@ Interactive drawing of a building site, its site meeting and the head office, fr
 - Years: 2012–2016
 - Citations: 44
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -27,11 +27,11 @@ Executives monitoring construction need clear, timely information from the site.
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site and offices are drawn for this site; they are not a project from the studies.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site and offices are illustrated for this website; they are not a project from the studies.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -58,9 +58,9 @@ Executives monitoring construction need clear, timely information from the site.
 - [Executive Information Site Management System for Monitoring Project Performance: System Requirement Study](https://arezoushafaghat.github.io/publications.html#pub-86): OIDA International Journal of Sustainable Development, 2013 · Co-author · 20 citations
 - [Information Technology (IT) Impacts to Contemporary Urban Construction and Development](https://arezoushafaghat.github.io/publications.html#pub-84): SEPKA-ISEED 2016 conference · Second author
 
-_The site and offices are drawn for this site; they are not a project from the studies._
+_The site and offices are illustrated for this website; they are not a project from the studies._
 
-### On the drawing
+### On the illustration
 
 Each number marks a link in the chain from the site to the executives. Select one to read what the studies found.
 

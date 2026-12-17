@@ -1,19 +1,19 @@
-# Dynamic façades: a project drawing from Arezou Shafaghat’s research
+# Dynamic façades: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a tower with opaque, transparent and semi-transparent dynamic façades, from Dr. Arezou Shafaghat’s 2022 review in Renewable and Sustainable Energy Reviews.
+Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from Dr. Arezou Shafaghat’s 2022 review in Renewable and Sustainable Energy Reviews.
 
-- Field: Architecture
+- Field: Building architecture
 - Project: Dynamic façades
 - Drawing: An office tower dressed in the three kinds of moving façade
 - Papers shown: 3
 - Years: 2022–2023
 - Citations: 98
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -27,11 +27,11 @@ Dynamic façades tilt, slide or tint as the day changes. Her 2022 review maps ho
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The building is drawn for this site to show the three types side by side; it is not a building from the review.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The building is illustrated for this website to show the three types side by side; it is not a building from the review.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -57,9 +57,9 @@ Dynamic façades tilt, slide or tint as the day changes. Her 2022 review maps ho
 - [Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort (conference version)](https://arezoushafaghat.github.io/publications.html#pub-83): Global Energy Meet 2023, Boston · First author
 - [Zero Energy Cooling Panel](https://arezoushafaghat.github.io/inventions.html#zec): Her invention, with three Malaysian patent filings, 2015
 
-_The building is drawn for this site to show the three types side by side; it is not a building from the review._
+_The building is illustrated for this website to show the three types side by side; it is not a building from the review._
 
-### On the drawing
+### On the illustration
 
 Each number marks a part of the tower that stands for something the review compares. Select one to read what the paper says.
 

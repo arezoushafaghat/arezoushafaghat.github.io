@@ -1,19 +1,19 @@
-# Open-plan offices: a project drawing from Arezou Shafaghat’s research
+# Open-plan offices: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of an open-plan office floor showing the design features that help or harm staff, from Dr. Arezou Shafaghat’s research.
+Interactive illustration of an open-plan office floor showing the design features that help or harm staff, from Dr. Arezou Shafaghat’s research.
 
-- Field: Architecture
+- Field: Building architecture
 - Project: Open-plan offices
 - Drawing: An open-plan floor with benches, a team table and a busy aisle
 - Papers shown: 2
 - Years: 2014–2015
 - Citations: 132
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -26,11 +26,11 @@ Open-plan offices save space and money, but they can distract people and wear on
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The floor is drawn for this site; it is not an office from the studies.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The floor is illustrated for this website; it is not an office from the studies.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -56,9 +56,9 @@ Open-plan offices save space and money, but they can distract people and wear on
 
 - [Open Plan Office Design Features Affecting Staff’s Health and Well-Being Status](https://arezoushafaghat.github.io/publications.html#pub-38): Jurnal Teknologi, 2014 · First author · 60 citations
 
-_The floor is drawn for this site; it is not an office from the studies._
+_The floor is illustrated for this website; it is not an office from the studies._
 
-### On the drawing
+### On the illustration
 
 Each number marks a feature of the floor the studies weigh. Select one to read what they found.
 

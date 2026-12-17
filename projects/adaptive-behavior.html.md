@@ -1,19 +1,19 @@
-# Adaptive behavior in offices: a project drawing from Arezou Shafaghat’s research
+# Adaptive behavior in offices: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of an office floor showing the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index (ABSI), from Dr. Arezou Shafaghat’s research.
+Interactive illustration of an office floor showing the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index (ABSI), from Dr. Arezou Shafaghat’s research.
 
-- Field: Architecture
+- Field: Building architecture
 - Project: Adaptive behavior in offices
 - Drawing: An office floor where staff adjust the room to stay comfortable
 - Papers shown: 6
 - Years: 2013–2022
 - Citations: 197
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -30,11 +30,11 @@ People open windows, switch on fans, lower blinds and change the thermostat. The
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The office is drawn for this site; it is not the LEO building or one of the surveyed offices.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The office is illustrated for this website; it is not the LEO building or one of the surveyed offices.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -65,9 +65,9 @@ People open windows, switch on fans, lower blinds and change the thermostat. The
 - [Environment Adaptive Behaviors as User Satisfaction Assessment Criteria for Energy Efficient Cooling System Design](https://arezoushafaghat.github.io/publications.html#pub-85): Net Zero Built Environment 2014 Symposium, University of Florida · Second author
 - [The Need for Benchmarking User’s Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication](https://arezoushafaghat.github.io/publications.html#pub-87): First Asia Future Conference, Bangkok, 2013 · Co-author
 
-_The office is drawn for this site; it is not the LEO building or one of the surveyed offices._
+_The office is illustrated for this website; it is not the LEO building or one of the surveyed offices._
 
-### On the drawing
+### On the illustration
 
 Each number marks a way people adapt the room. Select one to read what the studies measured.
 

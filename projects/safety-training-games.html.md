@@ -1,8 +1,8 @@
-# Safety training games: a project drawing from Arezou Shafaghat’s research
+# Safety training games: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a construction safety course next to a building site, from Dr. Arezou Shafaghat’s co-authored study of serious games for safety training.
+Interactive illustration of a construction safety course next to a building site, from Dr. Arezou Shafaghat’s co-authored study of serious games for safety training.
 
 - Field: Construction management
 - Project: Safety training games
@@ -11,9 +11,9 @@ Interactive drawing of a construction safety course next to a building site, fro
 - Years: 2015
 - Citations: 6
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -25,11 +25,11 @@ Many site hazards cannot be practiced for real, so safety training stays theory-
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The classroom and site are drawn for this site; they are not the course in the study.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The classroom and site are illustrated for this website; they are not the course in the study.
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-safety-training-games) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-safety-training-games) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -56,9 +56,9 @@ Many site hazards cannot be practiced for real, so safety training stays theory-
 - [Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter): A construction-safety game she builds with Dr. Ali Keyvanfar
 - [A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2): Construction simulations she builds with Dr. Ali Keyvanfar
 
-_The classroom and site are drawn for this site; they are not the course in the study._
+_The classroom and site are illustrated for this website; they are not the course in the study._
 
-### On the drawing
+### On the illustration
 
 Each number marks part of the training problem the study looks at.
 

@@ -72,7 +72,7 @@ The stream along a data center’s life, from design and siting to who pays and 
 7. [[12]](https://arezoushafaghat.github.io/#marker-r12)Data center load and the distributional incidence of capacity cost in regulated infrastructure systems. Under review
 8. [[13]](https://arezoushafaghat.github.io/#marker-r13)Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design. Under review
 
-[Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center drawing](https://arezoushafaghat.github.io/projects/data-centers.html)
+[Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center illustration](https://arezoushafaghat.github.io/projects/data-centers.html)
 
 Architecture and beyond
 

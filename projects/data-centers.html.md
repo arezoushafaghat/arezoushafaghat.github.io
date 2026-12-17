@@ -1,8 +1,8 @@
-# AI data centers: a project drawing from Arezou Shafaghat’s research
+# AI data centers: a project illustration from Arezou Shafaghat’s research
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
-Interactive drawing of a hyperscale data center campus showing the construction-phase choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
+Interactive illustration of a hyperscale data center campus showing the construction-phase choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
 
 - Field: Construction management
 - Project: AI data centers
@@ -11,9 +11,9 @@ Interactive drawing of a hyperscale data center campus showing the construction-
 - Years: 2026
 - Citations: 6
 
-_An illustrative drawing made for this site. The numbers mark what the papers found._
+_An isometric illustration made for this site. The numbers mark what the papers found._
 
-## About this drawing
+## About this illustration
 
 ### The research
 
@@ -26,7 +26,7 @@ AI is driving a wave of data center construction: electricity demand is heading 
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The campus is drawn for this site; it is not a project from the papers.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The campus is illustrated for this website; it is not a project from the papers.
 
 ### Figures
 
@@ -34,7 +34,7 @@ Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, open access under 
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -62,9 +62,9 @@ AI is driving a wave of data center construction: electricity demand is heading 
 - [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery](https://arezoushafaghat.github.io/publications.html#pub-0): Buildings, 2026 · First author · Editor’s Choice · 6 citations
 - [Open calls for papers on AI-ready data centers](https://arezoushafaghat.github.io/special-issues.html#open-calls): Two special issues she leads as guest editor
 
-_The campus is drawn for this site; it is not a project from the papers._
+_The campus is illustrated for this website; it is not a project from the papers._
 
-### On the drawing
+### On the illustration
 
 Each number marks a construction choice the readiness index prices, or the contractor who builds it.
 

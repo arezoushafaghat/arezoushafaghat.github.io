@@ -2,13 +2,17 @@
 
 # Research projects
 
-Explore how design and construction decisions shape public spaces, buildings and infrastructure. Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; the other studies are shown as drawings made for this site.
+Sustainability ties my research together, at [every scale](https://arezoushafaghat.github.io/scales.html): the comfort and energy use of a single building; the parks, plazas and streets of a city, including places designed for children of every ability; the cost, safety and progress of a construction site; and the AI data centers whose carbon and costs now reach every household.
+
+My professional certifications back the same focus. In sustainability: [LEED AP Operations + Maintenance and Neighborhood Development](https://www.usgbc.org/credentials/leed-ap), [LEED Green Associate](https://www.usgbc.org/credentials/leed-green-associate) and [Sustainability Excellence Associate](https://usgbc.gitbook.io/sustainability-excellence/sustainability-excellence-associate-candidate-handbook), all from the U.S. Green Building Council. In management and quality: [Lean Six Sigma Green and Black Belts](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/index.html) from Georgia Tech’s Scheller College of Business, the [Google Project Management Certificate](https://grow.google/certificates/project-management/) and [ABET Program Evaluator (PEV)](https://www.abet.org/program-evaluators/) certification. [All my certifications](https://arezoushafaghat.github.io/about.html#certifications).
+
+Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; other studies appear as isometric illustrations made for this site, or through a figure from the paper.
 
 [Research statement](https://arezoushafaghat.github.io/research.html#statement) [Methods](https://arezoushafaghat.github.io/research.html#methods) [Funding](https://arezoushafaghat.github.io/research.html#funding) [Inventions](https://arezoushafaghat.github.io/inventions.html)
 
 ## Project gallery
 
-Construction management  /  2026 · Buildings · AI data centers
+Construction management · Construction business administration  /  2026 · Buildings · AI data centers
 
 ### [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)
 
@@ -24,7 +28,7 @@ Designing Data Centers for Demand Response Through a Construction-Phase Readines
 
 4 more publications
 
-#### Also in the drawing
+#### Also in the illustration
 
 2026 · Buildings
 
@@ -54,7 +58,7 @@ The Hidden Net Cost of Data Center Construction and Operation for Household Serv
 
 [Full series & work under review](https://arezoushafaghat.github.io/research.html#stream)
 
-Urban research  /  2023–2025 · Inclusive playgrounds
+Urban architecture · Accessibility  /  2023–2025 · Inclusive playgrounds
 
 ### [Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html)
 
@@ -70,7 +74,7 @@ Preliminary findings were presented at Emory University in 2024. The study uses 
 
 [Browse the 10 playground models](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)
 
-Architecture  /  2014–2015 · Workplace · Staff well-being
+Building architecture  /  2014–2015 · Workplace · Staff well-being
 
 ### [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html)
 
@@ -120,7 +124,27 @@ Emerging Dimensions of Unmanned Aerial Vehicle's (UAV) 3D Reconstruction Modelin
 
 [Read via DOI](https://doi.org/10.5821/ace.16.48.10492) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-13)
 
-Architecture  /  2020 · Doha, Qatar · Identity and modernity
+Construction business administration  /  2026 · Waste heat · District heating
+
+### [Data-center waste heat](https://doi.org/10.3390/su18147362)
+
+Can the waste heat from liquid-cooled AI servers be sold as electricity and district heating, and pay for itself?
+
+For a 10 MW data center in three climates, a three-stage cascade put 31–39% of the heat’s exergy to use, cut operating costs 15–25% and paid back in 5.8–7.8 years. Standard net present value undervalued the investment by 18–32%.
+
+Publication
+
+2026 · Sustainability
+
+Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework
+
+[Read via DOI](https://doi.org/10.3390/su18147362) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-1)
+
+Image: Figure 3 in Shafaghat, Hu and Keyvanfar, *Sustainability* 18, 7362 (2026), resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Full series & work under review](https://arezoushafaghat.github.io/research.html#stream)
+
+Building architecture  /  2020 · Doha, Qatar · Identity and modernity
 
 ### [Souq Waqif and Msheireb, Doha](https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html)
 
@@ -134,7 +158,7 @@ Emerging Factors Shaping Identity of Indigenous Urbanism Concurrently Adopting M
 
 [Read via DOI](https://doi.org/10.5821/ace.14.42.8362) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-40)
 
-Urban research  /  2023 · Children’s plazas
+Urban architecture · Accessibility  /  2023 · Children’s plazas
 
 ### [VivoCity plaza, Singapore](https://arezoushafaghat.github.io/pocket-cities/vivocity.html)
 
@@ -150,7 +174,7 @@ Urban Plaza as a School for Children: A Decision Support Tool for the Design of 
 
 [Read via DOI](https://doi.org/10.2478/aup-2023-0002) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-203)
 
-Architecture  /  2022–2023 · Reviews · Building envelope
+Building architecture  /  2022–2023 · Reviews · Building envelope
 
 ### [Dynamic façades](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
 
@@ -178,7 +202,7 @@ Information Technology (IT) Impacts to Contemporary Urban Construction and Devel
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-83)
 
-Urban research  /  2022 · Wildlife crossings
+Urban architecture  /  2022 · Wildlife crossings
 
 ### [Red Earth overpass, Banff](https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html)
 
@@ -222,7 +246,27 @@ Information Technology (IT) Impacts to Contemporary Urban Construction and Devel
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-84)
 
-Urban research  /  2022 · Street design
+Construction business administration  /  2026 · Life-cycle cost · Carbon · Circularity
+
+### [Whole-life carbon, cost and circularity](https://doi.org/10.3390/buildings16152961)
+
+Which design choices for a 30 MW hyperscale data center keep whole-life cost, carbon and material circularity in balance?
+
+Across 192 designs, the energy strategy drove most of the carbon outcome. On-site renewables with a full circular-economy strategy stayed the robust choice in 94% of weightings, and more circular designs tended to cost less, not more.
+
+Publication
+
+2026 · Buildings
+
+Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty
+
+[Read via DOI](https://doi.org/10.3390/buildings16152961) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-3)
+
+Image: Figure 2 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2961 (2026), resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Full series & work under review](https://arezoushafaghat.github.io/research.html#stream)
+
+Urban architecture  /  2022 · Street design
 
 ### [Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
 
@@ -238,7 +282,7 @@ COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model: Apply
 
 [Read via DOI](https://doi.org/10.3390/su141710940) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-19)
 
-Architecture  /  2013–2022 · ABSI · Occupants and energy
+Building architecture  /  2013–2022 · ABSI · Occupants and energy
 
 ### [Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html)
 
@@ -284,7 +328,7 @@ The Need for Benchmarking User's Satisfaction from Adaptive Behavior in Energy E
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-87)
 
-Urban research  /  2022 · Children’s plazas
+Urban architecture · Accessibility  /  2022 · Children’s plazas
 
 ### [21 Balançoires, Montréal](https://arezoushafaghat.github.io/pocket-cities/musical-swings.html)
 
@@ -328,7 +372,7 @@ Multifunctional Concrete Material: Construction Management Point of View
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-80)
 
-Urban research  /  2021 · Stormwater
+Urban architecture  /  2021 · Stormwater
 
 ### [Boneyard Creek, Champaign](https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html)
 
@@ -344,7 +388,7 @@ Multifunctional Retention Pond for Stormwater Management: A Decision-Support Mod
 
 [Read via DOI](https://doi.org/10.1016/j.ecolind.2020.107317) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-18)
 
-Architecture  /  2012–2015 · Simulation · Energy and form
+Building architecture  /  2012–2015 · Simulation · Energy and form
 
 ### [Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html)
 
@@ -366,7 +410,27 @@ Conceptual Intelligent Building (IB) Design Framework to Improve the Level of Us
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-39)
 
-Urban research  /  2019 · River restoration
+Construction business administration  /  2026 · Cost pass-through · Equity
+
+### [The household cost of AI infrastructure](https://doi.org/10.3390/buildings16142813)
+
+How do the costs of building and running AI data centers reach household prices for health care, transport, education and banking?
+
+A conceptual model traces four pass-through channels and suggests that low-income, minority, rural, older and disability-affected households may bear disproportionate net burdens. Its parameters are not yet calibrated with data.
+
+Publication
+
+2026 · Buildings
+
+The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing
+
+[Read via DOI](https://doi.org/10.3390/buildings16142813) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-4)
+
+Image: Figure 1 in Shafaghat, Klimenko, Hu and Keyvanfar, *Buildings* 16, 2813 (2026), resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Full series & work under review](https://arezoushafaghat.github.io/research.html#stream)
+
+Urban architecture  /  2019 · River restoration
 
 ### [Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/pocket-cities/bishan-park.html)
 
@@ -398,7 +462,7 @@ Construction Player's Perception of Training Approach using Serious Game –a Pi
 
 [Try a safety game](https://arezoushafaghat.github.io/teaching.html#tools)
 
-Urban research  /  2019 · Treatment wetlands
+Urban architecture  /  2019 · Treatment wetlands
 
 ### [Putrajaya Wetland Park](https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html)
 
@@ -414,7 +478,7 @@ A Treatment Wetland Park Assessment Model for Evaluating Urban Ecosystem Stabili
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-23)
 
-Urban research  /  2013–2018 · Walkability
+Urban architecture  /  2013–2018 · Walkability
 
 ### [Taman Universiti, Skudai](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)
 
@@ -466,7 +530,7 @@ Rethinking Construction Corporate Social Responsibility Practices: Construction 
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-58)
 
-Urban research  /  2018 · Heritage waterfronts
+Urban architecture  /  2018 · Heritage waterfronts
 
 ### [Tanjung Emas, Muar](https://arezoushafaghat.github.io/pocket-cities/muar.html)
 
@@ -482,6 +546,36 @@ A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attra
 
 [Read via DOI](https://doi.org/10.3390/su10020215) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-27)
 
+Construction business administration  /  2025 · Monograph
+
+### [How can MBAs shape the future of sustainable architecture?](https://www.scheller.gatech.edu/news/ray-c-anderson-center-for-sustainable-business/how-can-mbas-shape-the-future-of-sustainable-architecture.html)
+
+A short monograph on the role business leaders can play in the design, planning and success of energy-efficient, sustainable buildings.
+
+I wrote it during my Executive MBA at Georgia Tech, after visiting the Kendeda Building for Innovative Sustainable Design in the Business Strategies for Sustainability course. It was published on the Scheller College of Business website in January 2025.
+
+Manuscripts under review
+
+How constraint proximity and migration shape boundary strategy in AI infrastructure
+
+Household edge versus centralized data-center service: an exploratory cost–benefit and two-sided market analysis
+
+Data center infrastructure concentration analytics using Herfindahl decomposition and Monte Carlo simulation
+
+5 more manuscripts
+
+Non-preemptive priority and the allocation benchmark for decentralized server relocation, with an application to data center construction
+
+Data centers and the transition to LEED v5: threshold fragility in sustainable operations
+
+Stochastic data center total cost of ownership: workload volatility, hardware obsolescence, and energy price uncertainty
+
+Data center load and the distributional incidence of capacity cost in regulated infrastructure systems
+
+Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design
+
+[All manuscripts under review](https://arezoushafaghat.github.io/publications.html#under-review)
+
 [Back to filters ↑](https://arezoushafaghat.github.io/research.html#all-projects) [Find papers](https://arezoushafaghat.github.io/publications.html)
 
 About the models
@@ -490,7 +584,7 @@ About the models
 
 Streets, building footprints, water and mapped trees come from OpenStreetMap. Building heights, façades, play equipment, people, traffic and weather are illustrative, and each model’s field notes give its sources.
 
-Two of my *Sustainable Cities and Society* papers, on [comfort in open-plan offices](https://arezoushafaghat.github.io/publications.html#pub-35) (2015) and [street factors in respiratory health](https://arezoushafaghat.github.io/publications.html#pub-59) (2016), do not center on one named site, so they have no 3D model here; the office study is shown as a drawing under Architecture.
+Two of my *Sustainable Cities and Society* papers, on [comfort in open-plan offices](https://arezoushafaghat.github.io/publications.html#pub-35) (2015) and [street factors in respiratory health](https://arezoushafaghat.github.io/publications.html#pub-59) (2016), do not center on one named site, so they have no 3D model here; the office study is shown as an isometric illustration under Building architecture.
 
 Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
@@ -713,7 +807,7 @@ The following national and international agencies funded research that cites my 
 
 ## Figures from the papers
 
-Selected figures from my open-access papers in *Buildings*, reproduced under the Creative Commons Attribution 4.0 licence. Select a figure to open it at full size.
+Selected figures from my open-access papers in *Buildings*, reproduced under the Creative Commons Attribution 4.0 license. Select a figure to open it at full size.
 
 [![Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI).](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
 

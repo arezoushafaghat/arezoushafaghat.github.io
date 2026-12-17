@@ -24,7 +24,7 @@ Her drone studies used the UTM Eco-Home as their test building: 900 photos of it
 
 ### On her website
 
-One of twelve architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
+One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
 
 ### Where it stands
 
@@ -54,7 +54,7 @@ Measured from OpenStreetMap: footprints, roads, lawns, sand arenas, the channel 
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 230 m square is turned 9° to follow the streets. Unmapped heights, façades, colours, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
-### Drawing
+### Rendering
 
 Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
