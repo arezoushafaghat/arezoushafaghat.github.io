@@ -46,7 +46,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 Arezou Shafaghat, Ali Keyvanfar and C. W. Ket
 Journal for Nature Conservation 70, 126280 · 2022
 
-Result: **Gold** (), The Red Earth overpass’s rating on the WCDC index.
+Result: **Gold**, The Red Earth overpass’s rating on the WCDC index.
 
 Wildlife overpasses let animals cross busy highways safely. This study developed the Wildlife Corridor Design and Conservation (WCDC) index, a decision-support tool built with the Analytic Network Process that scores both how a corridor is designed and how well it conserves wildlife. Tested on the Red Earth wildlife overpass on the Trans-Canada Highway in Alberta, Canada, the index rated the crossing Gold. Habitat preservation, control of species variety and the corridor’s role as a movement conduit ranked highest.
 

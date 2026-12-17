@@ -54,7 +54,8 @@
   var card = layer.querySelector(".sl-card"), figView = layer.querySelector(".sl-fig");
   var places = $$("[data-pin]", sheet);
 
-  function measure() { anchors.forEach(function (a) { if (a.flag) { a.w = a.flag.offsetWidth; a.h = a.flag.offsetHeight; } }); }
+  /* always the full label: a label shrunk to its number would otherwise be measured at the number's width */
+  function measure() { anchors.forEach(function (a) { if (a.flag) { var m = a.el.classList.contains("is-mini"); if (m) a.el.classList.remove("is-mini"); a.w = a.flag.offsetWidth; a.h = a.flag.offsetHeight; if (m) a.el.classList.add("is-mini"); } }); }
 
   function place() {
     if (!on || !frame) return;
@@ -321,6 +322,8 @@
   }
   (dockQuery.addEventListener ? dockQuery.addEventListener("change", sizes) : dockQuery.addListener(sizes));
   addEventListener("resize", function () { measure(); });
+  /* once everything has loaded, measure and lay the labels out again, so every load ends in the same layout */
+  addEventListener("load", function () { measure(); fire("pocketcity:redraw"); });
 
   /* ---------- on and off; the choice is remembered on this device ---------- */
   function setOn(v, init) {

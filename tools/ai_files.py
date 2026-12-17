@@ -7,7 +7,7 @@ Run from the site folder after editing any page:
     python tools/ai_files.py
 
 It writes:
-  <page>.html.md   a plain Markdown copy of every page (pocket-cities pages too), linked from each page's head
+  <page>.html.md   a plain Markdown copy of every page (pocket-cities and projects pages too), linked from each page's head
   llms.txt         a short guide for AI assistants: who she is, key facts, and links to the Markdown copies
   llms-full.txt    every Markdown copy in one file
   sitemap.xml      every page, dated by its last change (today for pages changed but not yet committed)
@@ -102,6 +102,83 @@ def page_md(rel):
     body = markdownify(str(main), heading_style='ATX', bullets='-', strip=['span'])
     return clean(f'> Markdown copy of {url_of(rel)}, from the website of Arezou Shafaghat, Ph.D. Updated {git_date(rel)}.\n\n{body}'), title, desc
 
+def study_lines(soup, rel):
+    out = []
+    st = soup.select_one('aside#study')   # the study layer: the paper read on the model
+    if st:
+        # text of an element, without the stray spaces that joining its inline parts leaves before punctuation
+        txt = lambda el: re.sub(r'\(\s+', '(', re.sub(r'\s+([,.;:!?)])', r'\1', el.get_text(' ', strip=True))) if el else ''
+        by = st.select_one('.st-by')
+        for br in (by.find_all('br') if by else []): br.replace_with('\n')
+        by_lines = [' '.join(l.split()) for l in (by.get_text() if by else '').split('\n') if l.strip()]
+        t_, s_ = txt(st.select_one('.st-title')), txt(st.select_one('.st-sub'))
+        out += ['', '## The paper', '', f"**{t_}{': ' + s_ if s_ else ''}**", '  \n'.join(by_lines)]
+        n_, g_ = st.select_one('.st-result .st-score-n'), st.select_one('.st-result .st-score-g')
+        if n_:   # the headline result, its grade when the study gives one, and what it means
+            g_t, l_t = txt(g_), txt(st.select_one('.st-score-l')).rstrip('.')
+            out += ['', f"Result: **{txt(n_)}**{' (' + g_t + ')' if g_t else ''}, {l_t}."]
+        ov = st.select_one('#st-overview')
+        if ov:
+            out += ['', txt(ov.select_one('.st-lede'))]
+            for h in ov.find_all('h3'):
+                lst = h.find_next_sibling(['ul', 'ol'])
+                out += ['', f'### {txt(h)}', '']
+                related = lst is not None and 'st-related' in (lst.get('class') or [])
+                for li in (lst.find_all('li') if lst else []):
+                    tag = li.select_one('.st-tag')
+                    if related and li.find('a'): out.append(f"- [{txt(li.find('a'))}]({li.find('a').get('href')}): {txt(li.find('span'))}")
+                    elif tag: t_ = txt(tag); tag.extract(); out.append(f'- {t_}: {txt(li)}')
+                    else: out.append(f'- {txt(li)}')
+            out += [''] + [f'_{txt(x)}_' for x in ov.select('.st-note')]
+        mo = st.select_one('#st-model')
+        if mo:
+            out += ['', f"### {txt(st.select_one('#st-tab-model')) or 'On the model'}", '', txt(mo.select_one('.st-lede')), '']
+            for li in mo.select('[data-pin]'):
+                line = f"{li.get('data-n')}. **{txt(li.select_one('.st-pl-t'))}.** {txt(li.select_one('.st-pl-x'))} ({li.get('data-ref', '')})"
+                ph = li.get('data-photo')   # a photo from the paper, shown in the place's note on the model
+                if ph:
+                    ph = ph if ph.startswith('http') else url_of(os.path.normpath(os.path.join(os.path.dirname(rel), ph)).replace('\\', '/'))
+                    line += f" Photo from the paper: {ph} ({li.get('data-photo-alt', '')})"
+                out.append(line)
+        tb = st.select_one('#st-scores table')
+        if tb:
+            out += ['', '### Scores', '', txt(st.select_one('#st-scores .st-lede')), '']
+            rows = [[txt(c).replace('|', '\\|') for c in tr.find_all(['th', 'td'])] for tr in tb.find_all('tr')]
+            w = max(len(r) for r in rows)
+            rows = [r + [''] * (w - len(r)) for r in rows]
+            out += ['| ' + ' | '.join(rows[0]) + ' |', '|' + '---|' * w] + ['| ' + ' | '.join(r) + ' |' for r in rows[1:]]
+            out += [''] + [f'_{txt(x)}_' for x in st.select('#st-scores .st-note')]
+        ba = st.select_one('#st-bars')   # a results chart (drawn projects, Doha): each row says its value
+        if ba:
+            out += ['', f"### {txt(st.select_one('#st-tab-bars')) or 'Results'}", '', txt(ba.select_one('.st-lede')), '']
+            for g in ba.select('.st-group'):
+                h = g.find('h4')
+                if h: out += [f'**{txt(h)}**', '']
+                out += [f"- {li.get('aria-label') or txt(li)}" for li in g.select('li.st-row')] + ['']
+            out += [f'_{txt(x)}_' for x in ba.select('.st-note')]
+        me = st.select_one('#st-method')
+        if me:
+            out += ['', '### Method', '']
+            for dt in me.select('.st-method dt'):
+                dd = dt.find_next_sibling('dd')
+                if dd and dd.find(['ul', 'ol']):
+                    out += [f'**{txt(dt)}.**', ''] + [f'- {txt(li)}' for li in dd.find_all('li')] + ['']
+                else:
+                    out += [f'**{txt(dt)}.** ' + (markdownify(dd.decode_contents(), strip=['span']).strip() if dd else ''), '']
+            figs = me.select('.st-figs figure')
+            if figs:
+                out += ['### Figures', '']
+                for fg in figs:
+                    b = fg.select_one('[data-fig]')
+                    full = url_of(os.path.normpath(os.path.join(os.path.dirname(rel), b['data-fig'])).replace('\\', '/')) if b else ''
+                    out.append(f"- {txt(fg.find('figcaption'))} Image: {full}")
+                out += ['', txt(me.select_one('.st-credit'))]
+            out += [''] + [f'_{txt(x)}_' for x in me.select('.st-note')]
+        out += [''] + [f'- [{txt(a)}]({a.get("href")})' for a in st.select('.st-foot > a')]
+        ct = st.select_one('#stCite')
+        if ct: out += ['', '### Cite', '', txt(ct)]
+    return out
+
 def model_md(rel):
     soup = BeautifulSoup(open(os.path.join(ROOT, rel), encoding='utf-8').read(), 'lxml')
     title, desc = head_info(soup)
@@ -153,78 +230,37 @@ def model_md(rel):
             cr = pp.select_one('.pp-credit')
             if cr: out += ['', cr.get_text(' ', strip=True)]
         out += [''] + [f"_{x.get_text(' ', strip=True)}_" for x in pp.select('.pp-note')]
-    st = soup.select_one('aside#study')   # the study layer: the paper read on the model
-    if st:
-        # text of an element, without the stray spaces that joining its inline parts leaves before punctuation
-        txt = lambda el: re.sub(r'\(\s+', '(', re.sub(r'\s+([,.;:!?)])', r'\1', el.get_text(' ', strip=True))) if el else ''
-        by = st.select_one('.st-by')
-        for br in (by.find_all('br') if by else []): br.replace_with('\n')
-        by_lines = [' '.join(l.split()) for l in (by.get_text() if by else '').split('\n') if l.strip()]
-        t_, s_ = txt(st.select_one('.st-title')), txt(st.select_one('.st-sub'))
-        out += ['', '## The paper', '', f"**{t_}{': ' + s_ if s_ else ''}**", '  \n'.join(by_lines)]
-        n_, g_ = st.select_one('.st-result .st-score-n'), st.select_one('.st-result .st-score-g')
-        if n_: out += ['', f"Result: **{txt(n_)}** ({txt(g_)}), {txt(st.select_one('.st-score-l'))}."]
-        ov = st.select_one('#st-overview')
-        if ov:
-            out += ['', txt(ov.select_one('.st-lede'))]
-            for h in ov.find_all('h3'):
-                lst = h.find_next_sibling(['ul', 'ol'])
-                out += ['', f'### {txt(h)}', '']
-                related = lst is not None and 'st-related' in (lst.get('class') or [])
-                for li in (lst.find_all('li') if lst else []):
-                    tag = li.select_one('.st-tag')
-                    if related and li.find('a'): out.append(f"- [{txt(li.find('a'))}]({li.find('a').get('href')}): {txt(li.find('span'))}")
-                    elif tag: t_ = txt(tag); tag.extract(); out.append(f'- {t_}: {txt(li)}')
-                    else: out.append(f'- {txt(li)}')
-            out += [''] + [f'_{txt(x)}_' for x in ov.select('.st-note')]
-        mo = st.select_one('#st-model')
-        if mo:
-            out += ['', '### On the model', '', txt(mo.select_one('.st-lede')), '']
-            for li in mo.select('[data-pin]'):
-                line = f"{li.get('data-n')}. **{txt(li.select_one('.st-pl-t'))}.** {txt(li.select_one('.st-pl-x'))} ({li.get('data-ref', '')})"
-                ph = li.get('data-photo')   # a photo from the paper, shown in the place's note on the model
-                if ph:
-                    ph = ph if ph.startswith('http') else url_of(os.path.normpath(os.path.join(os.path.dirname(rel), ph)).replace('\\', '/'))
-                    line += f" Photo from the paper: {ph} ({li.get('data-photo-alt', '')})"
-                out.append(line)
-        tb = st.select_one('#st-scores table')
-        if tb:
-            out += ['', '### Scores', '', txt(st.select_one('#st-scores .st-lede')), '']
-            rows = [[txt(c).replace('|', '\\|') for c in tr.find_all(['th', 'td'])] for tr in tb.find_all('tr')]
-            w = max(len(r) for r in rows)
-            rows = [r + [''] * (w - len(r)) for r in rows]
-            out += ['| ' + ' | '.join(rows[0]) + ' |', '|' + '---|' * w] + ['| ' + ' | '.join(r) + ' |' for r in rows[1:]]
-            out += [''] + [f'_{txt(x)}_' for x in st.select('#st-scores .st-note')]
-        me = st.select_one('#st-method')
-        if me:
-            out += ['', '### Method', '']
-            for dt in me.select('.st-method dt'):
-                dd = dt.find_next_sibling('dd')
-                if dd and dd.find(['ul', 'ol']):
-                    out += [f'**{txt(dt)}.**', ''] + [f'- {txt(li)}' for li in dd.find_all('li')] + ['']
-                else:
-                    out += [f'**{txt(dt)}.** ' + (markdownify(dd.decode_contents(), strip=['span']).strip() if dd else ''), '']
-            figs = me.select('.st-figs figure')
-            if figs:
-                out += ['### Figures', '']
-                for fg in figs:
-                    b = fg.select_one('[data-fig]')
-                    full = url_of(os.path.normpath(os.path.join(os.path.dirname(rel), b['data-fig'])).replace('\\', '/')) if b else ''
-                    out.append(f"- {txt(fg.find('figcaption'))} Image: {full}")
-                out += ['', txt(me.select_one('.st-credit'))]
-            out += [''] + [f'_{txt(x)}_' for x in me.select('.st-note')]
-        out += [''] + [f'- [{txt(a)}]({a.get("href")})' for a in st.select('.st-foot > a')]
-        ct = st.select_one('#stCite')
-        if ct: out += ['', '### Cite', '', txt(ct)]
+    out += study_lines(soup, rel)
+    return clean('\n'.join(out)), title, desc
+
+def project_md(rel):
+    soup = BeautifulSoup(open(os.path.join(ROOT, rel), encoding='utf-8').read(), 'lxml')
+    title, desc = head_info(soup)
+    absolutize(soup, rel)
+    txt = lambda el: ' '.join(el.get_text(' ', strip=True).split()) if el else ''
+    rail = soup.select_one('aside.rail')
+    out = [f'# {title}', '', f'> Markdown copy of {url_of(rel)}, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated {git_date(rel)}.', '', desc, '']
+    out += [f"- Field: {txt(rail.select_one('.stamp-line'))}", f"- Project: {txt(rail.find('h1'))}", f"- Drawing: {txt(rail.select_one('.location'))}"]
+    out += [f"- {txt(dt)}: {txt(dt.find_next_sibling('dd'))}" for dt in rail.select('.facts dt')]
+    dn = rail.select_one('.drawn-note')
+    if dn: out += ['', f'_{txt(dn)}_']
+    dl = soup.select_one('#notes .dialog-body dl')
+    if dl:
+        out += ['', f"## {txt(soup.select_one('#notes h2')) or 'About this drawing'}", '']
+        for dt in dl.find_all('dt'):
+            dd = dt.find_next_sibling('dd')
+            out += [f'### {txt(dt)}', '', markdownify(dd.decode_contents(), strip=['span']).strip() if dd else '', '']
+    out += study_lines(soup, rel)
     return clean('\n'.join(out)), title, desc
 
 def main():
     os.chdir(ROOT)
     models = sorted('pocket-cities/' + f for f in os.listdir('pocket-cities') if f.endswith('.html'))
+    models += sorted('projects/' + f for f in os.listdir('projects') if f.endswith('.html'))
     extra = sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ORDER and f != '404.html')
     pages, made = ORDER + extra, {}
     for rel in pages + models:
-        md, title, desc = (model_md if rel.startswith('pocket-cities/') else page_md)(rel)
+        md, title, desc = (model_md if rel.startswith('pocket-cities/') else project_md if rel.startswith('projects/') else page_md)(rel)
         open(rel + '.md', 'w', encoding='utf-8', newline='\n').write(md)
         made[rel] = (title, desc, md)
     guide = [GUIDE_HEAD.format(base=BASE), '## Pages', '']
