@@ -1,6 +1,6 @@
 # Noguchi Playscape, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-noguchi-playscape.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-16.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-noguchi-playscape.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
 Interactive Pocket City model of Noguchi Playscape in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 

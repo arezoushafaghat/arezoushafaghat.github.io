@@ -1,6 +1,6 @@
 # Bishan–Ang Mo Kio Park: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-16.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
 Interactive Pocket City model of Bishan–Ang Mo Kio Park, where the Urban River Park Restoration assessment model was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 

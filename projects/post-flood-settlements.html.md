@@ -7,7 +7,7 @@ Interactive drawing of a post-flood settlement and a construction site beside it
 - Field: Construction management
 - Project: Post-flood settlements
 - Drawing: Flooded riverside homes, a new settlement on raised ground, and a site beside its neighbors
-- Papers: 2
+- Papers shown: 2
 - Years: 2018–2021
 - Citations: 12
 

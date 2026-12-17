@@ -7,7 +7,7 @@ Interactive drawing of H-shaped and rectangular commercial buildings in cold, mi
 - Field: Architecture
 - Project: Building form and energy
 - Drawing: H-shaped and rectangular buildings in three climates
-- Papers: 2
+- Papers shown: 2
 - Years: 2012–2015
 - Citations: 27
 

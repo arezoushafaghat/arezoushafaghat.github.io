@@ -98,6 +98,9 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 - Open each case-study place from `research.html#places`: turn it, switch a season, open its field notes, then follow "All places" back.
 - On each case-study model, click each numbered place and the grade plaque, open each study tab, open a figure and close it with Escape, open a place’s photo where it has one (Muar’s Tanjung Emas, Al Wakrah’s three places), then switch "The study" off and on. Check a laptop (1366 × 768), a tablet (1024 wide) and a phone width: no label should cover another, and a place’s note should not cover the place.
 - Try the skip link, the phone menu and the page links with a keyboard. Check that the PDF opens from each page.
+- On a phone (390 × 844) and the smallest phone (320 × 568), open each project’s study: the whole drawer scrolls, the title clears the close button, and the paper links in its footer can be reached. In landscape (844 × 390) do the same. At 768 px wide the header’s Study and About buttons stay on screen.
+- Open the Move button beside the zoom buttons on a drawing (it pans) and on a model (it turns and tilts). On a model, pause the simulation, press Home on the model, and check it stays paused.
+- With a screen reader or the accessibility tree, check that each numbered place is named in full (“3 Talking together”) and reports whether its note is open. A place with no room for its number on a small screen leaves the picture; it is still in the study’s numbered list, and choosing it there shows it.
 
 ## Search engines and AI assistants
 
@@ -122,3 +125,14 @@ Update the "Key facts" in `tools/ai_files.py` when her role, degrees, patents or
 Canonical URLs, social metadata, robots.txt and sitemap.xml use https://arezoushafaghat.github.io/ for this edition. Internal navigation is relative. The social sharing artwork (`images/share-card.jpg`) keeps its original layout and address; only its portrait was updated with her new photo. When switching to a custom domain, replace https://arezoushafaghat.github.io/ with the new address in every page (canonical, og: and JSON-LD tags), robots.txt and `tools/ai_files.py`, run `python tools/ai_files.py`, and check the address in images/share-card.jpg.
 
 The supplied CV, screenshots, drawings, figures and map credits are preserved. Keep all credits and license notices when publishing.
+
+## Audit fixes, December 2026
+
+An outside audit (17 December 2026) led to these changes; keep them when editing:
+
+- **Projects and models:** pages may be zoomed by the visitor (no `maximum-scale` or `user-scalable=no` in the viewport tag). Home no longer restarts a paused simulation. The view name and scale sit on a solid light chip for contrast, and a note’s source link wraps.
+- **The twelve project pages:** the project name in the header is plain text; “← Architecture” or “← Construction management” is the way back (its tile takes the focus on return), and “All projects” opens the whole gallery. The header arrows name the field when they cross into the other one. Construction management starts with AI data centers.
+- **The study layer** (`pocket-cities/study.js`, `study.css`): below 1180 px the open drawer scrolls as one piece; each place’s button keeps its full name and an expanded state; crowded places leave the picture but stay in the list; the Move button is added to every study page by the script, not written into the pages.
+- **Counts:** drawings say “Papers shown”, with the citation source and date beneath (hidden on phones). Gallery tiles in these two tabs start with “Drawing” or “3D model”. On Fields of work the counts are “selected papers”.
+- **Records:** three papers where she is second in the byline (Jurnal Teknologi 2014, Malaysian Journal of Civil Engineering 2017, SEPKA-ISEED 2016) are tagged second author, so she is first, second or corresponding author on 57 of the 89. The 2016 ceramic-waste paper keeps the spelling “Shafegat”, as its library records print it.
+

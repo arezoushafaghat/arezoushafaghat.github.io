@@ -7,7 +7,7 @@ Interactive drawing of a construction safety course next to a building site, fro
 - Field: Construction management
 - Project: Safety training games
 - Drawing: A safety course next to a building site with real hazards
-- Papers: 1
+- Papers shown: 1
 - Years: 2015
 - Citations: 6
 

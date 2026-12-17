@@ -7,7 +7,7 @@ Interactive drawing of an office floor showing the adaptive behaviors measured b
 - Field: Architecture
 - Project: Adaptive behavior in offices
 - Drawing: An office floor where staff adjust the room to stay comfortable
-- Papers: 6
+- Papers shown: 6
 - Years: 2013–2022
 - Citations: 197
 
@@ -61,7 +61,7 @@ People open windows, switch on fans, lower blinds and change the thermostat. The
 
 - [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting Environment](https://arezoushafaghat.github.io/publications.html#pub-36): Renewable and Sustainable Energy Reviews, 2014 · Corresponding author · 132 citations
 - [Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building Design](https://arezoushafaghat.github.io/publications.html#pub-34): Renewable and Sustainable Energy Reviews, 2016 · First author · 28 citations
-- [Correlation Study on User Satisfaction from Adaptive Behavior and Energy Consumption in Office Buildings](https://arezoushafaghat.github.io/publications.html#pub-37): Jurnal Teknologi, 2014 · Co-author · 33 citations
+- [Correlation Study on User Satisfaction from Adaptive Behavior and Energy Consumption in Office Buildings](https://arezoushafaghat.github.io/publications.html#pub-37): Jurnal Teknologi, 2014 · Second author · 33 citations
 - [Environment Adaptive Behaviors as User Satisfaction Assessment Criteria for Energy Efficient Cooling System Design](https://arezoushafaghat.github.io/publications.html#pub-85): Net Zero Built Environment 2014 Symposium, University of Florida · Second author
 - [The Need for Benchmarking User’s Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication](https://arezoushafaghat.github.io/publications.html#pub-87): First Asia Future Conference, Bangkok, 2013 · Co-author
 

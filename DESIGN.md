@@ -21,3 +21,11 @@ A paper about a place is read on the model of that place. The study draws the pa
 ## Project pages (Architecture and Construction management)
 
 Architecture and Construction management are picture-tile grids like Urban case studies and Atlanta playgrounds: six projects each, each tile opening its own page. A project is read the way a case study is: the picture fills the stage, numbered places on poles mark what the papers found, and the study sheet sits beside it (a drawer below 1180px) with Overview, On the drawing or On the model, a results chart where the papers report numbers, and Method. Two projects are Pocket City models of places the papers studied (Souq Waqif and Msheireb in Doha; the UTM Eco-Home in Skudai). The other ten are illustrative isometric drawings made for the site with the same kit, because their papers study building types, surveys or methods rather than one place; each page says so, and nothing in a drawing is presented as a building that was studied. The drawings are inline SVG that pan and zoom (drag, wheel, pinch, keys) with lines that stay thin at any zoom. Summaries come from each abstract or paper and add no findings; where an abstract is not openly available, the line describes only the topic. Figures appear only when they are the authors' own and openly licensed: the 2026 data center papers (CC BY) and the Doha paper (no-derivatives, shown unaltered). The old topic addresses (projects.html#arch-…, #cm-…) open the matching project page.
+
+## Audit fixes, December 2026
+
+- Small labels on drawings and models (view name, scale) sit on a `#fffcf3` chip with `#263c35` text, about 11.5:1.
+- The study drawer (below 1180 px) is one scroll container; only the close button stays fixed, in the top corner.
+- The Move pad is a 3 × 3 grid of 40 px buttons under the camera tools, in the tools’ own border and shadow.
+- On phones the Projects tabs sit in two columns, the last across both, and wrap only between words.
+

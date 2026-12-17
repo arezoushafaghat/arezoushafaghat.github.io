@@ -7,7 +7,7 @@ Interactive drawing of a building site showing the causes of variation orders an
 - Field: Construction management
 - Project: Cost and change orders
 - Drawing: A building site where plans, prices and ground conditions change
-- Papers: 3
+- Papers shown: 3
 - Years: 2015–2016
 - Citations: 41
 

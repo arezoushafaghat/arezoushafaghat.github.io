@@ -48,12 +48,12 @@ My architecture research asks how buildings can save energy while keeping the pe
 
 [All architecture papers](https://arezoushafaghat.github.io/publications.html#field-arch)
 
-[2022–2023 · Reviews · Building envelope **Dynamic façades**](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
-[2013–2022 · ABSI · Occupants and energy **Adaptive behavior in offices**](https://arezoushafaghat.github.io/projects/adaptive-behavior.html)
-[2014–2015 · Workplace · Staff well-being **Open-plan offices**](https://arezoushafaghat.github.io/projects/open-plan-offices.html)
-[2012–2015 · Simulation · Energy and form **Building form and energy**](https://arezoushafaghat.github.io/projects/building-form-energy.html)
-[2020 · Doha, Qatar · Identity and modernity **Souq Waqif and Msheireb, Doha**](https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html)
-[2012 · Malaysia · Community buildings **Mosques and affordable homes**](https://arezoushafaghat.github.io/projects/mosques-and-affordable-homes.html)
+[Drawing · 2022–2023 · Reviews · Building envelope **Dynamic façades**](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
+[Drawing · 2013–2022 · ABSI · Occupants and energy **Adaptive behavior in offices**](https://arezoushafaghat.github.io/projects/adaptive-behavior.html)
+[Drawing · 2014–2015 · Workplace · Staff well-being **Open-plan offices**](https://arezoushafaghat.github.io/projects/open-plan-offices.html)
+[Drawing · 2012–2015 · Simulation · Energy and form **Building form and energy**](https://arezoushafaghat.github.io/projects/building-form-energy.html)
+[3D model · 2020 · Doha, Qatar · Identity and modernity **Souq Waqif and Msheireb, Doha**](https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html)
+[Drawing · 2012 · Malaysia · Community buildings **Mosques and affordable homes**](https://arezoushafaghat.github.io/projects/mosques-and-affordable-homes.html)
 
 ## Construction management
 
@@ -61,12 +61,11 @@ My construction management research follows a project from survey to handover: h
 
 [All construction management papers](https://arezoushafaghat.github.io/publications.html#field-cm)
 
-[2022 · UTM campus, Malaysia · Drones and 3D models **Drones at the UTM Eco-Home**](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
-[2012–2016 · Information systems · Monitoring **Progress monitoring for executives**](https://arezoushafaghat.github.io/projects/progress-monitoring.html)
-[2015–2016 · Nigeria · Cost and change **Cost and change orders**](https://arezoushafaghat.github.io/projects/cost-and-change-orders.html)
-[2015 · Serious games · Safety training **Safety training games**](https://arezoushafaghat.github.io/projects/safety-training-games.html)
-[2026 · Buildings · AI data centers **AI data centers**](https://arezoushafaghat.github.io/projects/data-centers.html)
-[2018–2021 · Floods · Recovery and neighbors **Post-flood settlements**](https://arezoushafaghat.github.io/projects/post-flood-settlements.html)
+[Drawing · 2026 · Buildings · AI data centers **AI data centers**](https://arezoushafaghat.github.io/projects/data-centers.html)[3D model · 2022 · UTM campus, Malaysia · Drones and 3D models **Drones at the UTM Eco-Home**](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
+[Drawing · 2012–2016 · Information systems · Monitoring **Progress monitoring for executives**](https://arezoushafaghat.github.io/projects/progress-monitoring.html)
+[Drawing · 2015–2016 · Nigeria · Cost and change **Cost and change orders**](https://arezoushafaghat.github.io/projects/cost-and-change-orders.html)
+[Drawing · 2015 · Serious games · Safety training **Safety training games**](https://arezoushafaghat.github.io/projects/safety-training-games.html)
+[Drawing · 2018–2021 · Floods · Recovery and neighbors **Post-flood settlements**](https://arezoushafaghat.github.io/projects/post-flood-settlements.html)
 
 ## Games & tools
 

@@ -7,7 +7,7 @@ Interactive drawing of a tower with opaque, transparent and semi-transparent dyn
 - Field: Architecture
 - Project: Dynamic façades
 - Drawing: An office tower dressed in the three kinds of moving façade
-- Papers: 3
+- Papers shown: 3
 - Years: 2022–2023
 - Citations: 98
 

@@ -7,7 +7,7 @@ Interactive drawing of an open-plan office floor showing the design features tha
 - Field: Architecture
 - Project: Open-plan offices
 - Drawing: An open-plan floor with benches, a team table and a busy aisle
-- Papers: 2
+- Papers shown: 2
 - Years: 2014–2015
 - Citations: 132
 

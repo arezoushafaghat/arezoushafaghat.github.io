@@ -240,3 +240,26 @@
   .st-body [id]{scroll-margin-top:52px}
   .st-foot{position:sticky;bottom:0;z-index:3;margin-top:auto}
 }
+
+/* ---------- audit fixes, December 2026 ---------- */
+/* the open drawer scrolls as one piece, so on a short or narrow screen the title, result and tabs no longer squeeze the
+   study's text to a line; only the close button stays put, in the top corner */
+@media(max-width:1179.98px){
+  .study[data-state=open]{display:block;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b7bdac transparent}
+  .study[data-state=open] .st-peek{position:sticky;top:0;z-index:3;display:block;height:0;padding:0;border:0}
+  .study[data-state=open] .st-peek-n,.study[data-state=open] .st-peek-t{display:none}
+  .study[data-state=open] .st-grab{position:absolute;top:8px;right:8px;box-shadow:0 1px 4px #263c3526}
+  .study[data-state=open] .st-head{padding-right:104px}
+  .study[data-state=open] .st-body{overflow:visible;min-height:auto}
+}
+/* a place with no room for even its number leaves the picture; it stays in the numbered list */
+.sl-pin.is-crowded{visibility:hidden}
+/* the tap alternative to dragging: the arrow keys' steps as buttons */
+.move-pad{position:absolute;top:calc(100% + 6px);right:0;z-index:8;display:grid;grid-template-columns:repeat(3,40px);grid-template-rows:repeat(3,40px);gap:3px;padding:6px;background:#fffcf2;border:1px solid #c1c7b8;border-radius:10px;box-shadow:0 6px 18px #263c3526}
+.move-pad[hidden]{display:none}
+.move-pad button{display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid #c7cbbd;border-radius:8px;background:#fffcf3;color:#263c35;cursor:pointer;touch-action:manipulation}
+.move-pad button:hover{background:#eaeade}
+.move-pad button:focus-visible{outline:3px solid #974310;outline-offset:1px}
+.move-pad button svg{width:18px;height:18px}
+.move-pad .mp-up{grid-area:1/2}.move-pad .mp-left{grid-area:2/1}.move-pad .mp-right{grid-area:2/3}.move-pad .mp-down{grid-area:3/2}
+#movePadBtn[aria-expanded=true]{background:#e9e4d4;color:#263c35}

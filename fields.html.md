@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-16.
+> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
 # Fields of work
 
@@ -17,7 +17,7 @@ How does university research reach the market?
 
 My Executive MBA and the ventures I founded turn research into decisions about markets, cost and value.
 
-3 credentials 5 papers · 57 citations 4 achievements
+3 credentials 5 selected papers · 57 citations 4 achievements
 
 #### Credentials
 
@@ -51,7 +51,7 @@ What shapes the delivery of hyperscale data centers?
 
 Statistics, simulation and machine learning run through my decision models, from Monte Carlo risk to fsQCA.
 
-3 credentials 6 papers · 103 citations 4 achievements
+3 credentials 6 selected papers · 103 citations 4 achievements
 
 #### Credentials
 
@@ -86,7 +86,7 @@ How can we map a construction site in 3D?
 
 My most-cited work studies how concrete lasts and heals, and how drones and games can change how sites are managed and taught.
 
-3 credentials 6 papers · 946 citations 4 achievements
+3 credentials 6 selected papers · 946 citations 4 achievements
 
 #### Credentials
 
@@ -122,7 +122,7 @@ Can a changing facade save energy and keep people comfortable?
 
 I trained as an architect. My building research measures comfort, satisfaction and energy use, and turns them into tools for façades, offices and cooling walls.
 
-3 credentials 5 papers · 390 citations 3 achievements
+3 credentials 5 selected papers · 390 citations 3 achievements
 
 #### Credentials
 
@@ -132,7 +132,7 @@ I trained as an architect. My building research measures comfort, satisfaction a
 
 #### Research Google Scholar citations
 
-1. [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting EnvironmentJournal of Renewable & Sustainable Energy Reviews, 2014](https://arezoushafaghat.github.io/publications.html#pub-36)132 cit.
+1. [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting EnvironmentRenewable and Sustainable Energy Reviews, 2014](https://arezoushafaghat.github.io/publications.html#pub-36)132 cit.
 2. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation OutlooksRenewable & Sustainable Energy Reviews, 2022](https://arezoushafaghat.github.io/publications.html#pub-5)98 cit.
 3. [Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office DesignSustainable Cities and Society, 2015](https://arezoushafaghat.github.io/publications.html#pub-35)72 cit.
 4. [Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building DesignRenewable & Sustainable Energy Reviews, 2016](https://arezoushafaghat.github.io/publications.html#pub-34)28 cit.
@@ -155,7 +155,7 @@ What makes a route walkable?
 
 My Ph.D. is in planning. I build assessment models for neighborhoods, waterfronts and travel behavior, from Doha to Johor.
 
-4 credentials 6 papers · 328 citations 4 achievements
+4 credentials 6 selected papers · 328 citations 4 achievements
 
 #### Credentials
 
@@ -192,7 +192,7 @@ How does the shape of a street affect urban heat?
 
 My M.Sc. is in urban design. I study streets, plazas and public space: microclimate, heat, health and children’s play.
 
-3 credentials 7 papers · 233 citations 3 achievements
+3 credentials 7 selected papers · 233 citations 3 achievements
 
 #### Credentials
 

@@ -52,6 +52,15 @@
              flag: el.querySelector(".sl-flag"), id: el.getAttribute("data-id"), centred: el.classList.contains("sl-plaque"), w: 0, h: 0 };
   });
   var card = layer.querySelector(".sl-card"), figView = layer.querySelector(".sl-fig");
+  /* each place's button keeps its full name ("3 Talking together") even when its label shrinks to the number,
+     and says whether its note is open */
+  anchors.forEach(function (a) {
+    if (!a.flag) return;
+    var n = a.flag.querySelector(".sl-n"), t = a.flag.querySelector(".sl-t");
+    if (n && t) a.flag.setAttribute("aria-label", (n.textContent + " " + t.textContent).trim());
+    if (card && !a.el.hasAttribute("data-tab")) a.flag.setAttribute("aria-expanded", "false");
+  });
+  function expand(id) { anchors.forEach(function (o) { if (o.flag && o.flag.hasAttribute("aria-expanded")) o.flag.setAttribute("aria-expanded", String(o.id === id)); }); }
   var places = $$("[data-pin]", sheet);
 
   /* always the full label: a label shrunk to its number would otherwise be measured at the number's width */
@@ -81,14 +90,14 @@
       a.el.classList.toggle("is-off", !a.in);
       a.el.classList.toggle("is-far", !!a.face && seen[a.face] < 0.5);
     });
-    var taken = tools.slice();
+    var taken = tools.slice(), labels = tools.slice();   /* labels: the placed labels and the camera tools, which a place may never cover */
     var hits = function (r, list) { return list.some(function (o) { return r.l < o.r + 4 && r.r > o.l - 4 && r.t < o.b + 3 && r.b > o.t - 3; }); };
     /* the grade plaque first, so it always keeps its place; then the numbered places, which give way.
        Poles are shorter on a small stage. */
     var scale = Math.max(0.62, Math.min(1, H / 600));
     anchors.filter(function (a) { return a.centred; }).concat(anchors.filter(function (a) { return !a.centred; })).forEach(function (a) {
       if (!a.in) return;
-      var x = a.x, y = a.y, lift = Math.round(a.lift * scale), mini = false, flip = false;
+      var x = a.x, y = a.y, lift = Math.round(a.lift * scale), mini = false, flip = false, crowded = false;
       var feet = anchors.filter(function (o) { return o !== a && o.in; }).map(function (o) { return { l: o.x - 4, t: o.y - Math.min(o.lift, 22), r: o.x + 4, b: o.y + 5 }; });
       if (a.flag) {
         /* the label goes right of its pole, else left, else one or two rows higher; when no place fits the
@@ -102,7 +111,7 @@
             var l0 = a.centred ? x - w / 2 : left ? x + 13 - w : x - 13;
             var r = { l: l0, t: y - L - a.h, r: l0 + w, b: y - L }, pole = { l: x - 1, t: y - L, r: x + 1, b: y - 6 };
             if (r.l < 2 || r.r > W - 2 || r.t < 2 || hits(r, taken) || hits(r, feet) || hits(pole, taken)) continue;
-            lift = L; flip = left; taken.push(r); return true;
+            lift = L; flip = left; taken.push(r); labels.push(r); return true;
           }
           return false;
         };
@@ -110,11 +119,16 @@
           mini = !a.centred && fit(26);
           if (!mini) {
             mini = !a.centred;
-            taken.push({ l: x - 13, t: y - lift - a.h, r: x - 13 + (mini ? 26 : a.w), b: y - lift });
+            var forced = { l: x - 13, t: y - lift - a.h, r: x - 13 + (mini ? 26 : a.w), b: y - lift };
+            /* where even its number would cover another label or a camera tool, the place leaves the picture and stays
+               in the numbered list (the open place always stays) */
+            if (mini && a.id !== current && hits(forced, labels)) crowded = true;
+            else { taken.push(forced); labels.push(forced); }
           }
         }
-        taken.push({ l: x - 2, t: y - lift, r: x + 2, b: y });   /* its pole, so later labels keep off it */
+        if (!crowded) taken.push({ l: x - 2, t: y - lift, r: x + 2, b: y });   /* its pole, so later labels keep off it */
       }
+      a.el.classList.toggle("is-crowded", crowded);
       a.el.classList.toggle("is-mini", mini);
       a.el.classList.toggle("is-flip", flip);
       a.el.style.setProperty("--lift", lift + "px");
@@ -164,6 +178,7 @@
     var li = placeData(id), a = anchors.filter(function (o) { return o.id === id; })[0];
     anchors.forEach(function (o) { o.el.classList.toggle("is-on", o.id === id); });
     places.forEach(function (p) { var b = p.querySelector("button"); if (b) b.setAttribute("aria-pressed", String(p === li)); });
+    expand(id);
     if (card && li) {
       card.querySelector(".sl-card-n").textContent = li.getAttribute("data-n") || "";
       card.querySelector(".sl-card-t").textContent = li.querySelector(".st-pl-t").textContent;
@@ -190,6 +205,7 @@
     card.hidden = true; current = null;
     anchors.forEach(function (o) { o.el.classList.remove("is-on"); });
     places.forEach(function (p) { var b = p.querySelector("button"); if (b) b.setAttribute("aria-pressed", "false"); });
+    expand(null);
   }
   anchors.forEach(function (a) {
     if (!a.flag) return;
@@ -311,10 +327,12 @@
   var hide = sheet.querySelector(".st-hide");
   if (hide) hide.addEventListener("click", function () { if (docked()) setOn(false); else setDrawer("peek"); btn.focus(); });
 
+  var peekH = 0;
   function sizes() {
     var foot = d.querySelector(".foot"), peek = sheet.querySelector(".st-peek");
     d.body.style.setProperty("--st-foot", (foot ? foot.offsetHeight : 0) + "px");
-    d.body.style.setProperty("--st-peek", (on && !docked() && peek ? peek.offsetHeight : 0) + "px");
+    var ph = peek ? peek.offsetHeight : 0; if (ph) peekH = ph;   /* the open drawer folds its peek bar away: keep the height it last had */
+    d.body.style.setProperty("--st-peek", (on && !docked() ? peekH : 0) + "px");
     d.body.classList.toggle("study-docked", on && docked());
     d.body.classList.toggle("study-drawer", on && !docked());
     measure();
@@ -368,4 +386,39 @@
   setOn(wanted || saved !== "off", true);
   if (h === "#figures") { var fg = d.getElementById("st-figure"); if (fg) fg.scrollIntoView({ block: "start" }); }
   if (reduce) layer.classList.add("is-still");
+})();
+
+/* A tap alternative to dragging (WCAG 2.5.7): a Move button beside the zoom buttons opens four buttons that move the
+   view by exactly the arrow keys' steps. On a drawing they pan; on a model they turn and tilt the camera. */
+(function () {
+  "use strict";
+  var d = document, tools = d.querySelector(".stage > .tools") || d.querySelector(".tools");
+  var fig = d.getElementById("fig"), canvas = d.querySelector(".stage canvas") || d.querySelector("canvas");
+  var target = fig || canvas;
+  if (!tools || !target || d.getElementById("movePad")) return;
+  var draw = target.tagName.toLowerCase() === "svg";   /* a drawing pans; a model (its canvas is also #fig) turns and tilts */
+  var ic = function (p) { return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="' + p + '"/></svg>'; };
+  var moves = [["ArrowUp", "mp-up", draw ? "Move up" : "View from lower", "M12 19V5M6 11l6-6 6 6"],
+               ["ArrowLeft", "mp-left", draw ? "Move left" : "Turn left", "M19 12H5M11 6l-6 6 6 6"],
+               ["ArrowRight", "mp-right", draw ? "Move right" : "Turn right", "M5 12h14M13 6l6 6-6 6"],
+               ["ArrowDown", "mp-down", draw ? "Move down" : "View from higher", "M12 5v14M6 13l6 6 6-6"]];
+  var like = tools.querySelector("button");
+  var btn = d.createElement("button");
+  btn.type = "button"; btn.className = like ? like.className : "tool"; btn.id = "movePadBtn";
+  btn.setAttribute("aria-expanded", "false"); btn.setAttribute("aria-controls", "movePad");
+  btn.setAttribute("aria-label", "Move the view"); btn.title = "Move the view";
+  btn.innerHTML = ic("M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3");
+  var pad = d.createElement("div");
+  pad.className = "move-pad"; pad.id = "movePad"; pad.hidden = true;
+  pad.setAttribute("role", "group"); pad.setAttribute("aria-label", "Move the view");
+  moves.forEach(function (m) {
+    var b = d.createElement("button");
+    b.type = "button"; b.className = m[1]; b.setAttribute("aria-label", m[2]); b.title = m[2]; b.innerHTML = ic(m[3]);
+    b.addEventListener("click", function () { target.dispatchEvent(new KeyboardEvent("keydown", { key: m[0], bubbles: true, cancelable: true })); });
+    pad.appendChild(b);
+  });
+  var open = function (v) { pad.hidden = !v; btn.setAttribute("aria-expanded", String(v)); };
+  btn.addEventListener("click", function () { open(pad.hidden); });
+  pad.addEventListener("keydown", function (e) { if (e.key === "Escape") { open(false); btn.focus(); } });
+  tools.appendChild(btn); tools.appendChild(pad);
 })();

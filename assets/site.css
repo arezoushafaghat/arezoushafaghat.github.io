@@ -2275,3 +2275,7 @@ html:has(.atlas-pop[open]){overflow:hidden}
 .iso .cone2{fill:#e07a3c}
 .iso .tape{fill:none;stroke:#b15336;stroke-dasharray:6 4;stroke-width:1.5}
 .iso .tank{fill:#d6e8e3}.iso .tankb.t{fill:#e3efec}.iso .tankb.l{fill:#cfe3de}.iso .tankb.r{fill:#b9d3cd}
+
+/* audit fixes, December 2026: on phones the five collections sit in two columns, the last across both, and a name wraps between words, never inside one; the collection link may wrap rather than run off the screen */
+@media(max-width:690px){.switch-collection{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}.switch-collection a{justify-content:flex-start;text-align:left;overflow-wrap:normal;word-break:normal;hyphens:none;padding:.6rem 0}.switch-collection a:last-child:nth-child(odd){grid-column:1/-1}}
+.collection-intro>div{min-width:0}.collection-intro .text-go{max-width:100%;min-width:0;white-space:normal}

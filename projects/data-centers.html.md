@@ -7,7 +7,7 @@ Interactive drawing of a hyperscale data center campus showing the construction-
 - Field: Construction management
 - Project: AI data centers
 - Drawing: A hyperscale campus: one hall running, one going up
-- Papers: 2
+- Papers shown: 2
 - Years: 2026
 - Citations: 6
 
@@ -46,7 +46,7 @@ Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colo
 Arezou Shafaghat, Da Hu, Ali Keyvanfar
 Buildings 16(14) 2884 (2026) · First author · open access
 
-Result: **$9.9M**, funds the four best-value construction choices (S6, A5, S1, A2) for a 100 MW reference plant, capturing roughly $81M of standalone option value.
+Result: **$9.9M**, funds the four best-value construction choices (S6, A5, S1, A2) in the model of a 100 MW reference plant, worth roughly $81M in standalone option value: modeled, not realized savings.
 
 AI is driving a wave of data center construction: electricity demand is heading from 415 TWh in 2024 toward 945 TWh by 2030. Her 2026 papers ask which contractor capabilities lead to strong delivery, and how choices made during construction decide how flexibly a data center can use the power grid.
 
@@ -74,7 +74,7 @@ Each number marks a construction choice the readiness index prices, or the contr
 4. **Two feeders.** Dual-feeder access and a reserved substation corridor (S3), fixed at pre-design, return about 4.5 times their cost. (Shafaghat, Hu and Keyvanfar 2026, Tables 3 and 12)
 5. **Modular halls.** Subdividing the white space into independent modules (A4) returns about 4.3 times its cost, and experts ranked it second in the architectural layer. (Shafaghat, Hu and Keyvanfar 2026, Tables 4 and 12)
 6. **Batteries and generators.** Experts weighted battery-system oversizing (M3) highest of all 19 dimensions (0.09), yet its modeled value is only about 1.1 times its cost. (Shafaghat, Hu and Keyvanfar 2026, Tables 4 and 9)
-7. **Locked before it is built.** By the end of construction documents, 18 of the 19 dimensions are locked in. Flexibility has to be designed in; it cannot be added later. (Shafaghat, Hu and Keyvanfar 2026, Figure 4)
+7. **Locked before it is built.** In this model, 18 of the 19 flexibility decisions are fixed by the end of construction documents, so most flexibility has to be designed in early. (Shafaghat, Hu and Keyvanfar 2026, Figure 4)
 8. **The contractor.** Across 18 hyperscale-active general contractors, process microfoundations and seizing capability were necessary for project delivery performance and competitive advantage (consistency 0.97 or higher). (Shafaghat, Hu and Keyvanfar 2026, fsQCA paper)
 
 ### Value
@@ -118,7 +118,8 @@ _The papers report the full model, its limits and the substitution correction be
 
 - [Read the paper](https://doi.org/10.3390/buildings16142884)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-2)
-- [Her open calls for papers](https://arezoushafaghat.github.io/service.html#calls)
+- [All her data center papers](https://arezoushafaghat.github.io/research.html#stream)
+- [Her open calls for papers](https://arezoushafaghat.github.io/special-issues.html#open-calls)
 
 ### Cite
 

@@ -7,7 +7,7 @@ Interactive drawing of a neighborhood mosque and a green affordable home built w
 - Field: Architecture
 - Project: Mosques and affordable homes
 - Drawing: A neighborhood mosque, and a green affordable home going up from wall panels
-- Papers: 2
+- Papers shown: 2
 - Years: 2012
 - Citations: 10
 

@@ -7,7 +7,7 @@ Interactive drawing of a building site, its site meeting and the head office, fr
 - Field: Construction management
 - Project: Progress monitoring for executives
 - Drawing: A frame going up, the site office and the head office
-- Papers: 3
+- Papers shown: 3
 - Years: 2012–2016
 - Citations: 44
 
@@ -56,7 +56,7 @@ Executives monitoring construction need clear, timely information from the site.
 ### Also in this project
 
 - [Executive Information Site Management System for Monitoring Project Performance: System Requirement Study](https://arezoushafaghat.github.io/publications.html#pub-86): OIDA International Journal of Sustainable Development, 2013 · Co-author · 20 citations
-- [Information Technology (IT) Impacts to Contemporary Urban Construction and Development](https://arezoushafaghat.github.io/publications.html#pub-84): SEPKA-ISEED 2016 conference · Co-author
+- [Information Technology (IT) Impacts to Contemporary Urban Construction and Development](https://arezoushafaghat.github.io/publications.html#pub-84): SEPKA-ISEED 2016 conference · Second author
 
 _The site and offices are drawn for this site; they are not a project from the studies._
 
