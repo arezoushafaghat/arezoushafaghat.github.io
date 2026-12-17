@@ -46,15 +46,37 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 Arezou Shafaghat, Ali Keyvanfar and C. W. Ket
 Journal for Nature Conservation 70, 126280 · 2022
 
+Result: **Gold** (), The Red Earth overpass’s rating on the WCDC index.
+
 Wildlife overpasses let animals cross busy highways safely. This study developed the Wildlife Corridor Design and Conservation (WCDC) index, a decision-support tool built with the Analytic Network Process that scores both how a corridor is designed and how well it conserves wildlife. Tested on the Red Earth wildlife overpass on the Trans-Canada Highway in Alberta, Canada, the index rated the crossing Gold. Habitat preservation, control of species variety and the corridor’s role as a movement conduit ranked highest.
 
-- Model: Wildlife Corridor Design and Conservation (WCDC) index
-- Method: Analytic Network Process
-- Place: Red Earth overpass, Trans-Canada Highway, Alberta
-- Finding: Gold rating; habitat preservation ranked highest
+### What the study found
+
+- Ranked highest: Habitat preservation, control of species variety, and the corridor’s role as a movement conduit.
+- Rating: Gold, for the Red Earth overpass.
+
+_Summary written for this site from the paper’s abstract; the paper has the authors’ own abstract._
+
+### On the model
+
+The overpass carries a planted deck over the Trans-Canada Highway, so animals can cross above the traffic.
+
+1. **The overpass.** The wildlife crossing the index was tested on. (Paper, abstract)
+2. **Trans-Canada Highway.** The highway the overpass crosses. (Paper, abstract)
+
+### Method
+
+**Index.** The Wildlife Corridor Design and Conservation (WCDC) index scores both how a corridor is designed and how well it conserves wildlife.
+
+**Weights.** The criteria were weighted with the Analytic Network Process (ANP).
+
+**Test.** The index was tested on the Red Earth overpass on the Trans-Canada Highway, which it rated Gold.
+
+_The paper’s figures are not reproduced on this site because its license does not allow it; open the paper to see them._
 
 - [Read the paper](https://doi.org/10.1016/j.jnc.2022.126280)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-20)
 
-_The paper’s figures are not reproduced on this site because its licence does not allow it; open the paper to see them._
-_Summary written for this site; the paper has the authors’ own abstract._
+### Cite
+
+Shafaghat, A., Keyvanfar, A., & Ket, C. W. (2022). A decision support tool for evaluating the wildlife corridor design and conservation performance using analytic network process (ANP). Journal for Nature Conservation, 70, 126280. https://doi.org/10.1016/j.jnc.2022.126280

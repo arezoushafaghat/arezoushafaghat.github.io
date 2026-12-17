@@ -153,13 +153,15 @@ def model_md(rel):
             cr = pp.select_one('.pp-credit')
             if cr: out += ['', cr.get_text(' ', strip=True)]
         out += [''] + [f"_{x.get_text(' ', strip=True)}_" for x in pp.select('.pp-note')]
-    st = soup.select_one('aside#study')   # the study layer (VivoCity first): the paper read on the model
+    st = soup.select_one('aside#study')   # the study layer: the paper read on the model
     if st:
-        txt = lambda el: el.get_text(' ', strip=True) if el else ''
+        # text of an element, without the stray spaces that joining its inline parts leaves before punctuation
+        txt = lambda el: re.sub(r'\(\s+', '(', re.sub(r'\s+([,.;:!?)])', r'\1', el.get_text(' ', strip=True))) if el else ''
         by = st.select_one('.st-by')
         for br in (by.find_all('br') if by else []): br.replace_with('\n')
         by_lines = [' '.join(l.split()) for l in (by.get_text() if by else '').split('\n') if l.strip()]
-        out += ['', '## The paper', '', f"**{txt(st.select_one('.st-title'))}: {txt(st.select_one('.st-sub'))}**", '  \n'.join(by_lines)]
+        t_, s_ = txt(st.select_one('.st-title')), txt(st.select_one('.st-sub'))
+        out += ['', '## The paper', '', f"**{t_}{': ' + s_ if s_ else ''}**", '  \n'.join(by_lines)]
         n_, g_ = st.select_one('.st-result .st-score-n'), st.select_one('.st-result .st-score-g')
         if n_: out += ['', f"Result: **{txt(n_)}** ({txt(g_)}), {txt(st.select_one('.st-score-l'))}."]
         ov = st.select_one('#st-overview')
@@ -168,16 +170,23 @@ def model_md(rel):
             for h in ov.find_all('h3'):
                 lst = h.find_next_sibling(['ul', 'ol'])
                 out += ['', f'### {txt(h)}', '']
+                related = lst is not None and 'st-related' in (lst.get('class') or [])
                 for li in (lst.find_all('li') if lst else []):
                     tag = li.select_one('.st-tag')
-                    if tag: t_ = txt(tag); tag.extract(); out.append(f'- {t_}: {txt(li)}')
+                    if related and li.find('a'): out.append(f"- [{txt(li.find('a'))}]({li.find('a').get('href')}): {txt(li.find('span'))}")
+                    elif tag: t_ = txt(tag); tag.extract(); out.append(f'- {t_}: {txt(li)}')
                     else: out.append(f'- {txt(li)}')
             out += [''] + [f'_{txt(x)}_' for x in ov.select('.st-note')]
         mo = st.select_one('#st-model')
         if mo:
             out += ['', '### On the model', '', txt(mo.select_one('.st-lede')), '']
             for li in mo.select('[data-pin]'):
-                out.append(f"{li.get('data-n')}. **{txt(li.select_one('.st-pl-t'))}.** {txt(li.select_one('.st-pl-x'))} ({li.get('data-ref', '')})")
+                line = f"{li.get('data-n')}. **{txt(li.select_one('.st-pl-t'))}.** {txt(li.select_one('.st-pl-x'))} ({li.get('data-ref', '')})"
+                ph = li.get('data-photo')   # a photo from the paper, shown in the place's note on the model
+                if ph:
+                    ph = ph if ph.startswith('http') else url_of(os.path.normpath(os.path.join(os.path.dirname(rel), ph)).replace('\\', '/'))
+                    line += f" Photo from the paper: {ph} ({li.get('data-photo-alt', '')})"
+                out.append(line)
         tb = st.select_one('#st-scores table')
         if tb:
             out += ['', '### Scores', '', txt(st.select_one('#st-scores .st-lede')), '']

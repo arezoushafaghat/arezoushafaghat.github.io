@@ -138,12 +138,22 @@
 .st-name{font-size:12.5px;line-height:1.25}
 .st-name small{display:inline-flex;align-items:center;gap:4px;margin-left:5px;color:var(--muted);font-size:11px;white-space:nowrap}
 .st-name small:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--rust)}
-.st-bar{position:relative;height:10px;background-image:linear-gradient(90deg,transparent calc(38.46% - .5px),var(--st-grid) 0,var(--st-grid) calc(38.46% + .5px),transparent 0),linear-gradient(90deg,transparent calc(76.92% - .5px),var(--st-grid) 0,var(--st-grid) calc(76.92% + .5px),transparent 0)}
+/* gridlines sit under the axis ticks; a group sets --g1 and --g2 when its scale differs from VivoCity's */
+.st-bar{position:relative;height:10px;background-image:linear-gradient(90deg,transparent calc(var(--g1,38.46%) - .5px),var(--st-grid) 0,var(--st-grid) calc(var(--g1,38.46%) + .5px),transparent 0),linear-gradient(90deg,transparent calc(var(--g2,76.92%) - .5px),var(--st-grid) 0,var(--st-grid) calc(var(--g2,76.92%) + .5px),transparent 0)}
 .st-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--st-track)}
 .st-bar b{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--st-fill);box-shadow:2px 0 0 var(--panel)}
 .st-row.is-flag .st-bar i{background:var(--st-flag-track)}
 .st-row.is-flag .st-bar b{background:var(--rust)}
 .st-val{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+/* papers that give weights but no score for the site: the bar is the weight itself */
+.st-row.is-weight .st-bar i{background:var(--st-fill)}
+.st-key i.is-weight{background:var(--st-fill)}
+/* other papers set in the same place */
+.st-related{margin:0;padding:0;list-style:none}
+.st-related li{padding:8px 0;border-top:1px solid #e4e1d4}
+.st-related li:first-child{border-top:0;padding-top:2px}
+.st-related a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+.st-related span{display:block;margin-top:2px;color:var(--muted);font-size:12px}
 .st-tip{position:absolute;left:0;top:0;z-index:4;max-width:250px;padding:7px 10px 8px;border-radius:7px;background:var(--ink);color:#fffcf3;box-shadow:0 6px 18px #263c3540;pointer-events:none}
 .st-tip[hidden]{display:none}
 .st-tip strong{display:block;font:650 13px/1.3 var(--sans)}
@@ -196,7 +206,7 @@
   .st-grab{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 10px;border:1px solid #c7cbbd;border-radius:8px;background:var(--panel);color:var(--ink);font:600 12px/1 var(--sans);cursor:pointer}
   .st-grab svg{width:14px;height:14px;transition:transform .2s}
   .st-grab[aria-expanded=true] svg{transform:rotate(180deg)}
-  .st-hide{display:none}
+  .study .st-hide{display:none}   /* the drawer has its own Study toggle; beats the page’s .tool display */
   .st-head{padding-right:18px}
   body.study-drawer .control-area{bottom:calc(var(--st-peek,0px) + 14px)}
   body.study-drawer .stage{bottom:calc(var(--st-peek,0px) + 78px)}
@@ -213,3 +223,20 @@
 }
 @media(prefers-reduced-motion:reduce){.st-grab svg{transition:none}}
 @media(forced-colors:active){.st-bar b,.st-band.is-got::before,.sl-n,.st-pl-n,.sl-card-n{forced-color-adjust:none}}
+/* a place's photo from the paper, in its note on the model */
+.sl-card-ph{position:relative;display:block;width:100%;margin:10px 0 0;padding:0;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff;cursor:zoom-in}
+.sl-card-ph[hidden]{display:none}
+.sl-card-ph img{display:block;width:100%;height:auto}
+.sl-card-ph span{position:absolute;left:8px;bottom:8px;padding:3px 7px;border-radius:5px;background:#fffcf3e6;color:var(--ink);font:600 11px/1.2 var(--sans)}
+.sl-card-ph:hover{border-color:#9caca0;box-shadow:0 4px 14px #263c351f}
+.st-pl-ph{display:block;margin-top:3px;color:var(--green);font:600 11.5px/1.3 var(--sans)}
+/* short laptop screens: the docked sheet scrolls as one, so a long title and author list scroll away and leave the
+   reading room to the study; the tabs stay pinned at the top and the paper links at the bottom */
+@media(min-width:1180px) and (max-height:1000px){
+  .study{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b7bdac transparent}
+  .study>*{flex:none}
+  .st-tabs{position:sticky;top:0;z-index:3;background:var(--panel)}
+  .st-body{overflow:visible;min-height:0}
+  .st-body [id]{scroll-margin-top:52px}
+  .st-foot{position:sticky;bottom:0;z-index:3;margin-top:auto}
+}

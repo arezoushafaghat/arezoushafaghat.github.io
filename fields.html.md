@@ -206,7 +206,7 @@ My M.Sc. is in urban design. I study streets, plazas and public space: microclim
 2. [Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry CitiesJurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-62)76 cit.
 3. [Environmental-Conscious Factors Affecting Street Microclimate and Individuals' Respiratory Health in Tropical Coastal CitiesSustainable Cities and Society, 2016](https://arezoushafaghat.github.io/publications.html#pub-59)40 cit.
 4. [A Quality Assessment Directory for Evaluating Multi-Functional Public SpacesRigas Tehniskas Universitates Zinatniskie Raksti, 2021](https://arezoushafaghat.github.io/publications.html#pub-22)24 cit.
-5. [A Decision Support Toolkit for the Design of the Children-Oriented Urban Outdoor Learning EnvironmentsASCE Journal of Urban Planning and Development, 2022](https://arezoushafaghat.github.io/publications.html#pub-21)7 cit.
+5. [A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning EnvironmentsASCE Journal of Urban Planning and Development, 2022](https://arezoushafaghat.github.io/publications.html#pub-21)7 cit.
 6. [Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban PlazaArchitecture and Urban Planning, 2023](https://arezoushafaghat.github.io/publications.html#pub-203)3 cit.
 7. [Street Geometry and Orientation Analysis of Urban Canyons and Urban Heat Island: A Simulation Study of DohaQatar, 2020](https://arezoushafaghat.github.io/publications.html#pub-56)–
 

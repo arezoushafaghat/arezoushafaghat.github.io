@@ -119,6 +119,8 @@
       a.el.style.setProperty("--lift", lift + "px");
       a.el.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
       a.top = y - lift - a.h;
+      var lw = mini ? 26 : a.w;   /* the label's left and right edges, so a note can keep clear of its own place */
+      a.l = a.centred ? x - lw / 2 : flip ? x + 13 - lw : x - 13; a.r = a.l + lw;
     });
     placeCard();
   }
@@ -130,14 +132,26 @@
     if (!a || a.el.classList.contains("is-off")) { card.classList.add("is-adrift"); return; }
     card.classList.remove("is-adrift");
     var W = frame.width, H = frame.height, cw = card.offsetWidth, ch = card.offsetHeight;
-    /* above its label if there is room, else below its anchor; slid sideways off the camera tools */
-    var x = Math.max(10, Math.min(W - cw - 10, a.x - 24)), y = a.top - ch - 10;
-    if (y < 10) y = Math.min(H - ch - 10, a.y + 16);
-    y = Math.max(10, y);
-    tools.forEach(function (t) {
-      if (x < t.r + 8 && x + cw > t.l - 8 && y < t.b + 8 && y + ch > t.t - 8) x = Math.max(10, t.l - 8 - cw);
+    /* the place itself (label, pole and anchor) stays in view: the note opens above its label if there is room, else below
+       its anchor, else beside them; each is slid sideways off the camera tools, and if none is clear, the one covering least wins */
+    var own = { l: Math.min(a.l, a.x - 6), t: a.top, r: Math.max(a.r, a.x + 6), b: a.y + 6 };
+    var cx = function (v) { return Math.max(10, Math.min(W - cw - 10, v)); }, cy = function (v) { return Math.max(10, Math.min(H - ch - 10, v)); };
+    var tries = [[a.x - 24, a.top - ch - 10], [a.x - 24, a.y + 16], [own.r + 12, a.y - ch / 2], [own.l - 12 - cw, a.y - ch / 2]];
+    var best = null;
+    tries.forEach(function (p, i) {
+      var x = cx(p[0]), y = cy(p[1]), moved = (i < 2 ? y !== p[1] : x !== p[0]);
+      tools.forEach(function (t) {
+        if (x < t.r + 8 && x + cw > t.l - 8 && y < t.b + 8 && y + ch > t.t - 8) x = Math.max(10, t.l - 8 - cw);
+      });
+      var s = 0;
+      [own].concat(tools).forEach(function (q) {
+        var w = Math.min(x + cw, q.r + 8) - Math.max(x, q.l - 8), h = Math.min(y + ch, q.b + 8) - Math.max(y, q.t - 8);
+        if (w > 0 && h > 0) s += w * h;
+      });
+      if (moved) s += 1;   /* a spot that had to be pushed back on screen ranks after one that fits as it is */
+      if (!best || s < best.s) best = { x: x, y: y, s: s };
     });
-    card.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
+    card.style.transform = "translate3d(" + best.x.toFixed(1) + "px," + best.y.toFixed(1) + "px,0)";
   }
 
   addEventListener("pocketcity:frame", function (e) { frame = e.detail; place(); });
@@ -154,6 +168,16 @@
       card.querySelector(".sl-card-t").textContent = li.querySelector(".st-pl-t").textContent;
       card.querySelector(".sl-card-x").textContent = li.querySelector(".st-pl-x").textContent;
       card.querySelector(".sl-card-r").textContent = li.getAttribute("data-ref") || "";
+      var ph = card.querySelector(".sl-card-ph"), src = li.getAttribute("data-photo");
+      if (ph) {   /* a place with a photo from the paper shows it in its note; the size is set first so the note is placed right */
+        ph.hidden = !src;
+        if (src) {
+          var im = ph.querySelector("img");
+          im.width = +li.getAttribute("data-photo-w"); im.height = +li.getAttribute("data-photo-h");
+          im.src = li.getAttribute("data-photo-sm"); im.alt = li.getAttribute("data-photo-alt") || "";
+          ph.setAttribute("aria-label", "Open the photo larger: " + im.alt);
+        }
+      }
       card.hidden = false; placeCard();
     }
     if (fly && a && a.el.getAttribute("data-cam")) {
@@ -195,6 +219,9 @@
     var i = Math.max(0, tabs.map(function (t) { return t.getAttribute("data-tab"); }).indexOf(name));
     tabs.forEach(function (t, k) { var o = k === i; t.setAttribute("aria-selected", String(o)); t.tabIndex = o ? 0 : -1; panels[k].hidden = !o; });
     var body = sheet.querySelector(".st-body"); if (body) body.scrollTop = 0;
+    /* on short screens the whole sheet scrolls under its pinned tabs: bring the new tab's start up under them */
+    var bar = sheet.querySelector(".st-tabs");
+    if (body && bar && sheet.scrollTop > body.offsetTop - bar.offsetHeight) sheet.scrollTop = body.offsetTop - bar.offsetHeight;
     if (focus) tabs[i].focus();
   }
   tabs.forEach(function (t, i) {
@@ -262,6 +289,13 @@
     });
   });
   if (figView) figView.querySelector(".sl-fig-close").addEventListener("click", closeFig);
+  var cardPh = card && card.querySelector(".sl-card-ph");
+  if (cardPh) cardPh.addEventListener("click", function () {
+    var li = placeData(current);
+    if (!li) return;
+    var cap = d.createElement("span"); cap.textContent = li.getAttribute("data-photo-cap") || "";
+    openFig(li.getAttribute("data-photo"), li.getAttribute("data-photo-alt"), cap, cardPh);
+  });
 
   /* ---------- docked beside the model, or a drawer that peeks from the bottom ---------- */
   var grab = sheet.querySelector(".st-grab");
@@ -301,8 +335,18 @@
     if (v) overview();
   }
   function overview() {
+    showScene();
     var cam = sheet.getAttribute("data-camera");
     if (cam) try { fire("pocketcity:fly", { camera: JSON.parse(cam), label: "The study" }); } catch (err) {}
+  }
+  /* some studied places are only on the model in one scene (the Montréal swings return each spring):
+     the sheet names that scene, and the study picks it from the page's own scene menu */
+  function showScene() {
+    var want = sheet.getAttribute("data-season"), menu = d.getElementById("event");
+    if (!want || !menu || menu.value === want) return;
+    if (![].some.call(menu.options, function (o) { return o.value === want; })) return;
+    menu.value = want;
+    menu.dispatchEvent(new Event("change", { bubbles: true }));
   }
   btn.addEventListener("click", function () { setOn(!on); });
 

@@ -47,27 +47,66 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 Ali Keyvanfar, M. Salim Ferwati, Arezou Shafaghat and Hasanuddin Lamit
 Sustainability 10(4), 1035 · 2018
 
-Planners want more people to walk instead of drive, but most walkability tools cover only a few variables. This study built the Path Walkability Assessment (PWA) index, which follows how pedestrians choose a route step by step (decision-tree making) and scores 92 physical and environmental variables in three layers: features, criteria and sub-criteria. It focuses on walking to shops. In Taman Universiti, Skudai, Malaysia, 120 residents were surveyed about their routes to three shopping centers 400–900 m apart, and the index graded each variable to show where the neighborhood’s paths fall short.
+Planners want more people to walk instead of drive, but most walkability tools cover only a few variables. This study built the Path Walkability Assessment (PWA) index, which follows how pedestrians choose a route step by step (decision-tree making) and scores 92 physical and environmental variables in three layers: features, criteria and sub-criteria. It focuses on walking to shops. In Taman Universiti, Skudai, Malaysia, 120 residents were surveyed about their routes to three shopping centers 400–900 m apart, and the index scored each variable for each center and for the neighborhood as a whole, to show where its paths fall short.
 
-- Model: Path Walkability Assessment (PWA) index: 92 variables
-- Method: Decision-tree making; survey of 120 residents
-- Place: Taman Universiti, Skudai, Malaysia
-- Finding: Each walkability variable graded for the routes to three shopping centers
+### What the experts found
 
-- [Read the paper](https://doi.org/10.3390/su10041035)
-- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-44)
+- Strongest: Across the neighborhood, the existence of pedestrian crossings scored highest (24.25%).
+- Flagged: Street surveillance scored lowest (4.82%), very poor; the paper calls for major improvement.
+- Why many drive: blocked and broken sidewalks, and stepping up and down along road shoulders, make walking to the shops awkward.
+- Note: For Shopping Center B, street-facing entrances had the strongest effect (24.19%).
 
-### Also set in this neighborhood
+### What they recommended
 
-- [A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method](https://arezoushafaghat.github.io/publications.html#pub-30). Ali Keyvanfar, Arezou Shafaghat and Hasanuddin Lamit (2018). Scientific Journal of Silesian University of Technology. Series Transport 100, 45–68 . doi:10.20858/sjsutst.2018.100.5 Its walkable-neighborhood (WIND) tool scored Taman Universiti 25.22, which it rates as fair.
-- [Application of the Path Walkability Index (PAWDEX) Model: A Case Study of Retail Walking Pattern Recognition in Taman University Skudai, Johor, Malaysia](https://arezoushafaghat.github.io/publications.html#pub-49). H. B. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, Mohd Hamdan Ahmad, T. A. Malik, Rosli Zin and Mohammadreza Yadollahi (2013). Advanced Science Letters 19(10), 3021–3024 . doi:10.1166/asl.2013.5067 An earlier study of retail walking patterns in the same neighborhood.
+- Direct much more funding to street surveillance, the neighborhood’s weakest item.
+- Use each variable’s grade to decide where to invest first, and to guide development, redevelopment and corrective work.
+
+### Her other studies of Taman Universiti
+
+- [A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method](https://arezoushafaghat.github.io/publications.html#pub-30): Keyvanfar, Shafaghat and Lamit (2018). Its walkable-neighborhood (WIND) tool scored Taman Universiti 25.22, rated fair.
+- [Application of the Path Walkability Index (PAWDEX) Model: A Case Study of Retail Walking Pattern Recognition in Taman University Skudai, Johor, Malaysia](https://arezoushafaghat.github.io/publications.html#pub-49): Lamit, Shafaghat, Abd. Majid, Keyvanfar and others (2013). An earlier study of retail walking in the same neighborhood.
+
+_Summary written for this site; the paper has the authors’ own abstract._
+
+### On the model
+
+Taman Universiti is a neighborhood of 2,500 households in Skudai, Malaysia. Its three large shopping centers, 400–900 m apart, are its focal points. The model shows the streets around Shopping Center A. Select a place to see it on the model.
+
+1. **Shopping Center A.** The study’s worked example, called Jusco in the paper: one of the three shopping centers residents were asked about walking to. (Paper, p. 9 and Fig. 5)
+2. **Shop-houses.** Many shop-houses work as small shops, competing with the big centers and drawing a fair share of walking trips. (Paper, p. 8)
+3. **Sidewalks.** Residents are unhappy with the neighborhood’s sidewalks: blocked or broken, with stepping up and down along road shoulders, so many drive to the shops. (Paper, p. 8)
+
+### Method
+
+**Variables.** 92 physical and environmental variables from a review of pedestrian indices and walkability tools, aimed at walking to shops, in three layers: 5 features, 11 criteria and 92 sub-criteria (Figure 3).
+
+**Survey.** 120 residents, chosen to represent the neighborhood’s 2,500 households, ranked the items in each group from most to least important for walking to each of the three shopping centers (Figure 2).
+
+**Decision tree.** Decision-tree making follows each resident’s choices layer by layer, from features down to sub-criteria.
+
+**Scores.** Rank counts become percentages for each center and for the neighborhood as a whole. For example, sense of safety and security scored 65.62% for Shopping Center A.
+
+**Grades.**
+
+- 25 to 30 Superior: pedestrian-friendly; only minor improvements, if any.
+- 20 to 25 Good: serves users well; minor improvements could make it superior.
+- 10 to 20 Fair: usable, but better facilities and amenities are needed.
+- 5 to 10 Poor: major improvement is probably needed.
+- below 5 Very poor: below standard; it should be improved.
 
 ### Figures
 
 - Figure 2. How route choice is modeled: residents walk from home along alternative paths to three shopping centers (A, B and C), and each path is assessed by decision-tree making. Image: https://arezoushafaghat.github.io/images/papers/taman-universiti/fig2.webp
 - Figure 3. Data collection and analysis: walkability variables sorted into three layers (features, criteria and sub-criteria) and combined into an overall neighborhood walkability score. Image: https://arezoushafaghat.github.io/images/papers/taman-universiti/fig3.webp
-- Figure 6. Regression of overall neighborhood walkability against walkability of the route to Shopping Center A (R² = 0.59). Image: https://arezoushafaghat.github.io/images/papers/taman-universiti/fig6.webp
+- Figure 6. Overall neighborhood walkability against the scores the paper labels Shopping Center A, with a rising trend line (R² = 0.59). Image: https://arezoushafaghat.github.io/images/papers/taman-universiti/fig6.webp
 
-Figures 2, 3 and 6 from Keyvanfar, Ferwati, Shafaghat and Lamit (2018), Sustainability 10(4), 1035, doi:10.3390/su10041035 , licensed CC BY 4.0 . Captions written for this site.
+Figures 2, 3 and 6 from Keyvanfar, Ferwati, Shafaghat and Lamit (2018), Sustainability 10(4), 1035, doi:10.3390/su10041035, licensed CC BY 4.0. Captions written for this site.
 
-_Summary written for this site; the paper has the authors’ own abstract._
+_The paper’s Figure 5, a map of the study area made from Google Maps, is not reproduced here._
+
+- [Read the paper](https://doi.org/10.3390/su10041035)
+- [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-44)
+
+### Cite
+
+Keyvanfar, A., Ferwati, M. S., Shafaghat, A., & Lamit, H. (2018). A path walkability assessment index model for evaluating and facilitating retail walking using decision-tree-making (DTM) method. Sustainability, 10 (4), 1035. https://doi.org/10.3390/su10041035

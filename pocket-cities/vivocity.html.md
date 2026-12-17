@@ -119,7 +119,7 @@ _Weights from Table I and scores from Table II of the paper. The number after ea
 
 - Figure 1. The tool’s hierarchy: public-art dimensions that support children’s development (eight sub-criteria, from motor skills to physical development) and public-art features for children (seven sub-criteria, from space shape and size to time and program). Image: https://arezoushafaghat.github.io/images/papers/vivocity/fig1.webp
 
-Figure 1 from Shafaghat, Keyvanfar and Rosli (2023), Architecture and Urban Planning 19(1), 17–28, doi:10.2478/aup-2023-0002 , licensed CC BY 4.0 . Captions written for this site.
+Figure 1 from Shafaghat, Keyvanfar and Rosli (2023), Architecture and Urban Planning 19(1), 17–28, doi:10.2478/aup-2023-0002, licensed CC BY 4.0. Captions written for this site.
 
 _The paper’s Figure 2, a plan and photos of the plaza credited to other sources, is not reproduced here. The numbered places on the model mark what it shows._
 
@@ -128,4 +128,4 @@ _The paper’s Figure 2, a plan and photos of the plaza credited to other source
 
 ### Cite
 
-Shafaghat, A., Keyvanfar, A., & Rosli, N. A. L. (2023). Urban plaza as a school for children: A decision support tool for the design of children inclusive urban plaza. Architecture and Urban Planning , 19 (1), 17–28. https://doi.org/10.2478/aup-2023-0002
+Shafaghat, A., Keyvanfar, A., & Rosli, N. A. L. (2023). Urban plaza as a school for children: A decision support tool for the design of children inclusive urban plaza. Architecture and Urban Planning, 19 (1), 17–28. https://doi.org/10.2478/aup-2023-0002
