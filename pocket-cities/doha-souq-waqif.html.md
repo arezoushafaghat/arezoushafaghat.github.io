@@ -71,10 +71,6 @@ Architecture carries culture as well as energy. This study asked how Doha’s di
 - The elements. The wind catcher was read as 82% Qatari and the traditional wooden roof as 96% Qatari; the pointed arch, the Islamic-pattern screen and the mashrabiya were read as Islamic.
 - For new streets. Traditional buildings provide clues for creating successful contemporary streets.
 
-### In the same project
-
-- [Mosques and affordable homes](https://arezoushafaghat.github.io/projects/mosques-and-affordable-homes.html): Two 2012 papers on community buildings in Malaysia
-
 _The model is drawn from OpenStreetMap and photographs; the heights of unmapped souq buildings and many façade details are illustrative._
 
 ### On the model

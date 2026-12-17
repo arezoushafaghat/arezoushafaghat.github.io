@@ -414,28 +414,6 @@ A Treatment Wetland Park Assessment Model for Evaluating Urban Ecosystem Stabili
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-23)
 
-Architecture  /  2012 · Malaysia · Community buildings
-
-### [Mosques and affordable homes](https://arezoushafaghat.github.io/projects/mosques-and-affordable-homes.html)
-
-How can mosques be assessed for social sustainability, and affordable homes built green?
-
-Related publications
-
-2012 · OIDA International Journal of Sustainable Development
-
-A Social Sustainable Assessment Model for Mosque Development in Malaysia
-
-[Full citation](https://arezoushafaghat.github.io/publications.html#pub-51)
-
-1 more record
-
-2012 · International Journal of Sustainable Development
-
-A Proposal for Prototype Package of Green Affordable Home: Using Fast Track Wall System
-
-[Full citation](https://arezoushafaghat.github.io/publications.html#pub-54)
-
 Urban research  /  2013–2018 · Walkability
 
 ### [Taman Universiti, Skudai](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)
