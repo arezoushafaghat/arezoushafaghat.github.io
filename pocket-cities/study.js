@@ -1,0 +1,324 @@
+/* The study layer on a Pocket City case-study page.
+   The paper's reading of the site is drawn onto the live model: zone bands on the ground, numbered
+   places on poles, and the grade on a plaque. Beside the model, the study sheet holds the findings,
+   the scores, the method and the paper's own figures.
+   Anchors are world points in the model's metres (x east, y north, z up). The page script sends
+   `pocketcity:frame` with the camera of every frame it draws, so the overlay is projected with the
+   same camera as the picture under it and stays registered while the camera moves.
+   `pocketcity:fly` asks the page to move the camera; `pocketcity:redraw` asks it for a fresh frame. */
+(function () {
+  "use strict";
+  var d = document, sheet = d.getElementById("study"), layer = d.getElementById("studyLayer"),
+      btn = d.getElementById("studyBtn"), stage = d.getElementById("stage");
+  if (!sheet || !layer || !btn || !stage) return;
+
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var dockQuery = matchMedia("(min-width: 1180px)");
+  var K = Math.sqrt(1.5), frame = null, on = false, current = null, KEY = "pocketcity.study";
+  var $$ = function (sel, root) { return [].slice.call((root || d).querySelectorAll(sel)); };
+  var nums = function (s) { return String(s).split(",").map(Number); };
+  var fire = function (name, detail) { dispatchEvent(new CustomEvent(name, { detail: detail })); };
+
+  /* ---------- projection: the same orthographic camera the painter uses ---------- */
+  function basis(c) {
+    var t = c.yaw * Math.PI / 180, p = Math.max(6, Math.min(78, c.pitch)) * Math.PI / 180;
+    var ct = Math.cos(t), st = Math.sin(t), cp = Math.cos(p), sp = Math.sin(p);
+    return { R0: -st, R1: ct, D0: sp * ct, D1: sp * st, D2: -cp, vy: cp * st, pitch: p * 180 / Math.PI };
+  }
+  function project(f, b, p) {
+    var c = f.camera, ppu = Math.min(f.width / 302, f.height / 202) * c.zoom;
+    var ox = f.width / ppu * 0.5 - K * (c.x * b.R0 + c.y * b.R1);
+    var oy = f.height / ppu * 0.5 - K * (c.x * b.D0 + c.y * b.D1 + c.z * b.D2);
+    return [(K * (p[0] * b.R0 + p[1] * b.R1) + ox) * ppu, (K * (p[0] * b.D0 + p[1] * b.D1 + p[2] * b.D2) + oy) * ppu];
+  }
+  /* a ground band: the centre line offset half its width to each side, on the ground plane */
+  function band(line, w) {
+    var a = [], z = [], n = line.length;
+    for (var i = 0; i < n; i++) {
+      var p = line[Math.max(0, i - 1)], q = line[Math.min(n - 1, i + 1)];
+      var dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy) || 1, nx = -dy / l * w / 2, ny = dx / l * w / 2;
+      a.push([line[i][0] + nx, line[i][1] + ny, 0.25]); z.unshift([line[i][0] - nx, line[i][1] - ny, 0.25]);
+    }
+    return a.concat(z);
+  }
+  var smooth = function (e0, e1, x) { var t = Math.max(0, Math.min(1, (x - e0) / (e1 - e0))); return t * t * (3 - 2 * t); };
+
+  /* ---------- the overlay's parts ---------- */
+  var bands = $$(".sl-band", layer).map(function (el) {
+    return { el: el, line: el.getAttribute("data-line").split(";").map(nums), w: +el.getAttribute("data-w") || 8, face: el.getAttribute("data-face") };
+  });
+  var anchors = $$("[data-at]", layer).map(function (el) {
+    return { el: el, at: nums(el.getAttribute("data-at")), lift: +el.getAttribute("data-lift") || 30, face: el.getAttribute("data-face"),
+             flag: el.querySelector(".sl-flag"), id: el.getAttribute("data-id"), centred: el.classList.contains("sl-plaque"), w: 0, h: 0 };
+  });
+  var card = layer.querySelector(".sl-card"), figView = layer.querySelector(".sl-fig");
+  var places = $$("[data-pin]", sheet);
+
+  function measure() { anchors.forEach(function (a) { if (a.flag) { a.w = a.flag.offsetWidth; a.h = a.flag.offsetHeight; } }); }
+
+  function place() {
+    if (!on || !frame) return;
+    var f = frame, b = basis(f.camera), W = f.width, H = f.height, high = smooth(52, 64, b.pitch);
+    /* a band behind the mall from this side would be drawn over it, so it fades out until the camera faces it */
+    var seen = { n: Math.max(high, smooth(-0.04, 0.2, b.vy)), s: Math.max(high, smooth(-0.04, 0.2, -b.vy)) };
+    bands.forEach(function (o) {
+      var pts = band(o.line, o.w).map(function (p) { return project(f, b, p); });
+      o.el.setAttribute("d", "M" + pts.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L") + "Z");
+      o.el.style.opacity = o.face ? seen[o.face] : 1;
+    });
+    /* first where every anchor falls, then the labels: each keeps off the labels already placed, the camera
+       tools and compass in the stage's corner, and the other places' anchor points and the foot of their poles */
+    tools = [];
+    var sr = stage.getBoundingClientRect();
+    [].slice.call(stage.querySelectorAll(".tools,.compass")).forEach(function (t) {
+      var q = t.getBoundingClientRect();
+      if (q.width) tools.push({ l: q.left - sr.left, t: q.top - sr.top, r: q.right - sr.left, b: q.bottom - sr.top });
+    });
+    anchors.forEach(function (a) {
+      var s = project(f, b, a.at);
+      a.x = s[0]; a.y = s[1]; a.in = a.x > -4 && a.x < W + 4 && a.y > 24 && a.y < H + 2;
+      a.el.classList.toggle("is-off", !a.in);
+      a.el.classList.toggle("is-far", !!a.face && seen[a.face] < 0.5);
+    });
+    var taken = tools.slice();
+    var hits = function (r, list) { return list.some(function (o) { return r.l < o.r + 4 && r.r > o.l - 4 && r.t < o.b + 3 && r.b > o.t - 3; }); };
+    /* the grade plaque first, so it always keeps its place; then the numbered places, which give way.
+       Poles are shorter on a small stage. */
+    var scale = Math.max(0.62, Math.min(1, H / 600));
+    anchors.filter(function (a) { return a.centred; }).concat(anchors.filter(function (a) { return !a.centred; })).forEach(function (a) {
+      if (!a.in) return;
+      var x = a.x, y = a.y, lift = Math.round(a.lift * scale), mini = false, flip = false;
+      var feet = anchors.filter(function (o) { return o !== a && o.in; }).map(function (o) { return { l: o.x - 4, t: o.y - Math.min(o.lift, 22), r: o.x + 4, b: o.y + 5 }; });
+      if (a.flag) {
+        /* the label goes right of its pole, else left, else one or two rows higher; when no place fits the
+           words, the number alone tries the same places; only if that fails too does it stay where it is */
+        var step = a.h + 6, base = lift,
+            tries = a.centred ? [[0, 0], [1, 0], [-1, 0], [2, 0], [3, 0]] : [[0, 0], [0, 1], [1, 0], [1, 1], [2, 0], [2, 1]];
+        var fit = function (w) {
+          for (var k = 0; k < tries.length; k++) {
+            var L = base + tries[k][0] * step, left = tries[k][1] === 1;
+            if (L < 12) continue;
+            var l0 = a.centred ? x - w / 2 : left ? x + 13 - w : x - 13;
+            var r = { l: l0, t: y - L - a.h, r: l0 + w, b: y - L }, pole = { l: x - 1, t: y - L, r: x + 1, b: y - 6 };
+            if (r.l < 2 || r.r > W - 2 || r.t < 2 || hits(r, taken) || hits(r, feet) || hits(pole, taken)) continue;
+            lift = L; flip = left; taken.push(r); return true;
+          }
+          return false;
+        };
+        if (!fit(a.w)) {
+          mini = !a.centred && fit(26);
+          if (!mini) {
+            mini = !a.centred;
+            taken.push({ l: x - 13, t: y - lift - a.h, r: x - 13 + (mini ? 26 : a.w), b: y - lift });
+          }
+        }
+        taken.push({ l: x - 2, t: y - lift, r: x + 2, b: y });   /* its pole, so later labels keep off it */
+      }
+      a.el.classList.toggle("is-mini", mini);
+      a.el.classList.toggle("is-flip", flip);
+      a.el.style.setProperty("--lift", lift + "px");
+      a.el.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
+      a.top = y - lift - a.h;
+    });
+    placeCard();
+  }
+  var tools = [];
+
+  function placeCard() {
+    if (!card || card.hidden || !current) return;
+    var a = anchors.filter(function (o) { return o.id === current; })[0];
+    if (!a || a.el.classList.contains("is-off")) { card.classList.add("is-adrift"); return; }
+    card.classList.remove("is-adrift");
+    var W = frame.width, H = frame.height, cw = card.offsetWidth, ch = card.offsetHeight;
+    /* above its label if there is room, else below its anchor; slid sideways off the camera tools */
+    var x = Math.max(10, Math.min(W - cw - 10, a.x - 24)), y = a.top - ch - 10;
+    if (y < 10) y = Math.min(H - ch - 10, a.y + 16);
+    y = Math.max(10, y);
+    tools.forEach(function (t) {
+      if (x < t.r + 8 && x + cw > t.l - 8 && y < t.b + 8 && y + ch > t.t - 8) x = Math.max(10, t.l - 8 - cw);
+    });
+    card.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
+  }
+
+  addEventListener("pocketcity:frame", function (e) { frame = e.detail; place(); });
+
+  /* ---------- places: a pin on the model and its line in the sheet are one thing ---------- */
+  function placeData(id) { return places.filter(function (li) { return li.getAttribute("data-pin") === id; })[0]; }
+  function select(id, fly) {
+    current = id;
+    var li = placeData(id), a = anchors.filter(function (o) { return o.id === id; })[0];
+    anchors.forEach(function (o) { o.el.classList.toggle("is-on", o.id === id); });
+    places.forEach(function (p) { var b = p.querySelector("button"); if (b) b.setAttribute("aria-pressed", String(p === li)); });
+    if (card && li) {
+      card.querySelector(".sl-card-n").textContent = li.getAttribute("data-n") || "";
+      card.querySelector(".sl-card-t").textContent = li.querySelector(".st-pl-t").textContent;
+      card.querySelector(".sl-card-x").textContent = li.querySelector(".st-pl-x").textContent;
+      card.querySelector(".sl-card-r").textContent = li.getAttribute("data-ref") || "";
+      card.hidden = false; placeCard();
+    }
+    if (fly && a && a.el.getAttribute("data-cam")) {
+      try { fire("pocketcity:fly", { camera: JSON.parse(a.el.getAttribute("data-cam")), label: li ? li.querySelector(".st-pl-t").textContent : "" }); } catch (err) {}
+    } else fire("pocketcity:redraw");
+  }
+  function closeCard() {
+    if (!card || card.hidden) return;
+    card.hidden = true; current = null;
+    anchors.forEach(function (o) { o.el.classList.remove("is-on"); });
+    places.forEach(function (p) { var b = p.querySelector("button"); if (b) b.setAttribute("aria-pressed", "false"); });
+  }
+  anchors.forEach(function (a) {
+    if (!a.flag) return;
+    a.flag.addEventListener("click", function () {
+      if (a.el.hasAttribute("data-tab")) { openSheet(); selectTab(a.el.getAttribute("data-tab")); return; }
+      if (current === a.id) { closeCard(); return; }
+      select(a.id, true);
+    });
+  });
+  places.forEach(function (li) {
+    var b = li.querySelector("button");
+    if (b) b.addEventListener("click", function () {
+      var id = li.getAttribute("data-pin");
+      if (current === id) { closeCard(); return; }
+      select(id, true);
+      if (!docked()) setDrawer("peek");
+    });
+  });
+  if (card) card.querySelector(".sl-card-close").addEventListener("click", function () {
+    var id = current; closeCard();
+    var a = anchors.filter(function (o) { return o.id === id; })[0];
+    if (a && a.flag && !a.el.classList.contains("is-off")) a.flag.focus();
+  });
+
+  /* ---------- the sheet: tabs ---------- */
+  var tabs = $$("[role=tab]", sheet), panels = tabs.map(function (t) { return d.getElementById(t.getAttribute("aria-controls")); });
+  function selectTab(name, focus) {
+    var i = Math.max(0, tabs.map(function (t) { return t.getAttribute("data-tab"); }).indexOf(name));
+    tabs.forEach(function (t, k) { var o = k === i; t.setAttribute("aria-selected", String(o)); t.tabIndex = o ? 0 : -1; panels[k].hidden = !o; });
+    var body = sheet.querySelector(".st-body"); if (body) body.scrollTop = 0;
+    if (focus) tabs[i].focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { selectTab(t.getAttribute("data-tab")); });
+    t.addEventListener("keydown", function (e) {
+      var n = tabs.length, j = e.key === "ArrowRight" ? (i + 1) % n : e.key === "ArrowLeft" ? (i - 1 + n) % n : e.key === "Home" ? 0 : e.key === "End" ? n - 1 : -1;
+      if (j > -1) { e.preventDefault(); selectTab(tabs[j].getAttribute("data-tab"), true); }
+    });
+  });
+  $$("[data-goto]", sheet).forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); selectTab(a.getAttribute("data-goto"), true); });
+  });
+
+  /* ---------- the score rows: one tab stop, arrows move, hover and focus show the numbers ---------- */
+  var rows = $$(".st-row", sheet), tip = sheet.querySelector(".st-tip");
+  function showTip(r) {
+    if (!tip) return;
+    tip.querySelector("strong").textContent = r.getAttribute("data-tip");
+    tip.querySelector("span").textContent = r.getAttribute("data-sub");
+    tip.hidden = false;   /* shown first: a hidden element has no offset parent to measure from */
+    var host = tip.offsetParent || sheet, hr = host.getBoundingClientRect(), bar = (r.querySelector(".st-bar") || r).getBoundingClientRect();
+    var x = Math.min(hr.width - tip.offsetWidth - 8, Math.max(8, bar.left - hr.left));
+    tip.style.transform = "translate3d(" + x.toFixed(0) + "px," + (bar.top - hr.top + host.scrollTop - tip.offsetHeight - 8).toFixed(0) + "px,0)";
+  }
+  function hideTip() { if (tip) tip.hidden = true; }
+  rows.forEach(function (r, i) {
+    r.tabIndex = i === 0 ? 0 : -1;
+    r.addEventListener("pointerenter", function () { showTip(r); });
+    r.addEventListener("pointerleave", hideTip);
+    r.addEventListener("focus", function () { showTip(r); });
+    r.addEventListener("blur", hideTip);
+    r.addEventListener("keydown", function (e) {
+      var j = e.key === "ArrowDown" ? i + 1 : e.key === "ArrowUp" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? rows.length - 1 : -2;
+      if (j < -1) return; e.preventDefault(); j = Math.max(0, Math.min(rows.length - 1, j));
+      r.tabIndex = -1; rows[j].tabIndex = 0; rows[j].focus();
+    });
+  });
+
+  /* ---------- the citation ---------- */
+  $$("[data-copy]", sheet).forEach(function (b) {
+    b.addEventListener("click", function () {
+      var src = d.getElementById(b.getAttribute("data-copy")), text = src ? src.textContent.replace(/\s+/g, " ").trim() : "";
+      var done = function () { var o = b.textContent; b.textContent = "Copied"; setTimeout(function () { b.textContent = o; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () {});
+    });
+  });
+
+  /* ---------- the paper's figures, shown over the model ---------- */
+  var figOpener = null;
+  function openFig(src, alt, cap, opener) {
+    if (!figView) return;
+    figOpener = opener || null;
+    var img = figView.querySelector("img"); img.src = src; img.alt = alt || "";
+    figView.querySelector(".sl-fig-cap").replaceChildren(cap.cloneNode(true));
+    figView.querySelector(".sl-fig-full").href = src;
+    figView.hidden = false; layer.classList.add("is-fig"); figView.querySelector(".sl-fig-close").focus();
+  }
+  function closeFig() { if (!figView || figView.hidden) return; figView.hidden = true; layer.classList.remove("is-fig"); if (figOpener) figOpener.focus(); }
+  $$("[data-fig]", sheet).forEach(function (b) {
+    b.addEventListener("click", function () {
+      var fig = b.closest("figure"), im = fig && fig.querySelector("img");
+      if (!on) setOn(true);
+      if (!docked()) setDrawer("peek");
+      openFig(b.getAttribute("data-fig"), im ? im.alt : "", fig.querySelector("figcaption"), b);
+    });
+  });
+  if (figView) figView.querySelector(".sl-fig-close").addEventListener("click", closeFig);
+
+  /* ---------- docked beside the model, or a drawer that peeks from the bottom ---------- */
+  var grab = sheet.querySelector(".st-grab");
+  function docked() { return dockQuery.matches; }
+  function setDrawer(state) {
+    sheet.setAttribute("data-state", state);
+    if (grab) { grab.setAttribute("aria-expanded", String(state === "open")); grab.setAttribute("aria-label", state === "open" ? "Close the study" : "Open the study"); }
+    sizes();
+  }
+  function openSheet() { if (!on) setOn(true); if (!docked()) setDrawer("open"); }
+  if (grab) grab.addEventListener("click", function () { setDrawer(sheet.getAttribute("data-state") === "open" ? "peek" : "open"); });
+  var hide = sheet.querySelector(".st-hide");
+  if (hide) hide.addEventListener("click", function () { if (docked()) setOn(false); else setDrawer("peek"); btn.focus(); });
+
+  function sizes() {
+    var foot = d.querySelector(".foot"), peek = sheet.querySelector(".st-peek");
+    d.body.style.setProperty("--st-foot", (foot ? foot.offsetHeight : 0) + "px");
+    d.body.style.setProperty("--st-peek", (on && !docked() && peek ? peek.offsetHeight : 0) + "px");
+    d.body.classList.toggle("study-docked", on && docked());
+    d.body.classList.toggle("study-drawer", on && !docked());
+    measure();
+    fire("pocketcity:redraw");
+  }
+  (dockQuery.addEventListener ? dockQuery.addEventListener("change", sizes) : dockQuery.addListener(sizes));
+  addEventListener("resize", function () { measure(); });
+
+  /* ---------- on and off; the choice is remembered on this device ---------- */
+  function setOn(v, init) {
+    on = v;
+    btn.setAttribute("aria-pressed", String(v));
+    sheet.hidden = !v; layer.hidden = !v;
+    d.body.classList.toggle("study-on", v);
+    if (!v) { closeCard(); closeFig(); hideTip(); }
+    if (!init) { try { localStorage.setItem(KEY, v ? "on" : "off"); } catch (err) {} }
+    if (v && !docked() && !sheet.getAttribute("data-state")) sheet.setAttribute("data-state", "peek");
+    sizes();
+    if (v) overview();
+  }
+  function overview() {
+    var cam = sheet.getAttribute("data-camera");
+    if (cam) try { fire("pocketcity:fly", { camera: JSON.parse(cam), label: "The study" }); } catch (err) {}
+  }
+  btn.addEventListener("click", function () { setOn(!on); });
+
+  d.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape" || !on) return;
+    if (figView && !figView.hidden) { e.preventDefault(); closeFig(); return; }
+    if (card && !card.hidden) { e.preventDefault(); var id = current; closeCard(); var a = anchors.filter(function (o) { return o.id === id; })[0]; if (a && a.flag) a.flag.focus(); return; }
+    if (!docked() && sheet.getAttribute("data-state") === "open") { e.preventDefault(); setDrawer("peek"); if (grab) grab.focus(); }
+  });
+
+  /* ---------- start ---------- */
+  var saved = null; try { saved = localStorage.getItem(KEY); } catch (err) {}
+  var h = location.hash, wanted = /^#(study|paper|figures|scores|method)$/.test(h);
+  if (h === "#figures" || h === "#method") selectTab("method"); else if (h === "#scores") selectTab("scores");
+  setDrawer(wanted && !docked() ? "open" : "peek");
+  setOn(wanted || saved !== "off", true);
+  if (h === "#figures") { var fg = d.getElementById("st-figure"); if (fg) fg.scrollIntoView({ block: "start" }); }
+  if (reduce) layer.classList.add("is-still");
+})();
