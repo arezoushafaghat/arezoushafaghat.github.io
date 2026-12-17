@@ -24,7 +24,7 @@ Her study of identity in Doha surveyed four districts: Pearl-Qatar, Souq Waqif, 
 
 ### On her website
 
-One of twelve architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Architecture projects](https://arezoushafaghat.github.io/projects.html#architecture) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-40)
+One of twelve architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-40)
 
 ### Souq Waqif
 
@@ -119,7 +119,7 @@ Figures from Ferwati et al. (2020), ACE: Architecture, City and Environment, ope
 
 - [Read the paper](https://doi.org/10.5821/ace.14.42.8362)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-40)
-- [Architecture projects](https://arezoushafaghat.github.io/projects.html#architecture)
+- [Architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif)
 
 ### Cite
 

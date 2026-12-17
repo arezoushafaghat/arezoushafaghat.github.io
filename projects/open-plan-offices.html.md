@@ -30,7 +30,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/projects.html#architecture) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of twelve architecture and construction management projects. [All architecture projects](https://arezoushafaghat.github.io/research.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 

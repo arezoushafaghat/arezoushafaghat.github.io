@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-16.
+> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
 # Ten Atlanta playgrounds
 
@@ -100,7 +100,7 @@ A neighbourhood playground in West End Park, at 1111 Oak Street SW.
 
 [Explore the model of West End Park](https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html)
 
-[Back to playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)[Other case studies](https://arezoushafaghat.github.io/projects.html#places)
+[Back to playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)[Other case studies](https://arezoushafaghat.github.io/research.html#site-atlanta-playgrounds)
 
 ## About the models
 

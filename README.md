@@ -7,9 +7,9 @@ Extract the entire ZIP into one folder and open index.html. To publish, copy the
 The header offers Research, Publications, Projects, Teaching and About. The logo leads home. Site map is in the header on desktop and inside Menu on phones. The same links at the foot of each main page work without JavaScript.
 
 - index.html opens with selected projects, the linked dashboard and Figure 1. It includes the six fields, platform screenshots, drawings, profile, calls and correspondence.
-- research.html contains the research program and case studies. fields.html has the discipline profiles. scales.html contains the scale viewer, globe and exchange map.
+- research.html opens with the research projects gallery: 22 projects, filtered as Urban research (10), Architecture (6) and Construction management (6). Each row has its picture, its question, its related papers and, for the urban case studies, the finding. The research program (statement, methods, data-center papers, funding, figures) follows below it. fields.html has the discipline profiles. scales.html contains the scale viewer, globe and exchange map.
 - publications.html contains the bibliography. Open Visual publication index for the regroupable symbols. On phones, Filters and sort reveals additional controls. special-issues.html lists calls, past issues and editorial roles.
-- projects.html links to collections at #places, #playgrounds and #tools. platforms.html includes descriptions and links to live software. inventions.html lists patent filings and recognition.
+- projects.html only forwards old links: no fragment goes to research.html, #places to research.html#urban, #architecture and #construction-management to the matching filter, #playgrounds to atlanta-playgrounds.html#models and #tools to teaching.html#tools. The games and tools list is at teaching.html#tools. platforms.html includes descriptions and links to live software. inventions.html lists patent filings and recognition.
 - atlanta-playgrounds.html#models and #playgrounds reach the gallery. #study and #model-notes explain the study and the limits of the reconstructions. The models link to their gallery and adjacent places in gallery order.
 - teaching.html links courses to exchange programs and tools. about.html includes the academic profile, credentials, positions, honors, service and international footprint.
 
@@ -94,7 +94,7 @@ The site requests DM Sans from Google Fonts. Local fallback fonts keep it readab
 - On Publications, switch Order to "Most cited first" and back, combine a search with a theme and an authorship filter, then clear the filters and check that the full list returns.
 - On the scales page, follow the six scale links, choose a place on the planet and try the exchange map. With reduced motion enabled, the illustration should change without zooming.
 - Follow each numbered marker in Figure 1 on the research page and return from the matching reference.
-- Open each of the twelve projects from the Architecture and Construction management tabs of `projects.html`: click each numbered place, open each study tab, drag and zoom the drawing, and step through the projects with the header arrows.
+- Open each of the twelve projects from the Architecture and Construction management filters on `research.html`: click each numbered place, open each study tab, drag and zoom the drawing, and step through the projects with the header arrows.
 - Open each case-study place from `research.html#places`: turn it, switch a season, open its field notes, then follow "All places" back.
 - On each case-study model, click each numbered place and the grade plaque, open each study tab, open a figure and close it with Escape, open a place’s photo where it has one (Muar’s Tanjung Emas, Al Wakrah’s three places), then switch "The study" off and on. Check a laptop (1366 × 768), a tablet (1024 wide) and a phone width: no label should cover another, and a place’s note should not cover the place.
 - Try the skip link, the phone menu and the page links with a keyboard. Check that the PDF opens from each page.
@@ -137,3 +137,12 @@ An outside audit (17 December 2026) led to these changes; keep them when editing
 - **Credit line:** the line at the foot of every drawing and model is 11 px (10.5 px on phones, where it may wrap to two lines and the scale beside it is hidden). The page is a column, so the drawing or model takes whatever height is left.
 - **Records:** three papers where she is second in the byline (Jurnal Teknologi 2014, Malaysian Journal of Civil Engineering 2017, SEPKA-ISEED 2016) are tagged second author, so she is first, second or corresponding author on 57 of the 89. The 2016 ceramic-waste paper keeps the spelling “Shafegat”, as its library records print it.
 
+
+## Research projects gallery (December 2026)
+
+The menu is Research projects, Teaching, About and Find papers. The structure came from a ChatGPT review; three changes were kept from it: the research program stays open below the gallery, the home page keeps its A² Learning Studio and Conitage tiles, and the patent count stays at eight.
+
+- **Where it lives.** The gallery is the first section of `research.html` (`section#research.rp-gallery`). Its styles are in `assets/portfolio.css`; `assets/portfolio.js` runs the filters, the old addresses (`#places`, `#urban`, `#architecture`, `#construction-management`, `#site-…`) and focus on return.
+- **Adding a project.** Copy an `article.rp-row`, give it `id="site-NAME"` and `data-area` (`urban`, `architecture` or `construction-management`), then set its picture, tag line, question, finding (urban case studies) and related papers. Update the count in its filter chip. Add `<a class="rp-lift" href="research.html#site-NAME">Project · NAME</a>` after the paper's badges in `publications.html`, add a `ListItem` to the `ItemList` in the head of `research.html`, and point the project page's back links at `research.html#site-NAME`. Then run `python tools/ai_files.py`.
+- **Paper labels.** Each related paper shows "year · venue", the title and its DOI, as recorded in `publications.html`. When a record changes there, change the row too.
+- **Games and tools** are the `#tools` section of `teaching.html`; the full descriptions stay on `platforms.html`.

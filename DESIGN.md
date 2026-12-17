@@ -28,5 +28,13 @@ Architecture and Construction management are picture-tile grids like Urban case 
 - The study drawer (below 1180 px) is one scroll container; only the close button stays fixed, in the top corner.
 - The Move pad is a 3 × 3 grid of 40 px buttons under the camera tools, in the tools’ own border and shadow.
 - The credit line under drawings and models is 11 px mono (10.5 px on phones, wrapping); the page is a flex column of header, workspace and credit line.
-- On phones the Projects tabs sit in two columns, the last across both, and wrap only between words.
+- On phones the research filters sit in two columns and wrap only between words.
 
+
+## Research projects gallery (December 2026)
+
+- One list, not separate tabs: a row is the picture (with a Drawing, 3D model or 10 models label), the copy (field / year · topic in sentence case, title, the research question, the finding for urban case studies, the open cue) and a sources column of related papers. The sources column sits beside the copy on laptops and under it on phones, on a soft `#f1f5f0` card with no colored edge.
+- The finding line is 0.95rem in the muted green-gray `#475f59`, under the question, at most 62 characters wide.
+- Arrows are the site's own SVG icons: `g-ne` on links to other pages and sites, `g-down` on jumps within the page. No text arrows.
+- Page headings carry no eyebrow label; the breadcrumb sits at the top of the page.
+- Below the gallery come the notes on how the places are drawn, then the research program header with the spiral drawing.

@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-16.
+> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
 
 # Teaching
 
@@ -14,6 +14,54 @@ I teach data, risk and sustainability through cases and projects. Students recei
 8. **Postgraduate** Thesis supervision
 
 Kennesaw State University  University of Technology Malaysia
+
+## Games & tools
+
+Co-developed with Dr. Ali Keyvanfar; EVNN-DC and NanoLCA-DT also with Dr. Da Hu.
+
+### A² Learning Studio
+
+[Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [About the studio](https://arezoushafaghat.github.io/platforms.html#a2)
+
+[### BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html)
+
+Plan a job site and schedule work while managing cost and safety.
+
+[Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html) [Details](https://arezoushafaghat.github.io/platforms.html#buildsim)
+
+[### NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html)
+
+Take a professional role and respond to crises at a data center.
+
+[Launch NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#nexus)
+
+[### EVNN-DC Decision Lab](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html)
+
+Compare data-center investments under uncertainty.
+
+[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#evnn)
+
+### Safety, heritage and materials
+
+[### Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
+
+Inspect a virtual site and choose risk controls. A Google account is required.
+
+[Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
+
+[### Conitage](https://conitage.org/)
+
+Explore the history of construction across cultures.
+
+[Visit Conitage](https://conitage.org/) [Details](https://arezoushafaghat.github.io/platforms.html#conitage)
+
+[### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
+
+Research prototype for low-carbon concrete. Explore the design and the checks it supports.
+
+[Read about the prototype](https://arezoushafaghat.github.io/platforms.html#nanolca)
+
+[Research on game-based safety training](https://arezoushafaghat.github.io/research.html#site-safety-training-games)
 
 ## Approach
 

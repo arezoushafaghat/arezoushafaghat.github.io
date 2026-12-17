@@ -23,7 +23,7 @@ BASE = 'https://arezoushafaghat.github.io/'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 ORDER = ['index.html', 'about.html', 'research.html', 'fields.html', 'publications.html', 'special-issues.html',
-         'inventions.html', 'projects.html', 'atlanta-playgrounds.html', 'platforms.html', 'teaching.html', 'scales.html']
+         'inventions.html', 'atlanta-playgrounds.html', 'platforms.html', 'teaching.html', 'scales.html']
 GUIDE_HEAD = """# Arezou Shafaghat, Ph.D.
 
 > Research Scientist at Kennesaw State University in Georgia, USA. Trained as an architect and urban designer, she studies the sustainable built environment at every scale, from self-healing concrete to the AI data centers behind today's digital infrastructure.
@@ -97,6 +97,12 @@ def page_md(rel):
         el.decompose()
     for img in main.find_all('img'):
         if not (img.get('alt') or '').strip(): img.decompose()
+    for a in main.select('a.rp-visit'):   # research gallery rows: link the project title; drop the picture label and the "Explore" cue
+        for x in a.select('.rp-format, .rp-go'): x.decompose()
+        h = a.find(['h2', 'h3'])
+        if h:
+            link = soup.new_tag('a', href=a.get('href')); link.string = h.get_text(' ', strip=True); h.clear(); h.append(link)
+        a.unwrap()
     absolutize(main, rel)
     space_inline(main)
     body = markdownify(str(main), heading_style='ATX', bullets='-', strip=['span'])
@@ -257,7 +263,7 @@ def main():
     os.chdir(ROOT)
     models = sorted('pocket-cities/' + f for f in os.listdir('pocket-cities') if f.endswith('.html'))
     models += sorted('projects/' + f for f in os.listdir('projects') if f.endswith('.html'))
-    extra = sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ORDER and f != '404.html')
+    extra = sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ORDER and f not in ('404.html', 'projects.html'))   # projects.html only forwards old links
     pages, made = ORDER + extra, {}
     for rel in pages + models:
         md, title, desc = (model_md if rel.startswith('pocket-cities/') else project_md if rel.startswith('projects/') else page_md)(rel)

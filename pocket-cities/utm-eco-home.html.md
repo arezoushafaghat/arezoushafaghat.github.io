@@ -24,7 +24,7 @@ Her drone studies used the UTM Eco-Home as their test building: 900 photos of it
 
 ### On her website
 
-One of twelve architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/projects.html#construction-management) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
+One of twelve architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
 
 ### Where it stands
 
@@ -107,7 +107,7 @@ _The two drone papers are published by Springer and SAGE and are not open access
 
 - [Read the paper](https://doi.org/10.1007/s40999-021-00665-1)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-11)
-- [Construction management projects](https://arezoushafaghat.github.io/projects.html#construction-management)
+- [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home)
 
 ### Cite
 

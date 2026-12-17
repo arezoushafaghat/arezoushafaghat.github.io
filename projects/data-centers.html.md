@@ -34,7 +34,7 @@ Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, open access under 
 
 ### On her website
 
-One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#construction-management) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of twelve architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
