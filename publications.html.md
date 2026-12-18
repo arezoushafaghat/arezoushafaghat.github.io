@@ -174,5 +174,6 @@ These eight items appear on my Google Scholar profile but not in my CV’s list.
 ## Other writing
 
 1. 2025 How Can MBAs Shape the Future of Sustainable Architecture? Short monograph, Ray C. Anderson Center for Sustainable Business, Scheller College of Business, Georgia Institute of Technology, January 17, 2025. Written after a tour of the Kendeda Building for Innovative Sustainable Design. [scheller.gatech.edu](https://www.scheller.gatech.edu/news/ray-c-anderson-center-for-sustainable-business/how-can-mbas-shape-the-future-of-sustainable-architecture.html) [Featured · Construction business administration](https://arezoushafaghat.github.io/research.html#site-mba-monograph)
+2. 2005 Principles and Fundamentals of Perspective (اصول و مبانی پرسپکتیو). Persian translation of John Montague’s *Basic Perspective Drawing*, with Kourosh Mahmoudi. Shahrab; third edition 2005–06, fifth printing 2018; 252 pages; ISBN 978-964-314-218-6. Also published as *Principles and Fundamentals of Perspective and Rendering in Architecture*.
 
 For current citation data, see [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-6439-936X)
