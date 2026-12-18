@@ -173,4 +173,4 @@ Each dot marks how far an initiative reached: student teams, one course, several
 4. Online Course Development, University of Technology Malaysia / OpenLearning.com 2017
 5. Supervisory Self-Assessment (2016) and Supervisory Orientation (2015) courses, University of Technology Malaysia 2015–2016
 
-Kennesaw State University  University of Technology Malaysia  Georgia Tech Each dot marks the year a program was completed.
+Kennesaw State University  University of Technology Malaysia  Georgia Tech Each dot marks the year listed for that program.

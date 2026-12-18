@@ -2690,3 +2690,72 @@
   bar.hidden = false;
   apply('all');
 })();
+
+/* v56 About. Certifications: the issuer key highlights that issuer's badges; hovering a badge previews it. */
+(function () {
+  var root = document.querySelector('[data-badges]');
+  if (!root) return;
+  var keys = Array.prototype.slice.call(root.querySelectorAll('.badges__k'));
+  var badges = Array.prototype.slice.call(root.querySelectorAll('.badge'));
+  var pinned = null;
+  function show(id) {
+    badges.forEach(function (b) { b.classList.toggle('is-dim', !!id && b.getAttribute('data-issuer') !== id); });
+  }
+  function pin(id) {
+    pinned = id;
+    show(id);
+    keys.forEach(function (k) { k.setAttribute('aria-pressed', k.getAttribute('data-issuer') === id ? 'true' : 'false'); });
+  }
+  keys.forEach(function (k) {
+    k.addEventListener('click', function () { var id = k.getAttribute('data-issuer'); pin(pinned === id ? null : id); });
+  });
+  badges.forEach(function (b) {
+    b.addEventListener('mouseenter', function () { if (!pinned) show(b.getAttribute('data-issuer')); });
+    b.addEventListener('mouseleave', function () { if (!pinned) show(null); });
+  });
+  root.querySelector('.badges__keys').hidden = false;
+})();
+
+/* v56 About. Awards and honors: type chips filter the Isotype strip and the list; a symbol jumps to its entry. */
+(function () {
+  var root = document.querySelector('[data-honors]');
+  if (!root) return;
+  var bar = root.querySelector('.hon__bar');
+  var status = root.querySelector('.hon__status');
+  var btns = Array.prototype.slice.call(bar.querySelectorAll('button[data-g]'));
+  var toks = Array.prototype.slice.call(root.querySelectorAll('.awc__u'));
+  var items = Array.prototype.slice.call(root.querySelectorAll('.dated > li[data-g]'));
+  function apply(g) {
+    var n = 0, label = '';
+    items.forEach(function (li) {
+      var on = g === 'all' || li.getAttribute('data-g') === g;
+      li.hidden = !on;
+      if (on) n++;
+    });
+    toks.forEach(function (t) { t.classList.toggle('is-dim', g !== 'all' && t.getAttribute('data-g') !== g); });
+    btns.forEach(function (b) {
+      var on = b.getAttribute('data-g') === g;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) label = b.getAttribute('data-label');
+    });
+    status.textContent = g === 'all' ? 'All ' + items.length + ' honors' : n + ' of ' + items.length + ' honors: ' + label;
+  }
+  bar.addEventListener('click', function (ev) {
+    var b = ev.target.closest('button[data-g]');
+    if (!b) return;
+    var g = b.getAttribute('data-g');
+    apply(b.getAttribute('aria-pressed') === 'true' && g !== 'all' ? 'all' : g);
+  });
+  toks.forEach(function (t) {
+    t.addEventListener('click', function () {
+      var li = document.getElementById(t.getAttribute('data-for'));
+      if (!li) return;
+      if (li.hidden) apply('all');
+      if (history.replaceState) history.replaceState(null, '', '#' + li.id);
+      li.scrollIntoView({ block: 'center', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      li.classList.remove('is-flash'); void li.offsetWidth; li.classList.add('is-flash');
+    });
+  });
+  bar.hidden = false;
+  apply('all');
+})();

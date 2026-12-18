@@ -75,74 +75,119 @@ Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) 
 
 ## Education
 
-Degrees and graduate training.
+1. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025
+2. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025
+3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** University of Technology Malaysia, Construction Research Centre 2013–2014
+4. **Ph.D. in Planning (urban transportation planning)** University of Technology Malaysia, Construction Research Centre 2009–2013
+5. **M.Sc. in Urban Design** University of Technology Malaysia, College of Built Environment 2007–2009
+6. **Bachelor of Architecture** Qazvin IAU University, School of Architecture 2000–2004
 
-| Degree | Institution | Years |
-| --- | --- | --- |
-| Executive MBA, Management of Technology | Georgia Institute of Technology, Scheller College of Business | 2024–2025 |
-| MicroMasters, Statistics and Data Science | Massachusetts Institute of Technology | 2022–2025 |
-| Postdoctoral Fellowship Certificate, Smart Infrastructure Management | University of Technology Malaysia, Construction Research Centre | 2013–2014 |
-| Ph.D. in Planning (urban transportation planning) | University of Technology Malaysia, Construction Research Centre | 2009–2013 |
-| M.Sc. in Urban Design | University of Technology Malaysia, College of Built Environment | 2007–2009 |
-| Bachelor of Architecture | Qazvin IAU University, School of Architecture | 2000–2004 |
+Degrees and graduate training.  Built environment  Business and data science Each bar runs from the first to the last year of study.
 
 ## Professional certifications
 
-Each earned by comprehensive examination.
+1. 2017
 
-| Certification | Issued by | Year |
-| --- | --- | --- |
-| Google Project Management Certificate | Google | 2026 |
-| LEED AP Operations + Maintenance | U.S. Green Building Council | 2026 |
-| LEED AP Neighborhood Development | U.S. Green Building Council | 2025 |
-| Lean Six Sigma Green Belt and Black Belt | Georgia Tech Scheller College of Business | 2025 |
-| Sustainability Excellence Associate (SEA) | U.S. Green Building Council | 2025 |
-| LEED Green Associate | U.S. Green Building Council | 2024 |
-| ABET Program Evaluator (PEV) | ABET | 2017 |
+   - ABET Program Evaluator (PEV) issued by ABET
+2. 2024
+
+   - LEED Green Associate issued by U.S. Green Building Council
+3. 2025
+
+   - LEED AP Neighborhood Development issued by U.S. Green Building Council
+   - Lean Six Sigma Green Belt and Black Belt issued by Georgia Tech Scheller College of Business
+   - Sustainability Excellence Associate (SEA) issued by U.S. Green Building Council
+4. 2026
+
+   - Google Project Management Certificate issued by Google
+   - LEED AP Operations + Maintenance issued by U.S. Green Building Council
+
+Each earned by comprehensive examination.
 
 ## Professional development
 
-### Data analytics, AI and digital decision technologies
+### Data analytics, AI and digital decision technologies 2024–2026
 
-- Machine Learning with Python: From Linear Models to Deep Learning, MIT (2025)
-- Data Analysis: Statistical Modelling and Computation in Applications, MIT (2024)
-- Business Intelligence, Google (2026)
-- SAP Business Data Cloud, Coursera (2026)
-- Digital Twin, University of Michigan (2026)
+1. Business Intelligence, Google 2026
+2. SAP Business Data Cloud, Coursera 2026
+3. Digital Twin, University of Michigan 2026
+4. Machine Learning with Python: From Linear Models to Deep Learning, MIT 2025
+5. Data Analysis: Statistical Modelling and Computation in Applications, MIT 2024
 
-### Sustainability strategy and urban systems
+### Sustainability strategy and urban systems 2012–2019
 
-- Land Management, Technical University of Munich (2019)
-- Future Cities, ETH Zurich (2019)
-- Smart Cities, ETH Zurich (2014)
-- Environmental Issues: Alternatives & Solutions, Hydro-Québec (2014)
-- Health & Society, Harvard University (2014)
-- Consensus Building for Environmental Sustainability, MIT (2012)
+1. Land Management, Technical University of Munich 2019
+2. Future Cities, ETH Zurich 2019
+3. Smart Cities, ETH Zurich 2014
+4. Environmental Issues: Alternatives & Solutions, Hydro-Québec 2014
+5. Health & Society, Harvard University 2014
+6. Consensus Building for Environmental Sustainability, MIT 2012
 
-### Leadership and management
+### Leadership and management 2015–2026
 
-- Leadership Coaching Certificate, TalentSage, Georgia Tech (2025)
-- Certified Product Manager, IBM (2026)
-- Supervisory Self-Assessment Course, University of Technology Malaysia (2016)
-- Supervisory Orientation Course, University of Technology Malaysia (2015)
+1. Certified Product Manager, IBM 2026
+2. Leadership Coaching Certificate, TalentSage, Georgia Tech 2025
+3. Supervisory Self-Assessment Course, University of Technology Malaysia 2016
+4. Supervisory Orientation Course, University of Technology Malaysia 2015
 
-### Teaching, research and intellectual property
+### Teaching, research and intellectual property 2009–2022
 
-- Online Course Facilitation Program, Kennesaw State University (2022)
-- Teaching Academy for Part-Time Faculty, CETL, Kennesaw State University (2022)
-- Online Course Development, University of Technology Malaysia / OpenLearning.com (2017)
-- Patent Drafting, Malaysia Intellectual Property Organization (2015)
-- Valuation of Intellectual Property, University of Technology Malaysia (2013)
-- Journal Publication, Loughborough University (2009)
+1. Online Course Facilitation Program, Kennesaw State University 2022
+2. Teaching Academy for Part-Time Faculty, CETL, Kennesaw State University 2022
+3. Online Course Development, University of Technology Malaysia / OpenLearning.com 2017
+4. Patent Drafting, Malaysia Intellectual Property Organization 2015
+5. Valuation of Intellectual Property, University of Technology Malaysia 2013
+6. Journal Publication, Loughborough University 2009
+
+Each dot marks the year listed for that course or program.
 
 ## Skills and expertise
 
-- **Data science and programming:** Python, R, SQL, Java, MATLAB, Orange, ArcGIS, BI, SAP, n8n
-- **Decision and risk analysis:** AHP, ANP, GGDM, Delphi, Expert Choice
-- **Project management:** Microsoft Project, Agile, Scrum
-- **Building and infrastructure tools:** AutoCAD, Revit, SketchUp, Rhino
-- **Strategy:** GenAI and data-driven managerial decision-making, decision-making under uncertainty, technology commercialization and IP strategy, regulatory strategy, ESG assessment, competitive analysis and market entry
-- **Leadership:** R&D project leadership, cross-functional teams, budgeting and forecasting, risk management, grant acquisition, certified leadership coaching
+Data science and programming
+:   - Python
+    - R
+    - SQL
+    - Java
+    - MATLAB
+    - Orange
+    - ArcGIS
+    - BI
+    - SAP
+    - n8n
+
+Decision and risk analysis
+:   - AHP
+    - ANP
+    - GGDM
+    - Delphi
+    - Expert Choice
+
+Project management
+:   - Microsoft Project
+    - Agile
+    - Scrum
+
+Building and infrastructure tools
+:   - AutoCAD
+    - Revit
+    - SketchUp
+    - Rhino
+
+Strategy
+:   - GenAI and data-driven managerial decision-making
+    - Decision-making under uncertainty
+    - Technology commercialization and IP strategy
+    - Regulatory strategy
+    - ESG assessment
+    - Competitive analysis and market entry
+
+Leadership
+:   - R&D project leadership
+    - Cross-functional teams
+    - Budgeting and forecasting
+    - Risk management
+    - Grant acquisition
+    - Certified leadership coaching
 
 ## Academic positions
 
@@ -256,6 +301,8 @@ Responsibilities
 
 - Attracted $260k across five grants; produced 12 publications; mentored three master’s students
 
+Each bar runs from the first to the last year in the role; an arrow marks a current role.
+
 ## Industry positions
 
 ### Business Development & Investment Analyst, Sizemore Group
@@ -291,6 +338,8 @@ Responsibilities
 
 - Delivered market analysis, segmentation and go-to-market recommendations for AI-driven product offerings to company leadership
 
+Each bar runs from the first to the last year in the role.
+
 Ventures I founded are listed under [Games & platforms](https://arezoushafaghat.github.io/platforms.html#ventures).
 
 ## Awards and honors
@@ -323,6 +372,8 @@ In HIVER with the Institute of International Education (IIE) and IREX’s Global
 
 **March 2025.** I co-hosted a research seminar for the Joachim Herz Foundation at Kennesaw State, presenting eight KSU–IREX binational student research posters.
 
+HIVER, Institute of International Education **$1,750,000**  Global Solutions Sustainability Challenge, IREX **$950,000** One square = $50,000 · combined $2,700,000
+
 U.S. Department of State virtual-exchange awards, 2023–2025. Roles and amounts as recorded in the CV.
 
 | Program | Run by | Kennesaw State role | Years | Amount |
@@ -335,19 +386,23 @@ U.S. Department of State virtual-exchange awards, 2023–2025. Roles and amounts
 
 ## Professional affiliations
 
-- American Management Association (AMA), member, since 2026
-- American Association for the Advancement of Science (AAAS), member, since 2023
-- U.S. Green Building Council (USGBC), organizational member, since 2022
-- Accreditation Board for Engineering and Technology (ABET), Program Evaluator, since 2017
-- Society of Women Engineers (SWE), professional member, since 2017
-- American Society of Civil Engineers, Construction Institute (ASCE), associate member, since 2014
-- International Federation of Inventors' Associations (IFIA), associate member, since 2014
-- International Association for Travel Behaviour Research (IATBR), member, since 2013
-- International Initiative for a Sustainable Built Environment (iiSBE), associate member, since 2013
+1. **American Management Association (AMA)** member since 2026
+2. **American Association for the Advancement of Science (AAAS)** member since 2023
+3. **U.S. Green Building Council (USGBC)** organizational member since 2022
+4. **Accreditation Board for Engineering and Technology (ABET)** Program Evaluator since 2017
+5. **Society of Women Engineers (SWE)** professional member since 2017
+6. **American Society of Civil Engineers, Construction Institute (ASCE)** associate member since 2014
+7. **International Federation of Inventors' Associations (IFIA)** associate member since 2014
+8. **International Association for Travel Behaviour Research (IATBR)** member since 2013
+9. **International Initiative for a Sustainable Built Environment (iiSBE)** associate member since 2013
+
+Each bar runs from the year I joined to today.
 
 ## Institutional service
 
-- Part-Time Faculty Representative, College of Architecture & Construction Management, KSU (2020–2022): secured the college’s first professional-development funding line for adjunct faculty and drafted guidelines improving adjunct representation on curriculum committees
-- Digital Learning Advisory Committee, College of Architecture & Construction Management, KSU (2022–2024)
-- Affiliated Faculty, CIFAL Atlanta (UNITAR) and KSU (2020–2021)
-- Kennesaw State PI on two U.S. Department of State virtual-exchange awards on leadership and entrepreneurship, HIVER (with the Institute of International Education) and IREX (2023–2025); see [International exchange programs](https://arezoushafaghat.github.io/about.html#exchange)
+1. Kennesaw State PI on two U.S. Department of State virtual-exchange awards on leadership and entrepreneurship, HIVER (with the Institute of International Education) and IREX 2023–2025 See [International exchange programs](https://arezoushafaghat.github.io/about.html#exchange)
+2. Digital Learning Advisory Committee, College of Architecture & Construction Management, KSU 2022–2024
+3. Part-Time Faculty Representative, College of Architecture & Construction Management, KSU 2020–2022 Secured the college’s first professional-development funding line for adjunct faculty and drafted guidelines improving adjunct representation on curriculum committees
+4. Affiliated Faculty, CIFAL Atlanta (UNITAR) and KSU 2020–2021
+
+Each bar runs from the first to the last year of service.
