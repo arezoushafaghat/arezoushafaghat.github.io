@@ -4,16 +4,13 @@
 
 I teach data, risk and sustainability through cases and projects. Students receive AI-supported feedback as they work in online, hybrid and face-to-face courses.
 
-1. **ENGR 3305** Data Collection & Analysis in Engineering
-2. **CM 3400** Risk & Quality Management
-3. **CM 3910** Sustainable Residential Practices
-4. **ARCH 1000** Introduction to Architecture
-5. **ARCH 2311** Environmental Technology
-6. **ARCH 1002 / 2003** Architecture Studios
-7. **ARCH 4014** Urban Lab
-8. **Postgraduate** Thesis supervision
+## Student evaluations
 
-Kennesaw State University  University of Technology Malaysia
+**4.8 out of 5** ENGR 3305, first semester Data Collection & Analysis in Engineering
+
+**Above 4.5 out of 5** Construction-management courses Consistently above average
+
+One symbol = one point on the five-point student-evaluation scale. Students rated ENGR 3305 4.8 out of 5 in its first semester. My construction-management courses consistently received above-average scores, above 4.5 out of 5.
 
 ## Games & tools
 
@@ -21,11 +18,17 @@ Co-developed with Dr. Ali Keyvanfar; EVNN-DC and NanoLCA-DT also with Dr. Da Hu.
 
 ### A² Learning Studio
 
+BuildSim, NEXUS-DC and EVNN-DC run in the studio.
+
 [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [About the studio](https://arezoushafaghat.github.io/platforms.html#a2)
 
 [### BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html)
 
 Plan a job site and schedule work while managing cost and safety.
+
+- A² Learning Studio
+- Site planning
+- Safety
 
 [Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html) [Details](https://arezoushafaghat.github.io/platforms.html#buildsim)
 
@@ -33,19 +36,25 @@ Plan a job site and schedule work while managing cost and safety.
 
 Take a professional role and respond to crises at a data center.
 
+- A² Learning Studio
+- Data centers
+
 [Launch NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#nexus)
 
 [### EVNN-DC Decision Lab](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html)
 
 Compare data-center investments under uncertainty.
 
-[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#evnn)
+- A² Learning Studio
+- Data centers
 
-### Safety, heritage and materials
+[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#evnn)
 
 [### Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
 
 Inspect a virtual site and choose risk controls. A Google account is required.
+
+- Safety
 
 [Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
 
@@ -53,11 +62,15 @@ Inspect a virtual site and choose risk controls. A Google account is required.
 
 Explore the history of construction across cultures.
 
+- Heritage
+
 [Visit Conitage](https://conitage.org/) [Details](https://arezoushafaghat.github.io/platforms.html#conitage)
 
 [### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
 Research prototype for low-carbon concrete. Explore the design and the checks it supports.
+
+- Materials
 
 [Read about the prototype](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
@@ -74,45 +87,63 @@ Research prototype for low-carbon concrete. Explore the design and the checks it
 
 ## Courses taught
 
-Courses and supervision.
+### Kennesaw State University 2021–2025
 
-| Course | Title | Institution | Years |
-| --- | --- | --- | --- |
-| ENGR 3305 | Data Collection & Analysis in Engineering | Kennesaw State University, Civil Engineering | 2024–2025 |
-| CM 3400 | Risk & Quality Management | Kennesaw State University, Construction Management | 2021–2024 |
-| CM 3910 | Sustainable Residential Practices | Kennesaw State University, Construction Management | 2021–2024 |
-| ARCH 1000 | Introduction to Architecture | Kennesaw State University, Architecture | 2021–2024 |
-| ARCH 2311 | Environmental Technology | Kennesaw State University, Architecture | 2022–2024 |
-| ARCH 1002 / 2003 | Architecture Studios | Kennesaw State University, Architecture | 2022–2024 |
-| ARCH 4014 | Urban Lab | Kennesaw State University, Architecture | 2022–2024 |
-| Postgraduate | Thesis supervision | University of Technology Malaysia | 2017–2018 |
+Civil Engineering
 
-## Student evaluations
+1. **ENGR 3305** Data Collection & Analysis in Engineering 2024–2025
 
-ENGR 3305, first semester: 4.8 out of 5
+Construction Management
 
-Construction-management courses: above 4.5 out of 5
+1. **CM 3400** Risk & Quality Management 2021–2024
+2. **CM 3910** Sustainable Residential Practices 2021–2024
 
-One symbol = one point on the five-point student-evaluation scale.
+Architecture
 
-Students rated ENGR 3305 4.8 out of 5 in its first semester. My construction-management courses consistently received above-average scores, above 4.5 out of 5.
+1. **ARCH 1000** Introduction to Architecture 2021–2024
+2. **ARCH 2311** Environmental Technology 2022–2024
+3. **ARCH 1002 / 2003** Architecture Studios 2022–2024
+4. **ARCH 4014** Urban Lab 2022–2024
 
-[Construction simulations**A² Learning Studio**](https://arezoushafaghat.github.io/platforms.html#a2)
+### University of Technology Malaysia 2017–2018
+
+1. **Postgraduate** Thesis supervision 2017–2018
+
+Kennesaw State University  University of Technology Malaysia Each bar runs from the first to the last year taught.
 
 ## AI in the classroom
 
 I mentor faculty on the use of AI tools and platforms. In my own courses, I use them in the following ways.
 
-- ChatGPT (Codex): SCORM development, advanced data analysis, policy simulation and formative assessment
-- Qwen 2.5: visual reasoning and conversational AI for live classroom engagement and reflective journaling
-- DeepSeek: content reasoning and agentic AI for technical documentation
-- Claude: agentic development for business development, semantic search and app development
-- STORM: autonomous research assistant for knowledge management and report development
-- NotebookLM: structured lecture generation, podcasts and content search
-- Play.ht, ElevenLabs and Descript for course podcasts
-- Synthesia, Pictory and Canva AI for flipped-classroom video
-- Scite.ai, Elicit and Research Rabbit for literature mapping and citation integrity
-- Google Colab with AI, DataCamp AI and geospatial reasoning tools for data and programming tutorials
+ChatGPT (Codex)
+:   SCORM development, advanced data analysis, policy simulation and formative assessment
+
+Qwen 2.5
+:   Visual reasoning and conversational AI for live classroom engagement and reflective journaling
+
+DeepSeek
+:   Content reasoning and agentic AI for technical documentation
+
+Claude
+:   Agentic development for business development, semantic search and app development
+
+STORM
+:   Autonomous research assistant for knowledge management and report development
+
+NotebookLM
+:   Structured lecture generation, podcasts and content search
+
+Play.ht, ElevenLabs and Descript
+:   Course podcasts
+
+Synthesia, Pictory and Canva AI
+:   Flipped-classroom video
+
+Scite.ai, Elicit and Research Rabbit
+:   Literature mapping and citation integrity
+
+Google Colab with AI, DataCamp AI and geospatial reasoning tools
+:   Data and programming tutorials
 
 ## Curriculum and digital-learning leadership
 

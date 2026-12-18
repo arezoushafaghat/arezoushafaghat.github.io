@@ -2758,3 +2758,94 @@ html:not(.js) .vmap { display:none }
   .paper-badge { border: 1px solid CanvasText; }
   .lead-paper__title a, .paper-row__title a { text-decoration: underline; }
 }
+
+/* v53 Teaching. Student evaluations open the page as Isotype rows. */
+.t-evals { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "title a b" "note a b"; grid-template-rows: auto 1fr; gap: .2rem clamp(1.6rem, 3.6vw, 3.6rem); align-items: start; padding-top: clamp(1.1rem, 2vw, 1.6rem); border-top: 1px solid var(--ink); }
+.t-evals__title { grid-area: title; }
+.t-evals__note { grid-area: note; }
+.t-evals > .irow:nth-of-type(1) { grid-area: a; }
+.t-evals > .irow:nth-of-type(2) { grid-area: b; }
+.t-evals__title { margin: 0 0 .55rem; font: 400 clamp(1.55rem, 2.1vw, 2rem)/1.12 var(--title); letter-spacing: -.03em; color: var(--ink); }
+.t-evals__note { max-width: 46ch; margin: 0; color: var(--ink-3); font-size: .88rem; line-height: 1.55; }
+.t-evals .irow { margin: 0; padding: 0; }
+.t-evals .irow__label { margin: 0 0 .8rem; font-size: 1rem; font-weight: 600; line-height: 1.4; color: var(--ink); }
+.t-evals .irow__label strong { display: block; margin-bottom: .2rem; font: 400 clamp(2.4rem, 3.4vw, 3.5rem)/1.04 var(--title); letter-spacing: -.045em; color: var(--blue-deep); }
+.t-evals .irow__label strong small { font: 500 1rem/1 var(--f); letter-spacing: 0; color: var(--ink-3); }
+.t-evals .irow__label span { margin-top: .15rem; font-size: .86rem; font-weight: 400; color: var(--ink-3); }
+.t-evals .units { gap: 5px; }
+.t-evals .units .u { width: 32px; height: 32px; }
+.t-evals .u-part { width: calc(32px * var(--f)); }
+
+/* v53 Teaching. Games and tools: one grid, a topic tag row on each card, filter chips like the Research projects filters. */
+.rp .rp-lab p { margin: 0; color: var(--muted); font-size: 1rem; }
+.rp .tool-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem 1rem; margin: 0 0 .4rem; padding: .6rem 0; border-block: 1px solid var(--line); }
+.rp .tool-filter__chips { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.rp .tool-filter button { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: .5em .95em; border-radius: 6px; background: #f0f4ef; color: var(--deep); font: 600 .95rem/1.2 var(--sf); text-decoration: none; transition: background-color .2s, color .2s; }
+.rp .tool-filter button span { font-weight: 400; font-size: .9em; font-variant-numeric: tabular-nums; }
+.rp .tool-filter button:hover { background: #e0ede6; color: #123f32; text-decoration: none; }
+.rp .tool-filter button[aria-pressed=true] { background: #11594d; color: #fff; }
+.rp .tool-filter__status { margin: 0 0 0 auto; color: var(--muted); font-size: .9rem; }
+.rp .rp-tool__tags { display: flex; flex-wrap: wrap; gap: 6px; margin: .15rem 0 .6rem; padding: 0; list-style: none; }
+.rp .rp-tool__tags li { margin: 0; padding: .26rem .55rem; border-radius: 4px; background: #f0f4ef; color: var(--deep); font: 600 .78rem/1.25 var(--sf); }
+.rp .rp-tool__tags li.is-studio { background: none; box-shadow: inset 0 0 0 1px var(--line); color: var(--muted); }
+::view-transition-group(*) { animation-duration: .45s; animation-timing-function: cubic-bezier(.16, 1, .3, 1); }
+
+/* v53 Teaching. Courses taught: one year axis, grouped by institution and department. */
+.ctl { margin: 1.4rem 0 0; }
+.ctl__axis, .ctl__row { display: grid; grid-template-columns: minmax(12rem, 22rem) minmax(0, 1fr); gap: 1.1rem; align-items: center; }
+.ctl__axis { padding: 0 .3rem .5rem; border-bottom: 1px solid var(--ink); }
+.ctl__years { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); color: var(--ink-3); font: 600 .74rem/1 var(--f); font-variant-numeric: tabular-nums; text-align: center; }
+.ctl__years > span { white-space: nowrap; }
+.ctl__years .y-short { display: none; }
+.ctl__inst { padding-bottom: .55rem; border-bottom: 1px solid var(--hair); }
+.ctl__inst h3 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; margin: 1.15rem 0 .1rem; font: 400 clamp(1.25rem, 1.6vw, 1.45rem)/1.2 var(--title); letter-spacing: -.02em; color: var(--ink); }
+.ctl__inst h3 span { color: var(--copper); font: 600 .82rem/1.3 var(--f); letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+.ctl__dept { margin: .75rem 0 .15rem; color: var(--ink-3); font: 650 .72rem/1.3 var(--f); letter-spacing: .09em; text-transform: uppercase; }
+.ctl__rows { margin: 0; padding: 0; list-style: none; }
+.page__main .ctl__rows li { margin: 0; }
+.ctl__row { padding: .42rem .3rem; border-radius: 6px; transition: background-color .2s; }
+.ctl__row:hover { background: var(--wash); }
+.page__main .ctl__row:target { background: #fbefd8; box-shadow: inset 4px 0 #955e28; }
+.ctl__label { margin: 0; color: var(--ink-2); font-size: .93rem; line-height: 1.35; }
+.ctl__label b { margin-right: .35rem; color: var(--ink); font-weight: 650; white-space: nowrap; }
+.ctl__label span { display: block; color: var(--copper); font-size: .8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.ctl__track { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); height: 14px; background: linear-gradient(90deg, var(--hair) 1px, transparent 1px) 0 0 / calc(100% / 9) 100%; }
+.ctl__bar { grid-column: var(--from) / var(--to); border-radius: 4px; background: var(--blue); }
+.ctl__inst.is-utm .ctl__bar { background: var(--ochre); }
+.ctl figcaption { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .9rem; color: var(--ink-3); font-size: .82rem; }
+.ctl__key { display: inline-flex; align-items: center; gap: .45rem; }
+.ctl__sw { width: 16px; height: 10px; border-radius: 3px; background: var(--blue); }
+.ctl__sw.is-utm { background: var(--ochre); }
+
+/* v53 Teaching. AI in the classroom: each tool beside what it is used for. */
+.aikit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.5rem, 3vw, 2.5rem); margin: 1.3rem 0 0; border-top: 1px solid var(--ink); }
+.aikit > div { display: grid; align-content: start; gap: .35rem; padding: 1rem 0 1.1rem; border-bottom: 1px solid var(--hair); }
+.aikit dt { color: var(--ink); font: 400 1.2rem/1.25 var(--title); letter-spacing: -.015em; }
+.aikit dd { margin: 0; color: var(--ink-2); font-size: .95rem; line-height: 1.5; }
+
+@media (max-width: 900px) {
+  .t-evals { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "title title" "a b" "note note"; grid-template-rows: auto; row-gap: 1rem; }
+}
+@media (max-width: 760px) {
+  .aikit { grid-template-columns: minmax(0, 1fr); }
+  .rp .tool-filter__status { margin-left: 0; }
+}
+@media (max-width: 640px) {
+  .ctl__axis, .ctl__row { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+  .ctl__axis > span:first-child { display: none; }
+  .ctl__years .y-long { display: none; }
+  .ctl__years .y-short { display: inline; }
+}
+@media (max-width: 520px) {
+  .t-evals { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "a" "b" "note"; }
+  .t-evals .units .u { width: 28px; height: 28px; }
+  .t-evals .u-part { width: calc(28px * var(--f)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  .ctl__row, .rp .tool-filter button { transition: none; }
+}
+@media (forced-colors: active) {
+  .rp .tool-filter button[aria-pressed=true] { outline: 2px solid CanvasText; }
+  .ctl__bar, .ctl__sw { background: CanvasText; }
+}

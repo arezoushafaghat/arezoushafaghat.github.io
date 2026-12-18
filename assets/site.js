@@ -2484,3 +2484,34 @@
   if (window.ResizeObserver) new ResizeObserver(function () { requestAnimationFrame(function () { render(false); }); }).observe(host);
   else window.addEventListener("resize", function () { render(false); });
 })();
+
+/* v53 Teaching: show the games and tools by topic. Without scripting the chips stay hidden and every card shows. */
+(function () {
+  var box = document.querySelector("[data-tool-filter]");
+  if (!box) return;
+  var scope = box.closest("section") || document;
+  var cards = Array.prototype.slice.call(scope.querySelectorAll(".rp-tool[data-topics]"));
+  var buttons = Array.prototype.slice.call(box.querySelectorAll("button[data-topic]"));
+  var status = box.querySelector(".tool-filter__status");
+  var calm = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+  function apply(topic) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var on = topic === "all" || (" " + card.getAttribute("data-topics") + " ").indexOf(" " + topic + " ") > -1;
+      card.hidden = !on;
+      if (on) shown++;
+    });
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-topic") === topic)); });
+    if (status) status.textContent = topic === "all" ? "All " + cards.length + " games and tools" : shown + " of " + cards.length + " shown";
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (b.getAttribute("aria-pressed") === "true") return;
+      var topic = b.getAttribute("data-topic");
+      if (document.startViewTransition && !(calm && calm.matches)) document.startViewTransition(function () { apply(topic); });
+      else apply(topic);
+    });
+  });
+  box.hidden = false;
+  apply("all");
+})();
