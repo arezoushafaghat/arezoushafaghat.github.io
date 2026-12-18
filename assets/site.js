@@ -1799,6 +1799,11 @@
   function icon(k) { var s = sv("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false" }); s.appendChild(sv("path", { d: PATH[k] })); return s; }
   function mark(t) { var s = sv("svg", { "class": "lp__ico t-" + t, viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false" }); s.appendChild(sv("use", { href: "#i-article" })); return s; }
   function swatch(s) { var b = el("span", "lp__sw"); b.style.setProperty("--c", COLOR[s] || "#625c54"); return b; }
+  function moonMark(ic) {
+    var s = sv("svg", { "class": "lp__moon", viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false" });
+    s.appendChild(sv("circle", { cx: 12, cy: 12, r: 11.5 })); s.appendChild(sv("use", { href: "#i-" + ic, x: 6, y: 6, width: 12, height: 12 }));
+    return s;
+  }
 
   /* One record per paper in the CV, as the visual index lists them. Titles come from the list itself. */
   var papers = [];
@@ -1821,6 +1826,23 @@
   var links = [];
   themes.forEach(function (t) { scales.forEach(function (s) { var n = nTS[t + "|" + s]; if (n) links.push({ t: t, s: s, n: n }); }); });
 
+  /* v49: the research fields of the Research projects page orbit the ring as moons. Each names its papers in the section's data. */
+  var F = {}, FK = [];
+  (function () {
+    var a; try { a = JSON.parse(section.getAttribute("data-areas") || "null"); } catch (e) { a = null; }
+    if (!a || !a.order || !a.fields) return;
+    var byId = {}; papers.forEach(function (p) { byId[p.id] = p; });
+    a.order.forEach(function (k) {
+      var d = a.fields[k]; if (!d || !d.ids || !d.ids.length) return;
+      var fd = { key: k, name: d.name, lines: d.lines, short: d.short, icon: d.icon, href: d.href, ids: d.ids, set: {}, n: 0, nT: {}, nS: {}, nTS: {} };
+      d.ids.forEach(function (id) {
+        fd.set[id] = 1; var p = byId[id]; if (!p) return;
+        fd.n++; fd.nT[p.t] = (fd.nT[p.t] || 0) + 1; fd.nS[p.s] = (fd.nS[p.s] || 0) + 1; fd.nTS[p.t + "|" + p.s] = (fd.nTS[p.t + "|" + p.s] || 0) + 1;
+      });
+      F[k] = fd; FK.push(k);
+    });
+  })();
+
   function tName(t) { return (meta.themes && meta.themes[t]) || t; }
   function sName(s) { return (meta.scales && meta.scales[s]) || s; }
   function sTitle(s) { return s === "other" ? "Methods and other studies" : sName(s) + " scale"; }
@@ -1834,14 +1856,15 @@
   }
   function label(o) {
     if (!o) return "";
+    if (o.kind === "field") return F[o.key].name;
     if (o.kind === "theme") return tName(o.key);
     if (o.kind === "scale") return sTitle(o.key);
     return tName(o.t) + " " + sPhrase(o.s);
   }
-  function count(o) { return o.kind === "theme" ? nT[o.key] : o.kind === "scale" ? nS[o.key] : nTS[o.t + "|" + o.s]; }
+  function count(o) { return o.kind === "field" ? F[o.key].ids.length : o.kind === "theme" ? nT[o.key] : o.kind === "scale" ? nS[o.key] : nTS[o.t + "|" + o.s]; }
   function keyOf(o) { return o ? (o.kind === "link" ? "L" + o.t + "|" + o.s : o.kind.charAt(0) + o.key) : ""; }
   function match(o) {
-    return function (p) { return o.kind === "theme" ? p.t === o.key : o.kind === "scale" ? p.s === o.key : p.t === o.t && p.s === o.s; };
+    return function (p) { return o.kind === "field" ? !!F[o.key].set[p.id] : o.kind === "theme" ? p.t === o.key : o.kind === "scale" ? p.s === o.key : p.t === o.t && p.s === o.s; };
   }
 
   /* Geometry. Wide: the two halves of a ring, bands through the middle. Narrow: two columns with bands between. */
@@ -1862,12 +1885,26 @@
     return { kind: kind, key: key, n: kind === "theme" ? nT[key] : nS[key], ls: ls, h: ls.length * 16 };
   }
   function radial(W) {
-    var T = 11, LAB = 136, top = 46;
-    var R = Math.max(100, Math.min(220, W / 2 - LAB - 14));
-    var H = Math.round(top + 2 * (R + T) + 34), cx = W / 2, cy = top + R + T + 4;
+    var T = 11, LAB = 136, top = 46, MR = 19, LN = 13.5, SAG = 16, orbit = null, moons = [];
+    var R = Math.max(100, Math.min(220, W / 2 - LAB - 14)), cx = W / 2, RL = R + T + 7;
+    if (FK.length) {
+      /* The moons sit on a shallow arc, the top of an orbit around the ring, with their names above them. */
+      var sp = Math.min(150, (W - 124) / Math.max(1, FK.length - 1)), half = sp * (FK.length - 1) / 2, yo = 0, yb = 0;
+      FK.forEach(function (k, i) {
+        var x = cx - half + i * sp, q = half ? Math.pow((x - cx) / half, 2) : 0;
+        moons.push({ key: k, x: x, q: q, r: MR, ls: F[k].lines, above: true });
+        yo = Math.max(yo, 22 + MR + (F[k].lines.length - 1) * LN - SAG * q);
+      });
+      moons.forEach(function (m) { m.y = yo + SAG * m.q; yb = Math.max(yb, m.y + MR); });
+      top = yb + 31;
+      var oa = half ? SAG / (half * half) : 0, od = cx - 4, oy = yo + oa * od * od;
+      orbit = "M4 " + oy.toFixed(1) + "Q" + cx.toFixed(1) + " " + (yo - oa * od * od).toFixed(1) + " " + (W - 4) + " " + oy.toFixed(1);
+    }
+    var H = Math.round(top + 2 * (R + T) + 34 + (FK.length ? 16 : 0)), cy = top + R + T + 4;
     function P(r, a) { var x = a * Math.PI / 180; return [cx + r * Math.sin(x), cy - r * Math.cos(x)]; }
     var SPAN = 148, GAP = 2.4, k = Math.max(themes.length, scales.length), u = (SPAN - GAP * (k - 1)) / N;
-    var span = {}, geo = { W: W, H: H, nodes: [], links: [], axis: [[cx - 14, "end"], [cx + 14, "start"]] };
+    var span = {}, geo = { W: W, H: H, nodes: [], links: [], moons: moons, orbit: orbit, fx: {},
+      axis: FK.length ? [[2, "start", H - 8], [W - 2, "end", H - 8]] : [[cx - 14, "end", 16], [cx + 14, "start", 16]] };
     function side(list, kind, start, dir) {
       var total = N * u + GAP * (list.length - 1), cur = start + dir * (SPAN - total) / 2;
       list.forEach(function (key) {
@@ -1883,25 +1920,30 @@
       return "M" + f(P(r1, a0)) + "A" + r1 + " " + r1 + " 0 0 " + sw + " " + f(P(r1, a1)) + "L" + f(P(r0, a1)) +
         "A" + r0 + " " + r0 + " 0 0 " + (1 - sw) + " " + f(P(r0, a0)) + "Z";
     }
+    function ribbon(t0, t1, s0, s1, c) {
+      var A = P(R, t0), B = P(R, t1), C = P(R, s1), D = P(R, s0);
+      return "M" + f(A) + "A" + R + " " + R + " 0 0 0 " + f(B) + "Q" + f(c) + " " + f(C) +
+        "A" + R + " " + R + " 0 0 0 " + f(D) + "Q" + f(c) + " " + f(A) + "Z";
+    }
     links.forEach(function (l) {
       var ts = span["theme" + l.t], ss = span["scale" + l.s];
       var t0 = ts.cur, t1 = t0 - l.n * u; ts.cur = t1;
       var s0 = ss.cur, s1 = s0 + l.n * u; ss.cur = s1;
       var A = P(R, t0), B = P(R, t1), C = P(R, s1), D = P(R, s0);
       var c = [cx, cy + ((A[1] + B[1] + C[1] + D[1]) / 4 - cy) * 0.3];
-      geo.links.push({ l: l, d: "M" + f(A) + "A" + R + " " + R + " 0 0 0 " + f(B) + "Q" + f(c) + " " + f(C) +
-        "A" + R + " " + R + " 0 0 0 " + f(D) + "Q" + f(c) + " " + f(A) + "Z" });
+      /* part(fr) draws the first share of the band, for the papers of one research field. */
+      geo.links.push({ l: l, d: ribbon(t0, t1, s0, s1, c), part: function (fr) { return ribbon(t0, t0 + (t1 - t0) * fr, s0, s0 + (s1 - s0) * fr, c); } });
     });
-    var LR = R + T + 16;
+    var LR = R + T + 16, mid = {};
     [["theme", themes, -1], ["scale", scales, 1]].forEach(function (sd) {
       var items = sd[1].map(function (key) {
         var it = nodeItem(sd[0], key), s = span[sd[0] + key];
-        it.am = (s.a0 + s.a1) / 2; it.want = it.y = P(LR, it.am)[1];
+        it.am = (s.a0 + s.a1) / 2; mid[sd[0] + key] = it.am; it.want = it.y = P(LR, it.am)[1];
         var lo = Math.min(s.a0, s.a1) - 0.6, hi = Math.max(s.a0, s.a1) + 0.6;
         it.d = band(s.a0, s.a1, R, R + T); it.hit = band(lo, hi, R - 6, R + T + 10);
         return it;
       });
-      spread(items, top + 2, H - 4);
+      spread(items, top + 2, H - (FK.length ? 20 : 4));
       items.forEach(function (it) {
         var dy = it.y - cy, rr = LR * LR - dy * dy, sign = sd[2];
         it.x = cx + sign * (rr > 0 ? Math.sqrt(rr) : 8);
@@ -1912,13 +1954,34 @@
         geo.nodes.push(it);
       });
     });
+    /* A thread drops from each moon into the top of the ring, then runs along the rim to every keyword its field draws on. */
+    moons.forEach(function (m) {
+      var fd = F[m.key], yl = cy - RL, d = "M" + f([m.x, m.y + MR]) + "C" + f([m.x, m.y + MR + 22]) + " " + f([cx, yl - 26]) + " " + f([cx, yl]);
+      var tA = themes.filter(function (t) { return fd.nT[t]; }).map(function (t) { return mid["theme" + t]; });
+      var sA = scales.filter(function (s) { return fd.nS[s]; }).map(function (s) { return mid["scale" + s]; });
+      if (tA.length) d += "M" + f(P(RL, 0)) + "A" + RL + " " + RL + " 0 0 0 " + f(P(RL, Math.min.apply(null, tA)));
+      if (sA.length) d += "M" + f(P(RL, 0)) + "A" + RL + " " + RL + " 0 0 1 " + f(P(RL, Math.max.apply(null, sA)));
+      var ticks = "", dots = [];
+      tA.concat(sA).forEach(function (am) { ticks += "M" + f(P(RL, am)) + "L" + f(P(R + T + 1.5, am)); dots.push(P(RL, am)); });
+      geo.fx[m.key] = { thread: d, ticks: ticks, dots: dots };
+    });
     return geo;
   }
   function columns(W) {
     var tight = W < 340, bw = 9, LW = tight ? Math.floor((W - 96) / 2) : Math.min(128, Math.floor((W - 100) / 2)), xL = LW + 12, xR = W - LW - 12 - bw;
-    var top = 46, u = 4.7, GAP = 10;
+    var moons = [], mb = 0;
+    if (FK.length) {
+      /* On a phone the moons sit in two rows above the columns, with short names below them. */
+      var MR = tight ? 14 : 15, per = Math.ceil(FK.length / 2), cw = W / per, rowH = 2 * MR + 37;
+      FK.forEach(function (k, i) {
+        var row = i < per ? 0 : 1, inRow = row ? FK.length - per : per, idx = row ? i - per : i;
+        moons.push({ key: k, x: W / 2 + (idx - (inRow - 1) / 2) * cw, y: 4 + MR + row * rowH, r: MR, ls: F[k].short, above: false });
+      });
+      mb = 4 + (FK.length > per ? 2 : 1) * rowH;
+    }
+    var top = 46 + mb, u = 4.7, GAP = 10;
     var hL = N * u + GAP * (themes.length - 1), hR = N * u + GAP * (scales.length - 1), hp = Math.max(hL, hR);
-    var H = Math.round(top + hp + 24), span = {}, geo = { W: W, H: H, nodes: [], links: [], axis: [[0, "start"], [W, "end"]], tight: tight };
+    var H = Math.round(top + hp + 24), span = {}, geo = { W: W, H: H, nodes: [], links: [], moons: moons, orbit: null, fx: {}, axis: [[0, "start", mb + 16], [W, "end", mb + 16]], tight: tight };
     function side(list, kind, h) {
       var cur = top + (hp - h) / 2;
       list.forEach(function (key) { var n = kind === "theme" ? nT[key] : nS[key]; span[kind + key] = { y0: cur, y1: cur + n * u, cur: cur }; cur += n * u + GAP; });
@@ -1929,8 +1992,11 @@
       var ts = span["theme" + l.t], ss = span["scale" + l.s];
       var a0 = ts.cur, a1 = a0 + l.n * u; ts.cur = a1;
       var b0 = ss.cur, b1 = b0 + l.n * u; ss.cur = b1;
-      geo.links.push({ l: l, d: "M" + x0 + " " + a0.toFixed(1) + "C" + mx + " " + a0.toFixed(1) + " " + mx + " " + b0.toFixed(1) + " " + x1 + " " + b0.toFixed(1) +
-        "L" + x1 + " " + b1.toFixed(1) + "C" + mx + " " + b1.toFixed(1) + " " + mx + " " + a1.toFixed(1) + " " + x0 + " " + a1.toFixed(1) + "Z" });
+      function rib(A1, B1) {
+        return "M" + x0 + " " + a0.toFixed(1) + "C" + mx + " " + a0.toFixed(1) + " " + mx + " " + b0.toFixed(1) + " " + x1 + " " + b0.toFixed(1) +
+          "L" + x1 + " " + B1.toFixed(1) + "C" + mx + " " + B1.toFixed(1) + " " + mx + " " + A1.toFixed(1) + " " + x0 + " " + A1.toFixed(1) + "Z";
+      }
+      geo.links.push({ l: l, d: rib(a1, b1), part: function (fr) { return rib(a0 + (a1 - a0) * fr, b0 + (b1 - b0) * fr); } });
     });
     [["theme", themes, -1, xL], ["scale", scales, 1, xR]].forEach(function (sd) {
       var items = sd[1].map(function (key) {
@@ -1954,7 +2020,7 @@
   }
 
   /* Drawing. */
-  var svg = null, linkEls = [], nodes = [], mode = "", width = 0, cur = 0, sel = null, hov = null;
+  var svg = null, linkEls = [], nodes = [], fxEls = {}, mode = "", width = 0, cur = 0, sel = null, hov = null;
   var tip = el("div", "links__tip"); tip.hidden = true; tip.setAttribute("aria-hidden", "true");
   var live = el("p", "visually-hidden"); live.setAttribute("role", "status"); section.appendChild(live);
   function say(m) { live.textContent = ""; window.setTimeout(function () { live.textContent = m; }, 60); }
@@ -1966,16 +2032,60 @@
     width = W; mode = m;
     var geo = m === "radial" ? radial(W) : columns(W);
     var s = sv("svg", { "class": "ln-svg ln-svg--" + m + (geo.tight ? " ln-svg--tight" : ""), viewBox: "0 0 " + geo.W + " " + geo.H, width: geo.W, height: geo.H, role: "group",
-      "aria-label": "Diagram of " + themes.length + " research themes joined to " + scales.length + " scales of study. Use the arrow keys to move between them and Enter to list their papers." });
-    var t1 = sv("text", { "class": "ln-axis", x: geo.axis[0][0].toFixed(1), y: 16, "text-anchor": geo.axis[0][1] }); t1.textContent = "Research theme"; s.appendChild(t1);
-    var t2 = sv("text", { "class": "ln-axis", x: geo.axis[1][0].toFixed(1), y: 16, "text-anchor": geo.axis[1][1] }); t2.textContent = "Scale of study"; s.appendChild(t2);
+      "aria-label": (FK.length ? FK.length + " research fields above a diagram of " : "Diagram of ") + themes.length + " research themes joined to " + scales.length +
+        " scales of study. Use the arrow keys to move between them and Enter to filter the list." });
+    if (geo.moons.length) {
+      var defs = sv("defs", {});
+      [["ln-moon-g", "#fffefa", "#d3e1da"], ["ln-moon-s", "#2b7a6d", "#0c3832"]].forEach(function (gd) {
+        var gr = sv("radialGradient", { id: gd[0], cx: "36%", cy: "30%", r: "76%" });
+        gr.appendChild(sv("stop", { offset: "0", "stop-color": gd[1] })); gr.appendChild(sv("stop", { offset: "1", "stop-color": gd[2] }));
+        defs.appendChild(gr);
+      });
+      s.appendChild(defs);
+    }
+    if (geo.orbit) s.appendChild(sv("path", { "class": "ln-orbit", d: geo.orbit, "aria-hidden": "true" }));
+    var t1 = sv("text", { "class": "ln-axis", x: geo.axis[0][0].toFixed(1), y: geo.axis[0][2] || 16, "text-anchor": geo.axis[0][1] }); t1.textContent = "Research theme"; s.appendChild(t1);
+    var t2 = sv("text", { "class": "ln-axis", x: geo.axis[1][0].toFixed(1), y: geo.axis[1][2] || 16, "text-anchor": geo.axis[1][1] }); t2.textContent = "Scale of study"; s.appendChild(t2);
     var gl = sv("g", { "class": "ln-links", "aria-hidden": "true" }); linkEls = [];
     geo.links.forEach(function (k) {
       var p = sv("path", { "class": "ln-link", d: k.d }); p.style.setProperty("--c", COLOR[k.l.s]); p._l = k.l;
       gl.appendChild(p); linkEls.push(p);
     });
     s.appendChild(gl);
+    /* One layer per research field: its share of each band, and in the ring layout the thread to its keywords. */
+    fxEls = {};
+    if (geo.moons.length) {
+      var gx = sv("g", { "class": "ln-fxs", "aria-hidden": "true" });
+      geo.moons.forEach(function (m) {
+        var fd = F[m.key], g = sv("g", { "class": "ln-fx" }), fx = geo.fx[m.key];
+        geo.links.forEach(function (k) {
+          var n = fd.nTS[k.l.t + "|" + k.l.s]; if (!n) return;
+          var p = sv("path", { "class": "ln-mlink", d: k.part(n / k.l.n) }); p.style.setProperty("--c", COLOR[k.l.s]); g.appendChild(p);
+        });
+        if (fx) {
+          if (fx.ticks) g.appendChild(sv("path", { "class": "ln-tick", d: fx.ticks }));
+          g.appendChild(sv("path", { "class": "ln-thread", d: fx.thread }));
+          fx.dots.forEach(function (pt) { g.appendChild(sv("circle", { "class": "ln-dot", cx: pt[0].toFixed(1), cy: pt[1].toFixed(1), r: 3.4 })); });
+        }
+        gx.appendChild(g); fxEls[m.key] = g;
+      });
+      s.appendChild(gx);
+    }
     var gn = sv("g", { "class": "ln-nodes" }); nodes = [];
+    geo.moons.forEach(function (m) {
+      var fd = F[m.key], g = sv("g", { "class": "ln-node ln-node--field", role: "button", tabindex: "-1", "aria-pressed": "false",
+        "aria-label": fd.name + ", research field, " + papersN(fd.ids.length) });
+      g._o = { kind: "field", key: m.key };
+      g.appendChild(sv("circle", { "class": "ln-node__hit", cx: m.x.toFixed(1), cy: m.y.toFixed(1), r: m.r + 7 }));
+      g.appendChild(sv("circle", { "class": "ln-moon", cx: m.x.toFixed(1), cy: m.y.toFixed(1), r: m.r }));
+      var is = Math.round(m.r * 0.95);
+      g.appendChild(sv("use", { "class": "ln-moon__ico", href: "#i-" + fd.icon, x: (m.x - is / 2).toFixed(1), y: (m.y - is / 2).toFixed(1), width: is, height: is }));
+      var LH = m.above ? 13.5 : 12.5, y0 = m.above ? m.y - m.r - 8 - (m.ls.length - 1) * LH : m.y + m.r + 14;
+      var tx = sv("text", { "class": "ln-label ln-label--field", x: m.x.toFixed(1), y: y0.toFixed(1), "text-anchor": "middle", "aria-hidden": "true" });
+      m.ls.forEach(function (line, i) { var ts = sv("tspan", { x: m.x.toFixed(1), dy: i ? LH : null }); ts.textContent = line; tx.appendChild(ts); });
+      g.appendChild(tx);
+      gn.appendChild(g); nodes.push(g);
+    });
     geo.nodes.sort(function (a, b) { return (a.kind === b.kind ? 0 : a.kind === "theme" ? -1 : 1) || a.want - b.want; });
     geo.nodes.forEach(function (nd) {
       var g = sv("g", { "class": "ln-node ln-node--" + nd.kind, role: "button", tabindex: "-1", "aria-pressed": "false",
@@ -1998,6 +2108,7 @@
     });
     s.appendChild(gn);
     host.textContent = ""; host.appendChild(s); host.appendChild(tip); svg = s;
+    Object.keys(fxEls).forEach(function (k) { var t = fxEls[k].querySelector(".ln-thread"); if (t && t.getTotalLength) t.style.setProperty("--len", String(Math.ceil(t.getTotalLength()))); });
     /* The name beside each arc is part of its target, so a click on the label selects too. */
     nodes.forEach(function (g) {
       var t = g.querySelector(".ln-label").getBBox(), u = g.querySelector(".ln-ico"), x0 = t.x, y0 = t.y, x1 = t.x + t.width, y1 = t.y + t.height;
@@ -2010,8 +2121,17 @@
     if (had) nodes[cur].focus();
   }
   function related(o, l) { return !!o && (o.kind === "theme" ? l.t === o.key : o.kind === "scale" ? l.s === o.key : l.t === o.t && l.s === o.s); }
+  function fieldHas(k, o) {
+    var fd = F[k];
+    if (o.kind === "field") return o.key === k;
+    if (o.kind === "theme") return !!fd.nT[o.key];
+    if (o.kind === "scale") return !!fd.nS[o.key];
+    return !!fd.nTS[o.t + "|" + o.s];
+  }
   function nodeOn(o, n) {
     if (!o) return false;
+    if (n.kind === "field") return fieldHas(n.key, o);
+    if (o.kind === "field") return n.kind === "theme" ? !!F[o.key].nT[n.key] : !!F[o.key].nS[n.key];
     if (o.kind === "link") return n.kind === "theme" ? o.t === n.key : o.s === n.key;
     if (o.kind === n.kind) return o.key === n.key;
     return n.kind === "theme" ? !!nTS[n.key + "|" + o.key] : !!nTS[o.key + "|" + n.key];
@@ -2021,6 +2141,7 @@
     var o = hov || sel;
     section.classList.toggle("is-active", !!o);
     linkEls.forEach(function (p) { p.classList.toggle("is-on", related(o, p._l)); });
+    Object.keys(fxEls).forEach(function (k) { fxEls[k].classList.toggle("is-shown", !!o && o.kind === "field" && o.key === k); });
     nodes.forEach(function (g) {
       var on = !!sel && keyOf(sel) === keyOf(g._o);
       g.classList.toggle("is-on", nodeOn(o, g._o)); g.classList.toggle("is-sel", on); g.setAttribute("aria-pressed", String(on));
@@ -2054,19 +2175,27 @@
   /* Keyboard: one tab stop; arrows move along a side and across; Enter lists the papers. */
   host.addEventListener("keydown", function (e) {
     var g = e.target.closest ? e.target.closest(".ln-node") : null; if (!g) return;
+    var top = nodes.filter(function (n) { return n._o.kind === "field"; });
     var left = nodes.filter(function (n) { return n._o.kind === "theme"; }), right = nodes.filter(function (n) { return n._o.kind === "scale"; });
-    var list = g._o.kind === "theme" ? left : right, j = list.indexOf(g), next = null;
-    if (e.key === "ArrowDown") next = list[Math.min(j + 1, list.length - 1)];
-    else if (e.key === "ArrowUp") next = list[Math.max(j - 1, 0)];
+    var kind = g._o.kind, list = kind === "field" ? top : kind === "theme" ? left : right, j = list.indexOf(g), next = null;
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(keyOf(g._o) === keyOf(sel) ? null : g._o, {}); return; }
+    if (e.key === "Escape") { if (sel) { e.preventDefault(); choose(null, {}); } return; }
+    if (kind === "field") {
+      if (e.key === "ArrowRight") next = list[Math.min(j + 1, list.length - 1)];
+      else if (e.key === "ArrowLeft") next = list[Math.max(j - 1, 0)];
+      else if (e.key === "Home") next = list[0];
+      else if (e.key === "End") next = list[list.length - 1];
+      else if (e.key === "ArrowDown") next = (j < (list.length - 1) / 2 ? left : right)[0];
+      else return;
+    } else if (e.key === "ArrowDown") next = list[Math.min(j + 1, list.length - 1)];
+    else if (e.key === "ArrowUp") next = j === 0 && top.length ? top[kind === "theme" ? 0 : top.length - 1] : list[Math.max(j - 1, 0)];
     else if (e.key === "Home") next = list[0];
     else if (e.key === "End") next = list[list.length - 1];
     else if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
       var other = e.key === "ArrowRight" ? right : left;
       if (other === list) return;
       next = other[Math.round(j / Math.max(1, list.length - 1) * (other.length - 1))];
-    } else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(keyOf(g._o) === keyOf(sel) ? null : g._o, {}); return; }
-    else if (e.key === "Escape") { if (sel) { e.preventDefault(); choose(null, {}); } return; }
-    else return;
+    } else return;
     e.preventDefault();
     if (next) { cur = nodes.indexOf(next); roving(); next.focus(); }
   });
@@ -2080,7 +2209,9 @@
   function narrow() { return section.clientWidth < 1000; }
   function choose(o, opt) {
     sel = o; paint(); fill(opt.focus);
-    doc.dispatchEvent(new CustomEvent("pubs:only", { detail: o ? { ids: papers.filter(match(o)).map(function (p) { return p.id; }), label: label(o) } : { ids: null } }));
+    Object.keys(fxEls).forEach(function (k) { fxEls[k].classList.remove("is-anim"); });
+    if (o && o.kind === "field" && fxEls[o.key]) { void fxEls[o.key].getBoundingClientRect(); fxEls[o.key].classList.add("is-anim"); }
+    doc.dispatchEvent(new CustomEvent("pubs:only", { detail: o ? { ids: o.kind === "field" ? F[o.key].ids.slice() : papers.filter(match(o)).map(function (p) { return p.id; }), label: label(o) } : { ids: null } }));
     say(o ? label(o) + ": " + papersN(count(o)) + ". The list below now shows them." : "Selection cleared. The list below shows every paper.");
     if (o && opt.scroll && narrow()) {
       var r = panel.getBoundingClientRect();
@@ -2121,12 +2252,13 @@
       });
       panel.appendChild(ol);
       var rest = doc.querySelectorAll(".pub-group li[id^='pub-']").length - N;
-      panel.appendChild(el("p", "lp__note", "Select a theme, a scale or a band to filter the list below. The diagram covers the " + N +
+      panel.appendChild(el("p", "lp__note", (FK.length ? "Select a research field above the ring, or a theme, a scale or a band, to filter the list below." :
+        "Select a theme, a scale or a band to filter the list below.") + " The diagram covers the " + N +
         " papers in my CV" + (rest > 0 ? "; with nothing selected, the list also shows the " + (WORD[rest] || rest) + " further items from Google Scholar." : ".")));
       if (focus) h.focus();
       return;
     }
-    if (o.kind === "theme") h.appendChild(mark(o.key)); else if (o.kind === "scale") h.appendChild(swatch(o.key));
+    if (o.kind === "field") h.appendChild(moonMark(F[o.key].icon)); else if (o.kind === "theme") h.appendChild(mark(o.key)); else if (o.kind === "scale") h.appendChild(swatch(o.key));
     h.appendChild(el("span", null, o.kind === "link" ? tName(o.t) : label(o)));
     head.appendChild(h);
     var x = el("button", "lp__clear"); x.type = "button"; x.setAttribute("aria-label", "Clear the selection"); x.title = "Clear the selection"; x.appendChild(icon("x"));
@@ -2134,7 +2266,25 @@
     head.appendChild(x); panel.appendChild(head);
     if (o.kind === "link") { var sub = el("p", "lp__sub"); sub.appendChild(swatch(o.s)); sub.appendChild(el("span", null, sPhrase(o.s))); panel.appendChild(sub); }
     var list = papers.filter(match(o)), n = list.length, box = el("div", "lp__links");
-    if (o.kind === "theme") {
+    if (o.kind === "field") {
+      var fd = F[o.key];
+      var tl = themes.filter(function (t) { return fd.nT[t]; }).sort(function (a, b) { return fd.nT[b] - fd.nT[a]; });
+      var sl = scales.filter(function (s) { return fd.nS[s]; }).sort(function (a, b) { return fd.nS[b] - fd.nS[a]; });
+      n = fd.ids.length;
+      panel.appendChild(el("p", "lp__meta", papersN(n) + ", drawing on " + tl.length + (tl.length === 1 ? " theme" : " themes") + " and " + sl.length + (sl.length === 1 ? " scale" : " scales")));
+      var keys = el("div", "lp__keys");
+      [["Themes", tl, function (t) { var m = el("span", "lp__chipico"); m.appendChild(mark(t)); return [m, tName(t), fd.nT[t]]; }],
+        ["Scales", sl, function (s) { return [swatch(s), sName(s), fd.nS[s]]; }]].forEach(function (grp) {
+        if (!grp[1].length) return;
+        var sec = el("div", "lp__keygrp"), ul = el("ul", "lp__keylist");
+        sec.appendChild(el("h4", "lp__keyhead", grp[0]));
+        grp[1].forEach(function (key) { var r = grp[2](key), item = el("li"); item.appendChild(r[0]); item.appendChild(el("span", null, r[1])); item.appendChild(el("b", null, String(r[2]))); ul.appendChild(item); });
+        sec.appendChild(ul); keys.appendChild(sec);
+      });
+      panel.appendChild(keys);
+      var extra = fd.ids.length - fd.n;
+      if (extra > 0) panel.appendChild(el("p", "lp__note", (extra === 1 ? "One of them is a Google Scholar item" : (WORD[extra] || extra) + " of them are Google Scholar items") + " outside the diagram."));
+    } else if (o.kind === "theme") {
       var ss = scales.filter(function (s) { return nTS[o.key + "|" + s]; });
       panel.appendChild(el("p", "lp__meta", papersN(n) + " at " + ss.length + (ss.length === 1 ? " scale" : " scales")));
       box.setAttribute("role", "group"); box.setAttribute("aria-label", "Scales in this theme");
@@ -2151,11 +2301,16 @@
       box.appendChild(chip({ kind: "theme", key: o.t }, "All of " + tName(o.t), nT[o.t], mt));
       box.appendChild(chip({ kind: "scale", key: o.s }, o.s === "other" ? "All methods and other" : "All " + sName(o.s).toLowerCase() + " scale", nS[o.s], swatch(o.s)));
     }
-    panel.appendChild(box);
+    if (box.childNodes.length) panel.appendChild(box);
     var acts = el("div", "lp__actions"), go = el("button", "pv__btn pv__btn--go lp__open"); go.type = "button";
     go.appendChild(icon("down")); go.appendChild(el("span", null, n === 1 ? "See the paper" : "See the " + n + " papers"));
     go.addEventListener("click", toList);
-    acts.appendChild(go); panel.appendChild(acts);
+    acts.appendChild(go);
+    if (o.kind === "field" && F[o.key].href) {
+      var pj = el("a", "pv__btn lp__proj"); pj.href = F[o.key].href;
+      pj.appendChild(icon("ne")); pj.appendChild(el("span", null, "See the projects")); acts.appendChild(pj);
+    }
+    panel.appendChild(acts);
     if (focus) h.focus();
   }
 

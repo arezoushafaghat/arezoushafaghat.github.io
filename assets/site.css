@@ -2558,3 +2558,52 @@ html:has(.atlas-pop[open]){overflow:hidden}
 /* v48: the visual publication index folds under the diagram, in the Visual filter tab */
 .links__data + .links__index { margin-top: 0; }
 .links__index-body { padding: .35rem 0 1.6rem; }
+
+/* v49: the research fields orbit the ring as moons; selecting one lights the themes and scales it draws on */
+.ln-orbit { fill: none; stroke: #b9c9c1; stroke-width: 1; stroke-dasharray: 1.5 5; stroke-linecap: round; }
+.ln-moon { fill: url(#ln-moon-g); stroke: #93a79f; stroke-width: 1.1; transition: stroke .2s var(--ease-out), opacity .22s var(--ease-out); }
+.ln-moon__ico { fill: var(--ink-2); pointer-events: none; transition: opacity .22s var(--ease-out); }
+.ln-node--field:hover .ln-moon { stroke: var(--blue-deep); stroke-width: 1.6; }
+.ln-node--field.is-sel .ln-moon { fill: url(#ln-moon-s); stroke: var(--ink); }
+.ln-node--field.is-sel .ln-moon__ico { fill: var(--paper); }
+.ln-node--field:focus-visible .ln-moon { stroke: var(--blue-deep); stroke-width: 3; }
+.ln-label--field { font-size: 11.5px; fill: var(--ink-2); }
+.ln-svg--columns .ln-label--field { font-size: 11px; }
+.ln-svg--tight .ln-label--field { font-size: 10.5px; }
+.ln-node--field.is-on .ln-label--field, .ln-node--field.is-sel .ln-label--field { fill: var(--ink); }
+.links.is-active .ln-node--field:not(.is-on) .ln-moon, .links.is-active .ln-node--field:not(.is-on) .ln-moon__ico { opacity: .4; }
+.ln-fx { visibility: hidden; pointer-events: none; }
+.ln-fx.is-shown { visibility: visible; }
+.ln-mlink { fill: var(--c); fill-opacity: .88; stroke: var(--paper); stroke-width: .8; }
+.ln-thread, .ln-tick { fill: none; stroke: var(--blue-deep); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.ln-dot { fill: var(--blue-deep); stroke: var(--paper); stroke-width: 1.6; }
+.ln-fx.is-anim .ln-thread { stroke-dasharray: var(--len) var(--len); animation: ln-draw .75s var(--ease-out) both; }
+.ln-fx.is-anim .ln-dot, .ln-fx.is-anim .ln-tick { animation: ln-fade .35s .45s ease-out both; }
+.ln-fx.is-anim .ln-mlink { animation: ln-fade .4s .1s ease-out both; }
+@keyframes ln-draw { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+@keyframes ln-fade { from { opacity: 0; } to { opacity: 1; } }
+.lp__moon { flex: none; width: 1.4rem; height: 1.4rem; }
+.lp__moon circle { fill: #0f4a41; }
+.lp__moon use { fill: var(--paper); }
+.lp__keys { display: grid; gap: .85rem; margin: .3rem 0 0; }
+.lp__keyhead { margin: 0 0 .35rem; font: 600 .84rem/1.3 var(--f); color: var(--ink-3); }
+.lp__keylist { list-style: none; margin: 0; padding: 0; display: grid; gap: .32rem; }
+.lp__keylist li { display: flex; align-items: center; gap: .5rem; font-size: .92rem; line-height: 1.35; color: var(--ink); }
+.lp__keylist li b { margin-left: auto; padding-left: .6rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.lp__actions:has(.lp__proj) { display: flex; flex-wrap: wrap; gap: .6rem; }
+.links__table--fields { min-width: 46rem; }
+.links__table--fields td { text-align: left; font-variant-numeric: normal; }
+.links__table--fields td:nth-child(2) { text-align: right; font-variant-numeric: tabular-nums; }
+.links__scroll + .links__scroll { margin-top: 1.2rem; }
+@media (prefers-reduced-motion: reduce) {
+  .ln-fx.is-anim .ln-thread, .ln-fx.is-anim .ln-dot, .ln-fx.is-anim .ln-tick, .ln-fx.is-anim .ln-mlink { animation: none; }
+  .ln-moon, .ln-moon__ico { transition: none; }
+}
+@media (forced-colors: active) {
+  .ln-moon { fill: Canvas; stroke: CanvasText; }
+  .ln-node--field.is-sel .ln-moon { fill: Highlight; }
+  .ln-moon__ico { fill: CanvasText; }
+  .ln-thread, .ln-tick { stroke: Highlight; }
+  .ln-dot { fill: Highlight; }
+  .ln-orbit { stroke: GrayText; }
+}

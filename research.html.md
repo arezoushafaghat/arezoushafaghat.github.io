@@ -576,7 +576,7 @@ Data center siting as a two-sided stopping game with endogenous foreclosure and 
 
 [All manuscripts under review](https://arezoushafaghat.github.io/publications.html#under-review)
 
-[Back to filters ↑](https://arezoushafaghat.github.io/research.html#all-projects) [Find papers](https://arezoushafaghat.github.io/publications.html)
+[Back to filters ↑](https://arezoushafaghat.github.io/research.html#all-projects) [Publications](https://arezoushafaghat.github.io/publications.html)
 
 About the models
 
