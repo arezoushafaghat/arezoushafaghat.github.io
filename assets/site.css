@@ -2536,3 +2536,21 @@ html:has(.atlas-pop[open]){overflow:hidden}
   .ln-node:focus-visible .ln-node__arc { stroke: Highlight; }
   .ln-node.is-sel .ln-node__arc { stroke: CanvasText; }
 }
+
+/* v47: two tabs over one list: the visual filter and the search box with its filters */
+.finder-tabs { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 1.6rem 0 0; padding: 9px 0; border-block: 1px solid var(--hair); }
+.finder-tab { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; padding: .55em 1.15em; border: 0; border-radius: 6px; background: #f0f4ef; color: var(--blue-deep); font: 600 1rem/1.2 var(--f); cursor: pointer; transition: background-color .15s ease, color .15s ease; }
+.finder-tab:hover { background: #e0ede6; color: #123f32; }
+.finder-tab[aria-pressed="true"] { background: #11594d; color: #fff; }
+.finder-tab:focus-visible { outline: 2px solid var(--blue-deep); outline-offset: 2px; }
+.finder-tab svg { flex: none; width: 1.25rem; height: 1.25rem; }
+.finder-tab svg.ft-fill { fill: currentColor; }
+.finder-tab svg.ft-line { fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.finder-tabs + .links { margin-top: 1.4rem; }
+.room.is-visual .filters__row, .room.is-visual .chips, .room.is-visual #reset, .room.is-visual label[for="year-filter"], .room.is-visual #year-filter,
+.room.is-visual #saved-only, .room.is-visual #save-note, .room.is-visual .filter-options-button, .room.is-visual .role-choice { display: none !important; }
+.room.is-visual .shelf { margin-top: 0; }
+.room.is-visual .filter-status { padding-top: .55rem; }
+@media (max-width: 690px) { .room.is-visual .filter-extras { display: none !important; } .room.is-visual .filter-status { padding-top: 0; } }
+@media (max-width: 640px) { .finder-tabs { display: grid; grid-template-columns: 1fr 1fr; } .finder-tab { justify-content: center; padding: .55em .6em; font-size: .95rem; } }
+@media (prefers-reduced-motion: reduce) { .finder-tab { transition: none; } }

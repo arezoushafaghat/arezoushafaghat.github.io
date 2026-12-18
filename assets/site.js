@@ -779,17 +779,19 @@
   function initFilters() {
     var role = $("#role"), chips = $$(".chips .chip"), items = $$(".pub-group li"), groupsEl = $$(".pub-group");
     var count = $(".count"), empty = $(".empty"), reset = $("#reset"), theme = "all";
-    var only = null, onlyPill = doc.createElement("button");
+    /* Two ways to filter one list: "manual" (search, role, year, saved, themes) and "visual" (the diagram's selection). */
+    var only = null, onlyLabel = "", mode = "manual", onlyPill = doc.createElement("button");
     onlyPill.type = "button"; onlyPill.className = "only-pill"; onlyPill.hidden = true;
     if (count && count.parentNode) count.parentNode.insertBefore(onlyPill, count.nextSibling);
-    function setOnly(ids, label) {
-      only = ids ? new Set(ids) : null; onlyPill.hidden = !only; onlyPill.textContent = "";
-      if (!only) return;
-      var t = doc.createElement("span"); t.textContent = label; onlyPill.appendChild(t);
+    function syncPill() {
+      var show = !!only && mode === "visual"; onlyPill.hidden = !show; onlyPill.textContent = "";
+      if (!show) return;
+      var t = doc.createElement("span"); t.textContent = onlyLabel; onlyPill.appendChild(t);
       onlyPill.insertAdjacentHTML("beforeend", '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>');
-      onlyPill.setAttribute("aria-label", "Show all papers again. Now showing only: " + label);
-      onlyPill.title = "Show all papers again";
+      onlyPill.setAttribute("aria-label", "Clear the diagram selection: " + onlyLabel);
+      onlyPill.title = "Clear the diagram selection";
     }
+    function setOnly(ids, label) { only = ids ? new Set(ids) : null; onlyLabel = label || "Selected papers"; syncPill(); }
     function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[-‐‑–—\s]+/g," ").trim(); }
     function clearHash() {
       if(location.search.includes("q=")){
@@ -832,7 +834,7 @@
       li.appendChild(btn);
     });
     function clearExtras(){
-      year.value="all";savedOnly=false;savedBtn.setAttribute("aria-pressed","false");saveNote.textContent="";setOnly(null);
+      year.value="all";savedOnly=false;savedBtn.setAttribute("aria-pressed","false");saveNote.textContent="";
     }
     year.addEventListener("change",function(){clearHash();apply();});
     savedBtn.addEventListener("click",function(){
@@ -847,23 +849,24 @@
       items.forEach(function (li, i) {
         var ok = (theme === "all" || li.dataset.theme === theme || (" " + (li.dataset.fields || "") + " ").indexOf(" " + theme + " ") > -1) && (r === "all" || li.dataset.role === r) && (!t || texts[i].indexOf(t) > -1);
         ok=ok && (year.value==="all"||years[i]===year.value) && (!savedOnly||saved.has(($(".ttl",li)||$(".au",li)).textContent));
-        if (only && !only.has(li.id)) ok = false;
+        if (mode === "visual") ok = !only || only.has(li.id);
         li.hidden = !ok; if (ok) shown++;
       });
       groupsEl.forEach(function (g) { g.hidden = !$$("li:not([hidden])", g).length; });
       count.textContent = "Showing " + shown + " of " + items.length + " publications";
       empty.hidden = shown > 0;
       empty.textContent=savedOnly && !saved.size?"Select the bookmark beside a paper to save it here.":"No papers match these filters. Try a different search or reset the filters.";
-      reset.disabled = !savedOnly && year.value==="all" && theme === "all" && !q.value && role.value === "all" && !only;
+      reset.disabled = mode === "visual" || (!savedOnly && year.value==="all" && theme === "all" && !q.value && role.value === "all");
     }
     chips.forEach(function (c) { c.addEventListener("click", function () { clearHash(); setTheme(c.dataset.theme); apply(); }); });
     q.addEventListener("input", function(){ clearHash(); apply(); });
     q.addEventListener("refresh", apply);
-    onlyPill.addEventListener("click", function () { setOnly(null); apply(); q.focus(); });
-    doc.addEventListener("pubs:only", function (e) {
-      if (!e.detail || !e.detail.ids) return;
-      clearHash(); clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); setOnly(e.detail.ids, e.detail.label || "Selected papers"); apply();
+    onlyPill.addEventListener("click", function () {
+      setOnly(null); apply(); doc.dispatchEvent(new CustomEvent("pubs:cleared"));
+      var row = doc.querySelector("#reading-room .pr-row[tabindex='0']"); if (row) row.focus();
     });
+    doc.addEventListener("pubs:only", function (e) { var d = e.detail || {}; setOnly(d.ids || null, d.label); apply(); });
+    doc.addEventListener("pubs:mode", function (e) { mode = e.detail === "visual" ? "visual" : "manual"; syncPill(); apply(); });
     role.addEventListener("change", function(){ clearHash(); apply(); });
     reset.addEventListener("click", function () { clearHash(); clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); apply(); q.focus(); });
     function fromHash() {
@@ -876,7 +879,11 @@
       var fm = location.hash.match(/^#field-(arch|cm)$/);
       if (fm) { clearExtras(); q.value = ""; role.value = "all"; setTheme(fm[1]); apply(); ($(".chips") || q).scrollIntoView(); return; }
       var p = location.hash.match(/^#pub-(\d+)$/), li = p && doc.getElementById("pub-" + p[1]);
-      if (li && li.hidden) { clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); apply(); li.scrollIntoView(); }
+      if (li && li.hidden) {
+        if (mode === "visual") { setOnly(null); doc.dispatchEvent(new CustomEvent("pubs:cleared")); }
+        else { clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); }
+        apply(); li.scrollIntoView();
+      }
     }
     $$(".toc a[href^='#theme-']").forEach(function(link) {
       link.addEventListener("click", function(e) {
@@ -2073,7 +2080,8 @@
   function narrow() { return section.clientWidth < 1000; }
   function choose(o, opt) {
     sel = o; paint(); fill(opt.focus);
-    say(o ? label(o) + ": " + papersN(count(o)) + ", listed with the diagram." : "Selection cleared.");
+    doc.dispatchEvent(new CustomEvent("pubs:only", { detail: o ? { ids: papers.filter(match(o)).map(function (p) { return p.id; }), label: label(o) } : { ids: null } }));
+    say(o ? label(o) + ": " + papersN(count(o)) + ". The list below now shows them." : "Selection cleared. The list below shows every paper.");
     if (o && opt.scroll && narrow()) {
       var r = panel.getBoundingClientRect();
       if (r.top > window.innerHeight * 0.72) panel.scrollIntoView({ behavior: reduce.matches ? "auto" : "smooth", block: "start" });
@@ -2088,9 +2096,7 @@
     b.addEventListener("click", pick(o));
     return b;
   }
-  function openRoom(list, name) {
-    if (list.length === 1) { location.hash = "#" + list[0].id; return; }
-    doc.dispatchEvent(new CustomEvent("pubs:only", { detail: { ids: list.map(function (p) { return p.id; }), label: name } }));
+  function toList() {
     var room = doc.getElementById("reading-room") || doc.getElementById("filters");
     if (room) room.scrollIntoView({ behavior: reduce.matches ? "auto" : "smooth", block: "start" });
     requestAnimationFrame(function () { requestAnimationFrame(function () {
@@ -2099,7 +2105,7 @@
     }); });
   }
   function fill(focus) {
-    panel.textContent = ""; panel.hidden = false; panel.classList.toggle("is-list", !!sel);
+    panel.textContent = ""; panel.hidden = false;
     var o = sel, head = el("div", "lp__head"), h = el("h3", "lp__title"); h.tabIndex = -1;
     if (!o) {
       h.textContent = "Strongest links"; head.appendChild(h); panel.appendChild(head);
@@ -2115,8 +2121,8 @@
       });
       panel.appendChild(ol);
       var rest = doc.querySelectorAll(".pub-group li[id^='pub-']").length - N;
-      panel.appendChild(el("p", "lp__note", "Select any theme, scale or band to list its papers. The diagram covers the " + N +
-        " papers in my CV" + (rest > 0 ? "; the " + (WORD[rest] || rest) + " further items from Google Scholar are in the list below." : ".")));
+      panel.appendChild(el("p", "lp__note", "Select a theme, a scale or a band to filter the list below. The diagram covers the " + N +
+        " papers in my CV" + (rest > 0 ? "; with nothing selected, the list also shows the " + (WORD[rest] || rest) + " further items from Google Scholar." : ".")));
       if (focus) h.focus();
       return;
     }
@@ -2146,30 +2152,44 @@
       box.appendChild(chip({ kind: "scale", key: o.s }, o.s === "other" ? "All methods and other" : "All " + sName(o.s).toLowerCase() + " scale", nS[o.s], swatch(o.s)));
     }
     panel.appendChild(box);
-    var ol2 = el("ol", "lp__list"), cut = narrow() && n > 8 ? 6 : n;
-    list.forEach(function (p, i) {
-      var li = el("li"), a = el("a"); a.href = "#" + p.id;
-      a.appendChild(mark(p.t)); a.appendChild(el("span", "lp__yr", p.year)); a.appendChild(el("span", "lp__t", p.title));
-      li.appendChild(a); if (i >= cut) li.hidden = true; ol2.appendChild(li);
-    });
-    ol2.setAttribute("aria-label", "Papers: " + label(o));
-    panel.appendChild(ol2);
-    if (cut < n) {
-      var more = el("button", "lp__more"); more.type = "button";
-      more.appendChild(el("span", null, "Show all " + n)); more.appendChild(icon("more"));
-      more.addEventListener("click", function () {
-        Array.prototype.forEach.call(ol2.children, function (li) { li.hidden = false; });
-        var first = ol2.children[cut] && ol2.children[cut].firstChild; more.remove(); if (first) first.focus();
-      });
-      panel.appendChild(more);
-    }
     var acts = el("div", "lp__actions"), go = el("button", "pv__btn pv__btn--go lp__open"); go.type = "button";
-    go.appendChild(icon("down")); go.appendChild(el("span", null, n === 1 ? "Open this paper in the reading room" : "Open these " + n + " in the reading room"));
-    go.addEventListener("click", function () { openRoom(list, label(o)); });
+    go.appendChild(icon("down")); go.appendChild(el("span", null, n === 1 ? "See the paper" : "See the " + n + " papers"));
+    go.addEventListener("click", toList);
     acts.appendChild(go); panel.appendChild(acts);
     if (focus) h.focus();
   }
 
+  /* Two tabs over one list: the diagram, or the search box and filters. Each keeps its own selection. */
+  var roomEl = doc.getElementById("reading-room"), tabBtns = {}, tab = "";
+  var TABS = { visual: ["Visual filter"], search: ["Search and filter"] };
+  var bar = el("div", "finder-tabs"); bar.setAttribute("role", "group"); bar.setAttribute("aria-label", "Filter the list of papers");
+  Object.keys(TABS).forEach(function (k) {
+    var b = el("button", "finder-tab"); b.type = "button"; b.setAttribute("aria-pressed", "false");
+    b.setAttribute("aria-controls", k === "visual" ? "connections" : "filters");
+    var s = sv("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false", "class": k === "visual" ? "ft-fill" : "ft-line" });
+    if (k === "visual") s.appendChild(sv("use", { href: "#i-screen" }));
+    else { s.appendChild(sv("circle", { cx: "10.5", cy: "10.5", r: "7.5" })); s.appendChild(sv("path", { d: "M16 16l5 5" })); }
+    b.appendChild(s); b.appendChild(el("span", null, TABS[k][0]));
+    b.addEventListener("click", function () { setTab(k); });
+    bar.appendChild(b); tabBtns[k] = b;
+  });
+  section.parentNode.insertBefore(bar, section);
+  function setTab(k) {
+    if (k === tab) return;
+    tab = k;
+    var vis = k === "visual";
+    tabBtns.visual.setAttribute("aria-pressed", String(vis)); tabBtns.search.setAttribute("aria-pressed", String(!vis));
+    section.hidden = !vis;
+    if (roomEl) roomEl.classList.toggle("is-visual", vis);
+    doc.dispatchEvent(new CustomEvent("pubs:mode", { detail: vis ? "visual" : "manual" }));
+    if (vis) requestAnimationFrame(function () { render(false); });
+  }
+  function wantsSearch() { return /^#(filters|theme-|field-)/.test(location.hash) || /[?&]q=/.test(location.search); }
+  window.addEventListener("hashchange", function () { if (wantsSearch()) setTab("search"); else if (location.hash === "#connections") setTab("visual"); });
+  Array.prototype.forEach.call(doc.querySelectorAll('a[href="#filters"]'), function (a) { a.addEventListener("click", function () { setTab("search"); }); });
+  doc.addEventListener("pubs:cleared", function () { if (!sel) return; sel = null; paint(); fill(false); });
+
+  setTab(wantsSearch() ? "search" : "visual");
   render(true); fill(false);
   if (window.ResizeObserver) new ResizeObserver(function () { requestAnimationFrame(function () { render(false); }); }).observe(host);
   else window.addEventListener("resize", function () { render(false); });
