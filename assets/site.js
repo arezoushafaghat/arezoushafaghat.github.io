@@ -2515,3 +2515,178 @@
   box.hidden = false;
   apply("all");
 })();
+
+/* v55 Teaching. Approach map: each practice traced to its evidence, with threads drawn between the two columns. */
+(function () {
+  var root = document.querySelector('[data-pmap]');
+  if (!root) return;
+  var cols = root.querySelector('.pmap__cols');
+  var svg = root.querySelector('.pmap__threads');
+  var status = root.querySelector('.pmap__status');
+  var clear = root.querySelector('.pmap__clear');
+  var ps = Array.prototype.slice.call(root.querySelectorAll('.pmap__p'));
+  var es = Array.prototype.slice.call(root.querySelectorAll('.pmap__e'));
+  var NS = 'http://www.w3.org/2000/svg';
+  var wide = window.matchMedia('(min-width: 761px)');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var pinned = null, hoverP = null, hoverE = null, links = [], knots = [];
+  var restText = status.textContent;
+
+  function keysOf(e) { return (e.getAttribute('data-for') || '').split(/\s+/).filter(Boolean); }
+  function practice(k) { return root.querySelector('.pmap__p[data-p="' + k + '"]'); }
+  function f(n) { return n.toFixed(1); }
+
+  function draw() {
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    links = []; knots = [];
+    if (!wide.matches) { paint(); return; }
+    var box = cols.getBoundingClientRect();
+    if (!box.width) return;
+    var seen = {};
+    es.forEach(function (e, i) {
+      var a = e.querySelector('a').getBoundingClientRect();
+      var x2 = a.left - box.left, y2 = a.top + a.height / 2 - box.top;
+      keysOf(e).forEach(function (k) {
+        var p = practice(k);
+        if (!p) return;
+        var r = p.getBoundingClientRect();
+        var x1 = r.right - box.left, y1 = r.top + r.height / 2 - box.top, dx = (x2 - x1) * 0.62;
+        var path = document.createElementNS(NS, 'path');
+        path.setAttribute('d', 'M' + f(x1) + ' ' + f(y1) + 'C' + f(x1 + dx) + ' ' + f(y1) + ' ' + f(x2 - dx) + ' ' + f(y2) + ' ' + f(x2) + ' ' + f(y2));
+        path.setAttribute('class', 'pmap__thread');
+        svg.appendChild(path);
+        links.push({ k: k, e: e, path: path });
+        if (!seen['p' + k]) { seen['p' + k] = 1; knots.push({ x: x1, y: y1, k: k, e: null }); }
+        if (!seen['e' + i]) { seen['e' + i] = 1; knots.push({ x: x2, y: y2, k: null, e: e }); }
+      });
+    });
+    knots.forEach(function (n) {
+      var c = document.createElementNS(NS, 'circle');
+      c.setAttribute('cx', f(n.x)); c.setAttribute('cy', f(n.y)); c.setAttribute('r', '3.6');
+      c.setAttribute('class', 'pmap__knot');
+      svg.appendChild(c);
+      n.c = c;
+    });
+    paint();
+  }
+
+  function active() {
+    if (hoverE) return { p: keysOf(hoverE), e: [hoverE] };
+    var k = hoverP || pinned;
+    if (!k) return null;
+    return { p: [k], e: es.filter(function (e) { return keysOf(e).indexOf(k) > -1; }) };
+  }
+
+  function paint() {
+    var a = active();
+    root.classList.toggle('has-active', !!a);
+    ps.forEach(function (p) {
+      var k = p.getAttribute('data-p');
+      p.classList.toggle('is-on', !!a && a.p.indexOf(k) > -1);
+      p.setAttribute('aria-pressed', pinned === k ? 'true' : 'false');
+    });
+    es.forEach(function (e) {
+      var on = !!a && a.e.indexOf(e) > -1;
+      e.classList.toggle('is-on', on);
+      e.classList.toggle('is-off', !!a && !on);
+    });
+    links.forEach(function (l) {
+      l.path.classList.toggle('is-on', !!a && a.p.indexOf(l.k) > -1 && a.e.indexOf(l.e) > -1);
+    });
+    knots.forEach(function (n) {
+      n.c.classList.toggle('is-on', !!a && ((n.k && a.p.indexOf(n.k) > -1) || (n.e && a.e.indexOf(n.e) > -1)));
+    });
+    clear.hidden = !pinned;
+  }
+
+  function announce() {
+    if (!pinned) { status.textContent = restText; return; }
+    var n = es.filter(function (e) { return keysOf(e).indexOf(pinned) > -1; }).length;
+    status.textContent = practice(pinned).querySelector('.pmap__pt').textContent + ': ' + n + (n === 1 ? ' piece' : ' pieces') + ' of evidence';
+  }
+
+  function trace(k) {
+    if (still.matches || !wide.matches) return;
+    links.forEach(function (l) {
+      if (l.k !== k) return;
+      var path = l.path, len = path.getTotalLength();
+      path.style.transition = 'none';
+      path.style.strokeDasharray = len + ' ' + len;
+      path.style.strokeDashoffset = String(len);
+      path.getBoundingClientRect();
+      path.style.transition = 'stroke-dashoffset .7s cubic-bezier(.16, 1, .3, 1), stroke .3s, stroke-width .3s, opacity .3s';
+      path.style.strokeDashoffset = '0';
+    });
+  }
+
+  ps.forEach(function (p) {
+    var k = p.getAttribute('data-p');
+    p.addEventListener('click', function () {
+      pinned = pinned === k ? null : k;
+      hoverP = null;
+      paint(); announce();
+      if (pinned) trace(pinned);
+    });
+    p.addEventListener('mouseenter', function () { hoverP = k; paint(); });
+    p.addEventListener('mouseleave', function () { hoverP = null; paint(); });
+  });
+  es.forEach(function (e) {
+    var a = e.querySelector('a');
+    function on() { hoverE = e; paint(); }
+    function off() { hoverE = null; paint(); }
+    a.addEventListener('mouseenter', on); a.addEventListener('mouseleave', off);
+    a.addEventListener('focus', on); a.addEventListener('blur', off);
+  });
+  clear.addEventListener('click', function () { pinned = null; paint(); announce(); ps[0].focus(); });
+  root.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && pinned) { pinned = null; paint(); announce(); }
+  });
+
+  var raf = 0;
+  function schedule() { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); }
+  if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(cols);
+  else window.addEventListener('resize', schedule);
+  if (wide.addEventListener) wide.addEventListener('change', schedule); else if (wide.addListener) wide.addListener(schedule);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedule);
+  schedule();
+})();
+
+/* v55 Teaching. AI in the classroom: filter the tools by teaching task. */
+(function () {
+  var root = document.querySelector('[data-aimx]');
+  if (!root) return;
+  var bar = root.querySelector('.aimx__bar');
+  var status = root.querySelector('.aimx__status');
+  var btns = Array.prototype.slice.call(bar.querySelectorAll('button[data-task]'));
+  var rows = Array.prototype.slice.call(root.querySelectorAll('tbody tr'));
+  var total = rows.length;
+
+  function apply(task) {
+    var n = 0, label = '';
+    rows.forEach(function (r) {
+      var on = task === 'all' || (' ' + r.getAttribute('data-tasks') + ' ').indexOf(' ' + task + ' ') > -1;
+      r.classList.toggle('is-off', !on);
+      Array.prototype.forEach.call(r.querySelectorAll('td'), function (td) {
+        td.classList.toggle('is-hit', task !== 'all' && td.getAttribute('data-task') === task && !!td.firstChild);
+      });
+      if (on) n++;
+    });
+    btns.forEach(function (b) {
+      var on = b.getAttribute('data-task') === task;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) label = b.firstChild.textContent.trim();
+    });
+    root.setAttribute('data-task', task);
+    root.classList.toggle('is-filtered', task !== 'all');
+    status.textContent = task === 'all' ? 'All ' + total + ' tool sets' : n + ' of ' + total + ' tool sets: ' + label.toLowerCase();
+  }
+
+  bar.addEventListener('click', function (ev) {
+    var b = ev.target.closest('button[data-task]');
+    if (!b) return;
+    var t = b.getAttribute('data-task');
+    apply(b.getAttribute('aria-pressed') === 'true' && t !== 'all' ? 'all' : t);
+  });
+  bar.hidden = false;
+  apply('all');
+})();

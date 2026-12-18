@@ -78,12 +78,34 @@ Research prototype for low-carbon concrete. Explore the design and the checks it
 
 ## Approach
 
-- Course design and delivery across online, hybrid and face-to-face formats
-- Outcomes-based assessment and accreditation review, informed by my work as an ABET Program Evaluator
-- Case method and experiential, project-based instruction
-- AI-enabled instruction: adaptive assessment, flipped-classroom content and course podcasts
-- Student research supervision, from undergraduate to postdoctoral
-- Learning-outcome mapping and program-level curriculum development
+Six practices shape my teaching. Select one to trace it to the courses, tools, leadership and credentials that show it at work.
+
+Practice
+
+- **Course design.** Course design and delivery across online, hybrid and face-to-face formats
+- **Assessment and accreditation.** Outcomes-based assessment and accreditation review, informed by my work as an ABET Program Evaluator
+- **Case and project learning.** Case method and experiential, project-based instruction
+- **AI-enabled instruction.** AI-enabled instruction: adaptive assessment, flipped-classroom content and course podcasts
+- **Research supervision.** Student research supervision, from undergraduate to postdoctoral
+- **Curriculum mapping.** Learning-outcome mapping and program-level curriculum development
+
+Evidence
+
+- [Courses taught, 2017–2025 ( Courses)](https://arezoushafaghat.github.io/teaching.html#courses)
+- [Online course facilitation and development training ( Training)](https://arezoushafaghat.github.io/teaching.html#development)
+- [A² Learning Studio platforms used in CM 6600 and other courses ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-a2)
+- [ABET Program Evaluator since 2017 ( Credential)](https://arezoushafaghat.github.io/about.html#certifications)
+- [Digital-literacy standards in the college’s accreditation report ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-standards)
+- [AI formative-assessment widgets, scaled college-wide ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-widgets)
+- [Lean Six Sigma projects in the CM 3400 curriculum ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-six-sigma)
+- [Six games and teaching tools ( Platforms)](https://arezoushafaghat.github.io/teaching.html#tools)
+- [International exchange teams ( Program)](https://arezoushafaghat.github.io/about.html#exchange)
+- [Ten AI tool sets in my courses ( Toolkit)](https://arezoushafaghat.github.io/teaching.html#ai)
+- [AI-enabled urban-assessment agent ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-agent)
+- [Postgraduate thesis supervision, 2017–2018 ( Courses)](https://arezoushafaghat.github.io/teaching.html#thesis-supervision)
+- [Undergraduate research teams on net-zero housing ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-net-zero)
+
+Select a practice to trace its evidence. Six practices, 13 pieces of evidence, 17 links.
 
 ## Courses taught
 
@@ -115,49 +137,40 @@ Kennesaw State University  University of Technology Malaysia Each bar runs from 
 
 I mentor faculty on the use of AI tools and platforms. In my own courses, I use them in the following ways.
 
-ChatGPT (Codex)
-:   SCORM development, advanced data analysis, policy simulation and formative assessment
+AI tools I use in my courses, by teaching task
 
-Qwen 2.5
-:   Visual reasoning and conversational AI for live classroom engagement and reflective journaling
+| Tool and how I use it | Course content | Podcasts and video | Assessment and reflection | Live engagement | Research and citations | Data and coding |
+| --- | --- | --- | --- | --- | --- | --- |
+| **ChatGPT (Codex)** SCORM development, advanced data analysis, policy simulation and formative assessment | Course content: SCORM development |  | Assessment and reflection: Formative assessment | Live engagement: Policy simulation |  | Data and coding: Advanced data analysis |
+| **Qwen 2.5** Visual reasoning and conversational AI for live classroom engagement and reflective journaling |  |  | Assessment and reflection: Reflective journaling | Live engagement: Live classroom engagement |  |  |
+| **DeepSeek** Content reasoning and agentic AI for technical documentation | Course content: Technical documentation |  |  |  |  |  |
+| **Claude** Agentic development for business development, semantic search and app development |  |  |  |  | Research and citations: Semantic search | Data and coding: App development |
+| **STORM** Autonomous research assistant for knowledge management and report development |  |  |  |  | Research and citations: Knowledge management and report development |  |
+| **NotebookLM** Structured lecture generation, podcasts and content search | Course content: Structured lecture generation | Podcasts and video: Podcasts |  |  | Research and citations: Content search |  |
+| **Play.ht, ElevenLabs and Descript** Course podcasts |  | Podcasts and video: Course podcasts |  |  |  |  |
+| **Synthesia, Pictory and Canva AI** Flipped-classroom video |  | Podcasts and video: Flipped-classroom video |  |  |  |  |
+| **Scite.ai, Elicit and Research Rabbit** Literature mapping and citation integrity |  |  |  |  | Research and citations: Literature mapping and citation integrity |  |
+| **Google Colab with AI, DataCamp AI and geospatial reasoning tools** Data and programming tutorials |  |  |  |  |  | Data and coding: Data and programming tutorials |
 
-DeepSeek
-:   Content reasoning and agentic AI for technical documentation
-
-Claude
-:   Agentic development for business development, semantic search and app development
-
-STORM
-:   Autonomous research assistant for knowledge management and report development
-
-NotebookLM
-:   Structured lecture generation, podcasts and content search
-
-Play.ht, ElevenLabs and Descript
-:   Course podcasts
-
-Synthesia, Pictory and Canva AI
-:   Flipped-classroom video
-
-Scite.ai, Elicit and Research Rabbit
-:   Literature mapping and citation integrity
-
-Google Colab with AI, DataCamp AI and geospatial reasoning tools
-:   Data and programming tutorials
+Each dot is a use I name for that tool. Select a task to see the tools I use for it.
 
 ## Curriculum and digital-learning leadership
 
-- Piloted AI-driven formative-assessment widgets through the Digital Learning Advisory Committee, now scaled college-wide (2022–2024)
-- Authored digital-literacy standards referenced in the college’s accreditation report
-- Introduced an AI-enabled urban-assessment agent, featured in campus and state news
-- Embedded Lean Six Sigma problem-solving projects into the CM 3400 curriculum
-- Mentored undergraduate research teams on net-zero housing prototypes
-- Co-developed the A² Learning Studio platforms used in CM 6600 and other courses ([see Platforms](https://arezoushafaghat.github.io/platforms.html))
+1. Introduced an AI-enabled urban-assessment agent, featured in campus and state news
+2. Piloted AI-driven formative-assessment widgets through the Digital Learning Advisory Committee, now scaled college-wide 2022–2024
+3. Authored digital-literacy standards referenced in the college’s accreditation report
+4. Co-developed the A² Learning Studio platforms used in CM 6600 and other courses ([see Platforms](https://arezoushafaghat.github.io/platforms.html))
+5. Embedded Lean Six Sigma problem-solving projects into the CM 3400 curriculum
+6. Mentored undergraduate research teams on net-zero housing prototypes
+
+Each dot marks how far an initiative reached: student teams, one course, several courses, the college, or campus and state news.
 
 ## Teaching development
 
-- Online Course Facilitation Program, Kennesaw State University (2022)
-- Teaching Academy for Part-Time Faculty, CETL, Kennesaw State University (2022)
-- Online Course Development, University of Technology Malaysia / OpenLearning.com (2017)
-- Leadership Coaching Certificate, TalentSage, Georgia Tech (2025)
-- Supervisory Self-Assessment (2016) and Supervisory Orientation (2015) courses, University of Technology Malaysia
+1. Leadership Coaching Certificate, TalentSage, Georgia Tech 2025
+2. Online Course Facilitation Program, Kennesaw State University 2022
+3. Teaching Academy for Part-Time Faculty, CETL, Kennesaw State University 2022
+4. Online Course Development, University of Technology Malaysia / OpenLearning.com 2017
+5. Supervisory Self-Assessment (2016) and Supervisory Orientation (2015) courses, University of Technology Malaysia 2015–2016
+
+Kennesaw State University  University of Technology Malaysia  Georgia Tech Each dot marks the year a program was completed.

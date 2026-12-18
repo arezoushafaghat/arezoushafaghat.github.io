@@ -91,6 +91,11 @@ def page_md(rel):
     soup = BeautifulSoup(open(os.path.join(ROOT, rel), encoding='utf-8').read(), 'lxml')
     title, desc = head_info(soup)
     main = soup.find('main') or soup.body
+    for b in main.select('button.pmap__p'):   # Teaching approach map: the practice buttons carry the practice statements
+        para = soup.new_tag('p'); strong = soup.new_tag('strong')
+        strong.string = b.select_one('.pmap__pt').get_text(strip=True) + '.'
+        para.append(strong); para.append(' ' + b.select_one('.pmap__px').get_text(strip=True))
+        b.replace_with(para)
     for el in main.find_all(['script', 'style', 'svg', 'noscript', 'template', 'button', 'select', 'input', 'textarea', 'form', 'dialog', 'canvas', 'nav']):
         el.decompose()
     for el in main.select('[hidden], [aria-hidden="true"], .visually-hidden-decoration'):
