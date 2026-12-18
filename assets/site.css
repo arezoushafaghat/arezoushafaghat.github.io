@@ -2315,3 +2315,14 @@ html:has(.atlas-pop[open]){overflow:hidden}
 .refs--recent a { color:var(--blue-deep); font-weight:600; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px }
 .refs--recent a:hover { color:var(--copper) }
 .call__due { margin:0 0 6px; font-weight:600; color:var(--copper) }
+
+/* Publisher marks on the publications list (v41) */
+.pubs .badges { align-items:center }
+.badge.pub { display:inline-flex; align-items:center; gap:.4rem }
+.badge.pub--logo { border-color:transparent; padding-left:0; padding-right:.35rem }
+.badge.pub--logo img { display:block; width:auto; filter:grayscale(1) brightness(.62) contrast(1.15); opacity:.85; transition:filter .25s ease, opacity .25s ease }
+.pub--elsevier img { height:12px } .pub--mdpi img { height:20px } .pub--taylor-francis img { height:16px }
+.pub--springer-nature img { height:11px } .pub--sage img { height:18px } .pub--asce img { height:18px }
+.pub__name { color:var(--ink-2) }
+.pubs li:hover .badge.pub--logo img, .pubs li:focus-within .badge.pub--logo img { filter:none; opacity:1 }
+@media (prefers-reduced-motion: reduce) { .badge.pub--logo img { transition:none } }
