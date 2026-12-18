@@ -12,6 +12,8 @@ As Lead Guest Editor, I welcome submissions to two open collections on data cent
 
 *ASCE Journal of Urban Planning and Development*, special collection, 2026
 
+Submission deadline: July 31, 2027 · rolling review
+
 Lead Guest Editor
 
 [Read the call for papers](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
@@ -19,6 +21,8 @@ Lead Guest Editor
 ### AI-Ready Data Centers as Next-Generation Buildings: Lifecycle Performance, Grid Integration, and Decarbonization Pathways
 
 *Buildings* (MDPI), special issue, 2026
+
+Submission deadline: June 30, 2027
 
 Lead Guest Editor
 

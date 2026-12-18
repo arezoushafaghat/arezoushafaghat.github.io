@@ -8,7 +8,7 @@ Research by scale
 
 ## Material
 
-The view spans about 40 centimeters. The concrete in this test cylinder seals its own cracks.
+The concrete in this test cylinder seals its own cracks.
 
 How long will a concrete mix last? I study bacteria that seal cracks in concrete, mortar that keeps water out and aggregates recycled from ceramic waste.
 
@@ -36,9 +36,11 @@ Nano-silicon particles under the electron microscope, from our 2025 study of wat
 
 ## Component
 
-The Zero Energy Cooling panel in a view about 4 meters across.
+The Zero Energy Cooling panel: three patent filings and three honors at iCAN 2017.
 
 We developed the ZEC panel and its Coolingwall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic facades extends this work to the building envelope.
+
+Projects at this scale [Zero Energy Cooling panel](https://arezoushafaghat.github.io/inventions.html#zec)[Dynamic façades](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
 
 3 Malaysian patent filings, 2015 one symbol = one filing
 
@@ -48,9 +50,11 @@ We developed the ZEC panel and its Coolingwall method, system and material with 
 
 ## Building
 
-At about 20 meters across, the view opens onto the spaces where people live and work.
+How comfortable are people in energy-efficient offices, and how are those buildings planned and built?
 
 I study how comfortable and satisfied people are in energy-efficient offices, how designers plan intelligent buildings and how teams manage construction. My work on construction ranges from cost escalation to drone-based 3D reconstruction of job sites.
+
+Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html)[Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html)[Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html)[Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
 
 21 papers at this scale one symbol = one paper
 
@@ -65,9 +69,11 @@ Venture
 
 ## Neighborhood
 
-What makes a street walkable? The view now spans about 100 meters.
+What makes a street walkable?
 
 My Ph.D. is in urban transportation planning. The Path Walkability Index (PAWDEX), published in 2013 and filed as a Malaysian patent in 2015 (MY PI2015002691), measures the built-environment variables that influence residents’ walking. My subsequent research covers cycling paths and street heat in Doha, waterfronts and river parks, children’s outdoor learning, and the QSAS neighborhood-development model for Qatar.
+
+Projects at this scale [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html)[Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html)[Taman Universiti walkability](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)[Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
 
 35 papers at this scale one symbol = one paper
 
@@ -82,7 +88,7 @@ Teaching
 
 ## Infrastructure
 
-The view expands to about 500 meters across to show the data centers behind AI.
+Who bears the cost of the data centers behind AI?
 
 Since 2025, my first-author research has examined how AI-era data centers operate and how they fit into the infrastructure around them. My papers test a common proposition.
 
@@ -91,6 +97,8 @@ Design and construction decisions determine the economic consequences of hypersc
 I use robust multi-objective optimization, stochastic modeling, exergy-economic analysis, fuzzy-set qualitative comparative analysis and game-theoretic formulation. [Read the full research program](https://arezoushafaghat.github.io/research.html).
 
 [Explore the papers in Figure 1](https://arezoushafaghat.github.io/research.html#stream)
+
+Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)[Data-center waste heat](https://arezoushafaghat.github.io/research.html#site-waste-heat)[The household cost of AI infrastructure](https://arezoushafaghat.github.io/research.html#site-household-costs)
 
 13 papers in the stream: 5 published in 2026, 8 under review one symbol = one paper; an outlined symbol is under review
 
@@ -105,45 +113,71 @@ When each design decision locks in a data center’s later demand-response readi
 
 ## Planet
 
-The view spans about 16,000 kilometers, 32,000 times wider than the previous view.
+Twenty-one places from my studies, in five countries, each one open as a 3D model.
 
-I studied architecture in Iran and spent a decade at the University of Technology Malaysia before my work at Kennesaw State and Georgia Tech. My teaching and research span Southeast Asia, the Middle East and North Africa, Latin America and the United States.
+Every pin marks a site from one of my studies, from playgrounds and plazas for children to river parks, waterfronts and a wildlife crossing. Choose a place to turn the globe to it and open the study behind it.
 
-Explore the places below or follow [the timeline](https://arezoushafaghat.github.io/about.html#footprint) through my career. See also my [virtual-exchange programs](https://arezoushafaghat.github.io/about.html#exchange), [recent news](https://arezoushafaghat.github.io/about.html#recent) and the [platforms](https://arezoushafaghat.github.io/platforms.html) I built with colleagues.
+Choose a place
 
-13 countries in the record one symbol = one country; blue: position or study, ochre: collaboration or program
+1. ### Atlanta, Georgia
 
-International footprint
+   - [Ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) 2023–2025
 
-1. ### United States
+     How well do Atlanta playgrounds serve children on the autism spectrum?
+2. ### Champaign, Illinois
 
-   Kennesaw State University, Georgia Tech, ABET and NSF service
-2. ### Canada
+   - [Boneyard Creek](https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html) 2021
 
-   International Gold Medal and Best Invention award, iCAN 2017
-3. ### Ecuador
+     Which features help a retention pond manage stormwater?
+3. ### Montréal, Québec
 
-   UTE University in Quito partnered on the Zero Energy Cooling panel and hosted my keynote at the XIII REDU International Congress (2026)
-4. ### Sub-Saharan Africa
+   - [21 Balançoires](https://arezoushafaghat.github.io/pocket-cities/musical-swings.html) 2022
 
-   Application reviewer, 2027 Mandela Washington Fellowship for Young African Leaders
-5. ### Middle East and North Africa
+     How can music and movement turn a public square into a learning space?
+4. ### Banff, Alberta
 
-   Kennesaw State students worked with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq through [HIVER and IREX (2023–2025)](https://arezoushafaghat.github.io/about.html#exchange).
-6. ### Iran
+   - [Red Earth overpass](https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html) 2022
 
-   Bachelor of Architecture, Qazvin IAU University (2000–2004)
-7. ### Qatar and Bahrain
+     How well does a wildlife crossing connect habitats on opposite sides of a road?
+5. ### Doha and Al Wakrah, Qatar
 
-   Research with Qatar University and a solar-forecasting grant with Kingdom University Bahrain
-8. ### Malaysia
+   - [Souq Waqif and Msheireb](https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html) 2020
 
-   University of Technology Malaysia, master’s student to tenured Senior Lecturer (2007–2018). I also served as Managing Editor of the MIT–UTM Sustainable Cities Program.
-9. ### Vietnam
+     How can new development in Doha retain a sense of local identity?
+   - [Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html) 2022
 
-   Visiting Professor, Institute of Research & Development, Duy Tan University (2019–2020)
-10. ### Korea
+     What makes a waterfront street comfortable and useful under changing public health conditions?
+6. ### Johor and Putrajaya, Malaysia
 
-    Visiting Professor and international jury, Korea Invention Academy (2016–2017)
+   - [Tanjung Emas, Muar](https://arezoushafaghat.github.io/pocket-cities/muar.html) 2018
+
+     How can a heritage waterfront attract visitors while preserving its character?
+   - [Taman Universiti, Skudai](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html) 2013–2018
+
+     Which walking routes do residents take to local shops, and what makes those paths walkable?
+   - [UTM Eco-Home, Skudai](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html) 2022
+
+     How do drone flight paths and reconstruction software affect a 3D survey of a building?
+   - [Putrajaya Wetland Park](https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html) 2019
+
+     How well does a treatment wetland support a stable urban ecosystem?
+7. ### Singapore
+
+   - [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html) 2023
+
+     What makes a shopping plaza a place for children to learn through play?
+   - [Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/pocket-cities/bishan-park.html) 2019
+
+     How can designers assess a restored river park and the stability of its banks?
+
+North America 13 places in Atlanta, Champaign, Montréal and Banff
+
+Middle East 2 places in Doha and Al Wakrah
+
+Southeast Asia 6 places in Malaysia and Singapore
+
+One symbol = one place with a 3D model.
+
+My career path and international collaborations are on [the timeline](https://arezoushafaghat.github.io/about.html#footprint). See also my [virtual-exchange programs](https://arezoushafaghat.github.io/about.html#exchange), [recent news](https://arezoushafaghat.github.io/about.html#recent) and the [platforms](https://arezoushafaghat.github.io/platforms.html) I built with colleagues.
 
 Scroll or select a scale

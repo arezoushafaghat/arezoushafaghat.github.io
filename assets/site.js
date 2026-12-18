@@ -354,10 +354,9 @@
     var rail = $(".rail"), railLinks = $$(".rail a"), land = $("#globe-land"), pins = $("#globe-pins");
     var places = $$(".place", box);
     var PD = JSON.parse($("#places-data").textContent);
-    var placeMenu = $("#place-menu"), globeLabel = $(".globe-label");
+    var placeBtns = $$(".globe-nav button[data-k]"), globeLabel = $(".globe-label");
     globeLabel.setAttribute("aria-live","polite"); globeLabel.removeAttribute("aria-hidden");
     PD.forEach(function(p,k) {
-      placeMenu.add(new Option(p.name, String(k)));
       places[k].style.setProperty("--pin", p.kind === "pos" ? "#23629b" : "var(--ochre)");
       places[k].tabIndex = -1;
     });
@@ -387,10 +386,8 @@
         target.focus({preventScroll:true});
       }
     });
-    placeMenu.addEventListener("change", function() {
-      if (this.value === "") return;
-      goToPlace(+this.value,true);
-      if(!compact)this.value = "";
+    placeBtns.forEach(function(b) {
+      b.addEventListener("click", function() { goToPlace(+b.getAttribute("data-k"), false); });
     });
     // Keep both sides of the virtual exchange in view. The pins stay at their
     // supplied coordinates. Curved lines symbolize partnerships, not travel.
@@ -523,7 +520,7 @@
         var out = [], routes = $("#routes");
         if (routes) {
           var lines = "";
-          if (o.on === exchange) {
+          if ((exchange >= 0 && o.on === exchange)) {
             var start = project(PD[0].lon, PD[0].lat, o.lon, o.lat);
             PD[exchange].pins.forEach(function(point,i) {
               var end = project(point[0], point[1], o.lon, o.lat);
@@ -535,14 +532,14 @@
           routes.innerHTML = lines ? '<path d="' + lines + '"/>' : "";
         }
         // each place is marked with the site's pin symbol: blue for a position or study, ochre for a collaboration or program
-        var COL = { pos: "#80caff", col: "#f2b65c" }, front = [];
+        var COL = { pos: "#80caff", col: "#f2b65c", site: "#f2b65c" }, front = [];
         var pin = function (x, y, size, fill) {
           return '<use href="#i-pin" x="' + (x - size / 2).toFixed(1) + '" y="' + (y - size * 0.92).toFixed(1) + '" width="' + size + '" height="' + size +
             '" fill="' + fill + '" stroke="#102f2f" stroke-width="2.3" paint-order="stroke"/>';
         };
         PD.forEach(function (p, k) {
-          var on = k === o.on || (o.on === exchange && k === 0);
-          if (o.on === exchange && !on) return;
+          var on = k === o.on || ((exchange >= 0 && o.on === exchange) && k === 0);
+          if ((exchange >= 0 && o.on === exchange) && !on) return;
           if (!p.pins.length) {
             if (on) {
               var c = project(p.lon, p.lat, o.lon, o.lat);
@@ -561,8 +558,9 @@
       }
       if (o.on !== last.place) {
         last.place = o.on;
-        globeLabel.textContent = o.on < 0 ? "International footprint" : PD[o.on].name;
+        globeLabel.textContent = o.on < 0 ? "Study places" : PD[o.on].name;
         places.forEach(function (el, k) { el.classList.toggle("is-on", k === o.on); });
+        placeBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(+b.getAttribute("data-k") === o.on)); });
       }
     }
 
@@ -574,7 +572,6 @@
       if(k===steps.length-1){
         var place=i==null?Math.max(0,last.place):i;
         drawGlobe({lon:PD[place].lon,lat:tilt(PD[place].lat),on:place});
-        placeMenu.value=String(place);
       }
     }
     function moveToViewer() {
@@ -587,7 +584,7 @@
       tour.textContent=compact?"Scroll through scales":"Show one scale";
       box.classList.toggle("compact",compact);
       if(compact)pick(0);
-      else {last.s=-1;placeMenu.value="";}
+      else {last.s=-1;}
       measure(); request();
     });
     box.classList.add("compact");

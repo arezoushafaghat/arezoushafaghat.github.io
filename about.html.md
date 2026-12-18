@@ -6,9 +6,9 @@ I am a Research Scientist at Kennesaw State University. Trained as an architect 
 
 [View on the globe](https://arezoushafaghat.github.io/scales.html#planet)
 
-1. **Iran** B.Arch., Qazvin IAU University
+1. **Architectural practice** Design work at an architecture firm
 
-   Bachelor of Architecture, School of Architecture, Qazvin IAU University (2000–2004).
+   Architectural design work at an architecture firm (2004–2007), before graduate study and teaching in Malaysia.
 2. **Malaysia** University of Technology Malaysia: M.Sc. to tenured Senior Lecturer
 
    University of Technology Malaysia (2007–2018): M.Sc. in Urban Design, Ph.D. in Planning, postdoctoral fellow, tenured Senior Lecturer at the Construction Research Centre and Adjunct Associate Professor; Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016).
@@ -46,7 +46,9 @@ Position or study  Collaboration or program  Event or award Select a place for d
 
 My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure.
 
-I trained as an architect (Qazvin IAU, 2000–2004) and an urban designer (M.Sc., Universiti Teknologi Malaysia, 2007–2009), earned a Ph.D. in planning at UTM (2013) and an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Iran and Malaysia to Qatar, Vietnam, Korea and the United States.
+I trained as an architect and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
+
+I have also translated academic books on architecture into Persian. They are main references for Persian-speaking architecture students and have sold more than 20,000 copies.
 
 I am a Research Scientist in the Department of Civil and Environmental Engineering at Kennesaw State University (2026–present) and was a Sustain-X Scale Lab Fellow at Georgia Tech’s Scheller College of Business (2025–2026).
 
@@ -311,7 +313,7 @@ Dr. Ali Keyvanfar and I lead Kennesaw State’s work on two U.S. Department of S
 
 In HIVER with the Institute of International Education (IIE) and IREX’s Global Solutions Sustainability Challenge, Kennesaw State students work with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq. Binational teams use design thinking to tackle urban and job-site challenges tied to the UN Sustainable Development Goals.
 
-[View the exchanges on the globe](https://arezoushafaghat.github.io/scales.html#exchange-map) · [International footprint](https://arezoushafaghat.github.io/scales.html#planet) · [My first HIVER cycle on LinkedIn](https://www.linkedin.com/posts/dr-shafaghat_i-am-excited-to-announce-that-the-nominations-activity-7179308911840133120-Pge9)
+[Study places on the globe](https://arezoushafaghat.github.io/scales.html#planet) · [My first HIVER cycle on LinkedIn](https://www.linkedin.com/posts/dr-shafaghat_i-am-excited-to-announce-that-the-nominations-activity-7179308911840133120-Pge9)
 
 **March 2025.** I co-hosted a research seminar for the Joachim Herz Foundation at Kennesaw State, presenting eight KSU–IREX binational student research posters.
 

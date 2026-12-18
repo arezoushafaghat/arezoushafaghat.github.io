@@ -25,76 +25,32 @@ I study sustainability at every scale of the built environment, from the concret
 
 Built environment
 
+[In brief](https://arezoushafaghat.github.io/#brief)
+
+[**95+** peer-reviewed articles](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $5.4M** in funded research](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+
 Research and teaching
 
 ## Selected projects
 
-[Fields of work](https://arezoushafaghat.github.io/#fields) [All projects](https://arezoushafaghat.github.io/research.html)
+[Fields of work](https://arezoushafaghat.github.io/fields.html) [All projects](https://arezoushafaghat.github.io/research.html)
 
 [AI infrastructure **Data-center research**](https://arezoushafaghat.github.io/research.html#stream)
 [Inclusive design **Ten Atlanta playgrounds**](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)
 [Construction simulations **A² Learning Studio**](https://arezoushafaghat.github.io/platforms.html#a2)
 [Construction heritage **Conitage**](https://arezoushafaghat.github.io/platforms.html#conitage)
 
-[In brief](https://arezoushafaghat.github.io/#brief)
+### Recent publications
 
-[**95+** peer-reviewed articles](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $5.4M** in funded research](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+First-author papers published in 2026 on AI-era data centers. Eight more in the same stream are under review.
 
-Figure 1 · Data-center research across the lifecycle
+1. [A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery](https://doi.org/10.3390/buildings16112284). *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article.
+2. [Cascaded waste-heat valorization in data centers through an exergy-economic framework](https://doi.org/10.3390/su18147362). *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
+3. [Designing data centers for demand response through a construction-phase readiness index](https://doi.org/10.3390/buildings16142884). *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar.
+4. [Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty](https://doi.org/10.3390/buildings16152961). *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar.
+5. [The hidden net cost of data center construction and operation for household service pricing](https://doi.org/10.3390/buildings16142813). *Buildings*, 16(14), 2813 (2026). With M. Klimenko, D. Hu and A. Keyvanfar.
 
-**Design & siting** where and what to build
-
-[4](https://arezoushafaghat.github.io/#ref-r4)[6](https://arezoushafaghat.github.io/#ref-r6)[8](https://arezoushafaghat.github.io/#ref-r8)[13](https://arezoushafaghat.github.io/#ref-r13)
-
-**Construction & delivery** how it is procured and built
-
-[1](https://arezoushafaghat.github.io/#ref-r1)[3](https://arezoushafaghat.github.io/#ref-r3)[9](https://arezoushafaghat.github.io/#ref-r9)
-
-**Operation** how it runs and what it costs
-
-[2](https://arezoushafaghat.github.io/#ref-r2)[10](https://arezoushafaghat.github.io/#ref-r10)[11](https://arezoushafaghat.github.io/#ref-r11)
-
-**Markets & distribution** who pays, who benefits
-
-[5](https://arezoushafaghat.github.io/#ref-r5)[7](https://arezoushafaghat.github.io/#ref-r7)[12](https://arezoushafaghat.github.io/#ref-r12)
-
-The stream along a data center’s life, from design and siting to who pays and who benefits. Solid symbols are published; outlined ones are under review. Numbers match the list below.
-
-### Published, 2026 (first author)
-
-1. [[1]](https://arezoushafaghat.github.io/#marker-r1)A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery. *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article.
-2. [[2]](https://arezoushafaghat.github.io/#marker-r2)Cascaded waste-heat valorization in data centers through an exergy-economic framework. *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
-3. [[3]](https://arezoushafaghat.github.io/#marker-r3)Designing data centers for demand response through a construction-phase readiness index. *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar.
-4. [[4]](https://arezoushafaghat.github.io/#marker-r4)Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty. *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar.
-5. [[5]](https://arezoushafaghat.github.io/#marker-r5)The hidden net cost of data center construction and operation for household service pricing. *Buildings*, 16(14), 2813 (2026). With M. Klimenko, D. Hu and A. Keyvanfar.
-
-### Under review
-
-1. [[6]](https://arezoushafaghat.github.io/#marker-r6)How constraint proximity and migration shape boundary strategy in AI infrastructure. Under review
-2. [[7]](https://arezoushafaghat.github.io/#marker-r7)Household edge versus centralized data-center service: an exploratory cost–benefit and two-sided market analysis. Under review
-3. [[8]](https://arezoushafaghat.github.io/#marker-r8)Data center infrastructure concentration analytics using Herfindahl decomposition and Monte Carlo simulation. Under review
-4. [[9]](https://arezoushafaghat.github.io/#marker-r9)Non-preemptive priority and the allocation benchmark for decentralized server relocation, with an application to data center construction. Under review
-5. [[10]](https://arezoushafaghat.github.io/#marker-r10)Data centers and the transition to LEED v5: threshold fragility in sustainable operations. Under review
-6. [[11]](https://arezoushafaghat.github.io/#marker-r11)Stochastic data center total cost of ownership: workload volatility, hardware obsolescence, and energy price uncertainty. Under review
-7. [[12]](https://arezoushafaghat.github.io/#marker-r12)Data center load and the distributional incidence of capacity cost in regulated infrastructure systems. Under review
-8. [[13]](https://arezoushafaghat.github.io/#marker-r13)Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design. Under review
-
-[Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center illustration](https://arezoushafaghat.github.io/projects/data-centers.html)
-
-Architecture and beyond
-
-## Fields of work
-
-Choose one of my six fields to see what I’ve studied, taught and published.
-
-[All six fields](https://arezoushafaghat.github.io/fields.html)
-
-[Business](https://arezoushafaghat.github.io/fields.html#business)
- [Data science](https://arezoushafaghat.github.io/fields.html#data-science)
- [Construction](https://arezoushafaghat.github.io/fields.html#construction)
- [Architecture](https://arezoushafaghat.github.io/fields.html#architecture)
- [Urban planning](https://arezoushafaghat.github.io/fields.html#urban-planning)
- [Urban design](https://arezoushafaghat.github.io/fields.html#urban-design)
+[All publications](https://arezoushafaghat.github.io/publications.html) [Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center illustration](https://arezoushafaghat.github.io/projects/data-centers.html)
 
 Platforms
 
@@ -119,21 +75,6 @@ Research prototype; no public link yet.
 [Project details](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
 Screens from the live platforms and slides from the A² data-ecosystem presentation, co-developed with Dr. Ali Keyvanfar, captured December 2026. Select a screen to enlarge it.
-
-Sketchbook
-
-## Studies in ink
-
-Concept drawings by Arezou Shafaghat, ink on paper: fields, meanders, spirals and voids. Select a drawing to see it larger.
-
-- Square spirals around a void
-- Flowing lines
-- Ring of spirals
-- Meander field with a square void
-- Field of spirals
-- Two cloud forms
-- Circle of triangles and rings
-- Hatching and diamonds
 
 ## In brief
 
@@ -172,6 +113,21 @@ Keywords
 - fsQCA
 - game theory
 
+Sketchbook
+
+## Studies in ink
+
+Concept drawings by Arezou Shafaghat, ink on paper: fields, meanders, spirals and voids. Select a drawing to see it larger.
+
+- Square spirals around a void
+- Flowing lines
+- Ring of spirals
+- Meander field with a square void
+- Field of spirals
+- Two cloud forms
+- Circle of triangles and rings
+- Hatching and diamonds
+
 ## Open calls for papers
 
 As Lead Guest Editor, I welcome submissions to two open collections on data centers as infrastructure. I also led [two earlier special issues](https://arezoushafaghat.github.io/special-issues.html#completed) on urban infrastructure.
@@ -180,6 +136,8 @@ As Lead Guest Editor, I welcome submissions to two open collections on data cent
 
 *ASCE Journal of Urban Planning and Development*, special collection, 2026
 
+Submission deadline: July 31, 2027 · rolling review
+
 Lead Guest Editor
 
 [Read the call for papers](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
@@ -187,6 +145,8 @@ Lead Guest Editor
 ### AI-Ready Data Centers as Next-Generation Buildings: Lifecycle Performance, Grid Integration, and Decarbonization Pathways
 
 *Buildings* (MDPI), special issue, 2026
+
+Submission deadline: June 30, 2027
 
 Lead Guest Editor
 
@@ -211,9 +171,9 @@ I am a Research Scientist at Kennesaw State University. Trained as an architect 
 
 [View on the globe](https://arezoushafaghat.github.io/scales.html#planet)
 
-1. **Iran** B.Arch., Qazvin IAU University
+1. **Architectural practice** Design work at an architecture firm
 
-   Bachelor of Architecture, School of Architecture, Qazvin IAU University (2000–2004).
+   Architectural design work at an architecture firm (2004–2007), before graduate study and teaching in Malaysia.
 2. **Malaysia** University of Technology Malaysia: M.Sc. to tenured Senior Lecturer
 
    University of Technology Malaysia (2007–2018): M.Sc. in Urban Design, Ph.D. in Planning, postdoctoral fellow, tenured Senior Lecturer at the Construction Research Centre and Adjunct Associate Professor; Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016).
@@ -251,7 +211,9 @@ Position or study  Collaboration or program  Event or award Select a place for d
 
 My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure.
 
-I trained as an architect (Qazvin IAU, 2000–2004) and an urban designer (M.Sc., Universiti Teknologi Malaysia, 2007–2009), earned a Ph.D. in planning at UTM (2013) and an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Iran and Malaysia to Qatar, Vietnam, Korea and the United States.
+I trained as an architect and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
+
+I have also translated academic books on architecture into Persian. They are main references for Persian-speaking architecture students and have sold more than 20,000 copies.
 
 I am a Research Scientist in the Department of Civil and Environmental Engineering at Kennesaw State University (2026–present) and was a Sustain-X Scale Lab Fellow at Georgia Tech’s Scheller College of Business (2025–2026).
 
@@ -516,7 +478,7 @@ Dr. Ali Keyvanfar and I lead Kennesaw State’s work on two U.S. Department of S
 
 In HIVER with the Institute of International Education (IIE) and IREX’s Global Solutions Sustainability Challenge, Kennesaw State students work with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq. Binational teams use design thinking to tackle urban and job-site challenges tied to the UN Sustainable Development Goals.
 
-[View the exchanges on the globe](https://arezoushafaghat.github.io/scales.html#exchange-map) · [International footprint](https://arezoushafaghat.github.io/scales.html#planet) · [My first HIVER cycle on LinkedIn](https://www.linkedin.com/posts/dr-shafaghat_i-am-excited-to-announce-that-the-nominations-activity-7179308911840133120-Pge9)
+[Study places on the globe](https://arezoushafaghat.github.io/scales.html#planet) · [My first HIVER cycle on LinkedIn](https://www.linkedin.com/posts/dr-shafaghat_i-am-excited-to-announce-that-the-nominations-activity-7179308911840133120-Pge9)
 
 **March 2025.** I co-hosted a research seminar for the Joachim Herz Foundation at Kennesaw State, presenting eight KSU–IREX binational student research posters.
 
@@ -1820,6 +1782,8 @@ As Lead Guest Editor, I welcome submissions to two open collections on data cent
 
 *ASCE Journal of Urban Planning and Development*, special collection, 2026
 
+Submission deadline: July 31, 2027 · rolling review
+
 Lead Guest Editor
 
 [Read the call for papers](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
@@ -1827,6 +1791,8 @@ Lead Guest Editor
 ### AI-Ready Data Centers as Next-Generation Buildings: Lifecycle Performance, Grid Integration, and Decarbonization Pathways
 
 *Buildings* (MDPI), special issue, 2026
+
+Submission deadline: June 30, 2027
 
 Lead Guest Editor
 
@@ -2375,7 +2341,7 @@ Research by scale
 
 ## Material
 
-The view spans about 40 centimeters. The concrete in this test cylinder seals its own cracks.
+The concrete in this test cylinder seals its own cracks.
 
 How long will a concrete mix last? I study bacteria that seal cracks in concrete, mortar that keeps water out and aggregates recycled from ceramic waste.
 
@@ -2403,9 +2369,11 @@ Nano-silicon particles under the electron microscope, from our 2025 study of wat
 
 ## Component
 
-The Zero Energy Cooling panel in a view about 4 meters across.
+The Zero Energy Cooling panel: three patent filings and three honors at iCAN 2017.
 
 We developed the ZEC panel and its Coolingwall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic facades extends this work to the building envelope.
+
+Projects at this scale [Zero Energy Cooling panel](https://arezoushafaghat.github.io/inventions.html#zec)[Dynamic façades](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
 
 3 Malaysian patent filings, 2015 one symbol = one filing
 
@@ -2415,9 +2383,11 @@ We developed the ZEC panel and its Coolingwall method, system and material with 
 
 ## Building
 
-At about 20 meters across, the view opens onto the spaces where people live and work.
+How comfortable are people in energy-efficient offices, and how are those buildings planned and built?
 
 I study how comfortable and satisfied people are in energy-efficient offices, how designers plan intelligent buildings and how teams manage construction. My work on construction ranges from cost escalation to drone-based 3D reconstruction of job sites.
+
+Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html)[Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html)[Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html)[Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
 
 21 papers at this scale one symbol = one paper
 
@@ -2432,9 +2402,11 @@ Venture
 
 ## Neighborhood
 
-What makes a street walkable? The view now spans about 100 meters.
+What makes a street walkable?
 
 My Ph.D. is in urban transportation planning. The Path Walkability Index (PAWDEX), published in 2013 and filed as a Malaysian patent in 2015 (MY PI2015002691), measures the built-environment variables that influence residents’ walking. My subsequent research covers cycling paths and street heat in Doha, waterfronts and river parks, children’s outdoor learning, and the QSAS neighborhood-development model for Qatar.
+
+Projects at this scale [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html)[Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html)[Taman Universiti walkability](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)[Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
 
 35 papers at this scale one symbol = one paper
 
@@ -2449,7 +2421,7 @@ Teaching
 
 ## Infrastructure
 
-The view expands to about 500 meters across to show the data centers behind AI.
+Who bears the cost of the data centers behind AI?
 
 Since 2025, my first-author research has examined how AI-era data centers operate and how they fit into the infrastructure around them. My papers test a common proposition.
 
@@ -2458,6 +2430,8 @@ Design and construction decisions determine the economic consequences of hypersc
 I use robust multi-objective optimization, stochastic modeling, exergy-economic analysis, fuzzy-set qualitative comparative analysis and game-theoretic formulation. [Read the full research program](https://arezoushafaghat.github.io/research.html).
 
 [Explore the papers in Figure 1](https://arezoushafaghat.github.io/research.html#stream)
+
+Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)[Data-center waste heat](https://arezoushafaghat.github.io/research.html#site-waste-heat)[The household cost of AI infrastructure](https://arezoushafaghat.github.io/research.html#site-household-costs)
 
 13 papers in the stream: 5 published in 2026, 8 under review one symbol = one paper; an outlined symbol is under review
 
@@ -2472,46 +2446,72 @@ When each design decision locks in a data center’s later demand-response readi
 
 ## Planet
 
-The view spans about 16,000 kilometers, 32,000 times wider than the previous view.
+Twenty-one places from my studies, in five countries, each one open as a 3D model.
 
-I studied architecture in Iran and spent a decade at the University of Technology Malaysia before my work at Kennesaw State and Georgia Tech. My teaching and research span Southeast Asia, the Middle East and North Africa, Latin America and the United States.
+Every pin marks a site from one of my studies, from playgrounds and plazas for children to river parks, waterfronts and a wildlife crossing. Choose a place to turn the globe to it and open the study behind it.
 
-Explore the places below or follow [the timeline](https://arezoushafaghat.github.io/about.html#footprint) through my career. See also my [virtual-exchange programs](https://arezoushafaghat.github.io/about.html#exchange), [recent news](https://arezoushafaghat.github.io/about.html#recent) and the [platforms](https://arezoushafaghat.github.io/platforms.html) I built with colleagues.
+Choose a place
 
-13 countries in the record one symbol = one country; blue: position or study, ochre: collaboration or program
+1. ### Atlanta, Georgia
 
-International footprint
+   - [Ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) 2023–2025
 
-1. ### United States
+     How well do Atlanta playgrounds serve children on the autism spectrum?
+2. ### Champaign, Illinois
 
-   Kennesaw State University, Georgia Tech, ABET and NSF service
-2. ### Canada
+   - [Boneyard Creek](https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html) 2021
 
-   International Gold Medal and Best Invention award, iCAN 2017
-3. ### Ecuador
+     Which features help a retention pond manage stormwater?
+3. ### Montréal, Québec
 
-   UTE University in Quito partnered on the Zero Energy Cooling panel and hosted my keynote at the XIII REDU International Congress (2026)
-4. ### Sub-Saharan Africa
+   - [21 Balançoires](https://arezoushafaghat.github.io/pocket-cities/musical-swings.html) 2022
 
-   Application reviewer, 2027 Mandela Washington Fellowship for Young African Leaders
-5. ### Middle East and North Africa
+     How can music and movement turn a public square into a learning space?
+4. ### Banff, Alberta
 
-   Kennesaw State students worked with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq through [HIVER and IREX (2023–2025)](https://arezoushafaghat.github.io/about.html#exchange).
-6. ### Iran
+   - [Red Earth overpass](https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html) 2022
 
-   Bachelor of Architecture, Qazvin IAU University (2000–2004)
-7. ### Qatar and Bahrain
+     How well does a wildlife crossing connect habitats on opposite sides of a road?
+5. ### Doha and Al Wakrah, Qatar
 
-   Research with Qatar University and a solar-forecasting grant with Kingdom University Bahrain
-8. ### Malaysia
+   - [Souq Waqif and Msheireb](https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html) 2020
 
-   University of Technology Malaysia, master’s student to tenured Senior Lecturer (2007–2018). I also served as Managing Editor of the MIT–UTM Sustainable Cities Program.
-9. ### Vietnam
+     How can new development in Doha retain a sense of local identity?
+   - [Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html) 2022
 
-   Visiting Professor, Institute of Research & Development, Duy Tan University (2019–2020)
-10. ### Korea
+     What makes a waterfront street comfortable and useful under changing public health conditions?
+6. ### Johor and Putrajaya, Malaysia
 
-    Visiting Professor and international jury, Korea Invention Academy (2016–2017)
+   - [Tanjung Emas, Muar](https://arezoushafaghat.github.io/pocket-cities/muar.html) 2018
+
+     How can a heritage waterfront attract visitors while preserving its character?
+   - [Taman Universiti, Skudai](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html) 2013–2018
+
+     Which walking routes do residents take to local shops, and what makes those paths walkable?
+   - [UTM Eco-Home, Skudai](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html) 2022
+
+     How do drone flight paths and reconstruction software affect a 3D survey of a building?
+   - [Putrajaya Wetland Park](https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html) 2019
+
+     How well does a treatment wetland support a stable urban ecosystem?
+7. ### Singapore
+
+   - [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html) 2023
+
+     What makes a shopping plaza a place for children to learn through play?
+   - [Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/pocket-cities/bishan-park.html) 2019
+
+     How can designers assess a restored river park and the stability of its banks?
+
+North America 13 places in Atlanta, Champaign, Montréal and Banff
+
+Middle East 2 places in Doha and Al Wakrah
+
+Southeast Asia 6 places in Malaysia and Singapore
+
+One symbol = one place with a 3D model.
+
+My career path and international collaborations are on [the timeline](https://arezoushafaghat.github.io/about.html#footprint). See also my [virtual-exchange programs](https://arezoushafaghat.github.io/about.html#exchange), [recent news](https://arezoushafaghat.github.io/about.html#recent) and the [platforms](https://arezoushafaghat.github.io/platforms.html) I built with colleagues.
 
 Scroll or select a scale
 

@@ -2279,3 +2279,39 @@ html:has(.atlas-pop[open]){overflow:hidden}
 /* audit fixes, December 2026: on phones the five collections sit in two columns, the last across both, and a name wraps between words, never inside one; the collection link may wrap rather than run off the screen */
 @media(max-width:690px){.switch-collection{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}.switch-collection a{justify-content:flex-start;text-align:left;overflow-wrap:normal;word-break:normal;hyphens:none;padding:.6rem 0}.switch-collection a:last-child:nth-child(odd){grid-column:1/-1}}
 .collection-intro>div{min-width:0}.collection-intro .text-go{max-width:100%;min-width:0;white-space:normal}
+
+/* v36: scales page. Each scale links into its projects; the Planet step picks study places with buttons. */
+.step__go { display:flex; flex-wrap:wrap; align-items:center; gap:0 1.35rem; margin:1rem 0 .4rem }
+.step__go > span { flex-basis:100%; font:650 .72rem/1.5 var(--f); text-transform:uppercase; letter-spacing:.09em; color:var(--copper) }
+.irows--sites .irow__label { font-weight:600 }
+.globe-nav { gap:.5rem; padding-top:1.35rem; font-weight:400 }
+.globe-nav > span { flex-basis:100%; font:650 .72rem/1.5 var(--f); text-transform:uppercase; letter-spacing:.09em; color:var(--copper) }
+.globe-nav button { font:600 .9375rem/1.2 var(--f); min-height:40px; padding:.5rem 1rem; border:1px solid #b2c5b9; border-radius:999px; background:var(--paper); color:var(--blue-deep); cursor:pointer; transition:background .2s, color .2s, border-color .2s }
+.globe-nav button:hover { border-color:var(--blue-deep) }
+.globe-nav button[aria-pressed="true"] { background:var(--blue-deep); border-color:var(--blue-deep); color:#fff }
+.place__studies { list-style:none; margin:0; padding:0; display:grid; gap:.9rem }
+.place__studies li { display:flex; flex-wrap:wrap; align-items:baseline; gap:.1rem .6rem }
+.place__studies a { font-weight:600; color:var(--blue-deep); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px }
+.place__studies a:hover { color:var(--copper) }
+.place__studies span { font-size:.8125rem; color:var(--ink-3) }
+.step .place__studies p { flex-basis:100%; margin:.1rem 0 0 }
+.place-foot { font-size:.9375rem; color:var(--ink-2); margin-top:1.1rem }
+/* One scale at a time: keep the picture at the top beside long text instead of centering it. */
+@media (min-width:961px) {
+  .compact.scales { align-items:start }
+  .compact .scales__view { position:sticky; top:calc(var(--top-h, 68px) + 1rem) }
+}
+/* About timeline: keep the "Now" label on one line, ending at the line. */
+.tl__axis .tl__nowlab { white-space:nowrap; transform:translateX(-100%); padding-right:.3rem }
+
+/* v36 home page: the numbers sit right under the opening section; recent papers replace the collapsed figure. */
+.band.stats-band { padding-block:0; border-top:0 }
+.stats-band .band__in { padding-block:clamp(1rem,2.2vw,1.75rem) }
+.stats-band .quick-record { margin-top:0 }
+.stats-band .metrics strong { white-space:nowrap }
+.recent-pubs { margin-top:clamp(2rem,4vw,3.25rem) }
+.recent-pubs__note { margin:.25rem 0 1rem; color:var(--ink-2); max-width:68ch }
+.refs--recent li { grid-template-columns:minmax(0,1fr) }
+.refs--recent a { color:var(--blue-deep); font-weight:600; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px }
+.refs--recent a:hover { color:var(--copper) }
+.call__due { margin:0 0 6px; font-weight:600; color:var(--copper) }
