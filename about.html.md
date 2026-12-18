@@ -48,7 +48,7 @@ My current research focuses on the operations, economics and strategy of AI-era 
 
 I trained as an architect and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
 
-I have also translated academic books on architecture into Persian, including John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) with Kourosh Mahmoudi, which has run to five printings. They are main references for Persian-speaking architecture students and have sold more than 20,000 copies.
+With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian. The book has run to five printings, sold more than 20,000 copies and is a main reference for Persian-speaking architecture students.
 
 I am a Research Scientist in the Department of Civil and Environmental Engineering at Kennesaw State University (2026–present) and was a Sustain-X Scale Lab Fellow at Georgia Tech’s Scheller College of Business (2025–2026).
 
