@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
 
 [![Portrait of Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
 **Research Scientist** Kennesaw State University](https://arezoushafaghat.github.io/about.html#profile)
@@ -37,11 +37,38 @@ Research and teaching
 
 First-author papers published in 2026 on AI-era data centers. Eight more in the same stream are under review.
 
-1. [A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery](https://doi.org/10.3390/buildings16112284). *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article.
-2. [Cascaded waste-heat valorization in data centers through an exergy-economic framework](https://doi.org/10.3390/su18147362). *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
-3. [Designing data centers for demand response through a construction-phase readiness index](https://doi.org/10.3390/buildings16142884). *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar.
-4. [Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty](https://doi.org/10.3390/buildings16152961). *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar.
-5. [The hidden net cost of data center construction and operation for household service pricing](https://doi.org/10.3390/buildings16142813). *Buildings*, 16(14), 2813 (2026). With M. Klimenko, D. Hu and A. Keyvanfar.
+Flow from microfoundations to dynamic capabilities to outcomes Figure 6 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Editor’s Choice *Buildings* 16(11), 2284 · 2026
+
+#### [A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery](https://doi.org/10.3390/buildings16112284)
+
+Among 18 general contractors active in hyperscale work, process microfoundations and seizing capability were necessary conditions for both strong project delivery and competitive advantage.
+
+With D. Hu and A. Keyvanfar
+
+1. *Sustainability* 18(14), 7362 · 2026
+
+   #### [Cascaded waste-heat valorization in data centers through an exergy-economic framework](https://doi.org/10.3390/su18147362)
+
+   With D. Hu and A. Keyvanfar
+2. *Buildings* 16(14), 2884 · 2026
+
+   #### [Designing data centers for demand response through a construction-phase readiness index](https://doi.org/10.3390/buildings16142884)
+
+   With D. Hu and A. Keyvanfar
+3. *Buildings* 16(15), 2961 · 2026
+
+   #### [Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty](https://doi.org/10.3390/buildings16152961)
+
+   With D. Hu and A. Keyvanfar
+4. *Buildings* 16(14), 2813 · 2026
+
+   #### [The hidden net cost of data center construction and operation for household service pricing](https://doi.org/10.3390/buildings16142813)
+
+   With M. Klimenko, D. Hu and A. Keyvanfar
+
+Figures from the papers, reproduced under CC BY 4.0. Select one to enlarge it and step through all five.
 
 [All publications](https://arezoushafaghat.github.io/publications.html) [Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center illustration](https://arezoushafaghat.github.io/projects/data-centers.html)
 

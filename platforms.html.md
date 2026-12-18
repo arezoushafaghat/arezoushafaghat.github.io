@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
 
 # Games & platforms
 
