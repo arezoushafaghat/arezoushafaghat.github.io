@@ -2184,12 +2184,19 @@
     doc.dispatchEvent(new CustomEvent("pubs:mode", { detail: vis ? "visual" : "manual" }));
     if (vis) requestAnimationFrame(function () { render(false); });
   }
-  function wantsSearch() { return /^#(filters|theme-|field-)/.test(location.hash) || /[?&]q=/.test(location.search); }
-  window.addEventListener("hashchange", function () { if (wantsSearch()) setTab("search"); else if (location.hash === "#connections") setTab("visual"); });
+  function wantsSearch() { return /^#(filters|theme-)/.test(location.hash) || /[?&]q=/.test(location.search); }
+  function showIndex() {
+    if (!/^#(pubs-index|field-pubs)$/.test(location.hash)) return;
+    var d = doc.getElementById("pubs-index"); if (d) d.open = true;
+  }
+  window.addEventListener("hashchange", function () {
+    if (wantsSearch()) setTab("search");
+    else if (/^#(connections|pubs-index|field-pubs)$/.test(location.hash)) { setTab("visual"); showIndex(); }
+  });
   Array.prototype.forEach.call(doc.querySelectorAll('a[href="#filters"]'), function (a) { a.addEventListener("click", function () { setTab("search"); }); });
   doc.addEventListener("pubs:cleared", function () { if (!sel) return; sel = null; paint(); fill(false); });
 
-  setTab(wantsSearch() ? "search" : "visual");
+  setTab(wantsSearch() ? "search" : "visual"); showIndex();
   render(true); fill(false);
   if (window.ResizeObserver) new ResizeObserver(function () { requestAnimationFrame(function () { render(false); }); }).observe(host);
   else window.addEventListener("resize", function () { render(false); });

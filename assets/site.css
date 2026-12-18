@@ -2554,3 +2554,7 @@ html:has(.atlas-pop[open]){overflow:hidden}
 @media (max-width: 690px) { .room.is-visual .filter-extras { display: none !important; } .room.is-visual .filter-status { padding-top: 0; } }
 @media (max-width: 640px) { .finder-tabs { display: grid; grid-template-columns: 1fr 1fr; } .finder-tab { justify-content: center; padding: .55em .6em; font-size: .95rem; } }
 @media (prefers-reduced-motion: reduce) { .finder-tab { transition: none; } }
+
+/* v48: the visual publication index folds under the diagram, in the Visual filter tab */
+.links__data + .links__index { margin-top: 0; }
+.links__index-body { padding: .35rem 0 1.6rem; }
