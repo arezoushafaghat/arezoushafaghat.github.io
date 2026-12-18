@@ -12,7 +12,7 @@ The concrete in this test cylinder seals its own cracks.
 
 How long will a concrete mix last? I study bacteria that seal cracks in concrete, mortar that keeps water out and aggregates recycled from ceramic waste.
 
-10 papers at this scale one symbol = one paper
+16 papers at this scale one symbol = one paper
 
 Color indicates the research theme.
 

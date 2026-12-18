@@ -45,9 +45,9 @@ Papers by research theme and scale of study, for the 89 papers in my CV
 | Behavior & adoption | 0 | 0 | 7 | 11 | 0 | 0 | 18 |
 | Sustainability & ESG | 0 | 0 | 4 | 8 | 2 | 0 | 14 |
 | Innovation & transfer | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
-| Materials & processes | 10 | 0 | 0 | 0 | 0 | 6 | 16 |
+| Materials & processes | 16 | 0 | 0 | 0 | 0 | 0 | 16 |
 | Conference papers | 0 | 1 | 3 | 2 | 0 | 0 | 6 |
-| Total | 10 | 3 | 21 | 35 | 9 | 11 | 89 |
+| Total | 16 | 3 | 21 | 35 | 9 | 5 | 89 |
 
 Search publications
 Author role
