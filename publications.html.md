@@ -30,6 +30,25 @@ Each symbol links to its paper’s entry in the publication list. In the field, 
 
 **6** Conference papers
 
+## How the papers connect
+
+Each band joins one of my research themes, on the left, to the scale my papers study, on the right. The wider the band, the more papers it holds. Its color deepens from material to infrastructure, and gray marks methods and other studies.
+
+Show these numbers as a table
+
+Papers by research theme and scale of study, for the 89 papers in my CV
+
+| Theme | Material | Component | Building | Neighborhood | Infrastructure | Methods and other | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Digital & data centers | 0 | 2 | 7 | 1 | 7 | 0 | 17 |
+| Decision analysis | 0 | 0 | 0 | 13 | 0 | 3 | 16 |
+| Behavior & adoption | 0 | 0 | 7 | 11 | 0 | 0 | 18 |
+| Sustainability & ESG | 0 | 0 | 4 | 8 | 2 | 0 | 14 |
+| Innovation & transfer | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
+| Materials & processes | 10 | 0 | 0 | 0 | 0 | 6 | 16 |
+| Conference papers | 0 | 1 | 3 | 2 | 0 | 0 | 6 |
+| Total | 10 | 3 | 21 | 35 | 9 | 11 | 89 |
+
 Search publications
 Author role
 

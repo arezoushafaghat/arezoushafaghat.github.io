@@ -779,6 +779,17 @@
   function initFilters() {
     var role = $("#role"), chips = $$(".chips .chip"), items = $$(".pub-group li"), groupsEl = $$(".pub-group");
     var count = $(".count"), empty = $(".empty"), reset = $("#reset"), theme = "all";
+    var only = null, onlyPill = doc.createElement("button");
+    onlyPill.type = "button"; onlyPill.className = "only-pill"; onlyPill.hidden = true;
+    if (count && count.parentNode) count.parentNode.insertBefore(onlyPill, count.nextSibling);
+    function setOnly(ids, label) {
+      only = ids ? new Set(ids) : null; onlyPill.hidden = !only; onlyPill.textContent = "";
+      if (!only) return;
+      var t = doc.createElement("span"); t.textContent = label; onlyPill.appendChild(t);
+      onlyPill.insertAdjacentHTML("beforeend", '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>');
+      onlyPill.setAttribute("aria-label", "Show all papers again. Now showing only: " + label);
+      onlyPill.title = "Show all papers again";
+    }
     function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[-‐‑–—\s]+/g," ").trim(); }
     function clearHash() {
       if(location.search.includes("q=")){
@@ -821,7 +832,7 @@
       li.appendChild(btn);
     });
     function clearExtras(){
-      year.value="all";savedOnly=false;savedBtn.setAttribute("aria-pressed","false");saveNote.textContent="";
+      year.value="all";savedOnly=false;savedBtn.setAttribute("aria-pressed","false");saveNote.textContent="";setOnly(null);
     }
     year.addEventListener("change",function(){clearHash();apply();});
     savedBtn.addEventListener("click",function(){
@@ -836,17 +847,23 @@
       items.forEach(function (li, i) {
         var ok = (theme === "all" || li.dataset.theme === theme || (" " + (li.dataset.fields || "") + " ").indexOf(" " + theme + " ") > -1) && (r === "all" || li.dataset.role === r) && (!t || texts[i].indexOf(t) > -1);
         ok=ok && (year.value==="all"||years[i]===year.value) && (!savedOnly||saved.has(($(".ttl",li)||$(".au",li)).textContent));
+        if (only && !only.has(li.id)) ok = false;
         li.hidden = !ok; if (ok) shown++;
       });
       groupsEl.forEach(function (g) { g.hidden = !$$("li:not([hidden])", g).length; });
       count.textContent = "Showing " + shown + " of " + items.length + " publications";
       empty.hidden = shown > 0;
       empty.textContent=savedOnly && !saved.size?"Select the bookmark beside a paper to save it here.":"No papers match these filters. Try a different search or reset the filters.";
-      reset.disabled = !savedOnly && year.value==="all" && theme === "all" && !q.value && role.value === "all";
+      reset.disabled = !savedOnly && year.value==="all" && theme === "all" && !q.value && role.value === "all" && !only;
     }
     chips.forEach(function (c) { c.addEventListener("click", function () { clearHash(); setTheme(c.dataset.theme); apply(); }); });
     q.addEventListener("input", function(){ clearHash(); apply(); });
     q.addEventListener("refresh", apply);
+    onlyPill.addEventListener("click", function () { setOnly(null); apply(); q.focus(); });
+    doc.addEventListener("pubs:only", function (e) {
+      if (!e.detail || !e.detail.ids) return;
+      clearHash(); clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); setOnly(e.detail.ids, e.detail.label || "Selected papers"); apply();
+    });
     role.addEventListener("change", function(){ clearHash(); apply(); });
     reset.addEventListener("click", function () { clearHash(); clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); apply(); q.focus(); });
     function fromHash() {
@@ -1751,4 +1768,409 @@
     var a = e.target.closest && e.target.closest("a[href*='#pub-']");
     if (a && a.hash === location.hash && a.pathname === location.pathname) requestAnimationFrame(toTarget);
   });
+})();
+
+/* v44: how the papers connect. Research themes (left) are joined to the scale each paper studies (right).
+   The section's static table carries the same numbers for search engines, AI copies and visitors without scripting.
+   Scripting draws the diagram from the visual index's own records and lists the papers of any selection. */
+(function () {
+  "use strict";
+  var doc = document, section = doc.getElementById("connections"), host = doc.getElementById("links-chart");
+  var panel = doc.getElementById("links-panel"), field = doc.getElementById("field-pubs");
+  if (!section || !host || !panel || !field || !window.requestAnimationFrame) return;
+  var meta; try { meta = JSON.parse(field.getAttribute("data-meta")); } catch (e) { return; }
+  var NS = "http://www.w3.org/2000/svg";
+  var SC = ["infrastructure", "neighborhood", "building", "component", "material", "other"];
+  /* One hue, light to dark from material to infrastructure (checked as an ordinal ramp); warm gray for methods and other. */
+  var COLOR = { material: "#5a9a8d", component: "#368475", building: "#0a6d5f", neighborhood: "#005549", infrastructure: "#003d34", other: "#625c54" };
+  var WORD = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  function el(tag, cls, txt) { var e = doc.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function sv(tag, attrs) { var e = doc.createElementNS(NS, tag); for (var k in attrs) if (attrs[k] != null) e.setAttribute(k, attrs[k]); return e; }
+  function text(n) { return n ? n.textContent.replace(/\s+/g, " ").trim() : ""; }
+  var PATH = { x: "M6 6l12 12M18 6 6 18", down: "M12 4v15m-6-6 6 6 6-6", ne: "M7 17 17 7M8.5 7H17v8.5", more: "m6 9.5 6 6 6-6" };
+  function icon(k) { var s = sv("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false" }); s.appendChild(sv("path", { d: PATH[k] })); return s; }
+  function mark(t) { var s = sv("svg", { "class": "lp__ico t-" + t, viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false" }); s.appendChild(sv("use", { href: "#i-article" })); return s; }
+  function swatch(s) { var b = el("span", "lp__sw"); b.style.setProperty("--c", COLOR[s] || "#625c54"); return b; }
+
+  /* One record per paper in the CV, as the visual index lists them. Titles come from the list itself. */
+  var papers = [];
+  Array.prototype.forEach.call(field.querySelectorAll("a.pic[data-scale][data-theme]"), function (a) {
+    var id = (a.getAttribute("href") || "").split("#")[1], li = id && doc.getElementById(id);
+    if (!li) return;
+    var tt = li.querySelector(".ttl") || li.querySelector(".au");
+    papers.push({ id: id, t: a.getAttribute("data-theme"), s: a.getAttribute("data-scale"), year: a.getAttribute("data-year") || "",
+      title: tt ? text(tt) : (a.getAttribute("data-title") || ""), cites: parseInt(li.getAttribute("data-cites"), 10) || 0 });
+  });
+  if (!papers.length) return;
+  papers.sort(function (a, b) { return (parseInt(b.year, 10) || 0) - (parseInt(a.year, 10) || 0) || b.cites - a.cites; });
+  var N = papers.length, nT = {}, nS = {}, nTS = {};
+  papers.forEach(function (p) { nT[p.t] = (nT[p.t] || 0) + 1; nS[p.s] = (nS[p.s] || 0) + 1; nTS[p.t + "|" + p.s] = (nTS[p.t + "|" + p.s] || 0) + 1; });
+  var scales = SC.filter(function (s) { return nS[s]; }), pos = {};
+  scales.forEach(function (s, i) { pos[s] = i; });
+  /* Themes sit across from the scales they study most, so the bands cross as little as possible. */
+  function mean(t) { var sum = 0; scales.forEach(function (s) { sum += (nTS[t + "|" + s] || 0) * pos[s]; }); return sum / nT[t]; }
+  var themes = Object.keys(nT).sort(function (a, b) { return mean(a) - mean(b) || (a < b ? -1 : 1); });
+  var links = [];
+  themes.forEach(function (t) { scales.forEach(function (s) { var n = nTS[t + "|" + s]; if (n) links.push({ t: t, s: s, n: n }); }); });
+
+  function tName(t) { return (meta.themes && meta.themes[t]) || t; }
+  function sName(s) { return (meta.scales && meta.scales[s]) || s; }
+  function sTitle(s) { return s === "other" ? "Methods and other studies" : sName(s) + " scale"; }
+  function sPhrase(s) { return s === "other" ? "in methods and other studies" : "at the " + sName(s).toLowerCase() + " scale"; }
+  function papersN(n) { return n + (n === 1 ? " paper" : " papers"); }
+  function lines(name) {
+    if (name.length <= 13) return [name];
+    var w = name.split(" "), a = w.shift();
+    while (w.length && (a + " " + w[0]).length <= 13) a += " " + w.shift();
+    return w.length ? [a, w.join(" ")] : [a];
+  }
+  function label(o) {
+    if (!o) return "";
+    if (o.kind === "theme") return tName(o.key);
+    if (o.kind === "scale") return sTitle(o.key);
+    return tName(o.t) + " " + sPhrase(o.s);
+  }
+  function count(o) { return o.kind === "theme" ? nT[o.key] : o.kind === "scale" ? nS[o.key] : nTS[o.t + "|" + o.s]; }
+  function keyOf(o) { return o ? (o.kind === "link" ? "L" + o.t + "|" + o.s : o.kind.charAt(0) + o.key) : ""; }
+  function match(o) {
+    return function (p) { return o.kind === "theme" ? p.t === o.key : o.kind === "scale" ? p.s === o.key : p.t === o.t && p.s === o.s; };
+  }
+
+  /* Geometry. Wide: the two halves of a ring, bands through the middle. Narrow: two columns with bands between. */
+  function f(p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }
+  function spread(items, lo, hi) {
+    items.sort(function (a, b) { return a.want - b.want; });
+    for (var pass = 0; pass < 5; pass++) {
+      var i, a, b, need;
+      for (i = 1; i < items.length; i++) { a = items[i - 1]; b = items[i]; need = (a.h + b.h) / 2 + 5; if (b.y - a.y < need) b.y = a.y + need; }
+      var last = items[items.length - 1]; if (last.y + last.h / 2 > hi) last.y = hi - last.h / 2;
+      for (i = items.length - 2; i >= 0; i--) { a = items[i]; b = items[i + 1]; need = (a.h + b.h) / 2 + 5; if (b.y - a.y < need) a.y = b.y - need; }
+      if (items[0].y - items[0].h / 2 < lo) items[0].y = lo + items[0].h / 2;
+    }
+  }
+  function nodeItem(kind, key) {
+    var name = kind === "theme" ? tName(key) : sName(key);
+    var ls = lines(name);
+    return { kind: kind, key: key, n: kind === "theme" ? nT[key] : nS[key], ls: ls, h: ls.length * 16 };
+  }
+  function radial(W) {
+    var T = 11, LAB = 136, top = 46;
+    var R = Math.max(100, Math.min(220, W / 2 - LAB - 14));
+    var H = Math.round(top + 2 * (R + T) + 34), cx = W / 2, cy = top + R + T + 4;
+    function P(r, a) { var x = a * Math.PI / 180; return [cx + r * Math.sin(x), cy - r * Math.cos(x)]; }
+    var SPAN = 148, GAP = 2.4, k = Math.max(themes.length, scales.length), u = (SPAN - GAP * (k - 1)) / N;
+    var span = {}, geo = { W: W, H: H, nodes: [], links: [], axis: [[cx - 14, "end"], [cx + 14, "start"]] };
+    function side(list, kind, start, dir) {
+      var total = N * u + GAP * (list.length - 1), cur = start + dir * (SPAN - total) / 2;
+      list.forEach(function (key) {
+        var n = kind === "theme" ? nT[key] : nS[key];
+        span[kind + key] = { a0: cur, a1: cur + dir * n * u, cur: cur };
+        cur += dir * (n * u + GAP);
+      });
+    }
+    side(themes, "theme", 344, -1);
+    side(scales, "scale", 16, 1);
+    function band(a0, a1, r0, r1) {
+      var sw = a1 > a0 ? 1 : 0;
+      return "M" + f(P(r1, a0)) + "A" + r1 + " " + r1 + " 0 0 " + sw + " " + f(P(r1, a1)) + "L" + f(P(r0, a1)) +
+        "A" + r0 + " " + r0 + " 0 0 " + (1 - sw) + " " + f(P(r0, a0)) + "Z";
+    }
+    links.forEach(function (l) {
+      var ts = span["theme" + l.t], ss = span["scale" + l.s];
+      var t0 = ts.cur, t1 = t0 - l.n * u; ts.cur = t1;
+      var s0 = ss.cur, s1 = s0 + l.n * u; ss.cur = s1;
+      var A = P(R, t0), B = P(R, t1), C = P(R, s1), D = P(R, s0);
+      var c = [cx, cy + ((A[1] + B[1] + C[1] + D[1]) / 4 - cy) * 0.3];
+      geo.links.push({ l: l, d: "M" + f(A) + "A" + R + " " + R + " 0 0 0 " + f(B) + "Q" + f(c) + " " + f(C) +
+        "A" + R + " " + R + " 0 0 0 " + f(D) + "Q" + f(c) + " " + f(A) + "Z" });
+    });
+    var LR = R + T + 16;
+    [["theme", themes, -1], ["scale", scales, 1]].forEach(function (sd) {
+      var items = sd[1].map(function (key) {
+        var it = nodeItem(sd[0], key), s = span[sd[0] + key];
+        it.am = (s.a0 + s.a1) / 2; it.want = it.y = P(LR, it.am)[1];
+        var lo = Math.min(s.a0, s.a1) - 0.6, hi = Math.max(s.a0, s.a1) + 0.6;
+        it.d = band(s.a0, s.a1, R, R + T); it.hit = band(lo, hi, R - 6, R + T + 10);
+        return it;
+      });
+      spread(items, top + 2, H - 4);
+      items.forEach(function (it) {
+        var dy = it.y - cy, rr = LR * LR - dy * dy, sign = sd[2];
+        it.x = cx + sign * (rr > 0 ? Math.sqrt(rr) : 8);
+        if (it.kind === "theme") { it.ix = it.x - 13; it.tx = it.x - 19; } else it.tx = it.x;
+        it.anchor = sign < 0 ? "end" : "start";
+        var o = P(R + T + 3, it.am), e = [it.x - sign * 2, it.y];
+        it.lead = Math.abs(it.y - it.want) > 3 ? "M" + f(o) + "L" + f(e) : null;
+        geo.nodes.push(it);
+      });
+    });
+    return geo;
+  }
+  function columns(W) {
+    var tight = W < 340, bw = 9, LW = tight ? Math.floor((W - 96) / 2) : Math.min(128, Math.floor((W - 100) / 2)), xL = LW + 12, xR = W - LW - 12 - bw;
+    var top = 46, u = 4.7, GAP = 10;
+    var hL = N * u + GAP * (themes.length - 1), hR = N * u + GAP * (scales.length - 1), hp = Math.max(hL, hR);
+    var H = Math.round(top + hp + 24), span = {}, geo = { W: W, H: H, nodes: [], links: [], axis: [[0, "start"], [W, "end"]], tight: tight };
+    function side(list, kind, h) {
+      var cur = top + (hp - h) / 2;
+      list.forEach(function (key) { var n = kind === "theme" ? nT[key] : nS[key]; span[kind + key] = { y0: cur, y1: cur + n * u, cur: cur }; cur += n * u + GAP; });
+    }
+    side(themes, "theme", hL); side(scales, "scale", hR);
+    var x0 = xL + bw, x1 = xR, mx = ((x0 + x1) / 2).toFixed(1);
+    links.forEach(function (l) {
+      var ts = span["theme" + l.t], ss = span["scale" + l.s];
+      var a0 = ts.cur, a1 = a0 + l.n * u; ts.cur = a1;
+      var b0 = ss.cur, b1 = b0 + l.n * u; ss.cur = b1;
+      geo.links.push({ l: l, d: "M" + x0 + " " + a0.toFixed(1) + "C" + mx + " " + a0.toFixed(1) + " " + mx + " " + b0.toFixed(1) + " " + x1 + " " + b0.toFixed(1) +
+        "L" + x1 + " " + b1.toFixed(1) + "C" + mx + " " + b1.toFixed(1) + " " + mx + " " + a1.toFixed(1) + " " + x0 + " " + a1.toFixed(1) + "Z" });
+    });
+    [["theme", themes, -1, xL], ["scale", scales, 1, xR]].forEach(function (sd) {
+      var items = sd[1].map(function (key) {
+        var it = nodeItem(sd[0], key), s = span[sd[0] + key], x = sd[3];
+        it.want = it.y = (s.y0 + s.y1) / 2;
+        it.d = "M" + x + " " + s.y0.toFixed(1) + "h" + bw + "V" + s.y1.toFixed(1) + "h" + -bw + "Z";
+        it.hit = "M" + (x - 6) + " " + (s.y0 - 3).toFixed(1) + "h" + (bw + 12) + "V" + (s.y1 + 3).toFixed(1) + "h" + -(bw + 12) + "Z";
+        return it;
+      });
+      spread(items, top + 2, H - 4);
+      items.forEach(function (it) {
+        var sign = sd[2], edge = sign < 0 ? xL - 8 : xR + bw + 8;
+        it.x = edge;
+        if (it.kind === "theme" && !tight) { it.ix = edge - 13; it.tx = edge - 18; } else it.tx = edge;
+        it.anchor = sign < 0 ? "end" : "start";
+        it.lead = Math.abs(it.y - it.want) > 3 ? "M" + (sign < 0 ? xL - 2 : xR + bw + 2) + " " + it.want.toFixed(1) + "L" + (edge - sign * 4) + " " + it.y.toFixed(1) : null;
+        geo.nodes.push(it);
+      });
+    });
+    return geo;
+  }
+
+  /* Drawing. */
+  var svg = null, linkEls = [], nodes = [], mode = "", width = 0, cur = 0, sel = null, hov = null;
+  var tip = el("div", "links__tip"); tip.hidden = true; tip.setAttribute("aria-hidden", "true");
+  var live = el("p", "visually-hidden"); live.setAttribute("role", "status"); section.appendChild(live);
+  function say(m) { live.textContent = ""; window.setTimeout(function () { live.textContent = m; }, 60); }
+  function render(force) {
+    var W = Math.round(host.clientWidth); if (!W) return;
+    var m = W >= 540 ? "radial" : "columns";
+    if (!force && svg && m === mode && Math.abs(W - width) < 4) return;
+    var had = svg && svg.contains(doc.activeElement);
+    width = W; mode = m;
+    var geo = m === "radial" ? radial(W) : columns(W);
+    var s = sv("svg", { "class": "ln-svg ln-svg--" + m + (geo.tight ? " ln-svg--tight" : ""), viewBox: "0 0 " + geo.W + " " + geo.H, width: geo.W, height: geo.H, role: "group",
+      "aria-label": "Diagram of " + themes.length + " research themes joined to " + scales.length + " scales of study. Use the arrow keys to move between them and Enter to list their papers." });
+    var t1 = sv("text", { "class": "ln-axis", x: geo.axis[0][0].toFixed(1), y: 16, "text-anchor": geo.axis[0][1] }); t1.textContent = "Research theme"; s.appendChild(t1);
+    var t2 = sv("text", { "class": "ln-axis", x: geo.axis[1][0].toFixed(1), y: 16, "text-anchor": geo.axis[1][1] }); t2.textContent = "Scale of study"; s.appendChild(t2);
+    var gl = sv("g", { "class": "ln-links", "aria-hidden": "true" }); linkEls = [];
+    geo.links.forEach(function (k) {
+      var p = sv("path", { "class": "ln-link", d: k.d }); p.style.setProperty("--c", COLOR[k.l.s]); p._l = k.l;
+      gl.appendChild(p); linkEls.push(p);
+    });
+    s.appendChild(gl);
+    var gn = sv("g", { "class": "ln-nodes" }); nodes = [];
+    geo.nodes.sort(function (a, b) { return (a.kind === b.kind ? 0 : a.kind === "theme" ? -1 : 1) || a.want - b.want; });
+    geo.nodes.forEach(function (nd) {
+      var g = sv("g", { "class": "ln-node ln-node--" + nd.kind, role: "button", tabindex: "-1", "aria-pressed": "false",
+        "aria-label": (nd.kind === "theme" ? tName(nd.key) : sTitle(nd.key)) + ", " + papersN(nd.n) });
+      g._o = { kind: nd.kind, key: nd.key };
+      g.appendChild(sv("path", { "class": "ln-node__hit", d: nd.hit }));
+      var arc = sv("path", { "class": "ln-node__arc", d: nd.d }); arc.style.setProperty("--c", nd.kind === "theme" ? "#314945" : COLOR[nd.key]);
+      g.appendChild(arc);
+      if (nd.lead) g.appendChild(sv("path", { "class": "ln-lead", d: nd.lead }));
+      var y0 = nd.y - (nd.ls.length - 1) * 8 + 4.5;
+      var tx = sv("text", { "class": "ln-label", x: nd.tx.toFixed(1), y: y0.toFixed(1), "text-anchor": nd.anchor, "aria-hidden": "true" });
+      nd.ls.forEach(function (line, i) {
+        var ts = sv("tspan", { x: nd.tx.toFixed(1), dy: i ? 16 : null }); ts.textContent = line;
+        if (i === nd.ls.length - 1) { var c = sv("tspan", { "class": "ln-n" }); c.textContent = "\u00a0" + nd.n; ts.appendChild(c); }
+        tx.appendChild(ts);
+      });
+      g.appendChild(tx);
+      if (nd.kind === "theme" && nd.ix != null) g.appendChild(sv("use", { "class": "ln-ico t-" + nd.key, href: "#i-article", x: nd.ix.toFixed(1), y: (y0 - 11).toFixed(1), width: 13, height: 13 }));
+      gn.appendChild(g); nodes.push(g);
+    });
+    s.appendChild(gn);
+    host.textContent = ""; host.appendChild(s); host.appendChild(tip); svg = s;
+    /* The name beside each arc is part of its target, so a click on the label selects too. */
+    nodes.forEach(function (g) {
+      var t = g.querySelector(".ln-label").getBBox(), u = g.querySelector(".ln-ico"), x0 = t.x, y0 = t.y, x1 = t.x + t.width, y1 = t.y + t.height;
+      if (u) { var c = u.getBBox(); x0 = Math.min(x0, c.x); y0 = Math.min(y0, c.y); x1 = Math.max(x1, c.x + c.width); y1 = Math.max(y1, c.y + c.height); }
+      g.insertBefore(sv("rect", { "class": "ln-node__hit", x: (x0 - 6).toFixed(1), y: (y0 - 4).toFixed(1), width: (x1 - x0 + 12).toFixed(1), height: (y1 - y0 + 8).toFixed(1) }), g.firstChild);
+    });
+    section.style.setProperty("--chart-h", geo.H + "px");
+    cur = Math.min(cur, nodes.length - 1);
+    roving(); paint();
+    if (had) nodes[cur].focus();
+  }
+  function related(o, l) { return !!o && (o.kind === "theme" ? l.t === o.key : o.kind === "scale" ? l.s === o.key : l.t === o.t && l.s === o.s); }
+  function nodeOn(o, n) {
+    if (!o) return false;
+    if (o.kind === "link") return n.kind === "theme" ? o.t === n.key : o.s === n.key;
+    if (o.kind === n.kind) return o.key === n.key;
+    return n.kind === "theme" ? !!nTS[n.key + "|" + o.key] : !!nTS[o.key + "|" + n.key];
+  }
+  function paint() {
+    if (!svg) return;
+    var o = hov || sel;
+    section.classList.toggle("is-active", !!o);
+    linkEls.forEach(function (p) { p.classList.toggle("is-on", related(o, p._l)); });
+    nodes.forEach(function (g) {
+      var on = !!sel && keyOf(sel) === keyOf(g._o);
+      g.classList.toggle("is-on", nodeOn(o, g._o)); g.classList.toggle("is-sel", on); g.setAttribute("aria-pressed", String(on));
+    });
+  }
+  function roving() { nodes.forEach(function (g, i) { g.setAttribute("tabindex", i === cur ? "0" : "-1"); }); }
+
+  /* Pointer: hover previews, a band shows its count, a click lists the papers. */
+  function find(e) {
+    for (var t = e.target; t && t !== host; t = t.parentNode) {
+      if (t._l) return { kind: "link", t: t._l.t, s: t._l.s };
+      if (t._o) return t._o;
+    }
+    return null;
+  }
+  function hideTip() { tip.hidden = true; }
+  host.addEventListener("pointermove", function (e) {
+    var o = find(e);
+    if (keyOf(o) !== keyOf(hov)) { hov = o; paint(); }
+    if (!o || o.kind !== "link" || e.pointerType === "touch") { hideTip(); return; }
+    tip.textContent = label(o) + ": " + papersN(count(o)); tip.hidden = false;
+    var r = host.getBoundingClientRect(), w = tip.offsetWidth, x = Math.min(Math.max(e.clientX - r.left - w / 2, 0), r.width - w);
+    tip.style.transform = "translate(" + Math.round(x) + "px," + Math.round(e.clientY - r.top - tip.offsetHeight - 16) + "px)";
+  });
+  host.addEventListener("pointerleave", function () { hov = null; paint(); hideTip(); });
+  host.addEventListener("click", function (e) {
+    var o = find(e); if (!o) return;
+    choose(keyOf(o) === keyOf(sel) ? null : o, { scroll: true });
+  });
+
+  /* Keyboard: one tab stop; arrows move along a side and across; Enter lists the papers. */
+  host.addEventListener("keydown", function (e) {
+    var g = e.target.closest ? e.target.closest(".ln-node") : null; if (!g) return;
+    var left = nodes.filter(function (n) { return n._o.kind === "theme"; }), right = nodes.filter(function (n) { return n._o.kind === "scale"; });
+    var list = g._o.kind === "theme" ? left : right, j = list.indexOf(g), next = null;
+    if (e.key === "ArrowDown") next = list[Math.min(j + 1, list.length - 1)];
+    else if (e.key === "ArrowUp") next = list[Math.max(j - 1, 0)];
+    else if (e.key === "Home") next = list[0];
+    else if (e.key === "End") next = list[list.length - 1];
+    else if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      var other = e.key === "ArrowRight" ? right : left;
+      if (other === list) return;
+      next = other[Math.round(j / Math.max(1, list.length - 1) * (other.length - 1))];
+    } else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(keyOf(g._o) === keyOf(sel) ? null : g._o, {}); return; }
+    else if (e.key === "Escape") { if (sel) { e.preventDefault(); choose(null, {}); } return; }
+    else return;
+    e.preventDefault();
+    if (next) { cur = nodes.indexOf(next); roving(); next.focus(); }
+  });
+  host.addEventListener("focusin", function (e) {
+    var g = e.target.closest ? e.target.closest(".ln-node") : null; if (!g) return;
+    cur = nodes.indexOf(g); roving(); hov = g._o; paint();
+  });
+  host.addEventListener("focusout", function () { hov = null; paint(); });
+
+  /* The list beside the diagram. */
+  function narrow() { return section.clientWidth < 1000; }
+  function choose(o, opt) {
+    sel = o; paint(); fill(opt.focus);
+    say(o ? label(o) + ": " + papersN(count(o)) + ", listed with the diagram." : "Selection cleared.");
+    if (o && opt.scroll && narrow()) {
+      var r = panel.getBoundingClientRect();
+      if (r.top > window.innerHeight * 0.72) panel.scrollIntoView({ behavior: reduce.matches ? "auto" : "smooth", block: "start" });
+    }
+  }
+  function pick(o) { return function () { choose(o, { focus: true }); }; }
+  function chip(o, main, n, sw) {
+    var b = el("button", "lp__link"); b.type = "button";
+    if (sw) b.appendChild(sw);
+    b.appendChild(el("span", null, main)); b.appendChild(el("b", null, String(n)));
+    b.setAttribute("aria-label", label(o) + ", " + papersN(n));
+    b.addEventListener("click", pick(o));
+    return b;
+  }
+  function openRoom(list, name) {
+    if (list.length === 1) { location.hash = "#" + list[0].id; return; }
+    doc.dispatchEvent(new CustomEvent("pubs:only", { detail: { ids: list.map(function (p) { return p.id; }), label: name } }));
+    var room = doc.getElementById("reading-room") || doc.getElementById("filters");
+    if (room) room.scrollIntoView({ behavior: reduce.matches ? "auto" : "smooth", block: "start" });
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      var r = doc.querySelector("#reading-room .pr-row[tabindex='0']") || doc.querySelector("#reading-room li.pr:not([hidden]) .pr-row");
+      if (r) r.focus({ preventScroll: true });
+    }); });
+  }
+  function fill(focus) {
+    panel.textContent = ""; panel.hidden = false; panel.classList.toggle("is-list", !!sel);
+    var o = sel, head = el("div", "lp__head"), h = el("h3", "lp__title"); h.tabIndex = -1;
+    if (!o) {
+      h.textContent = "Strongest links"; head.appendChild(h); panel.appendChild(head);
+      var top = links.slice().sort(function (a, b) { return b.n - a.n || themes.indexOf(a.t) - themes.indexOf(b.t); }).slice(0, 5);
+      var ol = el("ol", "lp__top");
+      top.forEach(function (l) {
+        var lo = { kind: "link", t: l.t, s: l.s }, li = el("li"), b = el("button", "lp__pair"); b.type = "button";
+        var a = el("span", "lp__pair-t"); a.appendChild(mark(l.t)); a.appendChild(el("span", null, tName(l.t)));
+        var c = el("span", "lp__pair-s"); c.appendChild(swatch(l.s)); c.appendChild(el("span", null, sPhrase(l.s)));
+        b.appendChild(a); b.appendChild(c); b.appendChild(el("b", "lp__pair-n", String(l.n)));
+        b.setAttribute("aria-label", label(lo) + ", " + papersN(l.n));
+        b.addEventListener("click", pick(lo)); li.appendChild(b); ol.appendChild(li);
+      });
+      panel.appendChild(ol);
+      var rest = doc.querySelectorAll(".pub-group li[id^='pub-']").length - N;
+      panel.appendChild(el("p", "lp__note", "Select any theme, scale or band to list its papers. The diagram covers the " + N +
+        " papers in my CV" + (rest > 0 ? "; the " + (WORD[rest] || rest) + " further items from Google Scholar are in the list below." : ".")));
+      if (focus) h.focus();
+      return;
+    }
+    if (o.kind === "theme") h.appendChild(mark(o.key)); else if (o.kind === "scale") h.appendChild(swatch(o.key));
+    h.appendChild(el("span", null, o.kind === "link" ? tName(o.t) : label(o)));
+    head.appendChild(h);
+    var x = el("button", "lp__clear"); x.type = "button"; x.setAttribute("aria-label", "Clear the selection"); x.title = "Clear the selection"; x.appendChild(icon("x"));
+    x.addEventListener("click", function () { choose(null, { focus: false }); if (nodes[cur]) nodes[cur].focus(); });
+    head.appendChild(x); panel.appendChild(head);
+    if (o.kind === "link") { var sub = el("p", "lp__sub"); sub.appendChild(swatch(o.s)); sub.appendChild(el("span", null, sPhrase(o.s))); panel.appendChild(sub); }
+    var list = papers.filter(match(o)), n = list.length, box = el("div", "lp__links");
+    if (o.kind === "theme") {
+      var ss = scales.filter(function (s) { return nTS[o.key + "|" + s]; });
+      panel.appendChild(el("p", "lp__meta", papersN(n) + " at " + ss.length + (ss.length === 1 ? " scale" : " scales")));
+      box.setAttribute("role", "group"); box.setAttribute("aria-label", "Scales in this theme");
+      ss.forEach(function (s) { box.appendChild(chip({ kind: "link", t: o.key, s: s }, sName(s), nTS[o.key + "|" + s], swatch(s))); });
+    } else if (o.kind === "scale") {
+      var ts = themes.filter(function (t) { return nTS[t + "|" + o.key]; }).sort(function (a, b) { return nTS[b + "|" + o.key] - nTS[a + "|" + o.key]; });
+      panel.appendChild(el("p", "lp__meta", papersN(n) + " in " + ts.length + (ts.length === 1 ? " theme" : " themes")));
+      box.setAttribute("role", "group"); box.setAttribute("aria-label", "Themes at this scale");
+      ts.forEach(function (t) { var m = el("span", "lp__chipico"); m.appendChild(mark(t)); box.appendChild(chip({ kind: "link", t: t, s: o.key }, tName(t), nTS[t + "|" + o.key], m)); });
+    } else {
+      panel.appendChild(el("p", "lp__meta", papersN(n)));
+      box.setAttribute("role", "group"); box.setAttribute("aria-label", "Widen the selection");
+      var mt = el("span", "lp__chipico"); mt.appendChild(mark(o.t));
+      box.appendChild(chip({ kind: "theme", key: o.t }, "All of " + tName(o.t), nT[o.t], mt));
+      box.appendChild(chip({ kind: "scale", key: o.s }, o.s === "other" ? "All methods and other" : "All " + sName(o.s).toLowerCase() + " scale", nS[o.s], swatch(o.s)));
+    }
+    panel.appendChild(box);
+    var ol2 = el("ol", "lp__list"), cut = narrow() && n > 8 ? 6 : n;
+    list.forEach(function (p, i) {
+      var li = el("li"), a = el("a"); a.href = "#" + p.id;
+      a.appendChild(mark(p.t)); a.appendChild(el("span", "lp__yr", p.year)); a.appendChild(el("span", "lp__t", p.title));
+      li.appendChild(a); if (i >= cut) li.hidden = true; ol2.appendChild(li);
+    });
+    ol2.setAttribute("aria-label", "Papers: " + label(o));
+    panel.appendChild(ol2);
+    if (cut < n) {
+      var more = el("button", "lp__more"); more.type = "button";
+      more.appendChild(el("span", null, "Show all " + n)); more.appendChild(icon("more"));
+      more.addEventListener("click", function () {
+        Array.prototype.forEach.call(ol2.children, function (li) { li.hidden = false; });
+        var first = ol2.children[cut] && ol2.children[cut].firstChild; more.remove(); if (first) first.focus();
+      });
+      panel.appendChild(more);
+    }
+    var acts = el("div", "lp__actions"), go = el("button", "pv__btn pv__btn--go lp__open"); go.type = "button";
+    go.appendChild(icon("down")); go.appendChild(el("span", null, n === 1 ? "Open this paper in the reading room" : "Open these " + n + " in the reading room"));
+    go.addEventListener("click", function () { openRoom(list, label(o)); });
+    acts.appendChild(go); panel.appendChild(acts);
+    if (focus) h.focus();
+  }
+
+  render(true); fill(false);
+  if (window.ResizeObserver) new ResizeObserver(function () { requestAnimationFrame(function () { render(false); }); }).observe(host);
+  else window.addEventListener("resize", function () { render(false); });
 })();
