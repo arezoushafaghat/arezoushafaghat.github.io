@@ -115,7 +115,7 @@ When each design decision locks in a data center’s later demand-response readi
 
 Twenty-one places from my studies, in five countries, each one open as a 3D model.
 
-Every pin marks a site from one of my studies, from playgrounds and plazas for children to river parks, waterfronts and a wildlife crossing. Choose a place to turn the globe to it and open the study behind it.
+Every pin marks a site from one of my studies, from playgrounds and plazas for children to river parks, waterfronts and a wildlife crossing. Choose a place, or its pin on the map, to open the study behind it.
 
 Choose a place
 
@@ -178,6 +178,6 @@ Southeast Asia 6 places in Malaysia and Singapore
 
 One symbol = one place with a 3D model.
 
-My career path and international collaborations are on [the timeline](https://arezoushafaghat.github.io/about.html#footprint). See also my [virtual-exchange programs](https://arezoushafaghat.github.io/about.html#exchange), [recent news](https://arezoushafaghat.github.io/about.html#recent) and the [platforms](https://arezoushafaghat.github.io/platforms.html) I built with colleagues.
+My positions, partnerships and awards by country are on my [international footprint](https://arezoushafaghat.github.io/about.html#footprint). See also my [virtual-exchange programs](https://arezoushafaghat.github.io/about.html#exchange), [recent news](https://arezoushafaghat.github.io/about.html#recent) and the [platforms](https://arezoushafaghat.github.io/platforms.html) I built with colleagues.
 
 Scroll or select a scale

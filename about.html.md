@@ -4,7 +4,13 @@
 
 I am a Research Scientist at Kennesaw State University. Trained as an architect and urban designer, I hold a Ph.D. in planning and an Executive MBA in Management of Technology.
 
-[View on the globe](https://arezoushafaghat.github.io/scales.html#planet)
+## International footprint
+
+Select a country to open it in the timeline.
+
+[Malaysia](https://arezoushafaghat.github.io/about.html#tl-malaysia)[Qatar](https://arezoushafaghat.github.io/about.html#tl-qatar)[Korea](https://arezoushafaghat.github.io/about.html#tl-korea)[Canada](https://arezoushafaghat.github.io/about.html#tl-canada)[Ecuador](https://arezoushafaghat.github.io/about.html#tl-ecuador)[United States](https://arezoushafaghat.github.io/about.html#tl-united-states)[Bahrain](https://arezoushafaghat.github.io/about.html#tl-bahrain)[Vietnam](https://arezoushafaghat.github.io/about.html#tl-vietnam)[Middle East & North Africa](https://arezoushafaghat.github.io/about.html#tl-mena)[Sub-Saharan Africa](https://arezoushafaghat.github.io/about.html#tl-africa)
+
+Position or study  Collaboration or program  Event or award
 
 1. **Architectural practice** Design work at an architecture firm
 
@@ -313,7 +319,7 @@ Dr. Ali Keyvanfar and I lead Kennesaw State’s work on two U.S. Department of S
 
 In HIVER with the Institute of International Education (IIE) and IREX’s Global Solutions Sustainability Challenge, Kennesaw State students work with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq. Binational teams use design thinking to tackle urban and job-site challenges tied to the UN Sustainable Development Goals.
 
-[Study places on the globe](https://arezoushafaghat.github.io/scales.html#planet) · [My first HIVER cycle on LinkedIn](https://www.linkedin.com/posts/dr-shafaghat_i-am-excited-to-announce-that-the-nominations-activity-7179308911840133120-Pge9)
+[Study places on the map](https://arezoushafaghat.github.io/scales.html#planet) · [My first HIVER cycle on LinkedIn](https://www.linkedin.com/posts/dr-shafaghat_i-am-excited-to-announce-that-the-nominations-activity-7179308911840133120-Pge9)
 
 **March 2025.** I co-hosted a research seminar for the Joachim Herz Foundation at Kennesaw State, presenting eight KSU–IREX binational student research posters.
 

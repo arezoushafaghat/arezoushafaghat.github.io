@@ -1,7 +1,7 @@
 /* Arezou Shafaghat, Ph.D. — site behaviour. Plain JavaScript, no libraries.
    Every page reads fully without this file. It adds:
    1. the phone menu, section finder, research illustrations and figure viewer
-   2. the home-page zoom from material to planet, with the turning globe
+   2. the home-page zoom from material to planet, ending on a flat map of the study places
    3. the article field: regroup by theme, scale, year or authorship; titles on hover and focus
    4. publication filters (theme, role, year, bookmarks, search, publications.html#theme-X opens a theme)
    5. the "On this page" index marks the section being read
@@ -335,6 +335,29 @@
     },{passive:true});
   }
 
+  /* tags beside a map --------------------------------------------------- */
+  // A row of tags above or below a map: each sits as near the place it names as it can
+  // without touching a neighbour. Returns false when the row is too long for the width.
+  function bandLayout(list, W, margin, gap) {
+    list = list.slice().sort(function (a, b) { return a.x - b.x; });
+    var used = list.reduce(function (sum, t) { return sum + t.w; }, 0) + gap * Math.max(0, list.length - 1);
+    var edge = margin - gap;
+    list.forEach(function (t) { t.left = Math.max(t.x - t.w / 2, edge + gap); edge = t.left + t.w; });
+    edge = W - margin + gap;
+    for (var i = list.length - 1; i >= 0; i--) {
+      list[i].left = Math.min(list[i].left, edge - gap - list[i].w);
+      edge = list[i].left;
+    }
+    return used <= W - 2 * margin;
+  }
+  function layoutBands(tags, W, margin, gap) {
+    return ["t", "b"].map(function (band) {
+      var list = tags.filter(function (t) { return t.band === band && !t.el.hidden; });
+      list.forEach(function (t) { t.w = t.el.offsetWidth; });
+      return bandLayout(list, W, margin, gap);
+    }).every(Boolean);
+  }
+
   /* 2. the six scales -------------------------------------------------- */
   var scales = $("#scales");
   if (scales) initZoom(scales);
@@ -343,15 +366,14 @@
     // marker squares: where each scene sits inside the next one (x, y, scale), as drawn in the artwork.
     // Each scale is the true ratio of the two widths, so the readout always matches the picture.
     var M = { 1: [700, 495, 0.1], 2: [320, 640, 0.2], 3: [300, 640, 0.2], 4: [400, 640, 0.2] };
-    var WIDTH = [0.4, 4, 20, 100, 500, 16000000];   // how wide each scene is, in meters
-    var GLOBE = [500, 560, 400];
+    var WIDTH = [0.4, 4, 20, 100, 500, 40000000];   // how wide each scene is, in meters (the flat map spans the Earth's girth)
     var steps = $$(".step", box);
     var names = steps.map(function (s) { return $(".step__h", s).textContent; });
     var descs = steps.map(function (s) { var t = $(".step__thumb", s); return t ? t.getAttribute("aria-label") : ""; });
     var sceneUse = $("#vf-scene"), nextUse = $("#vf-next"), markA = $("#vf-mark"), markB = $("#vf-mark2");
     var svg = $(".vf__svg"), view = $(".scales__view");
     var num = $(".vf__num"), scaleName = $(".vf__scale");
-    var rail = $(".rail"), railLinks = $$(".rail a"), land = $("#globe-land"), pins = $("#globe-pins");
+    var rail = $(".rail"), railLinks = $$(".rail a"), vmap = $(".vmap");
     var places = $$(".place", box);
     var PD = JSON.parse($("#places-data").textContent);
     var placeBtns = $$(".globe-nav button[data-k]"), globeLabel = $(".globe-label");
@@ -389,12 +411,8 @@
     placeBtns.forEach(function(b) {
       b.addEventListener("click", function() { goToPlace(+b.getAttribute("data-k"), false); });
     });
-    // Keep both sides of the virtual exchange in view. The pins stay at their
-    // supplied coordinates. Curved lines symbolize partnerships, not travel.
-    var exchange = places.findIndex(function(p) { return p.id === "exchange-map"; });
-    if (exchange >= 0) PD[exchange].lon = (PD[0].lon + PD[exchange].lon) / 2;
     var stepTops = [], placeTops = [], vh = 0, stacked = false, lineOff = 0;
-    var last = { s: -1, step: -1, rot: "", place: -2 };
+    var last = { s: -1, step: -1, place: -2 };
 
     function measure() {
       vh = window.innerHeight;
@@ -450,7 +468,7 @@
         else setMark(markA, 0, 0, 0, 0);
         w = Math.pow(WIDTH[i], 1 - t) * Math.pow(WIDTH[i + 1], t);
       } else {
-        // the planet is 32,000 times wider than the landscape, too far for one smooth zoom: the two views cross-fade
+        // the planet is 80,000 times wider than the landscape, too far for one smooth zoom: the two views cross-fade
         var u = smooth(0.3, 0.7, t);
         sceneUse.setAttribute("href", "#sc4");
         sceneUse.removeAttribute("transform");
@@ -460,7 +478,6 @@
         w = t < 0.5 ? WIDTH[4] : WIDTH[5];
       }
       num.textContent = "about " + fmt(w);
-      if (pins) pins.setAttribute("opacity", i === 4 ? smooth(0.6, 1, t).toFixed(3) : "0");
       globeLabel.hidden = s < 4.9;
       placeControl.hidden=globeLabel.hidden;
       view.classList.toggle("planet-view", !globeLabel.hidden);
@@ -478,90 +495,97 @@
       }
     }
 
-    // the globe: orthographic projection, same as the artwork
-    function project(lon, lat, lon0, lat0) {
-      var r = Math.PI / 180, l = lon * r, p = lat * r, l0 = lon0 * r, p0 = lat0 * r;
-      var c = Math.sin(p0) * Math.sin(p) + Math.cos(p0) * Math.cos(p) * Math.cos(l - l0);
-      var x = Math.cos(p) * Math.sin(l - l0);
-      var y = Math.cos(p0) * Math.sin(p) - Math.sin(p0) * Math.cos(p) * Math.cos(l - l0);
-      return [c, GLOBE[0] + GLOBE[2] * x, GLOBE[1] - GLOBE[2] * y];
-    }
-    function tilt(lat) { return clamp(lat, -30, 40); }
-    function lerpLon(a, b, u) { var d = ((b - a + 540) % 360) - 180; return a + d * u; }
-
-    function orientation(y) {
+    // the planet: a flat world map (Equal Earth) drawn once in the artwork. Its pins and country
+    // tags sit on top in screen pixels, so they stay legible at every size; nothing turns.
+    function placeAt(y) {
       var n = placeTops.length;
-      if (!n || y < placeTops[0]) return { lon: PD[0].lon, lat: tilt(PD[0].lat), on: -1 };
+      if (!n || y < placeTops[0]) return -1;
       var T = Math.min(vh * 0.3, 240);
       for (var k = 0; k < n - 1; k++) {
-        if (y < placeTops[k + 1]) {
-          var u = smooth(placeTops[k + 1] - Math.min(T, (placeTops[k + 1] - placeTops[k]) * .62), placeTops[k + 1] - 12, y);
-          if (reduce.matches) u = 0;
-          return { lon: lerpLon(PD[k].lon, PD[k + 1].lon, u), lat: tilt(PD[k].lat + (PD[k + 1].lat - PD[k].lat) * u), on: u < .5 ? k : k + 1 };
-        }
+        var nx = placeTops[k + 1];
+        if (y < nx - 6 - Math.min(T, (nx - placeTops[k]) * 0.62) / 2) return k;
       }
-      return { lon: PD[n - 1].lon, lat: tilt(PD[n - 1].lat), on: n - 1 };
+      return n - 1;
     }
 
-    function drawGlobe(o) {
-      var key = o.lon.toFixed(1) + "," + o.lat.toFixed(1) + "," + o.on;
-      if (key === last.rot) return;
-      last.rot = key;
-      var L = window.GLOBE_LAND;
-      if (L && land) {
-        var d = [];
-        for (var i = 0; i < L.length; i += 2) {
-          var q = project(L[i], L[i + 1], o.lon, o.lat);
-          if (q[0] > 0.02) d.push("M" + q[1].toFixed(0) + " " + q[2].toFixed(0) + "h0");
-        }
-        land.setAttribute("d", d.join(""));
+    function showPlace(on) {
+      if (on === last.place) return;
+      last.place = on;
+      globeLabel.textContent = on < 0 ? "Study places" : PD[on].name;
+      places.forEach(function (el, k) { el.classList.toggle("is-on", k === on); });
+      placeBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(+b.getAttribute("data-k") === on)); });
+      drawMap();
+    }
+
+    var vtags = [], mapLaid = false;
+    if (vmap) {
+      vtags = JSON.parse(vmap.getAttribute("data-countries")).map(function (c) {
+        var b = doc.createElement("button"), name = doc.createElement("span"), n = doc.createElement("b");
+        b.type = "button"; b.className = "vtag"; b.tabIndex = -1;
+        name.textContent = c.name;
+        n.textContent = c.places.reduce(function (sum, k) { return sum + PD[k].pins.length; }, 0);
+        b.appendChild(name); b.appendChild(n);
+        b.addEventListener("click", function () { goToPlace(c.places[0], false); });
+        vmap.appendChild(b);
+        return { el: b, band: c.band, places: c.places };
+      });
+      $(".vmap__pins", vmap).addEventListener("click", function (e) {
+        var g = e.target.closest(".vpin");
+        if (g) goToPlace(+g.getAttribute("data-k"), false);
+      });
+      if ("ResizeObserver" in window) new ResizeObserver(layoutMap).observe(vmap);
+      if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(layoutMap);
+    }
+
+    // tags go in a row above the map (y 300 in the artwork) or below it (y 706)
+    function layoutMap() {
+      var F = vmap ? vmap.clientWidth : 0;
+      if (!F) return;
+      var k = F / 1000, gap = Math.max(6, 10 * k);
+      vtags.forEach(function (t) {
+        t.at = t.places.map(function (p) { return [PD[p].xy[0] * k, PD[p].xy[1] * k]; });
+        t.x = t.at.reduce(function (sum, p) { return sum + p[0]; }, 0) / t.at.length;
+      });
+      // with counts; then without them; then in smaller type
+      vmap.classList.remove("no-count", "is-tight");
+      if (!layoutBands(vtags, F, 6, 5)) {
+        vmap.classList.add("no-count");
+        if (!layoutBands(vtags, F, 6, 5)) { vmap.classList.add("is-tight"); layoutBands(vtags, F, 4, 4); }
       }
-      if (pins) {
-        var out = [], routes = $("#routes");
-        if (routes) {
-          var lines = "";
-          if ((exchange >= 0 && o.on === exchange)) {
-            var start = project(PD[0].lon, PD[0].lat, o.lon, o.lat);
-            PD[exchange].pins.forEach(function(point,i) {
-              var end = project(point[0], point[1], o.lon, o.lat);
-              if (start[0] > 0 && end[0] > 0)
-                lines += "M" + start[1] + " " + start[2] + " Q" +
-                  ((start[1] + end[1]) / 2) + " " + (230 + i * 64) + " " + end[1] + " " + end[2];
-            });
-          }
-          routes.innerHTML = lines ? '<path d="' + lines + '"/>' : "";
-        }
-        // each place is marked with the site's pin symbol: blue for a position or study, ochre for a collaboration or program
-        var COL = { pos: "#80caff", col: "#f2b65c", site: "#f2b65c" }, front = [];
-        var pin = function (x, y, size, fill) {
-          return '<use href="#i-pin" x="' + (x - size / 2).toFixed(1) + '" y="' + (y - size * 0.92).toFixed(1) + '" width="' + size + '" height="' + size +
-            '" fill="' + fill + '" stroke="#102f2f" stroke-width="2.3" paint-order="stroke"/>';
-        };
-        PD.forEach(function (p, k) {
-          var on = k === o.on || ((exchange >= 0 && o.on === exchange) && k === 0);
-          if ((exchange >= 0 && o.on === exchange) && !on) return;
-          if (!p.pins.length) {
-            if (on) {
-              var c = project(p.lon, p.lat, o.lon, o.lat);
-              if (c[0] > 0) front.push(pin(c[1], c[2], 72, "#767B85"));
-            }
-            return;
-          }
-          p.pins.forEach(function (pt) {
-            var q = project(pt[0], pt[1], o.lon, o.lat);
-            if (q[0] <= 0 || (!on && q[0] < .25)) return;
-            (on ? front : out).push(pin(q[1], q[2], on ? (k === exchange ? 54 : 72) : 44, COL[p.kind] || "#D2462A"));
-          });
+      var h = vtags.length ? vtags[0].el.offsetHeight : 0;
+      vtags.forEach(function (t) {
+        t.h = h;
+        t.y = t.band === "t" ? 300 * k - gap - h : 706.2 * k + gap;
+        t.el.style.transform = "translate(" + t.left.toFixed(1) + "px," + t.y.toFixed(1) + "px)";
+      });
+      $(".vmap__svg", vmap).setAttribute("viewBox", "0 0 " + F + " " + F);
+      mapLaid = true;
+      drawMap();
+    }
+
+    function drawMap() {
+      if (!mapLaid) return;
+      var k = vmap.clientWidth / 1000, on = last.place, lines = "", marks = "";
+      vtags.forEach(function (t) {
+        var act = t.places.indexOf(on) >= 0;
+        t.el.classList.toggle("is-on", act);
+        t.at.forEach(function (p, j) {
+          var big = t.places[j] === on, ax = clamp(p[0], t.left + 9, t.left + t.w - 9);
+          var ay = t.band === "t" ? t.y + t.h : t.y, py = t.band === "t" ? p[1] - (big ? 24 : 16) : p[1] + 1;
+          lines += '<path class="vline' + (act ? " is-on" : "") + '" d="M' + ax.toFixed(1) + " " + ay.toFixed(1) +
+            "L" + p[0].toFixed(1) + " " + py.toFixed(1) + '"/>';
         });
-        out = out.concat(front);
-        pins.innerHTML = out.join("");
-      }
-      if (o.on !== last.place) {
-        last.place = o.on;
-        globeLabel.textContent = o.on < 0 ? "Study places" : PD[o.on].name;
-        places.forEach(function (el, k) { el.classList.toggle("is-on", k === o.on); });
-        placeBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(+b.getAttribute("data-k") === o.on)); });
-      }
+      });
+      // the chosen place is drawn last, so its pin sits on top
+      PD.map(function (p, i) { return i; }).filter(function (i) { return i !== on; }).concat(on >= 0 ? [on] : []).forEach(function (i) {
+        var size = i === on ? 28 : 19, x = PD[i].xy[0] * k, y = PD[i].xy[1] * k;
+        marks += '<g class="vpin' + (i === on ? " is-on" : "") + '" data-k="' + i + '"><title>' +
+          PD[i].name.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</title>" +
+          '<use href="#i-pin" x="' + (x - size / 2).toFixed(1) + '" y="' + (y - size * 0.92).toFixed(1) +
+          '" width="' + size + '" height="' + size + '"/></g>';
+      });
+      $(".vmap__lines", vmap).innerHTML = lines;
+      $(".vmap__pins", vmap).innerHTML = marks;
     }
 
     var compact = true, tour = $("#tour-mode");
@@ -571,7 +595,7 @@
       camera(k);
       if(k===steps.length-1){
         var place=i==null?Math.max(0,last.place):i;
-        drawGlobe({lon:PD[place].lon,lat:tilt(PD[place].lat),on:place});
+        showPlace(place);
       }
     }
     function moveToViewer() {
@@ -597,7 +621,7 @@
       var s = scaleAt(y);
       if (reduce.matches) s = Math.round(s);
       if (Math.abs(s - last.s) > 0.0004) { last.s = s; camera(s); }
-      if (s > 3.98) drawGlobe(orientation(y));
+      if (s > 3.98) showPlace(placeAt(y));
     }
     var ticking = false;
     function request() { if (!ticking) { ticking = true; window.requestAnimationFrame(frame); } }
@@ -620,12 +644,6 @@
       if(location.hash==="#explore"){
         measure();
         $("#explore").scrollIntoView({behavior:"instant"});
-        frame();
-        return;
-      }
-      if (location.hash === "#exchange-map" && exchange >= 0) {
-        measure();
-        window.scrollTo({top:placeTops[exchange] - lineOff + 12, behavior:"instant"});
         frame();
         return;
       }
@@ -658,13 +676,123 @@
     });
 
     measure();
-    if(last.step!==5)drawGlobe(orientation(-1));
+    if (last.step !== 5) showPlace(-1);
+    layoutMap();
     frame();
     window.addEventListener("scroll", request, { passive: true });
     window.addEventListener("resize", function () { measure(); request(); });
-    window.addEventListener("load", function () { measure(); last.rot = ""; request(); });
+    window.addEventListener("load", function () { measure(); layoutMap(); request(); });
     if ("ResizeObserver" in window) new ResizeObserver(function () { measure(); request(); }).observe(box);
     reduce.addEventListener && reduce.addEventListener("change", function () { last.s = -1; request(); });
+  }
+
+  /* 2b. the international footprint (About) -------------------------- */
+  // A flat map whose tags name the countries of the timeline below it. Hovering a tag lights
+  // its marks and its row; choosing it opens the row.
+  $$("[data-fpmap]").forEach(initFootprint);
+
+  function initFootprint(box) {
+    var stage = $(".fpmap__stage", box), map = $(".fpmap__map", stage), layer = $(".fpmap__lines", stage);
+    var vb = map.viewBox.baseVal, active = null, laid = false;
+    var tags = $$(".fptag", stage).map(function (el) {
+      var name = $(".fptag__name", el);
+      return {
+        el: el, name: name, full: name.textContent, short: el.getAttribute("data-short"),
+        band: el.getAttribute("data-band"), kind: el.getAttribute("data-type"), region: el.hasAttribute("data-region"),
+        row: doc.getElementById(el.getAttribute("href").slice(1)),
+        pts: el.getAttribute("data-at").split(";").map(function (p) { return p.split(",").map(Number); })
+      };
+    });
+    if (!tags.length) return;
+
+    function layout() {
+      var W = stage.clientWidth;
+      if (!W) return;
+      var sr = stage.getBoundingClientRect(), mr = map.getBoundingClientRect();
+      var ox = mr.left - sr.left, oy = mr.top - sr.top, k = mr.width / vb.width;
+      tags.forEach(function (t) {
+        t.at = t.pts.map(function (p) { return [ox + p[0] * k, oy + p[1] * k]; });
+        t.x = t.at.reduce(function (sum, p) { return sum + p[0]; }, 0) / t.at.length;
+      });
+      // full names first; then smaller type and short region names; then the countries alone;
+      // then the countries in the smallest type
+      for (var level = 0; level < 4; level++) {
+        stage.classList.toggle("is-tight", level > 0);
+        stage.classList.toggle("is-tiny", level > 2);
+        tags.forEach(function (t) {
+          t.el.hidden = level >= 2 && t.region;
+          t.name.textContent = level > 0 && t.short ? t.short : t.full;
+        });
+        if (layoutBands(tags, W, 2, level > 2 ? 4 : 6)) break;
+      }
+      sr = stage.getBoundingClientRect(); mr = map.getBoundingClientRect();
+      oy = mr.top - sr.top;
+      var h = tags[0].el.offsetHeight, gap = 8;
+      tags.forEach(function (t) {
+        t.h = h;
+        t.y = t.band === "t" ? oy - gap - h : oy + mr.height + gap;
+        t.el.style.transform = "translate(" + t.left.toFixed(1) + "px," + t.y.toFixed(1) + "px)";
+      });
+      layer.setAttribute("viewBox", "0 0 " + W + " " + stage.clientHeight);
+      laid = true;
+      draw();
+    }
+
+    function draw() {
+      if (!laid) return;
+      var lines = "", marks = "";
+      tags.forEach(function (t) {
+        var on = t === active, cluster = t.at.length > 1;
+        if (!t.el.hidden) t.at.forEach(function (p) {
+          var ax = clamp(p[0], t.left + 10, t.left + t.w - 10), ay = t.band === "t" ? t.y + t.h : t.y;
+          lines += '<path class="fpl' + (on ? " is-on" : "") + '" d="M' + ax.toFixed(1) + " " + ay.toFixed(1) +
+            "L" + p[0].toFixed(1) + " " + (p[1] + (t.band === "t" ? -6 : 6)).toFixed(1) + '"/>';
+        });
+        t.at.forEach(function (p) {
+          marks += '<g class="fpm is-' + t.kind + (on ? " is-on" : "") + (t.region ? " is-region" : "") +
+            '" transform="translate(' + p[0].toFixed(1) + " " + p[1].toFixed(1) + ')">' +
+            (on ? '<circle class="fpm__ring" r="11"/>' : "") +
+            '<circle class="fpm__halo" r="' + (cluster ? 4.6 : 6.5) + '"/><circle class="fpm__dot" r="' + (cluster ? 2.2 : 3.2) + '"/></g>';
+        });
+      });
+      layer.innerHTML = lines + marks;
+    }
+
+    function setActive(t) {
+      if (t === active) return;
+      active = t;
+      tags.forEach(function (x) {
+        x.el.classList.toggle("is-on", x === t);
+        if (x.row) x.row.classList.toggle("is-lit", x === t);
+      });
+      draw();
+    }
+
+    tags.forEach(function (t) {
+      t.el.addEventListener("pointerenter", function () { setActive(t); });
+      t.el.addEventListener("pointerleave", function () { if (doc.activeElement !== t.el) setActive(null); });
+      t.el.addEventListener("focus", function () { setActive(t); });
+      t.el.addEventListener("blur", function () { setActive(null); });
+      t.el.addEventListener("click", function (e) {
+        if (!t.row) return;
+        e.preventDefault();
+        var det = $("details", t.row), sum = det && $("summary", det);
+        if (det) det.open = true;
+        t.row.classList.remove("is-flash"); void t.row.offsetWidth; t.row.classList.add("is-flash");
+        t.row.scrollIntoView({ behavior: reduce.matches ? "auto" : "smooth", block: "center" });
+        if (sum) sum.focus({ preventScroll: true });
+        history.replaceState(null, "", "#" + t.row.id);
+      });
+      if (t.row) {
+        t.row.addEventListener("pointerenter", function () { setActive(t); });
+        t.row.addEventListener("pointerleave", function () { setActive(null); });
+      }
+    });
+
+    layout();
+    if ("ResizeObserver" in window) new ResizeObserver(layout).observe(stage);
+    window.addEventListener("load", layout);
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(layout);
   }
 
   /* 3. the article field ----------------------------------------------- */

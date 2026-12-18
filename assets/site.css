@@ -2607,3 +2607,70 @@ html:has(.atlas-pop[open]){overflow:hidden}
   .ln-dot { fill: Highlight; }
   .ln-orbit { stroke: GrayText; }
 }
+
+/* v51: Home in the menu; flat maps with tags -------------------------------- */
+/* Home is the first menu item on every screen, not only in the phone menu */
+.nav__home { display:list-item }
+
+/* the planet: pins and country tags laid over the flat map in the viewer */
+html .planet-view .vf__svg { transform:none; clip-path:inset(1.5px) }   /* the old globe was clipped to a circle */
+.vmap { position:absolute; inset:0; z-index:0; opacity:0; pointer-events:none; transition:opacity .35s ease }
+.planet-view .vmap { opacity:1 }
+.vmap__svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
+.planet-view .vmap :is(.vtag,.vpin) { pointer-events:auto }
+.vtag { position:absolute; left:0; top:0; display:inline-flex; align-items:baseline; gap:.34rem; white-space:nowrap; padding:.32rem .58rem .34rem; border:1px solid #4f8072; border-radius:99px; background:#0d322e; color:#e6f1eb; font:600 .78rem/1 var(--f); letter-spacing:-.01em; cursor:pointer; transition:background .2s,color .2s,border-color .2s }
+.vtag b { color:#f2b65c; font-weight:700 }
+.vtag:hover { border-color:#a8d1b0 }
+.vtag.is-on { background:#f2b65c; border-color:#f2b65c; color:#102f2f }
+.vtag.is-on b { color:#102f2f }
+.vmap.no-count .vtag b { display:none }
+.vmap.is-tight .vtag { font-size:.6rem; padding:.22rem .36rem .24rem }
+.vline { fill:none; stroke:#86b3a5; stroke-width:1; opacity:.7 }
+.vline.is-on { stroke:#f2b65c; stroke-width:1.5; opacity:1 }
+.vpin { cursor:pointer; fill:#f2b65c; stroke:#102f2f; stroke-width:2.3; paint-order:stroke }
+.vpin.is-on { fill:#ffd58e }
+html:not(.js) .vmap { display:none }
+@media (max-width:740px) { .vtag { font-size:.68rem; padding:.26rem .45rem .28rem } }
+
+/* the international footprint map (About), where the header map was */
+.fpmap { position:absolute; inset:0 2% 0 auto; width:43%; max-width:660px; display:flex; flex-direction:column; justify-content:center; padding:1rem 0 }
+@media (max-width:1200px) and (min-width:741px) { .fpmap { width:40%; right:1.3% } }
+@media (min-width:1800px) { .fpmap { right:max(2%, calc((100% - 1530px) / 2)) } }
+@media (max-width:740px) { .fpmap { position:relative; inset:auto; width:auto; max-width:560px; margin:0 auto; padding:.4rem var(--gut) 1.6rem } }
+.fpmap__title { margin:0; font:400 clamp(1.2rem,1.7vw,1.5rem)/1.15 var(--title); letter-spacing:-.03em; color:var(--ink) }
+.fpmap__hint { margin:.3rem 0 0; font-size:.84rem; color:var(--ink-3) }
+.fpmap__stage { position:relative; margin-top:.2rem }
+.js .fpmap__stage { padding-block:2.6rem }
+.js .fpmap__stage.is-tight { padding-block:2.25rem }
+.fpmap__map { display:block; width:100%; height:auto }
+.fpmap__lines { position:absolute; inset:0; width:100%; height:100%; overflow:visible; pointer-events:none }
+.fptag { display:inline-flex; align-items:center; gap:.36rem; margin:.3rem .3rem 0 0; white-space:nowrap; padding:.34rem .62rem .36rem .5rem; border:1px solid #c6d3cc; border-radius:99px; background:var(--paper); color:var(--ink); font:600 .8rem/1 var(--f); letter-spacing:-.01em; text-decoration:none; box-shadow:0 1px 2px #18382712; transition:background .2s,color .2s,border-color .2s }
+.js .fptag { position:absolute; left:0; top:0; margin:0 }
+.fptag::before { content:""; flex:none; width:.48rem; height:.48rem; border-radius:50%; background:var(--blue) }
+.fptag.is-col::before { background:var(--ochre) }
+.fptag.is-ev::before { background:var(--red) }
+.fptag:is(:hover,:focus-visible,.is-on) { background:var(--blue-deep); border-color:var(--blue-deep); color:#fff }
+.fptag:focus-visible { outline:2px solid var(--blue-deep); outline-offset:2px }
+.fpmap__stage.is-tight .fptag { gap:.28rem; padding:.28rem .46rem .3rem .4rem; font-size:.7rem }
+.fpmap__stage.is-tight .fptag::before { width:.4rem; height:.4rem }
+.fpmap__stage.is-tiny .fptag { gap:0; padding:.24rem .4rem .26rem; font-size:.62rem }
+.fpmap__stage.is-tiny .fptag::before { display:none }
+.js .fpmap__stage.is-tiny { padding-block:2rem }
+.fpl { fill:none; stroke:#7f978f; stroke-width:1 }
+.fpl.is-on { stroke:var(--blue-deep); stroke-width:1.6 }
+.fpm__halo { fill:#fffdf8; fill-opacity:.88; stroke:var(--blue); stroke-width:1.2 }
+.fpm__dot { fill:var(--blue) }
+.fpm__ring { fill:none; stroke:var(--blue); stroke-width:1.4 }
+.fpm.is-col :is(.fpm__halo,.fpm__ring) { stroke:var(--ochre) }
+.fpm.is-col .fpm__dot { fill:var(--ochre) }
+.fpm.is-ev :is(.fpm__halo,.fpm__ring) { stroke:var(--red) }
+.fpm.is-ev .fpm__dot { fill:var(--red) }
+.fpm.is-region .fpm__halo { stroke-dasharray:2 2 }
+.fpmap__key { display:flex; flex-wrap:wrap; gap:.3rem 1.1rem; margin:.5rem 0 0; font-size:.78rem; color:var(--ink-3) }
+.fpmap__key .tl__key { display:inline-flex; align-items:center; gap:.4rem }
+.tl__rows li { transition:background .25s }
+.tl__rows li.is-lit { background:#eef4f0 }
+.tl__rows li.is-flash { animation:fp-flash 1.8s ease-out }
+@keyframes fp-flash { 0%, 30% { background:#fbecd2 } 100% { background:transparent } }
+@media (prefers-reduced-motion:reduce) { .tl__rows li.is-flash { animation:none } .vmap { transition:none } }
+@media (forced-colors:active) { .fptag,.vtag { border-color:ButtonText } :is(.fptag,.vtag).is-on { outline:2px solid Highlight } }
