@@ -8,9 +8,9 @@ I teach data, risk and sustainability through cases and projects. Students recei
 
 **4.8 out of 5** ENGR 3305, first semester Data Collection & Analysis in Engineering
 
-**Above 4.5 out of 5** Construction-management courses Consistently above average
+**Above 4.5 out of 5** Construction-management and architecture courses Consistently above average
 
-One symbol = one point on the five-point student-evaluation scale. Students rated ENGR 3305 4.8 out of 5 in its first semester. My construction-management courses consistently received above-average scores, above 4.5 out of 5.
+One symbol = one point on the five-point student-evaluation scale. Students rated ENGR 3305 4.8 out of 5 in its first semester. My construction-management and architecture courses consistently received above-average scores, above 4.5 out of 5.
 
 ## Games & tools
 

@@ -2760,11 +2760,14 @@ html:not(.js) .vmap { display:none }
 }
 
 /* v53 Teaching. Student evaluations open the page as Isotype rows. */
-.t-evals { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "title a b" "note a b"; grid-template-rows: auto 1fr; gap: .2rem clamp(1.6rem, 3.6vw, 3.6rem); align-items: start; padding-top: clamp(1.1rem, 2vw, 1.6rem); border-top: 1px solid var(--ink); }
+.t-evals { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "title la lb" "note la lb" "note ua ub"; grid-template-rows: auto auto auto; gap: .2rem clamp(1.6rem, 3.6vw, 3.6rem); align-items: start; padding-top: clamp(1.1rem, 2vw, 1.6rem); border-top: 1px solid var(--ink); }
 .t-evals__title { grid-area: title; }
 .t-evals__note { grid-area: note; }
-.t-evals > .irow:nth-of-type(1) { grid-area: a; }
-.t-evals > .irow:nth-of-type(2) { grid-area: b; }
+.t-evals > .irow { display: contents; }
+.t-evals > .irow:nth-of-type(1) > .irow__label { grid-area: la; }
+.t-evals > .irow:nth-of-type(1) > .irow__u { grid-area: ua; }
+.t-evals > .irow:nth-of-type(2) > .irow__label { grid-area: lb; }
+.t-evals > .irow:nth-of-type(2) > .irow__u { grid-area: ub; }
 .t-evals__title { margin: 0 0 .55rem; font: 400 clamp(1.55rem, 2.1vw, 2rem)/1.12 var(--title); letter-spacing: -.03em; color: var(--ink); }
 .t-evals__note { max-width: 46ch; margin: 0; color: var(--ink-3); font-size: .88rem; line-height: 1.55; }
 .t-evals .irow { margin: 0; padding: 0; }
@@ -2824,7 +2827,8 @@ html:not(.js) .vmap { display:none }
 .aikit dd { margin: 0; color: var(--ink-2); font-size: .95rem; line-height: 1.5; }
 
 @media (max-width: 900px) {
-  .t-evals { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "title title" "a b" "note note"; grid-template-rows: auto; row-gap: 1rem; }
+  .t-evals { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "title title" "la lb" "ua ub" "note note"; grid-template-rows: auto; row-gap: .2rem; }
+  .t-evals__note { margin-top: 1rem; }
 }
 @media (max-width: 760px) {
   .aikit { grid-template-columns: minmax(0, 1fr); }
@@ -2837,7 +2841,8 @@ html:not(.js) .vmap { display:none }
   .ctl__years .y-short { display: inline; }
 }
 @media (max-width: 520px) {
-  .t-evals { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "a" "b" "note"; }
+  .t-evals { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "la" "ua" "lb" "ub" "note"; }
+  .t-evals > .irow:nth-of-type(2) > .irow__label { margin-top: 1.3rem; }
   .t-evals .units .u { width: 28px; height: 28px; }
   .t-evals .u-part { width: calc(28px * var(--f)); }
 }
