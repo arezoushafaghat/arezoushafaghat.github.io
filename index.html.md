@@ -20,7 +20,7 @@ Built environment
 
 [In brief](https://arezoushafaghat.github.io/#brief)
 
-[**95+** peer-reviewed articles](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $5.4M** in funded research](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+[**95+** peer-reviewed articles](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $4.4M** in secured funding](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
 
 Research and teaching
 
@@ -117,7 +117,7 @@ View the figures in symbols
 
 **8** patents filed one symbol = 1 patent
 
-**≈ $5.4M** in funded research one symbol = $250,000
+**≈ $4.4M** in secured funding one symbol = $250,000
 
 h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV reports more than 95 peer-reviewed articles. The [publication list](https://arezoushafaghat.github.io/publications.html) represents the 89 papers it names with one symbol each. Record as of December 2026.
 

@@ -596,7 +596,7 @@ All 89 papers in the CV, one symbol each, by theme. Select one to go to its entr
 
 ## Research statement
 
-I study the operations, economics and strategy of technology-intensive infrastructure. My record includes more than 95 peer-reviewed articles and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and more than 30 funded initiatives totaling approximately $5.4M.
+I study the operations, economics and strategy of technology-intensive infrastructure. My record includes more than 95 peer-reviewed articles and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and more than 30 funded initiatives totaling approximately $4.4M.
 
 Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review.
 
@@ -729,7 +729,7 @@ Conference papers.
 
 My grant work spans 2011 to 2026. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
 
-A. Large-Scale Sponsored Programs & Partnerships $4,450,000
+A. Large-Scale Sponsored Programs & Partnerships $3,500,000
 
 B. AI & Data-Driven Decision Support $483,275
 
@@ -739,7 +739,7 @@ D. Sustainability Assessment & Standards $213,425
 
 E. Applied Materials & Technology Development $109,850
 
-One symbol = $250,000, by program cluster. Amounts, roles and status as recorded in the CV.
+One symbol = $250,000, by program cluster. Secured funding only: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review are listed in the table but not counted. Amounts, roles and status as recorded in the CV.
 
 Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics.
 
@@ -751,7 +751,7 @@ Funded research by program cluster. Roles and status as recorded in the CV. Thes
 | IREX Buddy visual reasoning AI chatbot for US Department of State, International Research & Exchanges Board Global Solutions Sustainability Challenge | US Department of State / KSU PI/ Partnered with | 2023-2025 | $950,000 |
 | NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI (1st round approval) | 2022-2025 | $950,000 |
 | Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI/Partnered with | 2013-2016 | $800,000 |
-| Subtotal | | | $4,450,000 |
+| Subtotal (excludes the $950,000 first-round approval) | | | $3,500,000 |
 | B. AI & Data-Driven Decision Support | | | |
 | GDOT Little-BIM Guardrail Pilot: Readiness Interoperability and Requirement Proof of Concept Using IFC | GDOT | 2026 (under review) | $150,000 |
 | Application of Intra-Hour Solar Forecasting for Smart Built Environment Use | Kingdom University Bahrain / Co-PI/ Secured | 2018-2020 | $400,000 |
@@ -783,7 +783,7 @@ Funded research by program cluster. Roles and status as recorded in the CV. Thes
 | Subtotal | | | $109,850 |
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Total | | | $5,381,050 |
+| Total | | | $4,431,050 |
 
 ## Citation reach
 
