@@ -1615,7 +1615,7 @@ Papers in each research field, as the Research projects page groups them. A pape
 
 | Research field | Papers | Themes | Scales |
 | --- | --- | --- | --- |
-| Construction business administration | 5 | Digital & data centers 5 | Infrastructure 5 |
+| Construction business administration | 8 | Digital & data centers 5, Innovation & transfer 2, Sustainability & ESG 1 | Infrastructure 5, Methods and other 2, Building 1 |
 | Urban architecture (design and planning) | 36 | Decision analysis 13, Behavior & adoption 11, Sustainability & ESG 8, Conference papers 2, Digital & data centers 1 | Neighborhood 35 |
 | Accessibility research | 2 | Decision analysis 1 | Neighborhood 1 |
 | Building architecture | 17 | Behavior & adoption 8, Digital & data centers 3, Sustainability & ESG 3, Conference papers 3 | Building 13, Component 3, Neighborhood 1 |
