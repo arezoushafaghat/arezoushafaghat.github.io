@@ -18,7 +18,7 @@ Co-developed with Dr. Ali Keyvanfar; EVNN-DC and NanoLCA-DT also with Dr. Da Hu.
 
 ### A² Learning Studio
 
-BuildSim, NEXUS-DC and EVNN-DC run in the studio.
+BuildSim, NEXUS-DC, EVNN-DC, Project Risk Log and Pecan Grove run in the studio.
 
 [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [About the studio](https://arezoushafaghat.github.io/platforms.html#a2)
 
@@ -50,6 +50,15 @@ Compare data-center investments under uncertainty.
 
 [Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#evnn)
 
+[### Community Builders of Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
+
+Help a made-up Georgia town decide about a data center: a free, bilingual game for kids 8 to 14 and a grown-up, now in play-testing.
+
+- A² Learning Studio
+- Data centers
+
+[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/) [Details](https://arezoushafaghat.github.io/platforms.html#pecan-grove)
+
 [### Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
 
 Inspect a virtual site and choose risk controls. A Google account is required.
@@ -57,6 +66,15 @@ Inspect a virtual site and choose risk controls. A Google account is required.
 - Safety
 
 [Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
+
+[### Project Risk Log](https://a2-learning-studio.github.io/risk-log-MOB/)
+
+Build a six-part risk register for a medical office building and question an AI project manager.
+
+- A² Learning Studio
+- Risk & quality
+
+[Open the demo](https://a2-learning-studio.github.io/risk-log-MOB/) [Details](https://arezoushafaghat.github.io/platforms.html#risk-log)
 
 [### Conitage](https://conitage.org/)
 
@@ -78,7 +96,7 @@ Research prototype for low-carbon concrete. Explore the design and the checks it
 
 ## Approach
 
-Six practices shape my teaching. Select one to trace it to the courses, tools, leadership and credentials that show it at work.
+I design blended, inclusive learning so that every student, whatever their starting point, has an equal path to progress toward their goals. Six practices carry that out. Select one to trace it to the courses, tools, leadership and credentials that show it at work.
 
 Practice
 
@@ -133,6 +151,179 @@ Architecture
 
 Kennesaw State University  University of Technology Malaysia Each bar runs from the first to the last year taught.
 
+## Course design
+
+Three course designs from Kennesaw State: a risk course built around one semester-long risk register, a materials lab in which students make what they study, and a studio sequence that grows in scale from a kit of parts to a district.
+
+### CM 3400 Construction Risk and Quality Management Kennesaw State, 2021–2024 · hybrid-flipped and fully online
+
+Eight modules over 14 weeks, nine narrated lessons, ten real project cases and one risk register built in six parts. The same materials run hybrid-flipped or fully online.
+
+1. **M1** Framing risk
+2. **M2** Spotting risk
+
+   **Part 1 · Identify** Bloom level: Understand
+3. **M3** Mapping risk
+
+   **Part 2 · Compound** Bloom level: Analyze
+4. **M4** Assessing risk
+
+   **Part 3 · Assess** Bloom level: Evaluate
+5. **M5** Responding to risk
+
+   **Part 4 · Respond** Bloom level: Create
+6. **M6** Controlling risk
+
+   **Part 5 · Control** Bloom level: Create+
+7. **M7** Assuring quality
+
+   **Part 6 · Narrate** Bloom level: Communicate
+8. **M8** Controlling quality
+
+The semester’s risk register is built in six parts, one in each module from M2 to M7. Each part climbs a level of Bloom’s taxonomy, from understanding risks to communicating them to an owner.
+
+One cycle in every module
+
+1. **Watch** A narrated lesson, with a Quick Check after each clip
+2. **Read** One real project case per lesson
+3. **Interact** Students question Jack Mo, an AI project manager
+4. **Apply** Build one part of the risk register
+5. **Check** Module quiz and micro-certificates
+
+A real project case in every lesson, by the disciplines each case draws on
+
+| Module | Case in the lesson | Civil | Safety | Law | Finance | Cost | MEP | Survey |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **M1** Framing risk | Boston Big Dig · Sydney Opera House | Central | Central |  | Central | Central |  |  |
+| **M2** Spotting risk | Hyatt Regency walkway collapse |  | Central | Central |  |  |  |  |
+| **M3** Mapping risk | Millennium Tower, San Francisco | Supporting |  | Supporting |  |  |  | Central |
+| **M4** Assessing risk | Berlin Brandenburg Airport | Central | Supporting |  | Supporting |  | Central |  |
+| **M5** Responding to risk | Heathrow Terminal 5 · Channel Tunnel | Central | Supporting | Central | Central | Supporting |  |  |
+| **M6** Controlling risk | Crossrail · Edinburgh Trams | Central |  | Central | Central | Central | Supporting |  |
+| **M7** Assuring quality | Harmon Hotel · Millennium Tower |  | Central | Central | Supporting |  |  |  |
+| **M8** Controlling quality | Lean construction · ISO 9001 / TQM |  |  |  | Supporting |  |  |  |
+| **Semester project** | Midtown MOB risk register, all term | Supporting | Central | Central | Central | Supporting | Central | Supporting |
+
+Central to the case Supporting Ten real cases across eight modules; six are heavy-civil infrastructure: tunnels, airports, rail and tram.
+
+#### Semester project: Midtown Medical Office Building
+
+Building
+:   6 stories + 2-level deck
+
+Contract
+:   $58M GMP
+
+Schedule
+:   18-month fast track
+
+Students identify, compound, assess, respond to and control its risks, then write a risk and safety narrative that rehearses the senior capstone. They question Jack Mo, an AI project manager, as they build the register.
+
+[Open the Project Risk Log visitor demo](https://a2-learning-studio.github.io/risk-log-MOB/)
+
+#### Fully online, on the same materials
+
+- **Lessons.** Narrated lessons tracked in the LMS; a Quick Check unlocks after each short clip.
+- **Contact.** Live online consults in place of class time.
+- **Cases.** A real project case in every lesson, as in the hybrid-flipped section.
+
+### ARCH 2311 Environmental Technology Kennesaw State, 2022–2024
+
+Five modules move from sustainability to structure, wood, metal and concrete. Two lab projects and weekly challenges turn each topic into something students make or draw.
+
+1. Sustainability
+2. Structure
+3. Wood
+4. Metal
+5. Concrete
+
+Lab project 1: one 3-D pattern, made three ways
+
+- **Wood** CNC-milled
+- **PETG plastic** Vacuum-formed
+- **Concrete** Cast from a milled foam pattern
+
+Drawn for this site to show the exercise. These are not student pieces.
+
+#### Lab project 2: wall sections
+
+Wall sections and material details of three researched buildings.
+
+#### In class
+
+- Spaghetti towers
+- Egg drops
+- Folded plates
+- Wall sections
+- Workshops toward Procore certificates
+
+### Design studios: ARCH 1002, 2003 and 4014 Kennesaw State, 2022–2024
+
+The studios step up in scale: a first-year kit of parts, then a dwelling and a multifamily residence, then a district plan for a real client.
+
+1. [Body Tectonic assembly ARCH 1002 · Module 1](https://arezoushafaghat.github.io/teaching.html#st-1)
+2. [Structure Precedent study and rendering ARCH 1002 · Module 2](https://arezoushafaghat.github.io/teaching.html#st-2)
+3. [Dwelling Precedent analysis and a dwelling ARCH 2003 · Modules 1–2](https://arezoushafaghat.github.io/teaching.html#st-3)
+4. [Building Multifamily residence ARCH 2003 · Module 3](https://arezoushafaghat.github.io/teaching.html#st-4)
+5. [District Reading the site and an urban vision ARCH 4014 · Modules 1–3](https://arezoushafaghat.github.io/teaching.html#st-5)
+
+#### Tectonic assembly
+
+ARCH 1002, first-year design studio · Module 1
+
+Students received a set of lines, planes and volumes and found their own ways to connect them into three-dimensional spaces that accommodate the human body. They then read their constructs through an exploded axonometric and four analysis diagrams: function, privacy, order and dimension.
+
+Exercises
+:   Kit of parts · assembly model · exploded axonometric · analysis diagrams
+
+Class competition
+:   “Meet your client’s order”: a special element, added deep into the design process, tests each construct
+
+#### Precedent study and rendering
+
+ARCH 1002, first-year design studio · Module 2
+
+Students analyzed a precedent, modeled its structure, then designed a modified version and drew axonometrics of the existing and altered sections.
+
+Drawings
+:   Section axonometric · alteration axonometric · model detail
+
+Class competition
+:   Hand-rendering technique
+
+#### Precedent analysis and a dwelling
+
+ARCH 2003 design studio · Modules 1–2
+
+Students documented an assigned precedent in orthographics, sections and models, then designed an accessory dwelling unit on its lot, drawn by hand in pen on vellum.
+
+Drawings
+:   Precedent plans and elevations · precedent models · dwelling drawings in pen on vellum · perspective and interior sketches
+
+#### Multifamily residence
+
+ARCH 2003 design studio · Module 3
+
+Students designed a multifamily residence for families they defined, carrying precedent lessons forward with biomimicry and double-skin façades.
+
+Methods
+:   Site analysis of wind, stormwater and slope · massing diagrams · sectional models
+
+#### Reading the site and an urban vision
+
+ARCH 4014 Urban Lab · Modules 1–3, spring 2023
+
+Sizemore Group, Atlanta, asked the studio to revitalize the North Florida Fairgrounds as a tourist attraction, a $12M revitalization. The work began by “mapping the unseen.” Students then moved beyond the utilitarian program to a mixed-use masterplan for a community and cultural hub, phased over time and presented as an animation.
+
+Client
+:   Sizemore Group, Atlanta
+
+Site analysis
+:   Context massing · street conditions · hydrology · program and heights · site section
+
+Masterplan
+:   Phasing · circulation · program, presented as an animation
+
 ## AI in the classroom
 
 I mentor faculty on the use of AI tools and platforms. In my own courses, I use them in the following ways.
@@ -153,6 +344,20 @@ AI tools I use in my courses, by teaching task
 | **Google Colab with AI, DataCamp AI and geospatial reasoning tools** Data and programming tutorials |  |  |  |  |  | Data and coding: Data and programming tutorials |
 
 Each dot is a use I name for that tool. Select a task to see the tools I use for it.
+
+The A² Learning Studio’s tutors, simulations and games have served more than 500 students, and instructors can review more than 380 logged student–AI assignment sessions.
+
+Student validation, spring 2026: 50 students in three sections
+
+**94%** would recommend the platforms 47 of 50 students
+
+**88%** found BuildSim more effective than traditional assignments 44 of 50 students
+
+**86%** said mistakes felt normal 43 of 50 students
+
+**84%** trusted BuildSim’s AI feedback 42 of 50 students
+
+One figure = one student.
 
 ## Curriculum and digital-learning leadership
 

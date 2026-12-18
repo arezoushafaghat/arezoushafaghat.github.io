@@ -795,6 +795,26 @@ Funded research by program cluster. Roles and status as recorded in the CV. Thes
 
 Google Scholar, December 2026.
 
+Researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. Engineering, materials science, environmental science and energy make up 70% of their subject areas.
+
+Citing documents by subject area
+
+| Subject area | Share of citing documents |
+| --- | --- |
+| Engineering | 30.6% |
+| Materials science | 16.3% |
+| Environmental science | 11.9% |
+| Energy | 11.3% |
+| Social sciences | 6.0% |
+| Chemical engineering | 4.6% |
+| Physics and astronomy | 4.4% |
+| Computer science | 2.5% |
+| Chemistry | 2.3% |
+| Business and management | 2.1% |
+| Other | 8.1% |
+
+Shares of Scopus subject areas. One document can count in more than one area.
+
 The following national and international agencies funded research that cites my work.
 
 - More than 30 European Commission-funded projects, including Horizon 2020 research on sustainability, smart infrastructure and urban energy systems

@@ -2759,3 +2759,117 @@
   bar.hidden = false;
   apply('all');
 })();
+
+/* v57 Teaching. Course design: course tabs, the studio ladder and the case matrix. Without scripting every panel and detail shows in order. */
+(function () {
+  var sets = [];
+  function tabset(list, tabs, panels, onShow) {
+    var set = { panels: panels, show: show };
+    function show(i, focus) {
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        t.classList.toggle("is-on", on);
+        panels[k].hidden = !on;
+      });
+      if (focus) tabs[i].focus();
+      if (onShow) onShow(i);
+    }
+    list.setAttribute("role", "tablist");
+    tabs.forEach(function (t, i) {
+      t.setAttribute("role", "tab");
+      t.setAttribute("aria-controls", panels[i].id);
+      if (!t.id) t.id = panels[i].id + "-tab";
+      panels[i].setAttribute("role", "tabpanel");
+      panels[i].setAttribute("aria-labelledby", t.id);
+      panels[i].tabIndex = 0;
+      t.addEventListener("click", function (e) {
+        e.preventDefault();
+        show(i, false);
+        if (history.replaceState) history.replaceState(null, "", "#" + panels[i].id);
+      });
+      t.addEventListener("keydown", function (e) {
+        var n = tabs.length, j = null;
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") j = (i + 1) % n;
+        else if (e.key === "ArrowLeft" || e.key === "ArrowUp") j = (i - 1 + n) % n;
+        else if (e.key === "Home") j = 0;
+        else if (e.key === "End") j = n - 1;
+        if (j !== null) { e.preventDefault(); show(j, true); }
+      });
+    });
+    sets.push(set);
+    return set;
+  }
+
+  var root = document.querySelector("[data-cdz]");
+  if (!root) return;
+  var list = root.querySelector(".cdz__tabs");
+  var tabs = Array.prototype.slice.call(list.querySelectorAll("button"));
+  var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("data-for")); });
+  list.hidden = false;
+  root.classList.add("is-tabbed");
+  var outer = tabset(list, tabs, panels);
+
+  var lad = root.querySelector("[data-sladder]");
+  var inner = null;
+  if (lad) {
+    var steps = lad.querySelector(".sladder__steps");
+    var links = Array.prototype.slice.call(steps.querySelectorAll("a"));
+    var details = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+    lad.classList.add("is-live");
+    inner = tabset(steps, links, details);
+    links.forEach(function (a) { if (a.parentNode && a.parentNode.tagName === "LI") a.parentNode.setAttribute("role", "presentation"); });
+  }
+
+  function route(scroll) {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var el = id && document.getElementById(id);
+    if (!el || !root.contains(el)) return false;
+    var hit = false;
+    sets.forEach(function (s) {
+      s.panels.forEach(function (p, i) { if (p === el || p.contains(el)) { s.show(i, false); hit = true; } });
+    });
+    if (hit && scroll) requestAnimationFrame(function () { el.scrollIntoView({ block: "start" }); });
+    return hit;
+  }
+  outer.show(0, false);
+  if (inner) inner.show(0, false);
+  route(true);
+  window.addEventListener("hashchange", function () { route(true); });
+})();
+
+(function () {
+  var root = document.querySelector("[data-cmx]");
+  if (!root) return;
+  var bar = root.querySelector(".cmx__bar");
+  var status = root.querySelector(".cmx__status");
+  var chips = Array.prototype.slice.call(root.querySelectorAll(".cmx__chips button"));
+  var rows = Array.prototype.slice.call(root.querySelectorAll("tbody tr"));
+  function has(list, d) { return (" " + (list || "") + " ").indexOf(" " + d + " ") > -1; }
+  function apply(d) {
+    var c = 0, s = 0, name = "";
+    root.setAttribute("data-d", d);
+    root.classList.toggle("is-filtered", d !== "all");
+    rows.forEach(function (r) {
+      var central = has(r.getAttribute("data-c"), d), sup = has(r.getAttribute("data-s"), d);
+      if (central) c++;
+      if (sup) s++;
+      r.classList.toggle("is-off", d !== "all" && !central && !sup);
+      Array.prototype.forEach.call(r.querySelectorAll(".cmx__tag"), function (t) { t.classList.toggle("is-hit", t.getAttribute("data-d") === d); });
+    });
+    chips.forEach(function (b) {
+      var on = b.getAttribute("data-d") === d;
+      b.setAttribute("aria-pressed", String(on));
+      if (on) name = b.firstChild.textContent.trim();
+    });
+    if (status) status.textContent = d === "all"
+      ? "All seven disciplines, across eight module cases and the semester project"
+      : name + ": central to " + c + (c === 1 ? " case" : " cases") + (s ? ", supporting in " + s : "");
+  }
+  chips.forEach(function (b) {
+    b.addEventListener("click", function () { if (b.getAttribute("aria-pressed") !== "true") apply(b.getAttribute("data-d")); });
+  });
+  bar.hidden = false;
+  apply("all");
+})();

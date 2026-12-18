@@ -96,6 +96,8 @@ def page_md(rel):
         strong.string = b.select_one('.pmap__pt').get_text(strip=True) + '.'
         para.append(strong); para.append(' ' + b.select_one('.pmap__px').get_text(strip=True))
         b.replace_with(para)
+    for el in main.select('td.cmx__m, th.cmx__mh'):   # Teaching case matrix: phone-only summary of the same dots
+        el.decompose()
     for el in main.find_all(['script', 'style', 'svg', 'noscript', 'template', 'button', 'select', 'input', 'textarea', 'form', 'dialog', 'canvas', 'nav']):
         el.decompose()
     for el in main.select('[hidden], [aria-hidden="true"], .visually-hidden-decoration'):

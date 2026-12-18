@@ -49,7 +49,7 @@ Concept illustrations. Use the project links to open the live platforms. Risk Hu
 
 ## Games and simulations
 
-Dr. Ali Keyvanfar and I design games and simulations in which construction students make decisions and see the consequences before they meet them on a real site. In a Spring 2026 student validation (N = 50), 94% said they would recommend the platforms.
+Dr. Ali Keyvanfar and I design games and simulations in which construction students make decisions and see the consequences before they meet them on a real site. In a Spring 2026 student validation (N = 50), 94% said they would recommend the platforms. Pecan Grove carries the same approach into public education, for kids 8 to 14 and the grown-ups who play with them.
 
 3D game · Google Labs
 
@@ -82,6 +82,22 @@ Decision lab · A² Learning Studio
 Evaluate data-center investments under uncertainty with Monte Carlo simulation, Bayesian guidance and TOPSIS ranking.
 
 [Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html)
+
+Course project app · A² Learning Studio
+
+### [Project Risk Log](https://arezoushafaghat.github.io/platforms.html#risk-log)
+
+Build a construction risk register in six parts for a $58M medical office building, and question Jack Mo, an AI project manager.
+
+[Open the visitor demo](https://a2-learning-studio.github.io/risk-log-MOB/)
+
+Public-education game · A² Learning Studio
+
+### [Community Builders of Pecan Grove](https://arezoushafaghat.github.io/platforms.html#pecan-grove)
+
+Kids 8 to 14 and a grown-up help a made-up Georgia town decide about a data center, in English or Spanish.
+
+[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
 
 Earlier research on game-based training: [“Construction Player’s Perception of Training Approach Using Serious Game: A Pilot Study” (2015)](https://arezoushafaghat.github.io/publications.html#pub-10).
 
@@ -137,6 +153,22 @@ Students lay out a job site on a blueprint grid, allocate resources, schedule wo
 
 [Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html)
 
+### Project Risk Log
+
+Course project app for CM 3400 and CM 6600 · open visitor demo
+
+Students build a construction risk register for the Midtown Medical Office Building in six parts, one per module, climbing Bloom’s taxonomy from understanding risks to communicating them to an owner. As they work, they question Jack Mo, an AI project manager. In the visitor demo, work is saved only in your browser.
+
+[Open the visitor demo](https://a2-learning-studio.github.io/risk-log-MOB/)
+
+### Community Builders of Pecan Grove
+
+Public-education game · English and Spanish · in play-testing
+
+A free, bilingual game for kids 8 to 14, played with a grown-up at public libraries. Players live in a made-up Georgia town that is deciding about a data center, and practice 15 civic skills, among them asking good questions, checking facts, speaking up kindly and planning together. The game never takes a side.
+
+[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
+
 In a Spring 2026 student validation (N = 50), 94% said they would recommend the platforms.
 
 ## Conitage: construction heritage
@@ -168,6 +200,8 @@ Dr. Keyvanfar demonstrated it in his invited lecture for Cornell University’s 
 Founder · Georgia Tech CREATE-X accelerator, selected March 2025
 
 An AI-enabled decision-support platform for waste-to-energy, circular-economy and facility-scale infrastructure analytics. I designed its AI-driven green-building sustainability index for building energy optimization, carbon tracking and procurement-stage life-cycle cost trade-offs.
+
+[Watch the ABSiX pitch (August 2025)](https://www.youtube.com/watch?v=EUZgueBJs3c)
 
 ### Pathora Partners
 

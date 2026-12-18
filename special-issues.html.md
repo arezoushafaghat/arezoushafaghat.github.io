@@ -48,8 +48,10 @@ I review manuscripts for these journals, among others.
 
 - *Clean Technologies and Environmental Policy*
 - *Engineering, Construction and Architectural Management*
+- *Journal of Architectural Engineering* (ASCE)
 - *International Journal of Sustainability in Higher Education*
 - *Science of the Total Environment*
+- *Urban Studies*
 - *Environmental & Socio-Economic Studies* (De Gruyter)
 
 Earlier, as Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016), I oversaw the peer-review workflow for its special-issue journal series and brought the decision time down to three months.
