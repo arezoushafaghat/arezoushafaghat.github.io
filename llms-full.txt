@@ -291,10 +291,19 @@ Degrees and graduate training.  Built environment  Business and data science Eac
    - Sustainability Excellence Associate (SEA) issued by U.S. Green Building Council
 4. 2026
 
-   - Google Project Management Certificate issued by Google
+   - Google Project Management Certificate issued by Google [Verify 6 courses](https://arezoushafaghat.github.io/about.html#google-courses)
    - LEED AP Operations + Maintenance issued by U.S. Green Building Council
 
 Each earned by comprehensive examination.
+
+I completed all six courses of the **Google Project Management Certificate** on March 2, 2026. Each course links to its verification page on Coursera.
+
+1. [Foundations of Project Management](https://coursera.org/verify/JF2B6SBQQ7MD)
+2. [Project Initiation: Starting a Successful Project](https://coursera.org/verify/413ETAAFD796)
+3. [Project Planning: Putting It All Together](https://coursera.org/verify/BBQ8094M5Z36)
+4. [Project Execution: Running the Project](https://coursera.org/verify/66MEWXAG0R5A)
+5. [Agile Project Management](https://coursera.org/verify/M491O4IG8SJK)
+6. [Capstone: Applying Project Management in the Real World](https://coursera.org/verify/PTGDJH3OYAJ3)
 
 ## Professional development
 

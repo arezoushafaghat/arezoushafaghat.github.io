@@ -3376,3 +3376,16 @@ html:not(.js) .vmap { display:none }
 }
 @media (prefers-reduced-motion:reduce){.rp .rp-badges a{transition:none}.rp .rp-badges a:hover,.rp .rp-badges a.is-paired{transform:none}}
 @media (forced-colors:active){.rp .rp-intro p a.is-paired,.rp .rp-badges a.is-paired{outline:2px solid Highlight;outline-offset:2px}}
+
+/* v60: the Google Project Management Certificate's six courses, each linked to its verification on Coursera (About, certifications) */
+.badge__v{grid-column:2;justify-self:start;display:block;margin-top:.45rem;font-size:.8rem;font-weight:600;line-height:1.3}
+.badge__v .glyph{display:inline-block;width:.95em;height:.95em;margin-left:.15em;vertical-align:-.14em}
+.cert-verify{margin:1.1rem 0 0;padding:.95rem 1.05rem 1.05rem;border:1px solid var(--line);border-radius:10px;background:var(--sheet);scroll-margin-top:96px;transition:border-color .3s,box-shadow .3s}
+.cert-verify p{margin:0 0 .75rem;max-width:none;color:var(--ink-2);font-size:.95rem;line-height:1.5}
+.cert-verify p strong{color:var(--ink);font-weight:600}
+.page__main .cert-verify .mpath{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.6rem 1.4rem;margin:0}
+.cert-verify .mpath li::after{display:none}
+.cert-verify .mpath li{font-size:1rem}
+.cert-verify .mpath a{text-underline-offset:.2em}
+.cert-verify:target{border-color:var(--blue);box-shadow:0 0 0 3px #e0ede6}
+@media (prefers-reduced-motion:reduce){.cert-verify{transition:none}}
