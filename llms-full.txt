@@ -2226,7 +2226,7 @@ Concept illustrations. Use the project links to open the live platforms. Risk Hu
 
 ## Games and simulations
 
-Dr. Ali Keyvanfar and I design games and simulations in which construction students make decisions and see the consequences before they meet them on a real site. In a Spring 2026 student validation (N = 50), 94% said they would recommend the platforms. Pecan Grove carries the same approach into public education, for kids 8 to 14 and the grown-ups who play with them.
+Dr. Ali Keyvanfar and I design games and simulations in which construction students make decisions and see the consequences before they meet them on a real site. In a spring 2026 survey of 50 students in three course sections taught by Dr. Ali Keyvanfar, 94% said they would recommend the platforms. Pecan Grove carries the same approach into public education, for kids 8 to 14 and the grown-ups who play with them.
 
 3D game · Google Labs
 
@@ -2346,7 +2346,7 @@ A free, bilingual game for kids 8 to 14, played with a grown-up at public librar
 
 [Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
 
-In a Spring 2026 student validation (N = 50), 94% said they would recommend the platforms.
+In a spring 2026 survey of 50 students in three course sections taught by Dr. Ali Keyvanfar, 94% said they would recommend the platforms.
 
 ## Conitage: construction heritage
 
@@ -2393,97 +2393,7 @@ A consultancy framework for sustainable business models and market-entry strateg
 
 # Teaching
 
-I teach data, risk and sustainability through cases and projects. Students receive AI-supported feedback as they work in online, hybrid and face-to-face courses.
-
-## Student evaluations
-
-**4.8 out of 5** ENGR 3305, first semester Data Collection & Analysis in Engineering
-
-**Above 4.5 out of 5** Construction-management and architecture courses Consistently above average
-
-One symbol = one point on the five-point student-evaluation scale. Students rated ENGR 3305 4.8 out of 5 in its first semester. My construction-management and architecture courses consistently received above-average scores, above 4.5 out of 5.
-
-## Games & tools
-
-Co-developed with Dr. Ali Keyvanfar; EVNN-DC and NanoLCA-DT also with Dr. Da Hu.
-
-### A² Learning Studio
-
-BuildSim, NEXUS-DC, EVNN-DC, Project Risk Log and Pecan Grove run in the studio.
-
-[Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [About the studio](https://arezoushafaghat.github.io/platforms.html#a2)
-
-[### BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html)
-
-Plan a job site and schedule work while managing cost and safety.
-
-- A² Learning Studio
-- Site planning
-- Safety
-
-[Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html) [Details](https://arezoushafaghat.github.io/platforms.html#buildsim)
-
-[### NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html)
-
-Take a professional role and respond to crises at a data center.
-
-- A² Learning Studio
-- Data centers
-
-[Launch NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#nexus)
-
-[### EVNN-DC Decision Lab](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html)
-
-Compare data-center investments under uncertainty.
-
-- A² Learning Studio
-- Data centers
-
-[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#evnn)
-
-[### Community Builders of Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
-
-Help a made-up Georgia town decide about a data center: a free, bilingual game for kids 8 to 14 and a grown-up, now in play-testing.
-
-- A² Learning Studio
-- Data centers
-
-[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/) [Details](https://arezoushafaghat.github.io/platforms.html#pecan-grove)
-
-[### Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
-
-Inspect a virtual site and choose risk controls. A Google account is required.
-
-- Safety
-
-[Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
-
-[### Project Risk Log](https://a2-learning-studio.github.io/risk-log-MOB/)
-
-Build a six-part risk register for a medical office building and question an AI project manager.
-
-- A² Learning Studio
-- Risk & quality
-
-[Open the demo](https://a2-learning-studio.github.io/risk-log-MOB/) [Details](https://arezoushafaghat.github.io/platforms.html#risk-log)
-
-[### Conitage](https://conitage.org/)
-
-Explore the history of construction across cultures.
-
-- Heritage
-
-[Visit Conitage](https://conitage.org/) [Details](https://arezoushafaghat.github.io/platforms.html#conitage)
-
-[### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
-
-Research prototype for low-carbon concrete. Explore the design and the checks it supports.
-
-- Materials
-
-[Read about the prototype](https://arezoushafaghat.github.io/platforms.html#nanolca)
-
-[Research on game-based safety training](https://arezoushafaghat.github.io/research.html#site-safety-training-games)
+I teach through cases and projects: architecture studios and environmental technology, engineering data analysis, and construction risk and sustainability. Students receive AI-supported feedback as they work in online, hybrid and face-to-face courses.
 
 ## Approach
 
@@ -2507,7 +2417,7 @@ Evidence
 - [Digital-literacy standards in the college’s accreditation report ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-standards)
 - [AI formative-assessment widgets, scaled college-wide ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-widgets)
 - [Lean Six Sigma projects in the CM 3400 curriculum ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-six-sigma)
-- [Six games and teaching tools ( Platforms)](https://arezoushafaghat.github.io/teaching.html#tools)
+- [Eight games and teaching tools ( Platforms)](https://arezoushafaghat.github.io/teaching.html#tools)
 - [International exchange teams ( Program)](https://arezoushafaghat.github.io/about.html#exchange)
 - [Ten AI tool sets in my courses ( Toolkit)](https://arezoushafaghat.github.io/teaching.html#ai)
 - [AI-enabled urban-assessment agent ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-agent)
@@ -2516,107 +2426,9 @@ Evidence
 
 Select a practice to trace its evidence. Six practices, 13 pieces of evidence, 17 links.
 
-## Courses taught
-
-### Kennesaw State University 2021–2025
-
-Civil Engineering
-
-1. **ENGR 3305** Data Collection & Analysis in Engineering 2024–2025
-
-Construction Management
-
-1. **CM 3400** Risk & Quality Management 2021–2024
-2. **CM 3910** Sustainable Residential Practices 2021–2024
-
-Architecture
-
-1. **ARCH 1000** Introduction to Architecture 2021–2024
-2. **ARCH 2311** Environmental Technology 2022–2024
-3. **ARCH 1002 / 2003** Architecture Studios 2022–2024
-4. **ARCH 4014** Urban Lab 2022–2024
-
-### University of Technology Malaysia 2017–2018
-
-1. **Postgraduate** Thesis supervision 2017–2018
-
-Kennesaw State University  University of Technology Malaysia Each bar runs from the first to the last year taught.
-
 ## Course design
 
-Three course designs from Kennesaw State: a risk course built around one semester-long risk register, a materials lab in which students make what they study, and a studio sequence that grows in scale from a kit of parts to a district.
-
-### CM 3400 Construction Risk and Quality Management Kennesaw State, 2021–2024 · hybrid-flipped and fully online
-
-Eight modules over 14 weeks, nine narrated lessons, ten real project cases and one risk register built in six parts. The same materials run hybrid-flipped or fully online.
-
-1. **M1** Framing risk
-2. **M2** Spotting risk
-
-   **Part 1 · Identify** Bloom level: Understand
-3. **M3** Mapping risk
-
-   **Part 2 · Compound** Bloom level: Analyze
-4. **M4** Assessing risk
-
-   **Part 3 · Assess** Bloom level: Evaluate
-5. **M5** Responding to risk
-
-   **Part 4 · Respond** Bloom level: Create
-6. **M6** Controlling risk
-
-   **Part 5 · Control** Bloom level: Create+
-7. **M7** Assuring quality
-
-   **Part 6 · Narrate** Bloom level: Communicate
-8. **M8** Controlling quality
-
-The semester’s risk register is built in six parts, one in each module from M2 to M7. Each part climbs a level of Bloom’s taxonomy, from understanding risks to communicating them to an owner.
-
-One cycle in every module
-
-1. **Watch** A narrated lesson, with a Quick Check after each clip
-2. **Read** One real project case per lesson
-3. **Interact** Students question Jack Mo, an AI project manager
-4. **Apply** Build one part of the risk register
-5. **Check** Module quiz and micro-certificates
-
-A real project case in every lesson, by the disciplines each case draws on
-
-| Module | Case in the lesson | Civil | Safety | Law | Finance | Cost | MEP | Survey |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **M1** Framing risk | Boston Big Dig · Sydney Opera House | Central | Central |  | Central | Central |  |  |
-| **M2** Spotting risk | Hyatt Regency walkway collapse |  | Central | Central |  |  |  |  |
-| **M3** Mapping risk | Millennium Tower, San Francisco | Supporting |  | Supporting |  |  |  | Central |
-| **M4** Assessing risk | Berlin Brandenburg Airport | Central | Supporting |  | Supporting |  | Central |  |
-| **M5** Responding to risk | Heathrow Terminal 5 · Channel Tunnel | Central | Supporting | Central | Central | Supporting |  |  |
-| **M6** Controlling risk | Crossrail · Edinburgh Trams | Central |  | Central | Central | Central | Supporting |  |
-| **M7** Assuring quality | Harmon Hotel · Millennium Tower |  | Central | Central | Supporting |  |  |  |
-| **M8** Controlling quality | Lean construction · ISO 9001 / TQM |  |  |  | Supporting |  |  |  |
-| **Semester project** | Midtown MOB risk register, all term | Supporting | Central | Central | Central | Supporting | Central | Supporting |
-
-Central to the case Supporting Ten real cases across eight modules; six are heavy-civil infrastructure: tunnels, airports, rail and tram.
-
-#### Semester project: Midtown Medical Office Building
-
-Building
-:   6 stories + 2-level deck
-
-Contract
-:   $58M GMP
-
-Schedule
-:   18-month fast track
-
-Students identify, compound, assess, respond to and control its risks, then write a risk and safety narrative that rehearses the senior capstone. They question Jack Mo, an AI project manager, as they build the register.
-
-[Open the Project Risk Log visitor demo](https://a2-learning-studio.github.io/risk-log-MOB/)
-
-#### Fully online, on the same materials
-
-- **Lessons.** Narrated lessons tracked in the LMS; a Quick Check unlocks after each short clip.
-- **Contact.** Live online consults in place of class time.
-- **Cases.** A real project case in every lesson, as in the hybrid-flipped section.
+Three course designs from Kennesaw State: a materials lab in which students make what they study, a studio sequence that grows in scale from a kit of parts to a district, and a risk course built around one semester-long risk register.
 
 ### ARCH 2311 Environmental Technology Kennesaw State, 2022–2024
 
@@ -2715,6 +2527,196 @@ Site analysis
 Masterplan
 :   Phasing · circulation · program, presented as an animation
 
+### CM 3400 Construction Risk and Quality Management Kennesaw State, 2021–2024 · hybrid-flipped and fully online
+
+Eight modules over 14 weeks, nine narrated lessons, ten real project cases and one risk register built in six parts. The same materials run hybrid-flipped or fully online.
+
+1. **M1** Framing risk
+2. **M2** Spotting risk
+
+   **Part 1 · Identify** Bloom level: Understand
+3. **M3** Mapping risk
+
+   **Part 2 · Compound** Bloom level: Analyze
+4. **M4** Assessing risk
+
+   **Part 3 · Assess** Bloom level: Evaluate
+5. **M5** Responding to risk
+
+   **Part 4 · Respond** Bloom level: Create
+6. **M6** Controlling risk
+
+   **Part 5 · Control** Bloom level: Create
+7. **M7** Assuring quality
+
+   **Part 6 · Narrate** Beyond Bloom: professional communication
+8. **M8** Controlling quality
+
+The semester’s risk register is built in six parts, one in each module from M2 to M7. The first five parts climb Bloom’s revised taxonomy, from Understand to Create; the sixth goes beyond it, as students communicate the register to an owner.
+
+One cycle in every module
+
+1. **Watch** A narrated lesson, with a Quick Check after each clip
+2. **Read** One real project case per lesson
+3. **Interact** Students question Jack Mo, an AI project manager
+4. **Apply** Build one part of the risk register
+5. **Check** Module quiz and micro-certificates
+
+A real project case in every lesson, by the disciplines each case draws on
+
+| Module | Case in the lesson | Civil | Safety | Law | Finance | Cost | MEP | Survey |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **M1** Framing risk | Boston Big Dig · Sydney Opera House | Central | Central |  | Central | Central |  |  |
+| **M2** Spotting risk | Hyatt Regency walkway collapse |  | Central | Central |  |  |  |  |
+| **M3** Mapping risk | Millennium Tower, San Francisco | Supporting |  | Supporting |  |  |  | Central |
+| **M4** Assessing risk | Berlin Brandenburg Airport | Central | Supporting |  | Supporting |  | Central |  |
+| **M5** Responding to risk | Heathrow Terminal 5 · Channel Tunnel | Central | Supporting | Central | Central | Supporting |  |  |
+| **M6** Controlling risk | Crossrail · Edinburgh Trams | Central |  | Central | Central | Central | Supporting |  |
+| **M7** Assuring quality | Harmon Hotel · Millennium Tower |  | Central | Central | Supporting |  |  |  |
+| **M8** Controlling quality | Lean construction · ISO 9001 / TQM |  |  |  | Supporting |  |  |  |
+| **Semester project** | Midtown MOB risk register, all term | Supporting | Central | Central | Central | Supporting | Central | Supporting |
+
+Central to the case Supporting Ten real cases across eight modules; six are heavy-civil infrastructure: tunnels, airports, rail and tram.
+
+#### Semester project: Midtown Medical Office Building
+
+Building
+:   6 stories + 2-level deck
+
+Contract
+:   $58M GMP
+
+Schedule
+:   18-month fast track
+
+Students identify, compound, assess, respond to and control its risks, then write a risk and safety narrative that rehearses the senior capstone. They question Jack Mo, an AI project manager, as they build the register.
+
+[Open the Project Risk Log visitor demo](https://a2-learning-studio.github.io/risk-log-MOB/)
+
+#### Fully online, on the same materials
+
+- **Lessons.** Narrated lessons tracked in the LMS; a Quick Check unlocks after each short clip.
+- **Contact.** Live online consults in place of class time.
+- **Cases.** A real project case in every lesson, as in the hybrid-flipped section.
+
+## Courses taught
+
+### Kennesaw State University 2021–2025
+
+Civil Engineering
+
+1. **ENGR 3305** Data Collection & Analysis in Engineering 2024–2025
+
+Construction Management
+
+1. **CM 3400** Risk & Quality Management 2021–2024
+2. **CM 3910** Sustainable Residential Practices 2021–2024
+
+Architecture
+
+1. **ARCH 1000** Introduction to Architecture 2021–2024
+2. **ARCH 2311** Environmental Technology 2022–2024
+3. **ARCH 1002 / 2003** Architecture Studios 2022–2024
+4. **ARCH 4014** Urban Lab 2022–2024
+
+### University of Technology Malaysia 2017–2018
+
+1. **Postgraduate** Thesis supervision 2017–2018
+
+Kennesaw State University  University of Technology Malaysia Each bar runs from the first to the last year taught.
+
+## Student evaluations
+
+**4.8 out of 5** ENGR 3305, first semester Data Collection & Analysis in Engineering
+
+**Above 4.5 out of 5** Construction-management and architecture courses Consistently above the faculty average
+
+One symbol = one point on the five-point student-evaluation scale. Students rated ENGR 3305 4.8 out of 5 in its first semester. My construction-management and architecture courses consistently scored above the faculty average, above 4.5 out of 5.
+
+## Games & tools
+
+Co-developed with Dr. Ali Keyvanfar; EVNN-DC and NanoLCA-DT also with Dr. Da Hu.
+
+### A² Learning Studio
+
+BuildSim, NEXUS-DC, EVNN-DC, Project Risk Log and Pecan Grove run in the studio.
+
+[Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [About the studio](https://arezoushafaghat.github.io/platforms.html#a2)
+
+[### BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html)
+
+Plan a job site and schedule work while managing cost and safety.
+
+- A² Learning Studio
+- Site planning
+- Safety
+
+[Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html) [Details](https://arezoushafaghat.github.io/platforms.html#buildsim)
+
+[### NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html)
+
+Take a professional role and respond to crises at a data center.
+
+- A² Learning Studio
+- Data centers
+
+[Launch NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#nexus)
+
+[### EVNN-DC Decision Lab](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html)
+
+Compare data-center investments under uncertainty.
+
+Lead developer, with Dr. Ali Keyvanfar and Dr. Da Hu
+
+- A² Learning Studio
+- Data centers
+
+[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#evnn)
+
+[### Community Builders of Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
+
+Help a made-up Georgia town decide about a data center: a free, bilingual game for kids 8 to 14 and a grown-up, now in play-testing.
+
+- A² Learning Studio
+- Data centers
+
+[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/) [Details](https://arezoushafaghat.github.io/platforms.html#pecan-grove)
+
+[### Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
+
+Inspect a virtual site and choose risk controls. A Google account is required.
+
+- Safety
+
+[Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
+
+[### Project Risk Log](https://a2-learning-studio.github.io/risk-log-MOB/)
+
+Build a six-part risk register for a medical office building and question an AI project manager.
+
+- A² Learning Studio
+- Risk & quality
+
+[Open the demo](https://a2-learning-studio.github.io/risk-log-MOB/) [Details](https://arezoushafaghat.github.io/platforms.html#risk-log)
+
+[### Conitage](https://conitage.org/)
+
+Explore the history of construction across cultures.
+
+- Heritage
+
+[Visit Conitage](https://conitage.org/) [Details](https://arezoushafaghat.github.io/platforms.html#conitage)
+
+[### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
+
+Research prototype for low-carbon concrete. Explore the design and the checks it supports.
+
+- Materials
+
+[Read about the prototype](https://arezoushafaghat.github.io/platforms.html#nanolca)
+
+[Research on game-based safety training](https://arezoushafaghat.github.io/research.html#site-safety-training-games)
+
 ## AI in the classroom
 
 I mentor faculty on the use of AI tools and platforms. In my own courses, I use them in the following ways.
@@ -2738,7 +2740,7 @@ Each dot is a use I name for that tool. Select a task to see the tools I use for
 
 The A² Learning Studio’s tutors, simulations and games have served more than 500 students, and instructors can review more than 380 logged student–AI assignment sessions.
 
-Student validation, spring 2026: 50 students in three sections
+Student survey, spring 2026: 50 students in three course sections taught by Dr. Ali Keyvanfar
 
 **94%** would recommend the platforms 47 of 50 students
 

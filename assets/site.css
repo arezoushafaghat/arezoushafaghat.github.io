@@ -3409,3 +3409,17 @@ figure[data-badges]{display:block;width:auto}
   [data-badges] .badges__y{order:-1;margin:.75rem 0 0;text-align:left}
   [data-badges] .badges__stack{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:8px}
 }
+
+/* v62 Teaching order: statement and course design first, then courses taught, evaluations, the games and tools,
+   AI, leadership and development, all in one reading column beside the sticky outline. */
+.t-evals.t-evals--body{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"la lb" "ua ub" "note note";border-top:0;padding-top:.35rem;margin:0}
+.t-evals--body .t-evals__note{max-width:64ch;margin-top:1.05rem}
+@media (max-width:520px){.t-evals.t-evals--body{grid-template-columns:minmax(0,1fr);grid-template-areas:"la" "ua" "lb" "ub" "note"}}
+.page__main > .rp.rp-tools{width:auto;max-width:none;margin:0;padding:0;border:0;font-size:inherit}
+.page__main > .rp-tools h2.sh{margin-top:2em;padding-top:.55em;border-top:1px solid var(--ink);font-family:var(--title);line-height:1.1;letter-spacing:-.02em}
+.page__main > .rp-tools .rp-lab{padding:14px 0 20px}
+.page__main > .rp-tools .rp-lab h3{font-size:clamp(1.4rem,1.9vw,1.75rem)}
+.page__main > .rp-tools .rp-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 24px}
+.page__main > .rp-tools .rp-tool h3{font-size:1.4rem}
+@media (max-width:680px){.page__main > .rp-tools .rp-tools-grid{display:block}}
+.rp .rp-tool__role{margin:-.15rem 0 .6rem;color:var(--deep);font:600 .82rem/1.35 var(--sf)}

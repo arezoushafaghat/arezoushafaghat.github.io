@@ -49,7 +49,7 @@ Concept illustrations. Use the project links to open the live platforms. Risk Hu
 
 ## Games and simulations
 
-Dr. Ali Keyvanfar and I design games and simulations in which construction students make decisions and see the consequences before they meet them on a real site. In a Spring 2026 student validation (N = 50), 94% said they would recommend the platforms. Pecan Grove carries the same approach into public education, for kids 8 to 14 and the grown-ups who play with them.
+Dr. Ali Keyvanfar and I design games and simulations in which construction students make decisions and see the consequences before they meet them on a real site. In a spring 2026 survey of 50 students in three course sections taught by Dr. Ali Keyvanfar, 94% said they would recommend the platforms. Pecan Grove carries the same approach into public education, for kids 8 to 14 and the grown-ups who play with them.
 
 3D game · Google Labs
 
@@ -169,7 +169,7 @@ A free, bilingual game for kids 8 to 14, played with a grown-up at public librar
 
 [Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
 
-In a Spring 2026 student validation (N = 50), 94% said they would recommend the platforms.
+In a spring 2026 survey of 50 students in three course sections taught by Dr. Ali Keyvanfar, 94% said they would recommend the platforms.
 
 ## Conitage: construction heritage
 
