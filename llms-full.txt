@@ -1,11 +1,11 @@
 # Arezou Shafaghat, Ph.D.: all pages
 
-> Every page of https://arezoushafaghat.github.io/ as Markdown, joined. Updated 2026-12-18.
+> Every page of https://arezoushafaghat.github.io/ as Markdown, joined. Updated 2026-12-19.
 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 [![Portrait of Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
 **Research Scientist** Kennesaw State University](https://arezoushafaghat.github.io/about.html#profile)
@@ -190,7 +190,7 @@ For research collaborations, editorial inquiries or speaking invitations, email 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # About
 
@@ -611,7 +611,7 @@ Each bar runs from the first to the last year of service.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # Research projects
 
@@ -1482,7 +1482,7 @@ FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # Fields of work
 
@@ -1712,7 +1712,7 @@ My M.Sc. is in urban design. I study streets, plazas and public space: microclim
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/publications.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/publications.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # Publications
 
@@ -1926,7 +1926,7 @@ For current citation data, see [Google Scholar](https://scholar.google.com/citat
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/special-issues.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/special-issues.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # Special issues
 
@@ -2001,7 +2001,7 @@ ABET commended my assessment reports as exemplary twice, in 2020 and 2023.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # Inventions
 
@@ -2060,7 +2060,7 @@ My product teams took their inventions to fairs in Canada, Korea and Malaysia. T
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # Ten Atlanta playgrounds
 
@@ -2175,7 +2175,7 @@ Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free f
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # Games & platforms
 
@@ -2389,7 +2389,7 @@ A consultancy framework for sustainable business models and market-entry strateg
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # Teaching
 
@@ -2776,7 +2776,7 @@ Kennesaw State University  University of Technology Malaysia  Georgia Tech Each 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 Research by scale
 

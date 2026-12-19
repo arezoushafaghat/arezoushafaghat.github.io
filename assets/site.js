@@ -416,7 +416,7 @@
 
     function measure() {
       vh = window.innerHeight;
-      stacked = window.matchMedia("(max-width: 960px)").matches;
+      stacked = window.matchMedia("(max-width: 60em)").matches;
       root.style.setProperty("--view-height", (stacked ? view.offsetHeight : 0) + "px");
       var y = window.scrollY;
       stepTops = steps.map(function (el) { return el.getBoundingClientRect().top + y; });
@@ -1366,7 +1366,7 @@
   var chips=document.querySelector('.filters .chips'), role=document.getElementById('role');
   var label=document.querySelector('label[for="role"]');
   var wrap=document.createElement('div'), toggle=document.createElement('button');
-  var small=window.matchMedia('(max-width:690px)');
+  var small=window.matchMedia('(max-width:43.125em)');
   wrap.className='filter-extras';wrap.id='filter-options';
   toggle.type='button';toggle.className='filter-options-button';
   toggle.setAttribute('aria-controls',wrap.id);
@@ -1524,7 +1524,7 @@
 (function () {
   "use strict";
   var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
-  var narrow = window.matchMedia("(max-width: 1040px)");
+  var narrow = window.matchMedia("(max-width: 65em)");
   Array.prototype.forEach.call(document.querySelectorAll("[data-explorer]"), function (ex) {
     var tabs = Array.from(ex.querySelectorAll('[role="tab"]'));
     var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
@@ -1605,7 +1605,7 @@
     if (after) { b.appendChild(l); b.appendChild(icon(k)); } else { b.appendChild(icon(k)); b.appendChild(l); }
     return b;
   }
-  var wide = window.matchMedia("(min-width: 1000px)");
+  var wide = window.matchMedia("(min-width: 62.5em)");
   var order = doc.getElementById("order");
 
   /* The room: filters and the index on the left, the paper sheet on the right. */
@@ -2527,7 +2527,7 @@
   var ps = Array.prototype.slice.call(root.querySelectorAll('.pmap__p'));
   var es = Array.prototype.slice.call(root.querySelectorAll('.pmap__e'));
   var NS = 'http://www.w3.org/2000/svg';
-  var wide = window.matchMedia('(min-width: 761px)');
+  var wide = window.matchMedia('(min-width: 47.5625em)');
   var still = window.matchMedia('(prefers-reduced-motion: reduce)');
   var pinned = null, hoverP = null, hoverE = null, links = [], knots = [];
   var restText = status.textContent;

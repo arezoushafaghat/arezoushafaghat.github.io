@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-18.
+> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
 
 # About
 

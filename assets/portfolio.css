@@ -48,14 +48,14 @@
 .rp-tools-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.rp-sub{margin-top:32px!important}.rp-tool p{margin:9px 0;font-size:1rem}.rp-tool>a:first-child{text-decoration:none}.rp-tool h3{font-size:1.55rem}
 .rp-lift{display:block;margin:8px 0}.rp-record{width:92%;max-width:1240px;margin:20px auto}.rp-record>summary{font:normal 1.75rem Georgia,serif;color:#11594d;cursor:pointer;padding-block:16px}
 .site-map .atlas-links,.atlas-pop .atlas-links{grid-template-columns:repeat(4,minmax(0,1fr))}.atlas-links a{display:block}
-@media(max-width:1050px){.rp-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rp-row a.rp-visit{display:block}.rp-img{aspect-ratio:1.9;margin-bottom:16px}.rp-context{margin-left:0}.rp-source{padding-top:8px}.rp-minigrid{grid-template-columns:repeat(3,minmax(0,1fr))}.rp-tools-grid{gap:19px}.rp-filters a{flex:1 0 auto;padding:.5em .8em;font-size:.95rem}}
-@media(max-width:850px){.rp-intro{display:block}.rp-contextlinks{padding:9px 0 0;border:none;gap:0 16px}.rp-filters{display:grid;grid-template-columns:1fr 1fr}.rp-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.site-map .atlas-links,.atlas-pop .atlas-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.rp{width:90%}.rp-intro{padding:24px 0 16px}.rp-row{display:block}.rp-img{aspect-ratio:1.7}.rp-source{margin-top:16px;padding:16px;background:#f1f5f0;border-left:0;border-radius:6px}.rp-filters a{justify-content:space-between;gap:5px;line-height:1.22;padding:8px 10px;font-size:.92rem}.rp-tag{margin-bottom:6px}.rp-minigrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.rp-tools-grid{display:block}.rp-tool{margin:16px 0 26px}.rp-filters span{font-size:.87rem}.rp-publinks a,.rp-contextlinks a,.rp-tool>div a{min-height:39px}.rp-end a:last-child{margin-left:0}.rp-models{padding:6px 12px}.rp-end{gap:12px 16px}.rp h3{font-size:1.72rem}.rp-models a{overflow-wrap:anywhere}.rp-kicker{margin-bottom:5px}}
-@media(max-width:370px){.rp-filters a{display:block;overflow-wrap:anywhere}.rp-filters span{margin-left:4px}.rp-minigrid,.site-map .atlas-links,.atlas-pop .atlas-links{grid-template-columns:1fr}}
+@media(max-width:65.625em){.rp-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rp-row a.rp-visit{display:block}.rp-img{aspect-ratio:1.9;margin-bottom:16px}.rp-context{margin-left:0}.rp-source{padding-top:8px}.rp-minigrid{grid-template-columns:repeat(3,minmax(0,1fr))}.rp-tools-grid{gap:19px}.rp-filters a{flex:1 0 auto;padding:.5em .8em;font-size:.95rem}}
+@media(max-width:53.125em){.rp-intro{display:block}.rp-contextlinks{padding:9px 0 0;border:none;gap:0 16px}.rp-filters{display:grid;grid-template-columns:1fr 1fr}.rp-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.site-map .atlas-links,.atlas-pop .atlas-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:42.5em){.rp{width:90%}.rp-intro{padding:24px 0 16px}.rp-row{display:block}.rp-img{aspect-ratio:1.7}.rp-source{margin-top:16px;padding:16px;background:#f1f5f0;border-left:0;border-radius:6px}.rp-filters a{justify-content:space-between;gap:5px;line-height:1.22;padding:8px 10px;font-size:.92rem}.rp-tag{margin-bottom:6px}.rp-minigrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.rp-tools-grid{display:block}.rp-tool{margin:16px 0 26px}.rp-filters span{font-size:.87rem}.rp-publinks a,.rp-contextlinks a,.rp-tool>div a{min-height:39px}.rp-end a:last-child{margin-left:0}.rp-models{padding:6px 12px}.rp-end{gap:12px 16px}.rp h3{font-size:1.72rem}.rp-models a{overflow-wrap:anywhere}.rp-kicker{margin-bottom:5px}}
+@media(max-width:23.125em){.rp-filters a{display:block;overflow-wrap:anywhere}.rp-filters span{margin-left:4px}.rp-minigrid,.site-map .atlas-links,.atlas-pop .atlas-links{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.rp *{animation:none!important;transition:none!important}}
 @media print{.rp-row{break-inside:avoid}.rp-filters,.rp-end{display:none}}
 
-.rp .rp-contextlinks{display:grid;grid-template-columns:auto auto;gap:2px 18px}.rp-tools .rp-sub{font-size:1.7rem}.rp,.rp :is(p,a,h1,h2,h3,h4,summary){overflow-wrap:anywhere}.rp-contextlinks a{line-height:1.25}.rp .rp-img img{max-height:none}.rp-models>a{display:inline-block;padding:10px 0}.rp .rp-list{margin:0}.rp .rp-filters{scroll-margin-top:90px}.rp .rp-filters a:focus-visible{outline-offset:1px}.rp .rp-contextlinks a{display:flex;justify-content:flex-start}.rp .rp-filters:focus{outline:0}@media(max-width:850px){.rp .rp-contextlinks{display:flex;flex-wrap:wrap;gap:1px 15px}}
+.rp .rp-contextlinks{display:grid;grid-template-columns:auto auto;gap:2px 18px}.rp-tools .rp-sub{font-size:1.7rem}.rp,.rp :is(p,a,h1,h2,h3,h4,summary){overflow-wrap:anywhere}.rp-contextlinks a{line-height:1.25}.rp .rp-img img{max-height:none}.rp-models>a{display:inline-block;padding:10px 0}.rp .rp-list{margin:0}.rp .rp-filters{scroll-margin-top:90px}.rp .rp-filters a:focus-visible{outline-offset:1px}.rp .rp-contextlinks a{display:flex;justify-content:flex-start}.rp .rp-filters:focus{outline:0}@media(max-width:53.125em){.rp .rp-contextlinks{display:flex;flex-wrap:wrap;gap:1px 15px}}
 
 /* site arrow icons inside the gallery and the games list; the finding line under each case study */
 .rp .glyph{display:inline-block;width:1em;height:1em;margin-left:.28em;vertical-align:-.1em;color:currentColor}
@@ -77,6 +77,14 @@
 .rp-doc__kicker{font:700 .78rem/1.4 var(--sf);letter-spacing:.1em;text-transform:uppercase;color:var(--rust)}
 .rp-doc__title{font:normal clamp(1.15rem,1.7vw,1.45rem)/1.25 var(--sc);color:var(--deep);max-width:22ch;text-wrap:balance}
 .rp-doc__src{font-size:.92rem;line-height:1.45;color:var(--muted);max-width:36ch}
-@media(max-width:1050px){.rp-img.rp-doc{aspect-ratio:auto;min-height:15rem}}
+@media(max-width:65.625em){.rp-img.rp-doc{aspect-ratio:auto;min-height:15rem}}
 .rp-source p.rp-figcredit{font-size:.84rem;line-height:1.5;color:var(--muted);margin:.9em 0 .4em}
 .rp-figcredit a{color:inherit;font-weight:inherit;text-decoration-thickness:1px}
+
+/* v65 Narrow at large text (the matching block is at the end of site.css): narrower than 320px at the visitor's text
+   size, never at the default size on screens 320px and wider. These sit here so they follow the rules they adjust. */
+@media (max-width: 19.9375em) {
+  .rp-filters { grid-template-columns: minmax(0, 1fr); }
+  .rp .rp-intro h1 { font-size: max(1rem, min(2.4rem, 22.9vw)); }
+  .rp .rp-copy h3 { font-size: max(1rem, min(1.72rem, 14.8vw)); }
+}
