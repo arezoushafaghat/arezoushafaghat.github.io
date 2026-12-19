@@ -3351,3 +3351,28 @@ html:not(.js) .vmap { display:none }
 @media (max-width: 360px) {
   .sladder__scale { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 }
+
+/* v59: credential badges beside the research intro. The badges are the issuers' own artwork, shown unaltered;
+   each one is paired with its credential in the certifications paragraph (hover or focus either to light the other). */
+.rp-aside{display:grid;gap:22px;align-content:end;padding-left:22px;border-left:1px solid var(--line)}
+.rp .rp-aside .rp-contextlinks{padding-left:0;border-left:0}
+.rp-badges{--b:clamp(64px,6.6vw,96px);display:grid;gap:14px}
+.rp-badges ul{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px;margin:0;padding:0;list-style:none}
+.rp-badges li{margin:0;padding:0}
+.rp .rp-badges a{display:block;border-radius:3px;text-decoration:none;transition:transform .2s ease,filter .2s ease}
+.rp .rp-badges img{display:block;width:auto;max-width:none;height:calc(var(--b) * 1.0875)}
+.rp .rp-badges a:hover,.rp .rp-badges a.is-paired{transform:translateY(-3px);filter:drop-shadow(0 6px 10px rgba(19,47,44,.24))}
+.rp .rp-intro p a.is-paired{background:#e0ede6;color:var(--deep);border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (max-width:850px){
+  .rp .rp-intro{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .rp .rp-intro>div:first-child,.rp .rp-aside{display:contents}
+  .rp .rp-intro h1{order:1}
+  .rp .rp-intro .rp-lede{order:2}
+  .rp .rp-intro .rp-certs{order:3}
+  .rp .rp-badges{order:4;--b:min(72px,calc(17.5vw - 8px));display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px}
+  .rp .rp-badges ul{gap:10px}
+  .rp .rp-intro .rp-how{order:5}
+  .rp .rp-aside .rp-contextlinks{order:6;padding:9px 0 0}
+}
+@media (prefers-reduced-motion:reduce){.rp .rp-badges a{transition:none}.rp .rp-badges a:hover,.rp .rp-badges a.is-paired{transform:none}}
+@media (forced-colors:active){.rp .rp-intro p a.is-paired,.rp .rp-badges a.is-paired{outline:2px solid Highlight;outline-offset:2px}}

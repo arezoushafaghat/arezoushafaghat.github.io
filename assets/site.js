@@ -2873,3 +2873,24 @@
   bar.hidden = false;
   apply("all");
 })();
+
+/* v59: pair each credential badge with its name in the certifications paragraph on the research page */
+(function () {
+  var root = document.querySelector('.rp-intro');
+  if (!root) return;
+  var els = root.querySelectorAll('[data-cred]');
+  if (!els.length) return;
+  function light(keys, on) {
+    keys.forEach(function (k) {
+      root.querySelectorAll('[data-cred~="' + k + '"]').forEach(function (e) { e.classList.toggle('is-paired', on); });
+    });
+  }
+  els.forEach(function (el) {
+    var keys = (el.getAttribute('data-cred') || '').split(/\s+/).filter(Boolean);
+    var on = function () { light(keys, true); }, off = function () { light(keys, false); };
+    el.addEventListener('pointerenter', on);
+    el.addEventListener('pointerleave', off);
+    el.addEventListener('focus', on);
+    el.addEventListener('blur', off);
+  });
+})();

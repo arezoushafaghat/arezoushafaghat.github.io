@@ -612,6 +612,13 @@ My professional certifications back the same focus. In sustainability: [LEED AP 
 
 Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; other studies appear as isometric illustrations made for this site, or through a figure from the paper.
 
+- [![LEED AP Operations + Maintenance credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ap-om.png)](https://www.usgbc.org/credentials/leed-ap)
+- [![LEED AP Neighborhood Development credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ap-nd.png)](https://www.usgbc.org/credentials/leed-ap)
+- [![LEED Green Associate credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ga.png)](https://www.usgbc.org/credentials/leed-green-associate)
+
+- [![Lean Six Sigma Green Belt badge, Georgia Tech Scheller College of Business](https://arezoushafaghat.github.io/images/credentials/lss-green-belt.webp)](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/green-belt-cert.html)
+- [![Lean Six Sigma Black Belt badge, Georgia Tech Scheller College of Business](https://arezoushafaghat.github.io/images/credentials/lss-black-belt.webp)](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/black-belt-cert.html)
+
 [Research statement](https://arezoushafaghat.github.io/research.html#statement) [Methods](https://arezoushafaghat.github.io/research.html#methods) [Funding](https://arezoushafaghat.github.io/research.html#funding) [Inventions](https://arezoushafaghat.github.io/inventions.html)
 
 ## Project gallery
