@@ -288,7 +288,7 @@ Degrees and graduate training.  Built environment  Business and data science Eac
 
    - LEED AP Neighborhood Development issued by U.S. Green Building Council
    - Lean Six Sigma Green Belt and Black Belt issued by Georgia Tech Scheller College of Business
-   - Sustainability Excellence Associate (SEA) issued by U.S. Green Building Council
+   - Sustainability Excellence Associate (SEA) issued by Green Business Certification Inc. (GBCI)
 4. 2026
 
    - Google Project Management Certificate issued by Google [Verify 6 courses](https://arezoushafaghat.github.io/about.html#google-courses)
@@ -617,13 +617,15 @@ Each bar runs from the first to the last year of service.
 
 Sustainability ties my research together, at [every scale](https://arezoushafaghat.github.io/scales.html): the comfort and energy use of a single building; the parks, plazas and streets of a city, including places designed for children of every ability; the cost, safety and progress of a construction site; and the AI data centers whose carbon and costs now reach every household.
 
-My professional certifications back the same focus. In sustainability: [LEED AP Operations + Maintenance and Neighborhood Development](https://www.usgbc.org/credentials/leed-ap), [LEED Green Associate](https://www.usgbc.org/credentials/leed-green-associate) and [Sustainability Excellence Associate](https://usgbc.gitbook.io/sustainability-excellence/sustainability-excellence-associate-candidate-handbook), all from the U.S. Green Building Council. In management and quality: [Lean Six Sigma Green and Black Belts](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/index.html) from Georgia Tech’s Scheller College of Business, the [Google Project Management Certificate](https://grow.google/certificates/project-management/) and [ABET Program Evaluator (PEV)](https://www.abet.org/program-evaluators/) certification. [All my certifications](https://arezoushafaghat.github.io/about.html#certifications).
+My professional certifications back the same focus. In sustainability: [LEED AP Operations + Maintenance and Neighborhood Development](https://www.usgbc.org/credentials/leed-ap) and [LEED Green Associate](https://www.usgbc.org/credentials/leed-green-associate) from the U.S. Green Building Council, and [Sustainability Excellence Associate](https://sustainability-excellence.gbci.org/sea) from Green Business Certification Inc. (GBCI). In management and quality: [Lean Six Sigma Green and Black Belts](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/index.html) from Georgia Tech’s Scheller College of Business, the [Google Project Management Certificate](https://grow.google/certificates/project-management/) and [ABET Program Evaluator (PEV)](https://www.abet.org/program-evaluators/) certification. [All my certifications](https://arezoushafaghat.github.io/about.html#certifications).
 
 Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; other studies appear as isometric illustrations made for this site, or through a figure from the paper.
 
 - [![LEED AP Operations + Maintenance credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ap-om.png)](https://www.usgbc.org/credentials/leed-ap)
 - [![LEED AP Neighborhood Development credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ap-nd.png)](https://www.usgbc.org/credentials/leed-ap)
 - [![LEED Green Associate credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ga.png)](https://www.usgbc.org/credentials/leed-green-associate)
+
+- [![Sustainability Excellence Associate (SEA) logo, Green Business Certification Inc.](https://arezoushafaghat.github.io/images/credentials/sea.png)](https://sustainability-excellence.gbci.org/sea)
 
 - [![Lean Six Sigma Green Belt badge, Georgia Tech Scheller College of Business](https://arezoushafaghat.github.io/images/credentials/lss-green-belt.webp)](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/green-belt-cert.html)
 - [![Lean Six Sigma Black Belt badge, Georgia Tech Scheller College of Business](https://arezoushafaghat.github.io/images/credentials/lss-black-belt.webp)](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/black-belt-cert.html)
@@ -1504,7 +1506,7 @@ My Executive MBA and the ventures I founded turn research into decisions about m
 #### Credentials
 
 - [Executive MBA in Management of Technology, Georgia Tech, 2024–2025](https://arezoushafaghat.github.io/about.html#mba)
-- [Sustainability Excellence Associate (SEA), USGBC, 2025](https://arezoushafaghat.github.io/about.html#certifications)
+- [Sustainability Excellence Associate (SEA), GBCI, 2025](https://arezoushafaghat.github.io/about.html#certifications)
 - [IBM Certified Product Manager, 2026; Leadership Coaching Certificate, TalentSage, 2025](https://arezoushafaghat.github.io/about.html#training)
 
 #### Research Google Scholar citations
@@ -2833,7 +2835,7 @@ Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/pro
 21 papers at this scale one symbol = one paper
 
 Credentials
-:   LEED AP Operations + Maintenance (2026), Sustainability Excellence Associate (2025) and LEED Green Associate (2024), U.S. Green Building Council
+:   LEED AP Operations + Maintenance (2026) and LEED Green Associate (2024), U.S. Green Building Council; Sustainability Excellence Associate (2025), Green Business Certification Inc. (GBCI)
 
 Writing
 :   *How Can MBAs Shape the Future of Sustainable Architecture?*, a short monograph for Georgia Tech’s Ray C. Anderson Center, written after a tour of the Kendeda Building

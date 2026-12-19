@@ -3389,3 +3389,23 @@ html:not(.js) .vmap { display:none }
 .cert-verify .mpath a{text-underline-offset:.2em}
 .cert-verify:target{border-color:var(--blue);box-shadow:0 0 0 3px #e0ede6}
 @media (prefers-reduced-motion:reduce){.cert-verify{transition:none}}
+
+/* v61: the issuers' own logos. Research: the SEA logo (GBCI's artwork, unaltered) joins the badge column as its own row,
+   never under 50px tall. About: each certification card leads with its official logo; ABET and Google keep the seal.
+   Below 1000px the year chart turns into rows so no logo shrinks under the issuers' minimum size. */
+.rp .rp-badges img.rp-badges__wide{height:max(50px,calc(var(--b) * .6))}
+[data-issuer=gbci]{--c:#0f4f68}
+figure[data-badges]{display:block;width:auto}
+[data-badges] .badge{grid-template-columns:minmax(0,1fr)}
+[data-badges] .badge__seal{grid-row:auto;margin:0 0 .55rem}
+[data-badges] .badge__logo{display:flex;align-items:flex-end;gap:6px;margin:0 0 .65rem}
+[data-badges] .badge__logo img{display:block;width:auto;max-width:none;height:52px}
+[data-badges] .badge__logo--wide img{width:100%;max-width:174px;height:auto}
+[data-badges] .badge__v{grid-column:auto}
+@media (max-width:999px){
+  [data-badges] .badges__cols{flex-direction:column;border-bottom:0}
+  [data-badges] .badges__gap{display:none}
+  [data-badges] .badges__col{display:grid;grid-template-columns:3.4rem minmax(0,1fr);align-items:start;padding:.7rem 0;border-top:1px solid var(--hair)}
+  [data-badges] .badges__y{order:-1;margin:.75rem 0 0;text-align:left}
+  [data-badges] .badges__stack{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:8px}
+}

@@ -96,7 +96,7 @@ Degrees and graduate training.  Built environment  Business and data science Eac
 
    - LEED AP Neighborhood Development issued by U.S. Green Building Council
    - Lean Six Sigma Green Belt and Black Belt issued by Georgia Tech Scheller College of Business
-   - Sustainability Excellence Associate (SEA) issued by U.S. Green Building Council
+   - Sustainability Excellence Associate (SEA) issued by Green Business Certification Inc. (GBCI)
 4. 2026
 
    - Google Project Management Certificate issued by Google [Verify 6 courses](https://arezoushafaghat.github.io/about.html#google-courses)

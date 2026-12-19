@@ -22,7 +22,7 @@ My Executive MBA and the ventures I founded turn research into decisions about m
 #### Credentials
 
 - [Executive MBA in Management of Technology, Georgia Tech, 2024–2025](https://arezoushafaghat.github.io/about.html#mba)
-- [Sustainability Excellence Associate (SEA), USGBC, 2025](https://arezoushafaghat.github.io/about.html#certifications)
+- [Sustainability Excellence Associate (SEA), GBCI, 2025](https://arezoushafaghat.github.io/about.html#certifications)
 - [IBM Certified Product Manager, 2026; Leadership Coaching Certificate, TalentSage, 2025](https://arezoushafaghat.github.io/about.html#training)
 
 #### Research Google Scholar citations

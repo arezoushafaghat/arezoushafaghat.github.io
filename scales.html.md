@@ -59,7 +59,7 @@ Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/pro
 21 papers at this scale one symbol = one paper
 
 Credentials
-:   LEED AP Operations + Maintenance (2026), Sustainability Excellence Associate (2025) and LEED Green Associate (2024), U.S. Green Building Council
+:   LEED AP Operations + Maintenance (2026) and LEED Green Associate (2024), U.S. Green Building Council; Sustainability Excellence Associate (2025), Green Business Certification Inc. (GBCI)
 
 Writing
 :   *How Can MBAs Shape the Future of Sustainable Architecture?*, a short monograph for Georgia Tech’s Ray C. Anderson Center, written after a tour of the Kendeda Building
