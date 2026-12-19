@@ -3423,3 +3423,70 @@ figure[data-badges]{display:block;width:auto}
 .page__main > .rp-tools .rp-tool h3{font-size:1.4rem}
 @media (max-width:680px){.page__main > .rp-tools .rp-tools-grid{display:block}}
 .rp .rp-tool__role{margin:-.15rem 0 .6rem;color:var(--deep);font:600 .82rem/1.35 var(--sf)}
+
+/* v63 Header and enlarged text. The bar now follows the size of its own text, not only the window width:
+   a visitor who enlarges text (browser font-size setting or text-only zoom) gets the menu button and the
+   compact bar instead of a header wider than the window. The bar (.top__in) is a size container; each
+   threshold is in em of the bar's text, measured on the space inside its side padding, and at the default
+   text size each falls below the window width its media gate requires, so default text is unchanged.
+   The rules inside the queries are copies of the existing width rules. */
+.top__in { container: sitebar / inline-size; height: auto; min-height: var(--top-h); }
+.js .top .nav__list { top: 100%; }
+html:not(.js) .top__in, html:not(.js) .nav__list { flex-wrap: wrap; }
+/* the skip link waits above the window at any text size (a fixed -60px offset let larger text show its lower edge) */
+.skip { top: auto; bottom: 100%; }
+.skip:focus { top: 8px; bottom: auto; }
+/* the logo is a picture: it stays inside the bar at any text size */
+.top .brand__mark { flex: none; max-width: calc(var(--top-h) - 20px); max-height: calc(var(--top-h) - 20px); }
+/* wide window, enlarged text: the menu button, as below 1141px */
+@media (min-width: 1141px) { @container sitebar (max-width: 62.5em) {
+  .js .nav__toggle { display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--ink); border-radius: 2px; background: var(--paper); font-weight: 600; font-size: .875rem; cursor: pointer; }
+  .js .nav__toggle[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
+  .js .nav__list { display: none; position: absolute; top: var(--top-h); left: 0; right: 0; flex-direction: column; gap: 0; padding: 8px var(--gut) 20px; background: var(--paper); border-bottom: 1px solid var(--ink); box-shadow: 0 18px 28px -18px rgb(22 24 29 / .35); max-height: calc(100svh - var(--top-h)); overflow-y: auto; }
+  .js.nav-open .nav__list { display: flex; }
+  .js .nav__list a { padding: 12px 0; font-size: 1.0625rem; border-bottom: 1px solid var(--hair); }
+  .js .nav__list a[aria-current="page"] { box-shadow: none; color: var(--ink); font-weight: 600; }
+  html:not(.js) .nav__list { flex-wrap: wrap; }
+  .nav__list a::after { display:none }
+  .js .nav__toggle { border-color:#78938a;padding:.56rem 1rem; min-height:40px }
+  .top .nav__list .menu-map { display:list-item }
+  .top .map-start { display:none }
+  .top .nav__list { max-height:calc(100dvh - var(--top-h) - 16px);overflow-y:auto }
+  .js .nav__toggle { border-radius:40px }
+  .top .brand { min-width: 0; }
+  .top .brand > span { min-width: 0; overflow: clip; overflow-clip-margin: .25em; text-overflow: ellipsis; }
+} }
+/* enlarged text: the compact bar used below 741px (icon-only CV, smaller menu button) */
+@media (min-width: 741px) { @container sitebar (max-width: 39em) {
+  .brand { gap:.4rem;font-size:1.12rem }
+  .js .nav__toggle { font-size:.88rem; padding:.55rem .83rem }
+  .top__cv { width:40px;padding:0 }
+  .top__cv span { display:none }
+  .search-icon { width:36px }
+  .top .brand { min-width: 0; }
+  .top .brand > span { min-width: 0; overflow: clip; overflow-clip-margin: .25em; text-overflow: ellipsis; }
+} }
+/* enlarged text: the phone bar used below 496px (menu icon) */
+@media (min-width: 496px) { @container sitebar (max-width: 25.5em) {
+  .brand { font-size:1.08rem;gap:.38rem }
+  .js .nav__toggle { width:40px; height:40px; padding:0; border:0; color:transparent; font-size:0; background:linear-gradient(var(--ink),var(--ink)) center 40% / 20px 2px no-repeat,linear-gradient(var(--ink),var(--ink)) center 62% / 20px 2px no-repeat }
+  .js.nav-open .nav__toggle { background-color:var(--light);border-radius:50% }
+  .top .brand { min-width: 0; }
+  .top .brand > span { min-width: 0; overflow: clip; overflow-clip-margin: .25em; text-overflow: ellipsis; }
+} }
+/* enlarged text where the full bar or the phone bar is only just too tight: the name shortens with an
+   ellipsis instead of pushing the bar past the window. Each range pairs an em limit with a pixel floor
+   (70em is 1165px at default text, below the 1300px floor; at default text the phone range can apply only on
+   screens about 321 to 345px wide, where the name still fits). */
+@container sitebar (min-width: 1300px) and (max-width: 70em) {
+  .top .brand { min-width: 0; }
+  .top .brand > span { min-width: 0; overflow: clip; overflow-clip-margin: .25em; text-overflow: ellipsis; }
+}
+@container sitebar (min-width: 300px) and (max-width: 19.5em) {
+  .top .brand { min-width: 0; }
+  .top .brand > span { min-width: 0; overflow: clip; overflow-clip-margin: .25em; text-overflow: ellipsis; }
+}
+/* very large text on a narrow screen: the logo alone links home; screen readers still read the name */
+@container sitebar (max-width: 16.8em) {
+  .top .brand > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
