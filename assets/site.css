@@ -3490,3 +3490,136 @@ html:not(.js) .top__in, html:not(.js) .nav__list { flex-wrap: wrap; }
 @container sitebar (max-width: 16.8em) {
   .top .brand > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
+
+/* v64 Page content and enlarged text. With text enlarged (browser font-size setting or text-only zoom) no page
+   runs wider than the window. At the default size the layout is unchanged, except a few reading-room meta lines
+   on phones that used to run under the save button and now wrap. */
+
+/* text links and pill buttons shrink to their row and wrap, instead of running past it */
+.chosen-paths { flex-wrap: wrap; }
+.chosen-paths .text-go, .console__foot .links, .console__foot .links a, .project .links a, .guide-actions a { max-width: 100%; min-width: 0; }
+.chosen-paths .text-go, .console__foot .links a, .project .links a, .guide-actions a { white-space: normal; }
+
+/* Publications reading room: the meta line (field icon, publisher, journal, citations) wraps once its fixed
+   parts no longer fit; the journal still shortens with an ellipsis first */
+.room .pubs .pr-meta { flex-wrap: wrap; row-gap: .1rem; }
+@media (min-width: 361px) {
+  .room .pubs .pr-journal { flex: 1 1 0; }
+  .room .pubs .pr-press, .room .pubs .pr-cites { max-width: 100%; white-space: normal; }
+}
+
+/* Research: the lifecycle drawings never grow wider than their column */
+.lc__stage > svg { max-width: 100%; }
+
+/* Home, recent papers: with enlarged text the lead paper stacks and the list goes to one column, as below 761px;
+   on a narrow phone each paper's figure sits above its text */
+.latest__body { container: latest / inline-size; }
+.lead-paper__text { min-width: 0; }
+@media (min-width: 761px) { @container latest (max-width: 39.5em) {
+  .lead-paper { display: flex; }
+  .paper-list { grid-template-columns: minmax(0, 1fr); }
+} }
+@container latest (max-width: 16em) {
+  .paper-row { grid-template-columns: minmax(0, 1fr); grid-template-areas: "fig" "meta" "title" "by"; }
+  .paper-row__text { display: contents; }
+  .paper-row__fig { grid-area: fig; }
+  .paper-row .paper-meta { grid-area: meta; }
+  .paper-row__title { grid-area: title; }
+  .paper-row .paper-by { grid-area: by; }
+}
+
+/* Home, "Research at a glance": on wide screens the numbers stop growing once the band stops widening (at 1920px
+   "≈ $4.4M" ran into the next column's divider); with enlarged text the band drops to 3, 2 or 1 columns as the
+   numbers stop fitting */
+.stats-band .quick-record { container: record / inline-size; }
+@media (min-width: 1141px) {
+  .stats-band .quick-record .metrics strong { font-size: clamp(1.84rem, min(2.66vw, 3.6cqi), 2.75rem); }
+  @container record (max-width: 56em) {
+    .quick-record > a { display: none; }
+    .quick-record .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 1.6rem; }
+    .quick-record .metrics a { padding-inline: .5rem; }
+    .quick-record .metrics a:first-child, .quick-record .metrics a:nth-child(4) { border-left: 0; }
+  }
+}
+@media (min-width: 691px) { @container record (max-width: 22.5em) {
+  .quick-record .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1rem; }
+  .quick-record .metrics a:nth-child(n) { border-left: 1px solid var(--line); }
+  .quick-record .metrics a:nth-child(odd) { border-left: 0; }
+} }
+@container record (max-width: 16.5em) {
+  .quick-record > a { display: none; }
+  .quick-record .metrics { grid-template-columns: minmax(0, 1fr); row-gap: 1rem; }
+  .quick-record .metrics a:nth-child(n) { border-left: 0; }
+  .stats-band .quick-record .metrics strong { font-size: min(2rem, 23cqi); white-space: normal; }
+}
+
+/* Teaching and About timelines: when enlarged text leaves the bars no room beside their labels, the stacked
+   layout used below 641px (copies of those rules; change both together) */
+.ctl { container: ctl / inline-size; }
+@media (min-width: 641px) { @container ctl (max-width: 33.5em) {
+  .ctl__axis, .ctl__row { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+  .ctl__axis > span:first-child { display: none; }
+  .ctl__years .y-long { display: none; }
+  .ctl__years .y-short { display: inline; }
+  .ctl--reach .ctl__row, .ctl--reach .ctl__axis { grid-template-columns: minmax(0, 1fr); }
+  .ctl--roles .ctl__axis, .page__main .ctl--roles .ctl__row { grid-template-columns: minmax(0, 1fr); }
+  .page__main .ctl--roles .ctl__row { grid-template-areas: "label" "track" "duties"; }
+} }
+
+/* Enlarged text, continued: where a column got too narrow for its longest word, the site's global
+   overflow-wrap: anywhere split words mid-word ("Constructi-on"). These blocks drop columns instead. */
+
+/* Publications reading room on a phone: the year sits above the title, so the title keeps the row's width */
+.room .pubs { container: pubs / inline-size; }
+@container pubs (max-width: 16em) {
+  .pr-row { grid-template-columns: minmax(0, 1fr); }
+  .room .pubs li.pr-cont .pr-year { display: none; }
+}
+/* with enlarged text: the publisher name and citation count wrap inside the row, and the journal keeps at least
+   4em before the count moves to its own line */
+@container pubs (max-width: 17em) { .room .pubs .pr-press, .room .pubs .pr-cites { max-width: 100%; white-space: normal; } }
+@media (min-width: 361px) { @container pubs (max-width: 17em) { .room .pubs .pr-journal { flex-basis: 4em; } } }
+
+/* Pill buttons ("Open studio", "Play the presentation"): side padding and the gap before the arrow stop
+   growing past a share of the screen width (never binding at the default text size) */
+.project .links .go-live, .console__foot .links .go-live { padding-inline: min(1.14rem, 8vw); }
+.project .links .go-live { gap: min(.65rem, 3.5vw); }
+.console__foot .links .go-live { gap: min(.55rem, 3.5vw); }
+
+/* "Fields of work" links at the foot of each page: 6, 3, 2 or 1 columns by the room each label needs */
+nav.related { container: related / inline-size; }
+@media (min-width: 1141px) { @container related (max-width: 59.5em) {
+  .related > div { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+} }
+@media (min-width: 761px) { @container related (max-width: 29.5em) {
+  .related > div { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .92rem; }
+  .related .crop { height: 2.4rem; width: 2.4rem; }
+} }
+@media (min-width: 561px) { @container related (max-width: 17.6em) { .related > div { grid-template-columns: minmax(0, 1fr); } } }
+@container related (max-width: 17.2em) { .related > div { grid-template-columns: minmax(0, 1fr); } }
+
+/* Research, life-cycle figure: 4 columns, then 2 x 2, then 1 (copies of the rules below 641px and 371px).
+   Above 740px this also covers about 960-990px wide at the default size, where "Construction" split.
+   In one column the drawing sits above its text rather than floating beside it. */
+figure.lc { container: lc / inline-size; }
+@media (min-width: 741px) { @container lc (max-width: 35.8em) {
+  .lc__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lc__col:nth-child(2) { border-right: 0; }
+  .lc__col:nth-child(3) { padding-left: 0; }
+  .lc__col:nth-child(n+3) { border-top: 1px solid var(--hair); }
+} }
+@media (min-width: 641px) and (max-width: 740px) { @container lc (max-width: 30.5em) {
+  .lc__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lc__col:nth-child(2) { border-right: 0; }
+  .lc__col:nth-child(n+3) { border-top: 1px solid var(--hair); }
+} }
+@media (min-width: 741px) { @container lc (max-width: 18.9em) {
+  .lc__cols { grid-template-columns: minmax(0, 1fr); }
+  .lc .lc__col { display: grid; grid-template-columns: minmax(0, 1fr); gap: .15rem; border: 0; padding-left: 0; border-bottom: 1px solid var(--hair); }
+  .lc__stage > svg { float: none; display: block; width: 3.6rem; }
+} }
+@container lc (max-width: 15.8em) {
+  .lc__cols { grid-template-columns: minmax(0, 1fr); }
+  .lc .lc__col { display: grid; grid-template-columns: minmax(0, 1fr); gap: .15rem; border: 0; padding-left: 0; border-bottom: 1px solid var(--hair); }
+  .lc__stage > svg { float: none; display: block; width: 3.6rem; }
+}
