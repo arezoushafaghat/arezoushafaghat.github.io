@@ -1,6 +1,6 @@
 # Post-flood settlements: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a post-flood settlement and a construction site beside its neighbors, from Dr. Arezou Shafaghat’s research on construction management after disasters.
 
@@ -30,7 +30,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 

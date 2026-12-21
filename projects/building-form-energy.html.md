@@ -1,6 +1,6 @@
 # Building form and energy: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of H-shaped and rectangular commercial buildings in cold, mixed-humid and hot-humid climates, from a DOE-2 simulation study co-authored by Dr. Arezou Shafaghat.
 
@@ -30,7 +30,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 

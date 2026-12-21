@@ -324,7 +324,7 @@ Research prototype for low-carbon concrete. Explore the design and the checks it
 
 [Read about the prototype](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
-[Research on game-based safety training](https://arezoushafaghat.github.io/research.html#site-safety-training-games)
+[Research on game-based safety training](https://arezoushafaghat.github.io/projects.html#site-safety-training-games)
 
 ## AI in the classroom
 

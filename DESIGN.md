@@ -41,3 +41,10 @@ Building architecture and Construction management hold five and six projects, ea
 - Arrows are the site's own SVG icons: `g-ne` on links to other pages and sites, `g-down` on jumps within the page. No text arrows.
 - Page headings carry no eyebrow label; the breadcrumb sits at the top of the page.
 - Below the gallery come the notes on how the places are drawn, then the research program header with the spiral drawing.
+
+## Project portfolio and Research (v67)
+
+- Projects and Research are separate pages next to each other in the header. The portfolio is what she built and studied; Research is the argument and the record behind it.
+- The Research page reads as a case: statement, the data-center stream that tests its argument, methods, then evidence of impact (most-cited papers, citation reach, Sustainable Development Goals, funded research), then the full map of papers and the figures. "On this page" follows the page order, because its highlight marks the last listed section scrolled past.
+- Each page owns its fragments: gallery fragments live on projects.html, research fragments on research.html.
+

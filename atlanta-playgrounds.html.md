@@ -12,7 +12,7 @@ The IUPD Playground Analyst is an AI service we built to evaluate playgrounds fo
 
 The analysis compares the playgrounds on criteria such as sensory-friendly equipment, quiet zones, safety and security, visual supports, a predictable layout and inclusive play equipment, with dot plots, radar charts, a correlation matrix and a similarity network.
 
-I presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so this page shows where the study took place, not how each playground scored. It is one of my [case-study places](https://arezoushafaghat.github.io/research.html#places).
+I presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so this page shows where the study took place, not how each playground scored. It is one of my [case-study places](https://arezoushafaghat.github.io/projects.html#places).
 
 Atlanta · Interactive models
 
@@ -100,7 +100,7 @@ A neighborhood playground in West End Park, at 1111 Oak Street SW.
 
 [Explore the model of West End Park](https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html)
 
-[Back to playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)[Other case studies](https://arezoushafaghat.github.io/research.html#site-atlanta-playgrounds)
+[Back to playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)[Other case studies](https://arezoushafaghat.github.io/projects.html#site-atlanta-playgrounds)
 
 ## About the models
 

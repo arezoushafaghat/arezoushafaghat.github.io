@@ -22,7 +22,7 @@ from markdownify import markdownify
 BASE = 'https://arezoushafaghat.github.io/'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
-ORDER = ['index.html', 'about.html', 'research.html', 'fields.html', 'publications.html', 'special-issues.html',
+ORDER = ['index.html', 'about.html', 'projects.html', 'research.html', 'fields.html', 'publications.html', 'special-issues.html',
          'inventions.html', 'atlanta-playgrounds.html', 'platforms.html', 'teaching.html', 'scales.html']
 GUIDE_HEAD = """# Arezou Shafaghat, Ph.D.
 
@@ -271,7 +271,7 @@ def main():
     os.chdir(ROOT)
     models = sorted('pocket-cities/' + f for f in os.listdir('pocket-cities') if f.endswith('.html'))
     models += sorted('projects/' + f for f in os.listdir('projects') if f.endswith('.html'))
-    extra = sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ORDER and f not in ('404.html', 'projects.html'))   # projects.html only forwards old links
+    extra = sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ORDER and f != '404.html')
     pages, made = ORDER + extra, {}
     for rel in pages + models:
         md, title, desc = (model_md if rel.startswith('pocket-cities/') else project_md if rel.startswith('projects/') else page_md)(rel)

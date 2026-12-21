@@ -1,6 +1,6 @@
 # Cost and change orders: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a building site showing the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
 
@@ -31,7 +31,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 

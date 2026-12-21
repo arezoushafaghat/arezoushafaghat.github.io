@@ -1,6 +1,6 @@
 # Tanjung Emas, Muar: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Tanjung Emas, Muar, where the Sustainable Waterfront Revitalization index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -22,7 +22,7 @@ Her Sustainable Waterfront Revitalization (SWR) index, a decision tool for attra
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27)
 
 ### Tanjung Emas
 

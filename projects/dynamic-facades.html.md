@@ -1,6 +1,6 @@
 # Dynamic façades: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from Dr. Arezou Shafaghat’s 2022 review in Renewable and Sustainable Energy Reviews.
 
@@ -31,7 +31,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 

@@ -1,6 +1,6 @@
 # Al Wakrah Corniche: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Al Wakrah Corniche, where a COVID-19-adapted corniche street design model was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -22,7 +22,7 @@ Her COVID-19-adapted multi-functional corniche street design (Ca-MCSD) assessmen
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Sustainability, 2022](https://arezoushafaghat.github.io/publications.html#pub-19)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Sustainability, 2022](https://arezoushafaghat.github.io/publications.html#pub-19)
 
 ### What is illustrative
 

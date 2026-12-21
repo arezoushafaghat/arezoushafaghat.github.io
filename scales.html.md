@@ -98,7 +98,7 @@ I use robust multi-objective optimization, stochastic modeling, exergy-economic 
 
 [Explore the papers in Figure 1](https://arezoushafaghat.github.io/research.html#stream)
 
-Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)[Data-center waste heat](https://arezoushafaghat.github.io/research.html#site-waste-heat)[The household cost of AI infrastructure](https://arezoushafaghat.github.io/research.html#site-household-costs)
+Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)[Data-center waste heat](https://arezoushafaghat.github.io/projects.html#site-waste-heat)[The household cost of AI infrastructure](https://arezoushafaghat.github.io/projects.html#site-household-costs)
 
 13 papers in the stream: 5 published in 2026, 8 under review one symbol = one paper; an outlined symbol is under review
 

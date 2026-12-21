@@ -1,6 +1,6 @@
 # Chastain Park Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-chastain-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-chastain-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Chastain Park Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -18,7 +18,7 @@ Interactive Pocket City model of Chastain Park Playground in Atlanta, one of ten
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 

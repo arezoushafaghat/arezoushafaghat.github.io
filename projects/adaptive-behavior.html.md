@@ -1,6 +1,6 @@
 # Adaptive behavior in offices: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of an office floor showing the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index (ABSI), from Dr. Arezou Shafaghat’s research.
 
@@ -34,7 +34,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 

@@ -1,6 +1,6 @@
 # UTM Eco-Home, Skudai: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of the UTM Eco-Home in Skudai, Malaysia, where Dr. Arezou Shafaghat’s drone studies photographed the east façade. Map data from OpenStreetMap.
 
@@ -24,7 +24,7 @@ Her drone studies used the UTM Eco-Home as their test building: 900 photos of it
 
 ### On her website
 
-One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
+One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
 
 ### Where it stands
 
@@ -107,7 +107,7 @@ _The two drone papers are published by Springer and SAGE and are not open access
 
 - [Read the paper](https://doi.org/10.1007/s40999-021-00665-1)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-11)
-- [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home)
+- [Construction management projects](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
 
 ### Cite
 

@@ -1,6 +1,6 @@
 # AI data centers: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a hyperscale data center campus showing the construction-phase choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
 
@@ -34,7 +34,7 @@ Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, open access under 
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 

@@ -1,6 +1,6 @@
 # Progress monitoring for executives: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a building site, its site meeting and the head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring construction progress.
 
@@ -31,7 +31,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 

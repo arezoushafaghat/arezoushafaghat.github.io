@@ -1,6 +1,6 @@
 # Taman Universiti, Skudai: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Taman Universiti, Skudai, where walkability models was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -23,7 +23,7 @@ Two of her papers use this neighborhood. The Path Walkability Assessment index s
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-49) · [Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44) · [Sci. J. Silesian Univ. Technol., 2018](https://arezoushafaghat.github.io/publications.html#pub-30)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-49) · [Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44) · [Sci. J. Silesian Univ. Technol., 2018](https://arezoushafaghat.github.io/publications.html#pub-30)
 
 ### Shop lots and the mall
 

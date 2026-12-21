@@ -1,6 +1,6 @@
 # Boneyard Creek, Champaign: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Boneyard Creek, Champaign, where the Urban Retention Pond Index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -22,7 +22,7 @@ Her Urban Retention Pond Index (URPI), a decision-support model built with the A
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Ecological Indicators, 2021](https://arezoushafaghat.github.io/publications.html#pub-18)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Ecological Indicators, 2021](https://arezoushafaghat.github.io/publications.html#pub-18)
 
 ### Boneyard Creek
 

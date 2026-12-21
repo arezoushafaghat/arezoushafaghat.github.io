@@ -1,6 +1,6 @@
 # Souq Waqif and Msheireb, Doha: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Souq Waqif and Msheireb in Doha, two of the four districts in Dr. Arezou Shafaghat’s study of how Qatar’s architecture keeps its identity while adopting modernity. Map data from OpenStreetMap.
 
@@ -24,7 +24,7 @@ Her study of identity in Doha surveyed four districts: Pearl-Qatar, Souq Waqif, 
 
 ### On her website
 
-One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Building architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-40)
+One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Building architecture projects](https://arezoushafaghat.github.io/projects.html#site-doha-souq-waqif) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-40)
 
 ### Souq Waqif
 
@@ -115,7 +115,7 @@ Figures from Ferwati et al. (2020), ACE: Architecture, City and Environment, ope
 
 - [Read the paper](https://doi.org/10.5821/ace.14.42.8362)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-40)
-- [Building architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif)
+- [Building architecture projects](https://arezoushafaghat.github.io/projects.html#site-doha-souq-waqif)
 
 ### Cite
 

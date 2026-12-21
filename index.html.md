@@ -26,7 +26,7 @@ Research and teaching
 
 ## Selected projects
 
-[Fields of work](https://arezoushafaghat.github.io/fields.html) [All projects](https://arezoushafaghat.github.io/research.html)
+[Fields of work](https://arezoushafaghat.github.io/fields.html) [All projects](https://arezoushafaghat.github.io/projects.html)
 
 [AI infrastructure **Data-center research**](https://arezoushafaghat.github.io/research.html#stream)
 [Inclusive design **Ten Atlanta playgrounds**](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)

@@ -33,7 +33,7 @@ Research and teaching
 
 ## Selected projects
 
-[Fields of work](https://arezoushafaghat.github.io/fields.html) [All projects](https://arezoushafaghat.github.io/research.html)
+[Fields of work](https://arezoushafaghat.github.io/fields.html) [All projects](https://arezoushafaghat.github.io/projects.html)
 
 [AI infrastructure **Data-center research**](https://arezoushafaghat.github.io/research.html#stream)
 [Inclusive design **Ten Atlanta playgrounds**](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)
@@ -611,9 +611,9 @@ Each bar runs from the first to the last year of service.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/projects.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
-# Research projects
+# Project portfolio
 
 Sustainability ties my research together, at [every scale](https://arezoushafaghat.github.io/scales.html): the comfort and energy use of a single building; the parks, plazas and streets of a city, including places designed for children of every ability; the cost, safety and progress of a construction site; and the AI data centers whose carbon and costs now reach every household.
 
@@ -1198,7 +1198,7 @@ Data center siting as a two-sided stopping game with endogenous foreclosure and 
 
 [All manuscripts under review](https://arezoushafaghat.github.io/publications.html#under-review)
 
-[Back to filters ↑](https://arezoushafaghat.github.io/research.html#all-projects) [Publications](https://arezoushafaghat.github.io/publications.html)
+[Back to filters ↑](https://arezoushafaghat.github.io/projects.html#all-projects) [Publications](https://arezoushafaghat.github.io/publications.html)
 
 About the models
 
@@ -1210,7 +1210,12 @@ Two of my *Sustainable Cities and Society* papers, on [comfort in open-plan offi
 
 Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
-## Research program
+
+---
+
+> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+
+# Research program
 
 How do performance measurement and management shape investment and operating decisions in capital-intensive infrastructure under uncertainty? I study this question in AI-era data centers.
 
@@ -1225,23 +1230,6 @@ Since 2025, my first-author research has examined AI-era data centers as operati
 I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
 
 I serve as Lead Guest Editor for [two international special collections](https://arezoushafaghat.github.io/special-issues.html) shaping this field. In November 2026, I delivered a keynote on the subject at the XIII REDU International Congress. I have served as an NSF panel reviewer, completed the NSF-CMMI Game Changer Academy and been an ABET Program Evaluator since 2017.
-
-## Most-cited papers
-
-These ten papers account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
-
-1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367citations](https://arezoushafaghat.github.io/publications.html#pub-71)
-2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285citations](https://arezoushafaghat.github.io/publications.html#pub-72)
-3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255citations](https://arezoushafaghat.github.io/publications.html#pub-78)
-4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158citations](https://arezoushafaghat.github.io/publications.html#pub-70)
-5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132citations](https://arezoushafaghat.github.io/publications.html#pub-36)
-6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98citations](https://arezoushafaghat.github.io/publications.html#pub-5)
-7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83citations](https://arezoushafaghat.github.io/publications.html#pub-60)
-8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81citations](https://arezoushafaghat.github.io/publications.html#pub-64)
-9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80citations](https://arezoushafaghat.github.io/publications.html#pub-74)
-10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77citations](https://arezoushafaghat.github.io/publications.html#pub-47)
-
-[See every paper ordered by citations](https://arezoushafaghat.github.io/publications.html?order=cited#filters)
 
 ## Data-center research stream
 
@@ -1301,111 +1289,22 @@ I draw on my doctoral training in multi-criteria decision modeling under uncerta
 - Statistical estimation, survey design and scenario analysis
 - Machine learning and data analysis in Python, R and SQL
 
-## Research themes
+## Most-cited papers
 
-Each symbol represents one paper. Select a theme to see its publications.
+These ten papers account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
 
-### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
+1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367citations](https://arezoushafaghat.github.io/publications.html#pub-71)
+2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285citations](https://arezoushafaghat.github.io/publications.html#pub-72)
+3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255citations](https://arezoushafaghat.github.io/publications.html#pub-78)
+4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158citations](https://arezoushafaghat.github.io/publications.html#pub-70)
+5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132citations](https://arezoushafaghat.github.io/publications.html#pub-36)
+6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98citations](https://arezoushafaghat.github.io/publications.html#pub-5)
+7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83citations](https://arezoushafaghat.github.io/publications.html#pub-60)
+8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81citations](https://arezoushafaghat.github.io/publications.html#pub-64)
+9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80citations](https://arezoushafaghat.github.io/publications.html#pub-74)
+10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77citations](https://arezoushafaghat.github.io/publications.html#pub-47)
 
-Digital transformation, AI-era data centers, drones and 3D reconstruction for construction performance.
-
-**17**
-
-### [Decision Analysis and Multi-Criteria Methods for Strategic Choice](https://arezoushafaghat.github.io/publications.html#theme-B)
-
-Multi-criteria methods (AHP, ANP, GGDM, global sensitivity analysis) for strategic and design choices.
-
-**16**
-
-### [Behavioral Research on Choice, Adoption, and User Satisfaction](https://arezoushafaghat.github.io/publications.html#theme-C)
-
-How people adopt, choose and live with technology: user satisfaction, travel behavior, walkability.
-
-**18**
-
-### [Sustainability Strategy, ESG, and Corporate Responsibility](https://arezoushafaghat.github.io/publications.html#theme-D)
-
-Sustainability assessment, ESG and responsibility in buildings, streets and neighborhoods.
-
-**14**
-
-### [Innovation Commercialization, University–Industry Collaboration, and Technology Transfer](https://arezoushafaghat.github.io/publications.html#theme-E)
-
-University–industry collaboration and the commercialization of academic research.
-
-**2**
-
-### [Applied Materials and Process Innovation (R&D Portfolio)](https://arezoushafaghat.github.io/publications.html#theme-F)
-
-Applied materials and process innovation: self-healing concrete, nanomaterials, microalgae.
-
-**16**
-
-### [Conference Papers](https://arezoushafaghat.github.io/publications.html#theme-G)
-
-Conference papers.
-
-**6**
-
-## Funded research
-
-My grant work spans 2011 to 2026. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
-
-A. Large-Scale Sponsored Programs & Partnerships $3,500,000
-
-B. AI & Data-Driven Decision Support $483,275
-
-C. Behavioral Research on Adoption & Choice $124,500
-
-D. Sustainability Assessment & Standards $213,425
-
-E. Applied Materials & Technology Development $109,850
-
-One symbol = $250,000, by program cluster. Secured funding only: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review are listed in the table but not counted. Amounts, roles and status as recorded in the CV.
-
-Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics.
-
-| Project | Sponsor / role | Years | Amount |
-| --- | --- | --- | --- |
-| A. Large-Scale Sponsored Programs & Partnerships | | | |
-| --- | --- | --- | --- |
-| HIVER Buddy visual reasoning AI chatbot for US Department of State, The Institute of International Education Harnessing Innovation through Virtual Exchange for Enhanced Results | US Department of State / KSU PI | 2023-2025 | $1,750,000 |
-| IREX Buddy visual reasoning AI chatbot for US Department of State, International Research & Exchanges Board Global Solutions Sustainability Challenge | US Department of State / KSU PI/ Partnered with | 2023-2025 | $950,000 |
-| NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI (1st round approval) | 2022-2025 | $950,000 |
-| Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI/Partnered with | 2013-2016 | $800,000 |
-| Subtotal (excludes the $950,000 first-round approval) | | | $3,500,000 |
-| B. AI & Data-Driven Decision Support | | | |
-| GDOT Little-BIM Guardrail Pilot: Readiness Interoperability and Requirement Proof of Concept Using IFC | GDOT | 2026 (under review) | $150,000 |
-| Application of Intra-Hour Solar Forecasting for Smart Built Environment Use | Kingdom University Bahrain / Co-PI/ Secured | 2018-2020 | $400,000 |
-| A Prototype Development of Sidewalk Design Support Tool: Based on Pedestrian Decision Pattern Recognition | MOSTI Malaysia / Co-PI/ Secured | 2013-2015 | $35,275 |
-| A Decision Support Tool for DEI Assessment of KSU Buildings: Moving Beyond Accessibility | Kennesaw State University / Co-PI/ Secured | 2022-2023 | $18,000 |
-| Prediction Model on Hydration Temperature of Palm Oil Fuel Ash Concrete Using Advanced Software | UTM-Hanyang University / Co-PI/ Secured | 2016-2017 | $15,000 |
-| Real-Time Monitoring of Geo-Disaster Due to Climate Change | UTM-Yonsei University / Co-PI/ Secured | 2016-2017 | $15,000 |
-| Subtotal (excludes the $150,000 proposal under review) | | | $483,275 |
-| C. Behavioral Research on Adoption & Choice | | | |
-| Development of Drivers Green Travel Behaviors Assessment Model Towards Low-Energy and Low-Emission Urban Transportation | MOSTI Malaysia / PI/ Secured | 2015-2017 | $80,000 |
-| Eco-Driving Licence Index Manual for Promoting Low-Energy and Low-Emission Driving Style | UTM GUP Tier 1 / PI/ Secured | 2016-2017 | $12,500 |
-| Eco-Driver's Adaptive Behavior Assessment Model for Energy Efficient Car Design | UTM GUP Tier 2 / PI/ Secured | 2015-2016 | $8,000 |
-| Green Adaptive Travel Behaviors of Drivers in Low-Energy Urban Development | UTM PAS / PI/ Secured | 2014-2015 | $8,000 |
-| Adaptive Energy Behaviors: Design for Sustainable Energy Efficiency Behaviour in Cooling Indoor Environment of Office Building in Tropical Regions | UTM GUP Tier 2 / Co-PI/ Secured | 2015-2016 | $8,000 |
-| Sustainable Energy Efficient: Energy Intensity of Users Satisfaction from Energy Behavior in Building Design | UTM PAS / Co-PI/ Secured | 2014-2015 | $8,000 |
-| Subtotal | | | $124,500 |
-| D. Sustainability Assessment & Standards | | | |
-| Malaysian Green Highway Index | MOHE and LLM Malaysia / RA | 2011-2015 | $150,000 |
-| Sustainable Flood Resistant Housing Development in Malaysia: Towards Development of Building Assessment Tool | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $19,500 |
-| Innovative Design and Technology for Sustainable Post-Disaster Settlement | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $18,925 |
-| Assessment Model for Technological Labeling of Sustainable Affordable Housing | MOHE Malaysia / Co-PI/ Secured | 2016-2017 | $12,500 |
-| Effect of Asymmetrical Street Aspect Ratios in Micro-Climate in Hot Humid Region | UTM GUP Tier 1 / Co-PI/ Secured | 2013-2015 | $12,500 |
-| Subtotal | | | $213,425 |
-| E. Applied Materials & Technology Development | | | |
-| Development of Bio-Material for Strengthening Reinforced Concrete Structure | MOSTI Malaysia / Co-PI/ Secured | 2013-2015 | $67,500 |
-| Innovative Construction of Floating Light-Weight Affordable House Designed for Flood Resistant | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $17,350 |
-| Development of Cooling Storage Wall with Application of Nanophase Change Material (PCM) Suitable for Housing Development in Malaysia | UTM GUP Tier 1 / Co-PI/ Secured | 2014-2016 | $12,500 |
-| Short Term Performance of Waterproof Concrete Admixture Using Crystalline Nanomaterial | UTM GUP Tier 1 / Co-PI/ Secured | 2016-2017 | $12,500 |
-| Subtotal | | | $109,850 |
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Total | | | $4,431,050 |
+[See every paper ordered by citations](https://arezoushafaghat.github.io/publications.html?order=cited#filters)
 
 ## Citation reach
 
@@ -1492,6 +1391,112 @@ Goal 10: Reduced inequalities 1 paper
 Goal 16: Peace, justice and strong institutions 1 paper
 
 One symbol = one paper. A paper can count toward more than one goal, so the rows add up to more than my 67 Scopus documents. Scopus maps none of my papers to Goal 5 (gender equality) or Goal 14 (life below water). Scopus author profile, December 2026.
+
+## Funded research
+
+My grant work spans 2011 to 2026. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
+
+A. Large-Scale Sponsored Programs & Partnerships $3,500,000
+
+B. AI & Data-Driven Decision Support $483,275
+
+C. Behavioral Research on Adoption & Choice $124,500
+
+D. Sustainability Assessment & Standards $213,425
+
+E. Applied Materials & Technology Development $109,850
+
+One symbol = $250,000, by program cluster. Secured funding only: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review are listed in the table but not counted. Amounts, roles and status as recorded in the CV.
+
+Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics.
+
+| Project | Sponsor / role | Years | Amount |
+| --- | --- | --- | --- |
+| A. Large-Scale Sponsored Programs & Partnerships | | | |
+| --- | --- | --- | --- |
+| HIVER Buddy visual reasoning AI chatbot for US Department of State, The Institute of International Education Harnessing Innovation through Virtual Exchange for Enhanced Results | US Department of State / KSU PI | 2023-2025 | $1,750,000 |
+| IREX Buddy visual reasoning AI chatbot for US Department of State, International Research & Exchanges Board Global Solutions Sustainability Challenge | US Department of State / KSU PI/ Partnered with | 2023-2025 | $950,000 |
+| NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI (1st round approval) | 2022-2025 | $950,000 |
+| Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI/Partnered with | 2013-2016 | $800,000 |
+| Subtotal (excludes the $950,000 first-round approval) | | | $3,500,000 |
+| B. AI & Data-Driven Decision Support | | | |
+| GDOT Little-BIM Guardrail Pilot: Readiness Interoperability and Requirement Proof of Concept Using IFC | GDOT | 2026 (under review) | $150,000 |
+| Application of Intra-Hour Solar Forecasting for Smart Built Environment Use | Kingdom University Bahrain / Co-PI/ Secured | 2018-2020 | $400,000 |
+| A Prototype Development of Sidewalk Design Support Tool: Based on Pedestrian Decision Pattern Recognition | MOSTI Malaysia / Co-PI/ Secured | 2013-2015 | $35,275 |
+| A Decision Support Tool for DEI Assessment of KSU Buildings: Moving Beyond Accessibility | Kennesaw State University / Co-PI/ Secured | 2022-2023 | $18,000 |
+| Prediction Model on Hydration Temperature of Palm Oil Fuel Ash Concrete Using Advanced Software | UTM-Hanyang University / Co-PI/ Secured | 2016-2017 | $15,000 |
+| Real-Time Monitoring of Geo-Disaster Due to Climate Change | UTM-Yonsei University / Co-PI/ Secured | 2016-2017 | $15,000 |
+| Subtotal (excludes the $150,000 proposal under review) | | | $483,275 |
+| C. Behavioral Research on Adoption & Choice | | | |
+| Development of Drivers Green Travel Behaviors Assessment Model Towards Low-Energy and Low-Emission Urban Transportation | MOSTI Malaysia / PI/ Secured | 2015-2017 | $80,000 |
+| Eco-Driving Licence Index Manual for Promoting Low-Energy and Low-Emission Driving Style | UTM GUP Tier 1 / PI/ Secured | 2016-2017 | $12,500 |
+| Eco-Driver's Adaptive Behavior Assessment Model for Energy Efficient Car Design | UTM GUP Tier 2 / PI/ Secured | 2015-2016 | $8,000 |
+| Green Adaptive Travel Behaviors of Drivers in Low-Energy Urban Development | UTM PAS / PI/ Secured | 2014-2015 | $8,000 |
+| Adaptive Energy Behaviors: Design for Sustainable Energy Efficiency Behaviour in Cooling Indoor Environment of Office Building in Tropical Regions | UTM GUP Tier 2 / Co-PI/ Secured | 2015-2016 | $8,000 |
+| Sustainable Energy Efficient: Energy Intensity of Users Satisfaction from Energy Behavior in Building Design | UTM PAS / Co-PI/ Secured | 2014-2015 | $8,000 |
+| Subtotal | | | $124,500 |
+| D. Sustainability Assessment & Standards | | | |
+| Malaysian Green Highway Index | MOHE and LLM Malaysia / RA | 2011-2015 | $150,000 |
+| Sustainable Flood Resistant Housing Development in Malaysia: Towards Development of Building Assessment Tool | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $19,500 |
+| Innovative Design and Technology for Sustainable Post-Disaster Settlement | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $18,925 |
+| Assessment Model for Technological Labeling of Sustainable Affordable Housing | MOHE Malaysia / Co-PI/ Secured | 2016-2017 | $12,500 |
+| Effect of Asymmetrical Street Aspect Ratios in Micro-Climate in Hot Humid Region | UTM GUP Tier 1 / Co-PI/ Secured | 2013-2015 | $12,500 |
+| Subtotal | | | $213,425 |
+| E. Applied Materials & Technology Development | | | |
+| Development of Bio-Material for Strengthening Reinforced Concrete Structure | MOSTI Malaysia / Co-PI/ Secured | 2013-2015 | $67,500 |
+| Innovative Construction of Floating Light-Weight Affordable House Designed for Flood Resistant | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $17,350 |
+| Development of Cooling Storage Wall with Application of Nanophase Change Material (PCM) Suitable for Housing Development in Malaysia | UTM GUP Tier 1 / Co-PI/ Secured | 2014-2016 | $12,500 |
+| Short Term Performance of Waterproof Concrete Admixture Using Crystalline Nanomaterial | UTM GUP Tier 1 / Co-PI/ Secured | 2016-2017 | $12,500 |
+| Subtotal | | | $109,850 |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Total | | | $4,431,050 |
+
+## Research themes
+
+Each symbol represents one paper. Select a theme to see its publications.
+
+### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
+
+Digital transformation, AI-era data centers, drones and 3D reconstruction for construction performance.
+
+**17**
+
+### [Decision Analysis and Multi-Criteria Methods for Strategic Choice](https://arezoushafaghat.github.io/publications.html#theme-B)
+
+Multi-criteria methods (AHP, ANP, GGDM, global sensitivity analysis) for strategic and design choices.
+
+**16**
+
+### [Behavioral Research on Choice, Adoption, and User Satisfaction](https://arezoushafaghat.github.io/publications.html#theme-C)
+
+How people adopt, choose and live with technology: user satisfaction, travel behavior, walkability.
+
+**18**
+
+### [Sustainability Strategy, ESG, and Corporate Responsibility](https://arezoushafaghat.github.io/publications.html#theme-D)
+
+Sustainability assessment, ESG and responsibility in buildings, streets and neighborhoods.
+
+**14**
+
+### [Innovation Commercialization, University–Industry Collaboration, and Technology Transfer](https://arezoushafaghat.github.io/publications.html#theme-E)
+
+University–industry collaboration and the commercialization of academic research.
+
+**2**
+
+### [Applied Materials and Process Innovation (R&D Portfolio)](https://arezoushafaghat.github.io/publications.html#theme-F)
+
+Applied materials and process innovation: self-healing concrete, nanomaterials, microalgae.
+
+**16**
+
+### [Conference Papers](https://arezoushafaghat.github.io/publications.html#theme-G)
+
+Conference papers.
+
+**6**
 
 ## Figures from the papers
 
@@ -1783,7 +1788,7 @@ Papers by research theme and scale of study, for the 89 papers in my CV
 | Conference papers | 0 | 1 | 3 | 2 | 0 | 0 | 6 |
 | Total | 10 | 3 | 21 | 35 | 9 | 11 | 89 |
 
-Papers in each research field, as the Research projects page groups them. A paper can belong to more than one field, and the counts by theme and scale cover the papers in my CV.
+Papers in each research field, as the [Project portfolio](https://arezoushafaghat.github.io/projects.html) groups them. A paper can belong to more than one field, and the counts by theme and scale cover the papers in my CV.
 
 | Research field | Papers | Themes | Scales |
 | --- | --- | --- | --- |
@@ -1828,78 +1833,78 @@ Showing 97 of 97 publications
 
 ## AI-Era Digital Transformation, Emerging Technologies, and Operation Performance
 
-1. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery. Buildings, 16(11), 2284. [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284) Published by MDPI. First author Editor’s Choice Cited by 6 [Project · AI data centers](https://arezoushafaghat.github.io/research.html#site-data-centers)
-2. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework. Sustainability, 18(14), 7362. [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362) Published by MDPI. First author Cited by 1 [Project · Data-center waste heat](https://arezoushafaghat.github.io/research.html#site-waste-heat)
-3. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index. Buildings, 16(14), 2884. [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884) Published by MDPI. First author [Project · AI data centers](https://arezoushafaghat.github.io/research.html#site-data-centers)
-4. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty. Buildings, 16(15), 2961. [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961) Published by MDPI. First author [Project · Whole-life carbon, cost and circularity](https://arezoushafaghat.github.io/research.html#site-whole-life-carbon)
-5. 2026 Shafaghat, A., Klimenko, M., Hu, D., & Keyvanfar, A. (2026). The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing. Buildings, 16(14), 2813. [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813) Published by MDPI. First author Cited by 5 [Project · The household cost of AI infrastructure](https://arezoushafaghat.github.io/research.html#site-household-costs)
-6. 2022 Shafaghat A, Keyvanfar A, 2022, Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks, Renewable & Sustainable Energy Reviews. 167. [doi:10.1016/j.rser.2022.112647](https://doi.org/10.1016/j.rser.2022.112647) Published by Elsevier. First author Q1 Cited by 98 [Project · Dynamic façades](https://arezoushafaghat.github.io/research.html#site-dynamic-facades)
-7. 2022 Keyvanfar A, Shafaghat A, 2022, Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review, Civil Engineering and Architecture, in press. Corresponding author [Project · Dynamic façades](https://arezoushafaghat.github.io/research.html#site-dynamic-facades)
-8. 2022 Keyvanfar, A., Shafaghat, A., & Awanghamat, M. A. (2022). Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring. International Journal of Civil Engineering, 20(4), 363-388. [doi:10.1007/s40999-021-00665-1](https://doi.org/10.1007/s40999-021-00665-1) Published by Springer Nature. Corresponding author Cited by 29 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/research.html#site-utm-eco-home)
-9. 2022 Keyvanfar, A., Shafaghat, A., & Rosley, M. S. (2022). Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping. International Journal of Architectural Computing, 1-23. [doi:10.1177/14780771211066876](https://doi.org/10.1177/14780771211066876) Published by SAGE Publishing. Corresponding author Q2 Cited by 19 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/research.html#site-utm-eco-home)
-10. 2022 Keyvanfar, A., & Shafaghat, A. (2022). Emerging Dimensions of Unmanned Aerial Vehicle's (UAV) 3D Reconstruction Modeling and Photogrammetry in Architecture and Construction Management. ACE: Arquitectura, Ciudad y Entorno.16(48), 10492. [doi:10.5821/ace.16.48.10492](https://doi.org/10.5821/ace.16.48.10492) Published by UPC BarcelonaTech. Corresponding author Cited by 15 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/research.html#site-utm-eco-home)
+1. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery. Buildings, 16(11), 2284. [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284) Published by MDPI. First author Editor’s Choice Cited by 6 [Project · AI data centers](https://arezoushafaghat.github.io/projects.html#site-data-centers)
+2. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework. Sustainability, 18(14), 7362. [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362) Published by MDPI. First author Cited by 1 [Project · Data-center waste heat](https://arezoushafaghat.github.io/projects.html#site-waste-heat)
+3. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index. Buildings, 16(14), 2884. [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884) Published by MDPI. First author [Project · AI data centers](https://arezoushafaghat.github.io/projects.html#site-data-centers)
+4. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty. Buildings, 16(15), 2961. [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961) Published by MDPI. First author [Project · Whole-life carbon, cost and circularity](https://arezoushafaghat.github.io/projects.html#site-whole-life-carbon)
+5. 2026 Shafaghat, A., Klimenko, M., Hu, D., & Keyvanfar, A. (2026). The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing. Buildings, 16(14), 2813. [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813) Published by MDPI. First author Cited by 5 [Project · The household cost of AI infrastructure](https://arezoushafaghat.github.io/projects.html#site-household-costs)
+6. 2022 Shafaghat A, Keyvanfar A, 2022, Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks, Renewable & Sustainable Energy Reviews. 167. [doi:10.1016/j.rser.2022.112647](https://doi.org/10.1016/j.rser.2022.112647) Published by Elsevier. First author Q1 Cited by 98 [Project · Dynamic façades](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades)
+7. 2022 Keyvanfar A, Shafaghat A, 2022, Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review, Civil Engineering and Architecture, in press. Corresponding author [Project · Dynamic façades](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades)
+8. 2022 Keyvanfar, A., Shafaghat, A., & Awanghamat, M. A. (2022). Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring. International Journal of Civil Engineering, 20(4), 363-388. [doi:10.1007/s40999-021-00665-1](https://doi.org/10.1007/s40999-021-00665-1) Published by Springer Nature. Corresponding author Cited by 29 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
+9. 2022 Keyvanfar, A., Shafaghat, A., & Rosley, M. S. (2022). Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping. International Journal of Architectural Computing, 1-23. [doi:10.1177/14780771211066876](https://doi.org/10.1177/14780771211066876) Published by SAGE Publishing. Corresponding author Q2 Cited by 19 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
+10. 2022 Keyvanfar, A., & Shafaghat, A. (2022). Emerging Dimensions of Unmanned Aerial Vehicle's (UAV) 3D Reconstruction Modeling and Photogrammetry in Architecture and Construction Management. ACE: Arquitectura, Ciudad y Entorno.16(48), 10492. [doi:10.5821/ace.16.48.10492](https://doi.org/10.5821/ace.16.48.10492) Published by UPC BarcelonaTech. Corresponding author Cited by 15 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
 11. 2017 Nurul Hidayah Muslim, Mohamad Ibrahim Mohamed, Zulkarnaini Mat Amin, Arezou Shafaghat, Ali Keyvanfar, Mohammad Ismail, 2017, Ground Penetrating Radar's (GPR) Imaging and Applications to Pavement Structural Assessment: A Case of Malaysia, Archives Of Transport, 42(2), 39-51. [doi:10.5604/01.3001.0010.0526](https://doi.org/10.5604/01.3001.0010.0526) Corresponding author Q2 Cited by 5
 12. 2017 Nurul Hidayah Muslim, Mohamad Ibrahim Mohamed, Zulkarnaini Mat Amin, Arezou Shafaghat, Ali Keyvanfar, Mohammad Ismail, 2017, Pavement Structural Assessment Using Automated Tools: A Comparative Study, 2016, Malaysian Journal of Civil Engineering, 29(1):119-142. [doi:10.11113/mjce.v29.15688](https://doi.org/10.11113/mjce.v29.15688) Published by UTM Press. Corresponding author Cited by 2
-13. 2015 Muhammad NZ, Keyvanfar A, Majid MZ, Shafaghat A, Magana AM, Lawan H, Balubaid, 2015, Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach, Jurnal Teknologi. 25;74(4). [doi:10.11113/jt.v74.4614](https://doi.org/10.11113/jt.v74.4614) Published by UTM Press. Co-author Q3 Cited by 7 [Project · Cost and change orders](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders)
-14. 2015 Muhammad NZ, Keyvanfar A, Majid MZ, Shafaghat A, Magana AM, Dankaka NS. 2015, Causes of Variation Order in Building and Civil Engineering Projects in Nigeria. Jurnal Teknologi. 23, 77(16). [doi:10.11113/jt.v77.6404](https://doi.org/10.11113/jt.v77.6404) Published by UTM Press. Co-author Q3 Cited by 33 [Project · Cost and change orders](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders)
-15. 2015 Norhazren Izatie Mohd, Kherun Nita Ali, Arezou Shafaghat, 2015, Construction Player's Perception of Training Approach using Serious Game –a Pilot Study, Jurnal Teknologi, 77(16), 137-143. [doi:10.11113/jt.v77.6410](https://doi.org/10.11113/jt.v77.6410) Published by UTM Press. Co-author Q3 Cited by 6 [Project · Safety training games](https://arezoushafaghat.github.io/research.html#site-safety-training-games)
+13. 2015 Muhammad NZ, Keyvanfar A, Majid MZ, Shafaghat A, Magana AM, Lawan H, Balubaid, 2015, Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach, Jurnal Teknologi. 25;74(4). [doi:10.11113/jt.v74.4614](https://doi.org/10.11113/jt.v74.4614) Published by UTM Press. Co-author Q3 Cited by 7 [Project · Cost and change orders](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders)
+14. 2015 Muhammad NZ, Keyvanfar A, Majid MZ, Shafaghat A, Magana AM, Dankaka NS. 2015, Causes of Variation Order in Building and Civil Engineering Projects in Nigeria. Jurnal Teknologi. 23, 77(16). [doi:10.11113/jt.v77.6404](https://doi.org/10.11113/jt.v77.6404) Published by UTM Press. Co-author Q3 Cited by 33 [Project · Cost and change orders](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders)
+15. 2015 Norhazren Izatie Mohd, Kherun Nita Ali, Arezou Shafaghat, 2015, Construction Player's Perception of Training Approach using Serious Game –a Pilot Study, Jurnal Teknologi, 77(16), 137-143. [doi:10.11113/jt.v77.6410](https://doi.org/10.11113/jt.v77.6410) Published by UTM Press. Co-author Q3 Cited by 6 [Project · Safety training games](https://arezoushafaghat.github.io/projects.html#site-safety-training-games)
 16. 2014 Shafaghat, Arezou, Ali Keyvanfar, Wan Zahran Zakaria, Mohd Zaimi Abd Majid, Hasanuddin Lamit, Kherun Nita Ali KN, Mohd Hamdan Ahmad, and Syed Ahmad Iskandar Ariffin, 2014, Investigation of Future Building Performance Factors towards Energy Efficient Travel Plan in Regional Development. Jurnal Teknologi 70 ( 7). [doi:10.11113/jt.v70.3582](https://doi.org/10.11113/jt.v70.3582) Published by UTM Press. First author Q3 Cited by 6
-17. 2012 Muhd Zaimi Abd Majid, Wan Zahran Zakaria, Hasannudin Bin Lamit, Ali Keyvanfar, Arezou Shafaghat, and Erman Surya Bakti, 2012, Construction Information Systems for Executive Management in Monitoring Work Progress, Advanced Science Letters, (15):169-171. [doi:10.1166/asl.2012.4096](https://doi.org/10.1166/asl.2012.4096) Published by American Scientific Publishers. Co-author Q3 Cited by 24 [Project · Progress monitoring for executives](https://arezoushafaghat.github.io/research.html#site-progress-monitoring)
+17. 2012 Muhd Zaimi Abd Majid, Wan Zahran Zakaria, Hasannudin Bin Lamit, Ali Keyvanfar, Arezou Shafaghat, and Erman Surya Bakti, 2012, Construction Information Systems for Executive Management in Monitoring Work Progress, Advanced Science Letters, (15):169-171. [doi:10.1166/asl.2012.4096](https://doi.org/10.1166/asl.2012.4096) Published by American Scientific Publishers. Co-author Q3 Cited by 24 [Project · Progress monitoring for executives](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring)
 
 ## Decision Analysis and Multi-Criteria Methods for Strategic Choice
 
-1. 2022 Shafaghat, A., Ferwati, M.S., Keyvanfar, A., 2022, COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model: Applying Global Sensitivity Analysis (GSA) and Adaptability Analysis Methods, Sustainability, 14(17), 10940. [doi:10.3390/su141710940](https://doi.org/10.3390/su141710940) Published by MDPI. First author Q1 Cited by 1 [Project · Al Wakrah Corniche](https://arezoushafaghat.github.io/research.html#site-al-wakrah)
-2. 2022 Shafaghat, A., Keyvanfar, A., Ket, C.W., 2022, A Decision Support Tool for Evaluating the Wildlife Corridor Design and Conservation Performance using Analytic Network Process (ANP), Journal for Nature Conservation, 70, 126280. [doi:10.1016/j.jnc.2022.126280](https://doi.org/10.1016/j.jnc.2022.126280) Published by Elsevier. First author Q1 Cited by 15 [Project · Red Earth overpass, Banff](https://arezoushafaghat.github.io/research.html#site-red-earth-overpass)
-3. 2022 Keyvanfar, A., Shafaghat, A., Lieana Rosli, N.A., 2022, A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning Environments, ASCE Journal of Urban Planning and Development, 148. ASCE Journal of Urban Planning and Development. [doi:10.1061/(asce)up.1943-5444.0000864](https://doi.org/10.1061/(asce)up.1943-5444.0000864) Published by ASCE. Corresponding author Q1 Cited by 7 [Project · 21 Balançoires, Montréal](https://arezoushafaghat.github.io/research.html#site-musical-swings)
-4. 2021 Keyvanfar, A., Shafaghat, A., Ismail, N., Mohamad, S., & Ahmad, H. (2021). Multifunctional Retention Pond for Stormwater Management: A Decision-Support Model using Analytical Network Process (ANP) and Global Sensitivity Analysis (GSA). Ecological Indicators, 124, 107317. [doi:10.1016/j.ecolind.2020.107317](https://doi.org/10.1016/j.ecolind.2020.107317) Published by Elsevier. Corresponding author Q1 Cited by 45 [Project · Boneyard Creek, Champaign](https://arezoushafaghat.github.io/research.html#site-boneyard-creek)
+1. 2022 Shafaghat, A., Ferwati, M.S., Keyvanfar, A., 2022, COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model: Applying Global Sensitivity Analysis (GSA) and Adaptability Analysis Methods, Sustainability, 14(17), 10940. [doi:10.3390/su141710940](https://doi.org/10.3390/su141710940) Published by MDPI. First author Q1 Cited by 1 [Project · Al Wakrah Corniche](https://arezoushafaghat.github.io/projects.html#site-al-wakrah)
+2. 2022 Shafaghat, A., Keyvanfar, A., Ket, C.W., 2022, A Decision Support Tool for Evaluating the Wildlife Corridor Design and Conservation Performance using Analytic Network Process (ANP), Journal for Nature Conservation, 70, 126280. [doi:10.1016/j.jnc.2022.126280](https://doi.org/10.1016/j.jnc.2022.126280) Published by Elsevier. First author Q1 Cited by 15 [Project · Red Earth overpass, Banff](https://arezoushafaghat.github.io/projects.html#site-red-earth-overpass)
+3. 2022 Keyvanfar, A., Shafaghat, A., Lieana Rosli, N.A., 2022, A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning Environments, ASCE Journal of Urban Planning and Development, 148. ASCE Journal of Urban Planning and Development. [doi:10.1061/(asce)up.1943-5444.0000864](https://doi.org/10.1061/(asce)up.1943-5444.0000864) Published by ASCE. Corresponding author Q1 Cited by 7 [Project · 21 Balançoires, Montréal](https://arezoushafaghat.github.io/projects.html#site-musical-swings)
+4. 2021 Keyvanfar, A., Shafaghat, A., Ismail, N., Mohamad, S., & Ahmad, H. (2021). Multifunctional Retention Pond for Stormwater Management: A Decision-Support Model using Analytical Network Process (ANP) and Global Sensitivity Analysis (GSA). Ecological Indicators, 124, 107317. [doi:10.1016/j.ecolind.2020.107317](https://doi.org/10.1016/j.ecolind.2020.107317) Published by Elsevier. Corresponding author Q1 Cited by 45 [Project · Boneyard Creek, Champaign](https://arezoushafaghat.github.io/projects.html#site-boneyard-creek)
 5. 2021 Ferwati, M. S., Keyvanfar, A., Shafaghat, A., & Ferwati, O. (2021). A Quality Assessment Directory for Evaluating Multi-Functional Public Spaces. Rigas Tehniskas Universitates Zinatniskie Raksti, Architecture and Urban Planning.,17 (1), 136-151. [doi:10.2478/aup-2021-0013](https://doi.org/10.2478/aup-2021-0013) Published by De Gruyter. Corresponding author Cited by 24
-6. 2019 Arezou Shafaghat, Ooi Jin Ying, Ali Keyvanfar, Amir Jamshidnezhad, M. Salim Ferwati, Hamidah Ahmad, Sapura Mohamad, Majid Khorami, 2019, A Treatment Wetland Park Assessment Model for Evaluating Urban Ecosystem Stability using Analytical Hierarchy Process (AHP), Journal of Environmental Treatment Techniques, 7(1), 96-106. First author Q4 Cited by 21 [Project · Putrajaya Wetland Park](https://arezoushafaghat.github.io/research.html#site-putrajaya-wetland)
+6. 2019 Arezou Shafaghat, Ooi Jin Ying, Ali Keyvanfar, Amir Jamshidnezhad, M. Salim Ferwati, Hamidah Ahmad, Sapura Mohamad, Majid Khorami, 2019, A Treatment Wetland Park Assessment Model for Evaluating Urban Ecosystem Stability using Analytical Hierarchy Process (AHP), Journal of Environmental Treatment Techniques, 7(1), 96-106. First author Q4 Cited by 21 [Project · Putrajaya Wetland Park](https://arezoushafaghat.github.io/projects.html#site-putrajaya-wetland)
 7. 2018 A. Keyvanfar, M. Khorami, Nelson Eduardo Avilés Díaz, A. Shafaghat, et al., 2018, Development of Loop Destructive Network Analysis, IIOAB journal, 9(3), 14-17. Co-author Q3 Cited by 1
-8. 2018 Ali Keyvanfar, Arezou Shafaghat, Sapura Mohamad, Mu'azu Mohammed Abdullahi, Hamidah Ahmad, Nurul Hidayah Mohd Derus, Majid Khorami, 2018, A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists, Sustainability 10, 215, 1-23; [doi:10.3390/su10020215](https://doi.org/10.3390/su10020215). Published by MDPI. Second author Q2 Cited by 63 [Project · Tanjung Emas, Muar](https://arezoushafaghat.github.io/research.html#site-muar)
-9. 2018 Ali Keyvanfar, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method, Scientific Journal of Silesian University of Technology. Series Transport, 100, 45-68. ISSN: 0209-3324. DOI: <https://doi.org/10.20858/sjsutst.2018.100.5>. Published by Silesian University of Technology. Corresponding author Q1 Cited by 6 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/research.html#site-taman-universiti)
+8. 2018 Ali Keyvanfar, Arezou Shafaghat, Sapura Mohamad, Mu'azu Mohammed Abdullahi, Hamidah Ahmad, Nurul Hidayah Mohd Derus, Majid Khorami, 2018, A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists, Sustainability 10, 215, 1-23; [doi:10.3390/su10020215](https://doi.org/10.3390/su10020215). Published by MDPI. Second author Q2 Cited by 63 [Project · Tanjung Emas, Muar](https://arezoushafaghat.github.io/projects.html#site-muar)
+9. 2018 Ali Keyvanfar, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method, Scientific Journal of Silesian University of Technology. Series Transport, 100, 45-68. ISSN: 0209-3324. DOI: <https://doi.org/10.20858/sjsutst.2018.100.5>. Published by Silesian University of Technology. Corresponding author Q1 Cited by 6 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/projects.html#site-taman-universiti)
 10. 2017 Arezou Shafaghat, Ali Keyvanfar, 2017, A Sustainable Urban Farming Index Assessment Model for Evaluating Food Productivity Applying Multi-Criteria Decision-Making Methods, Agriculture, Ecosystems & Environment. Under review. First author Q1 Cited by 9
 11. 2017 Ali Keyvanfar, Arezou Shafaghat, 2017, A Sustainable Waterfront Revitalization Index for Tourism Attraction in Heritage Cities using Analytical Hierarchy Process (AHP), Sustainability - 10, 215. Published by MDPI. Second author Q2 Cited by 63
 12. 2017 Elahe Anjomshoaa, Hasanuddin Bin Lamit, Arezou Shafaghat, Tareef Hayat Khan, Sharifah Salwa Bt Syed Mahdzar, 2017, Accessibility Measurement Techniques in Urban Studies: a Comprehensive Review, Journal of Biodiversity and Environmental Sciences (JBES), 10 (6), 92-106. Co-author Q4 Cited by 17
 13. 2015 Ali Keyvanfar, Muhd Zaimi Abd Majid, Arezou Shafaghat, Hasanuddin Lamit, Amirreza Talaiekhozan, Mohd Warid Hussin, Chew Tin Lee, Rosli Bin Mohamad Zin, Mohamad Ali Fulazzaky, 2015, Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete, Journal of Desalination and Water Treatment, 52 (19-21), 3594-3599. [doi:10.1080/19443994.2013.854107](https://doi.org/10.1080/19443994.2013.854107) Published by Taylor & Francis. Co-author Q2 Cited by 21
 14. 2013 H. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, A. Shafaghat, Mohd Hamdan Bin Ahmad, and T. A. Malik, 2013, Grounded Group Decision Making (GGDM) Model, Advanced Science Letters, 19(10):3077-3080. [doi:10.1166/asl.2013.5065](https://doi.org/10.1166/asl.2013.5065) Published by American Scientific Publishers. Corresponding author Q3 Cited by 32
 15. 2012 Hasannudin Bin Lamit, Muhd Zaimi Abd. Majid, Arezou Shafaghat, Ali Keyvanfar, Tassaduq Abbas Malik, 2012, Sidewalk Design Decision Support Tool: To Measure Built Environment Variables Influencing Resident Walking Behaviour, OIDA International Journal of Sustainable Development, 4(1), 27-34. Co-author Q4 Cited by 10
-16. 2019 Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit, Majid Khorami, An Urban River Park Restoration Assessment Model using Analytical Network Process (ANP), Journal of Environmental Treatment Techniques, 7(1), 107-117. First author Q4 Cited by 10 [Project · Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/research.html#site-bishan-park)
+16. 2019 Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit, Majid Khorami, An Urban River Park Restoration Assessment Model using Analytical Network Process (ANP), Journal of Environmental Treatment Techniques, 7(1), 107-117. First author Q4 Cited by 10 [Project · Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/projects.html#site-bishan-park)
 
 ## Behavioral Research on Choice, Adoption, and User Satisfaction
 
-1. 2022 Ali Keyvanfar, Arezou Shafaghat, Muhd Zaimi Abd Majid, 2022, Adaptive Behavior Satisfaction Index (ABSI) Framework for Assessing Energy Efficient Building Indoor Environment: Applying Kano Model, International Journal of Civil Engineering,. [doi:10.1007/s40999-022-00744-x](https://doi.org/10.1007/s40999-022-00744-x) Published by Springer Nature. Corresponding author Q1 Cited by 4 [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior)
-2. 2020 Ferwati, M.S., Salman Wadi, R, Ferwati, O., Keyvanfar, A., Shafaghat, A. 2020, Emerging Factors Shaping Identity of Indigenous Urbanism Concurrently Adopting Modernity in Qatar: The Application of Diffusion Theory. ACE: Architecture, City and Environment, 14(42), 8362 . [doi:10.5821/ace.14.42.8362](https://doi.org/10.5821/ace.14.42.8362) Published by UPC BarcelonaTech. Corresponding author Q2 Cited by 8 [Project · Souq Waqif and Msheireb, Doha](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif)
-3. 2018 Ali Keyvanfar, M. Salim Ferwati, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) Method, Sustainability,10, 1035, 1-33; [doi: 10.3390/su10041035](https://doi.org/10.3390/su10041035). Published by MDPI. Corresponding author Q2 Cited by 44 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/research.html#site-taman-universiti)
+1. 2022 Ali Keyvanfar, Arezou Shafaghat, Muhd Zaimi Abd Majid, 2022, Adaptive Behavior Satisfaction Index (ABSI) Framework for Assessing Energy Efficient Building Indoor Environment: Applying Kano Model, International Journal of Civil Engineering,. [doi:10.1007/s40999-022-00744-x](https://doi.org/10.1007/s40999-022-00744-x) Published by Springer Nature. Corresponding author Q1 Cited by 4 [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior)
+2. 2020 Ferwati, M.S., Salman Wadi, R, Ferwati, O., Keyvanfar, A., Shafaghat, A. 2020, Emerging Factors Shaping Identity of Indigenous Urbanism Concurrently Adopting Modernity in Qatar: The Application of Diffusion Theory. ACE: Architecture, City and Environment, 14(42), 8362 . [doi:10.5821/ace.14.42.8362](https://doi.org/10.5821/ace.14.42.8362) Published by UPC BarcelonaTech. Corresponding author Q2 Cited by 8 [Project · Souq Waqif and Msheireb, Doha](https://arezoushafaghat.github.io/projects.html#site-doha-souq-waqif)
+3. 2018 Ali Keyvanfar, M. Salim Ferwati, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) Method, Sustainability,10, 1035, 1-33; [doi: 10.3390/su10041035](https://doi.org/10.3390/su10041035). Published by MDPI. Corresponding author Q2 Cited by 44 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/projects.html#site-taman-universiti)
 4. 2018 Nurul Hidayah Muslim, Ali Keyvanfar, Arezou Shafaghat, Mu'azu Mohammed Abdullahi, Majid Khorami, 2018, Green Driver: Travel Behaviors Revisited on Fuel Saving and Less Emission, Sustainability,10(2), 325; [doi:10.3390/su10020325](https://doi.org/10.3390/su10020325). Published by MDPI. Corresponding author Q2 Cited by 42
 5. 2018 Nurul Hidayah Muslim, Ali Keyvanfar, Arezou Shafaghat, Mohammad Ismail, 2018, Green Driver: Driving Behaviors Revisited on Safety, Archives of Transport, 47(3), 49-78. [doi:10.5604/01.3001.0012.6507](https://doi.org/10.5604/01.3001.0012.6507) Corresponding author Q2 Cited by 14
 6. 2018 Ali Keyvanfar, Arezou Shafaghat, Nasiru Mohammed Zakaria, M. Salim Ferwati, 2018, Driving Behaviour and Sustainable Mobility—Policies and Approaches Revisited, Sustainability, 10, 1152. [doi:10.3390/su10041152](https://doi.org/10.3390/su10041152). Published by MDPI. Second author Q2 Cited by 77
 7. 2017 Mohammad Salim Ferwati, Arezou Shafaghat, Ali Keyvanfar, 2017, Path Cyclability Assessment Index Model Using Decision Tree Making Method: A Case of Doha-Qatar, Malaysian Journal of Civil Engineering, 29(2), 120-141. [doi:10.11113/mjce.v29.15700](https://doi.org/10.11113/mjce.v29.15700) Published by UTM Press. Second author Cited by 2
-8. 2016 Shafaghat A, Keyvanfar A, Majid MZ, Lamit H, Ahmad MH, Ferwati MS, Ghoshal SK, 2016, Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building Design, Renewable & Sustainable Energy Reviews. 31; 57:250-9. [doi:10.1016/j.rser.2015.12.133](https://doi.org/10.1016/j.rser.2015.12.133) Published by Elsevier. First author Q1 Cited by 28 [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior)
+8. 2016 Shafaghat A, Keyvanfar A, Majid MZ, Lamit H, Ahmad MH, Ferwati MS, Ghoshal SK, 2016, Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building Design, Renewable & Sustainable Energy Reviews. 31; 57:250-9. [doi:10.1016/j.rser.2015.12.133](https://doi.org/10.1016/j.rser.2015.12.133) Published by Elsevier. First author Q1 Cited by 28 [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior)
 9. 2016 Arezou Shafaghat, Ali Keyvanfar, Nurul Hidayah Binti Muslim, 2016, Drivers' Adaptive Travel Behaviors towards Green Transportation Development: A Critical Review, Archives Of Transport, 38(2): 49-70. [doi:10.5604/08669546.1218793](https://doi.org/10.5604/08669546.1218793) First author Q4 Cited by 21
-10. 2015 Arezou Shafaghat, Ali Keyvanfar, Mohamed Salim Ferwati, and Tooran Alizadeh, 2015, Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office Design, Sustainable Cities and Society 19, 151-164. [doi:10.1016/j.scs.2015.08.001](https://doi.org/10.1016/j.scs.2015.08.001) Published by Elsevier. First author Q1 Cited by 72 [Project · Open-plan offices](https://arezoushafaghat.github.io/research.html#site-open-plan-offices)
+10. 2015 Arezou Shafaghat, Ali Keyvanfar, Mohamed Salim Ferwati, and Tooran Alizadeh, 2015, Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office Design, Sustainable Cities and Society 19, 151-164. [doi:10.1016/j.scs.2015.08.001](https://doi.org/10.1016/j.scs.2015.08.001) Published by Elsevier. First author Q1 Cited by 72 [Project · Open-plan offices](https://arezoushafaghat.github.io/projects.html#site-open-plan-offices)
 11. 2015 MS Ferwati, A Shafaghat, 2015, Pragmatic Probe: Preference and Satisfaction with Built Environment, Jurnal Teknologi, 74 (4), 125-134. [doi:10.11113/jt.v74.4620](https://doi.org/10.11113/jt.v74.4620) Published by UTM Press. Corresponding author Q3 Cited by 1
-12. 2014 Ali Keyvanfar, Arezou Shafaghat, Muhd Zaimi Abd Majid, Hasanuddin Bin Lamit, Mohd Warid Hussin, Kherun Nita Binti Ali, and Alshahri Dhafer Saad, 2014, User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting Environment, Renewable and Sustainable Energy Reviews, 39:277-293. [doi:10.1016/j.rser.2014.07.094](https://doi.org/10.1016/j.rser.2014.07.094) Published by Elsevier. Corresponding author Q1 Cited by 132 [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior)
-13. 2014 Keyvanfar, Ali, Arezou Shafaghat, Mohd Zaimi Abd Majid, Hasanuddin Lamit, and Kherun Nita Ali, 2014, Correlation Study on User Satisfaction from Adaptive Behavior and Energy Consumption in Office Buildings, Jurnal Teknologi 70(7). [doi:10.11113/jt.v70.3584](https://doi.org/10.11113/jt.v70.3584) Published by UTM Press. Second author Q3 Cited by 33 [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior)
-14. 2014 Shafaghat, Arezou, Ali Keyvanfar, Hasanuddin Lamit, Seyed Ali Mousavi, and Mohd Zaimi Abd Majid, 2014, Open Plan Office Design Features Affecting Staff's Health and Well-Being Status, Jurnal Teknologi 70(7). [doi:10.11113/jt.v70.3583](https://doi.org/10.11113/jt.v70.3583) Published by UTM Press. First author Q3 Cited by 60 [Project · Open-plan offices](https://arezoushafaghat.github.io/research.html#site-open-plan-offices)
+12. 2014 Ali Keyvanfar, Arezou Shafaghat, Muhd Zaimi Abd Majid, Hasanuddin Bin Lamit, Mohd Warid Hussin, Kherun Nita Binti Ali, and Alshahri Dhafer Saad, 2014, User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting Environment, Renewable and Sustainable Energy Reviews, 39:277-293. [doi:10.1016/j.rser.2014.07.094](https://doi.org/10.1016/j.rser.2014.07.094) Published by Elsevier. Corresponding author Q1 Cited by 132 [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior)
+13. 2014 Keyvanfar, Ali, Arezou Shafaghat, Mohd Zaimi Abd Majid, Hasanuddin Lamit, and Kherun Nita Ali, 2014, Correlation Study on User Satisfaction from Adaptive Behavior and Energy Consumption in Office Buildings, Jurnal Teknologi 70(7). [doi:10.11113/jt.v70.3584](https://doi.org/10.11113/jt.v70.3584) Published by UTM Press. Second author Q3 Cited by 33 [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior)
+14. 2014 Shafaghat, Arezou, Ali Keyvanfar, Hasanuddin Lamit, Seyed Ali Mousavi, and Mohd Zaimi Abd Majid, 2014, Open Plan Office Design Features Affecting Staff's Health and Well-Being Status, Jurnal Teknologi 70(7). [doi:10.11113/jt.v70.3583](https://doi.org/10.11113/jt.v70.3583) Published by UTM Press. First author Q3 Cited by 60 [Project · Open-plan offices](https://arezoushafaghat.github.io/projects.html#site-open-plan-offices)
 15. 2014 Mohammad Mir Ghasemi, Hasanuddin Lamit, Arezou Shafaghat, 2014, The Association Between Riverscape and Place Attachment in Historical Cities in Malaysia, Jurnal Teknologi, 70(7), 147-154. [doi:10.11113/jt.v70.3603](https://doi.org/10.11113/jt.v70.3603) Published by UTM Press. Corresponding author Q3 Cited by 22
 16. 2013 H. B. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, Mohd Hamdan Bin Ahmad, and T. A. Malik, 2013, The Path Walkability Index (PAWDEX) Model: To Measure Built Environment Variables Influencing Residents' Walking Behavior, Advanced Science Letters,19(10):3017-3020. [doi:10.1166/asl.2013.5066](https://doi.org/10.1166/asl.2013.5066) Published by American Scientific Publishers. Corresponding author Q3 Cited by 28
-17. 2013 H. B. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, Mohd Hamdan Ahmad, T. A. Malik, Rosli Zin, and Mohammadreza Yadollahi, 2013, Application of the Path Walkability Index (PAWDEX) Model: A Case Study of Retail Walking Pattern Recognition in Taman University Skudai, Johor, Malaysia, Advanced Science Letters, 19(10):3021-3024. [doi:10.1166/asl.2013.5067](https://doi.org/10.1166/asl.2013.5067) Published by American Scientific Publishers. Corresponding author Q3 Cited by 20 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/research.html#site-taman-universiti)
-18. 2012 M. Z. Abd. Majid, H. Lamit, A. Keyvanfar, Arezou Shafaghat, 2012, Conceptual Intelligent Building (IB) Design Framework to Improve the Level of User Comfort towards Sustainable Energy Efficient Strategies: Proposal Validation, International Journal of Sustainable Development, 4(1), 11-18. Co-author Q4 Cited by 12 [Project · Building form and energy](https://arezoushafaghat.github.io/research.html#site-building-form-energy)
+17. 2013 H. B. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, Mohd Hamdan Ahmad, T. A. Malik, Rosli Zin, and Mohammadreza Yadollahi, 2013, Application of the Path Walkability Index (PAWDEX) Model: A Case Study of Retail Walking Pattern Recognition in Taman University Skudai, Johor, Malaysia, Advanced Science Letters, 19(10):3021-3024. [doi:10.1166/asl.2013.5067](https://doi.org/10.1166/asl.2013.5067) Published by American Scientific Publishers. Corresponding author Q3 Cited by 20 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/projects.html#site-taman-universiti)
+18. 2012 M. Z. Abd. Majid, H. Lamit, A. Keyvanfar, Arezou Shafaghat, 2012, Conceptual Intelligent Building (IB) Design Framework to Improve the Level of User Comfort towards Sustainable Energy Efficient Strategies: Proposal Validation, International Journal of Sustainable Development, 4(1), 11-18. Co-author Q4 Cited by 12 [Project · Building form and energy](https://arezoushafaghat.github.io/projects.html#site-building-form-energy)
 
 ## Sustainability Strategy, ESG, and Corporate Responsibility
 
-1. 2021 Keyvanfar, A., Shafaghat, A., Ya'acob Roslan, A. (2021). Sustainable Post-Disaster Settlement (SPS) Assessment Model for Evaluating Performance of Construction Management in Post-Flood Risk-Reduction and Recovery. Journal of Sustainability Science and Management, 16(5), 174-199. [doi:10.46754/jssm.2021.07.013](https://doi.org/10.46754/jssm.2021.07.013) Published by Penerbit UMT. Corresponding author Cited by 5 [Project · Post-flood settlements](https://arezoushafaghat.github.io/research.html#site-post-flood-settlements)
+1. 2021 Keyvanfar, A., Shafaghat, A., Ya'acob Roslan, A. (2021). Sustainable Post-Disaster Settlement (SPS) Assessment Model for Evaluating Performance of Construction Management in Post-Flood Risk-Reduction and Recovery. Journal of Sustainability Science and Management, 16(5), 174-199. [doi:10.46754/jssm.2021.07.013](https://doi.org/10.46754/jssm.2021.07.013) Published by Penerbit UMT. Corresponding author Cited by 5 [Project · Post-flood settlements](https://arezoushafaghat.github.io/projects.html#site-post-flood-settlements)
 2. 2020 El-Ekhteyar, E., Ferwati, M. S., Ferwati, O., Keyvanfar, A., Shafaghat, A, 2020, Street Geometry and Orientation Analysis of Urban Canyons and Urban Heat Island: A Simulation Study of Doha, Qatar, Spatium, under review. Corresponding author Q4
 3. 2019 M Salim Ferwati, Maryam AlSuwaidi, Arezou Shafaghat, Ali Keyvanfar, 2019, Employing Biomimicry in Urban Metamorphosis Seeking for Sustainability: Case Studies, ACE: Architecture, City, Environment, 14 (40), 132-162. [doi:10.5821/ace.14.40.6460](https://doi.org/10.5821/ace.14.40.6460) Published by UPC BarcelonaTech. Co-author Q2 Cited by 13
 4. 2019 M. Salim Ferwati, Mahmoud Al Saeed, Arezou Shafaghat, Ali Keyvanfar, 2019, Qatar Sustainability Assessment System (QSAS)-Neighborhood Development (ND) Assessment Model: Coupling Green Urban Planning and Green Building Design, Journal of Building Engineering 22, 171–180. [doi:10.1016/j.jobe.2018.12.006](https://doi.org/10.1016/j.jobe.2018.12.006) Published by Elsevier. Corresponding author Q2 Cited by 81
-5. 2018 A. Keyvanfar, M. Khorami, Carmen González Moya, A. Shafaghat, et al. 2018, Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood, IIOAB journal, 9(3), 9-13. Co-author Q3 Cited by 7 [Project · Post-flood settlements](https://arezoushafaghat.github.io/research.html#site-post-flood-settlements)
+5. 2018 A. Keyvanfar, M. Khorami, Carmen González Moya, A. Shafaghat, et al. 2018, Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood, IIOAB journal, 9(3), 9-13. Co-author Q3 Cited by 7 [Project · Post-flood settlements](https://arezoushafaghat.github.io/projects.html#site-post-flood-settlements)
 6. 2016 Arezou Shafaghat, Ali Keyvanfar, Golnoosh Manteghi, and Hasanuddin Lamit, 2016, Environmental-Conscious Factors Affecting Street Microclimate and Individuals' Respiratory Health in Tropical Coastal Cities, Sustainable Cities and Society 21, 35-50. [doi:10.1016/j.scs.2015.11.001](https://doi.org/10.1016/j.scs.2015.11.001) Published by Elsevier. First author Q1 Cited by 40
 7. 2016 Arezou Shafaghat, Golnoosh Manteghi, Hasanuddin Lamit, Kei Saito, Dilshan Remaz Ossen, Ali Keyvanfar, 2016, Street Geometry Factors Influence Urban Microclimate in Tropical Coastal Cities: A Review, Journal of Environmental and Climate Technologies, 17(1)61-75. [doi:10.1515/rtuect-2016-0006](https://doi.org/10.1515/rtuect-2016-0006) Published by De Gruyter. First author Q3 Cited by 83
 8. 2016 Arezou Shafaghat, Mohammad MirGhasemi, Hasanuddin Bin Lamit, Ali Keyvanfar, 2016, Sustainable Riverscape Preservation Strategy Framework Using Goal-Oriented Method: Case of Historical Heritage Cities in Malaysia, International Journal of Sustainable Built Environment- 2017. 5(1): 143-152. [doi:10.1016/j.ijsbe.2017.03.003](https://doi.org/10.1016/j.ijsbe.2017.03.003) Published by Elsevier. First author Q3 Cited by 35
 9. 2015 Muhd Zaimi Abd Majid, Yao Bigah, Ali Keyvanfar, Arezou Shafaghat, Jahangir Mirza, Hesam Kamyab, 2015, Controlling Stormwater Runoff Pollution Best Practices of Green Highway Developments, Journal of Environmental Treatment Techniques, 3(4), 170172. Corresponding author Q4 Cited by 3
 10. 2015 Muhd Zaimi Abd Majid, Yao Bigah, Ali Keyvanfar, Arezou Shafaghat, Jahangir Mirza, Hesam Kamyab, 2015, Green Highway Development Features to Control Stormwater Runoff Pollution, Journal of Environmental Treatment Techniques, 3(4), 173175. Co-author Q4 Cited by 7
 11. 2015 S Taslim, DM Parapari, A Shafaghat, 2015, Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry Cities, Jurnal Teknologi 74 (4), 119-124. [doi:10.11113/jt.v74.4619](https://doi.org/10.11113/jt.v74.4619) Published by UTM Press. Corresponding author Q3 Cited by 76
-12. 2015 Atefeh Mohammadpour, Mohammad Mottahedi, Shideh Shams Amiri, Somayeh Asadi, David Riley, Arezou Shafaghat, 2015, Parametric Analysis of Building Elements on Building Energy Use, Jurnal Teknologi, 74 (4), 79–83. [doi:10.11113/jt.v74.4613](https://doi.org/10.11113/jt.v74.4613) Published by UTM Press. Co-author Q3 Cited by 15 [Project · Building form and energy](https://arezoushafaghat.github.io/research.html#site-building-form-energy)
+12. 2015 Atefeh Mohammadpour, Mohammad Mottahedi, Shideh Shams Amiri, Somayeh Asadi, David Riley, Arezou Shafaghat, 2015, Parametric Analysis of Building Elements on Building Energy Use, Jurnal Teknologi, 74 (4), 79–83. [doi:10.11113/jt.v74.4613](https://doi.org/10.11113/jt.v74.4613) Published by UTM Press. Co-author Q3 Cited by 15 [Project · Building form and energy](https://arezoushafaghat.github.io/projects.html#site-building-form-energy)
 13. 2012 Mohd Hamdan Ahmad, T. A. Malik, H. Lamit, A. Keyvanfar, A. Shafaghat, 2012, A Social Sustainable Assessment Model for Mosque Development in Malaysia, OIDA International Journal of Sustainable Development, 4(9), 29-34. Co-author Q4 Cited by 10
 14. 2012 M. Z. Abd. Majid, H. Lamit, A. Keyvanfar, Arezou Shafaghat, 2012, A Proposal for Prototype Package of Green Affordable Home: Using Fast Track Wall System, International Journal of Sustainable Development, 3(12), 107-116. Co-author Q4
 
@@ -1918,7 +1923,7 @@ Showing 97 of 97 publications
 6. 2016 Mostafa Rezazadeh Shirdar, Mohammad Mahdi Taheri, Hossein Moradifard, Ali Keyvanfar, Arezou Shafaghat, Tolou Shokuhfar, Sudin Izman, 2016, Hydroxyapatite-Titania Nanotube Composite as a Coating Layer on Co-Cr- Based Implants: Mechanical and Electrochemical Optimization, Ceramics International, 42(6):6942-54. [doi:10.1016/j.ceramint.2016.01.080](https://doi.org/10.1016/j.ceramint.2016.01.080) Published by Elsevier. Co-author Q1 Cited by 30
 7. 2016 Hesam Kamyab, Mohd Fadhil Md Din, Seyed Ehsan Hosseini, Sib Krishna Ghoshal, Veeramuthu Ashokkumar, Ali Keyvanfar, Arezou Shafaghat, Chew Tin Lee, Ali asghar Bavafa, Muhd Zaimi Abd Majid, 2016, Optimum Lipid Production using Agro Industrial Wastewater Treated Microalgae as Biofuel Substrate, Clean Technologies and Environmental Policy, 18( 8), 2513-2523. [doi:10.1007/s10098-016-1212-1](https://doi.org/10.1007/s10098-016-1212-1) Published by Springer Nature. Co-author Q1 Cited by 73
 8. 2016 Nor Hasanah Abdul Shukor Lim, Mostafa Samadi, **Arezou Shafegat**, Nur Farhayu Ariffn, Ali Keyvanfar, Abdul Rahman Mohd. Sam, 2016, Effect of Homogenous Ceramic Waste on Drying Shrinkage of Mortar, Journal of Environmental Treatment Techniques, 4 (4), 149-152. Co-author Q4
-9. 2016 Ali Keyvanfar, Arezou Shafaghat, Nor Hasanah Abdul Shukor, Mostafa Samadi, 2016, Multifunctional Concrete Material: Construction Management Point of View, Journal of Environmental Treatment Techniques, 4 (4), 153-155. Corresponding author Q4 Cited by 1 [Project · Cost and change orders](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders)
+9. 2016 Ali Keyvanfar, Arezou Shafaghat, Nor Hasanah Abdul Shukor, Mostafa Samadi, 2016, Multifunctional Concrete Material: Construction Management Point of View, Journal of Environmental Treatment Techniques, 4 (4), 153-155. Corresponding author Q4 Cited by 1 [Project · Cost and change orders](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders)
 10. 2015 Kamyab H, Din MF, Keyvanfar A, Majid MZ, Talaiekhozani A, Shafaghat A, Lee CT, Shiun LJ, Ismail HH. , 2015, Efficiency of Microalgae Chlamydomonas on the Removal of Pollutants from Palm Oil Mill Effluent (POME). Energy Procedia.31; 75:2400-8. [doi:10.1016/j.egypro.2015.07.190](https://doi.org/10.1016/j.egypro.2015.07.190) Published by Elsevier. Co-author Cited by 158
 11. 2015 Muhammad, Nasiru Zakari, Ali Keyvanfar, Muhd Zaimi Abd Majid, Arezou Shafaghat, and Jahangir Mirza, 2015, Waterproof Performance of Concrete: A Critical Review on Implemented Approaches. Construction and Building Materials, 101, 80-90. [doi:10.1016/j.conbuildmat.2015.10.048](https://doi.org/10.1016/j.conbuildmat.2015.10.048) Published by Elsevier. Co-author Q1 Cited by 285
 12. 2015 Kamyab, Hesam, Mohd Fadhil Md Din, Chew Tin Lee, Ali Keyvanfar, Arezou Shafaghat, Muhd Zaimi Abd Majid, Mohanadoss Ponraj, and Thian Xiao Yun, 2015, Lipid Production by Microalgae Chlorella Pyrenoidosa Cultivated in Palm Oil Mill Effluent (POME) using Hybrid Photo Bioreactor (HPBR). Desalination and Water Treatment, 55(13), 3737-3749. [doi:10.1080/19443994.2014.957943](https://doi.org/10.1080/19443994.2014.957943) Published by Taylor & Francis. Co-author Q2 Cited by 57
@@ -1929,11 +1934,11 @@ Showing 97 of 97 publications
 
 ## Conference Papers
 
-1. 2023 Arezou Shafaghat, Ali Keyvanfar, Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review, Global Energy Meet (GEM) 2023, March 06 to 08, Boston, MA. USA. First author [Project · Dynamic façades](https://arezoushafaghat.github.io/research.html#site-dynamic-facades)
-2. 2016 M. Salim Ferwati, Arezou Shafaghat, Ali Keyvanfar, Information Technology (IT) Impacts to Contemporary Urban Construction and Development, 2016, Proceeding of 11th International Seminar on Civil Engineering Research - The 1st International Symposium on Expertise Engineering Design (SEPKA-ISEED'16). Second author [Project · Progress monitoring for executives](https://arezoushafaghat.github.io/research.html#site-progress-monitoring)
-3. 2014 A. Keyvanfar, A. Shafaghat, M. Z. Abd Majid, H. Lamit, Kherun Nita Ali, and Mohd Warid Hussin, 2014, Environment Adaptive Behaviors as User Satisfaction Assessment Criteria for Energy Efficient Cooling System Design, Proceeding of International initiative for sustainable built environment–Net zero built environment 2014 symposium University Florida. Second author [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior)
-4. 2013 M. Z. Abd. Majid, H. Lamit, Wan Zahran Zakaria, A. Keyvanfar, and Arezou Shafaghat, 2013, Executive Information Site Management System for Monitoring Project Performance: System Requirement Study, OIDA International Journal of Sustainable Development, 3(3), 11-24. Co-author Cited by 20 [Project · Progress monitoring for executives](https://arezoushafaghat.github.io/research.html#site-progress-monitoring)
-5. 2013 Muhd Zaimi Abdul Majid, Mohd Hamdan Ahmad, Ali Keyvanfar, Arezou Shafaghat, 2013, The Need for Benchmarking User's Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication, First Asia Future Conference, Bangkok, Thailand. Co-author [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior)
+1. 2023 Arezou Shafaghat, Ali Keyvanfar, Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review, Global Energy Meet (GEM) 2023, March 06 to 08, Boston, MA. USA. First author [Project · Dynamic façades](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades)
+2. 2016 M. Salim Ferwati, Arezou Shafaghat, Ali Keyvanfar, Information Technology (IT) Impacts to Contemporary Urban Construction and Development, 2016, Proceeding of 11th International Seminar on Civil Engineering Research - The 1st International Symposium on Expertise Engineering Design (SEPKA-ISEED'16). Second author [Project · Progress monitoring for executives](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring)
+3. 2014 A. Keyvanfar, A. Shafaghat, M. Z. Abd Majid, H. Lamit, Kherun Nita Ali, and Mohd Warid Hussin, 2014, Environment Adaptive Behaviors as User Satisfaction Assessment Criteria for Energy Efficient Cooling System Design, Proceeding of International initiative for sustainable built environment–Net zero built environment 2014 symposium University Florida. Second author [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior)
+4. 2013 M. Z. Abd. Majid, H. Lamit, Wan Zahran Zakaria, A. Keyvanfar, and Arezou Shafaghat, 2013, Executive Information Site Management System for Monitoring Project Performance: System Requirement Study, OIDA International Journal of Sustainable Development, 3(3), 11-24. Co-author Cited by 20 [Project · Progress monitoring for executives](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring)
+5. 2013 Muhd Zaimi Abdul Majid, Mohd Hamdan Ahmad, Ali Keyvanfar, Arezou Shafaghat, 2013, The Need for Benchmarking User's Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication, First Asia Future Conference, Bangkok, Thailand. Co-author [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior)
 6. 2013 A. Shafaghat, A. Jamshidnejad, A. Keyvanfar, M. Z. Abd Majid, H. Lamit, Mohd Hamdan Ahmad, Mohd Warid Hussin, Syed Ahmad Iskandar Bin Syed Ariffin, 2013, Investigation on Future Building Performance Factors towards Energy Efficient Travel Plan in Regional Development, First Asia Future Conference, Bangkok, Thailand. First author Cited by 6
 
 ## Also on Google Scholar: further papers, a monograph and theses
@@ -1942,7 +1947,7 @@ These eight items appear on my Google Scholar profile but not in my CV’s list.
 
 1. 2025 Muhammad, N.Z., Abd Majid, M.Z., Keyvanfar, A., Shafaghat, A., McCaffer, R., et al., 2025, Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon, Buildings, 15(13), 2227. [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227) Published by MDPI. Co-author Cited by 4
 2. 2024 Shafaghat, A., Jonaidi, M., Lee, H., Chin, C.A., Keyvanfar, A., 2024, Progressive Insights in Use of Machine Learning to Support Student Engagement Diversity: The XYZ EduOwl Chatbot, ASEE 2024 Southeast Section Conference, 1–16. [doi:10.18260/1-2--45554](https://doi.org/10.18260/1-2--45554) Published by ASEE. First author Cited by 1
-3. 2023 Shafaghat, A., Keyvanfar, A., Rosli, N.A.L., 2023, Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban Plaza, Architecture and Urban Planning, 19(1), 17–28. [doi:10.2478/aup-2023-0002](https://doi.org/10.2478/aup-2023-0002) Published by De Gruyter. First author Cited by 3 [Project · VivoCity plaza, Singapore](https://arezoushafaghat.github.io/research.html#site-vivocity)
+3. 2023 Shafaghat, A., Keyvanfar, A., Rosli, N.A.L., 2023, Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban Plaza, Architecture and Urban Planning, 19(1), 17–28. [doi:10.2478/aup-2023-0002](https://doi.org/10.2478/aup-2023-0002) Published by De Gruyter. First author Cited by 3 [Project · VivoCity plaza, Singapore](https://arezoushafaghat.github.io/projects.html#site-vivocity)
 4. 2015 Hazini, S., Hashim, M., Rokni, K., Shafaghat, A., 2015, Identifying the Optimum Locations for Food Industries in Qaemshahr, Iran, Using GIS and Image Processing Techniques, Jurnal Teknologi, 74(4), 153–158. [doi:10.11113/jt.v74.4623](https://doi.org/10.11113/jt.v74.4623) Published by UTM Press. Co-author Cited by 3
 5. 2015 Parapari, D.M., Taslim, S., Shafaghat, A., 2015, Feasibility Assessment of the Implementation of Solar and Wind Energy Technologies in the Current Context of Iran. Case Study: Kerman, Jurnal Teknologi, 74(4), 177–181. [doi:10.11113/jt.v74.4626](https://doi.org/10.11113/jt.v74.4626) Published by UTM Press. Co-author Cited by 1
 6. 2014 Talaiekhozan, A., Keyvanfar, A., Andalib, R., Shafaghat, A., Abd Majid, M.Z., et al., 2014, A Novel Taxonomy on Self-Healing Concrete Research Development, CMRG internal monograph, Universiti Teknologi Malaysia. Co-author
@@ -1962,7 +1967,7 @@ These eight items appear on my Google Scholar profile but not in my CV’s list.
 
 ## Other writing
 
-1. 2025 How Can MBAs Shape the Future of Sustainable Architecture? Short monograph, Ray C. Anderson Center for Sustainable Business, Scheller College of Business, Georgia Institute of Technology, January 17, 2025. Written after a tour of the Kendeda Building for Innovative Sustainable Design. [scheller.gatech.edu](https://www.scheller.gatech.edu/news/ray-c-anderson-center-for-sustainable-business/how-can-mbas-shape-the-future-of-sustainable-architecture.html) [Featured · Construction business administration](https://arezoushafaghat.github.io/research.html#site-mba-monograph)
+1. 2025 How Can MBAs Shape the Future of Sustainable Architecture? Short monograph, Ray C. Anderson Center for Sustainable Business, Scheller College of Business, Georgia Institute of Technology, January 17, 2025. Written after a tour of the Kendeda Building for Innovative Sustainable Design. [scheller.gatech.edu](https://www.scheller.gatech.edu/news/ray-c-anderson-center-for-sustainable-business/how-can-mbas-shape-the-future-of-sustainable-architecture.html) [Featured · Construction business administration](https://arezoushafaghat.github.io/projects.html#site-mba-monograph)
 2. 2005 Principles and Fundamentals of Perspective (اصول و مبانی پرسپکتیو). Persian translation of John Montague’s *Basic Perspective Drawing*, with Kourosh Mahmoudi. Shahrab; third edition 2005–06, fifth printing 2018; 252 pages; ISBN 978-964-314-218-6. Also published as *Principles and Fundamentals of Perspective and Rendering in Architecture*.
 
 Publisher logos are trademarks of their owners and show where each paper was published.
@@ -2120,7 +2125,7 @@ The IUPD Playground Analyst is an AI service we built to evaluate playgrounds fo
 
 The analysis compares the playgrounds on criteria such as sensory-friendly equipment, quiet zones, safety and security, visual supports, a predictable layout and inclusive play equipment, with dot plots, radar charts, a correlation matrix and a similarity network.
 
-I presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so this page shows where the study took place, not how each playground scored. It is one of my [case-study places](https://arezoushafaghat.github.io/research.html#places).
+I presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so this page shows where the study took place, not how each playground scored. It is one of my [case-study places](https://arezoushafaghat.github.io/projects.html#places).
 
 Atlanta · Interactive models
 
@@ -2208,7 +2213,7 @@ A neighborhood playground in West End Park, at 1111 Oak Street SW.
 
 [Explore the model of West End Park](https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html)
 
-[Back to playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)[Other case studies](https://arezoushafaghat.github.io/research.html#site-atlanta-playgrounds)
+[Back to playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)[Other case studies](https://arezoushafaghat.github.io/projects.html#site-atlanta-playgrounds)
 
 ## About the models
 
@@ -2761,7 +2766,7 @@ Research prototype for low-carbon concrete. Explore the design and the checks it
 
 [Read about the prototype](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
-[Research on game-based safety training](https://arezoushafaghat.github.io/research.html#site-safety-training-games)
+[Research on game-based safety training](https://arezoushafaghat.github.io/projects.html#site-safety-training-games)
 
 ## AI in the classroom
 
@@ -2922,7 +2927,7 @@ I use robust multi-objective optimization, stochastic modeling, exergy-economic 
 
 [Explore the papers in Figure 1](https://arezoushafaghat.github.io/research.html#stream)
 
-Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)[Data-center waste heat](https://arezoushafaghat.github.io/research.html#site-waste-heat)[The household cost of AI infrastructure](https://arezoushafaghat.github.io/research.html#site-household-costs)
+Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)[Data-center waste heat](https://arezoushafaghat.github.io/projects.html#site-waste-heat)[The household cost of AI infrastructure](https://arezoushafaghat.github.io/projects.html#site-household-costs)
 
 13 papers in the stream: 5 published in 2026, 8 under review one symbol = one paper; an outlined symbol is under review
 
@@ -3011,7 +3016,7 @@ Scroll or select a scale
 
 # Al Wakrah Corniche: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Al Wakrah Corniche, where a COVID-19-adapted corniche street design model was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -3033,7 +3038,7 @@ Her COVID-19-adapted multi-functional corniche street design (Ca-MCSD) assessmen
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Sustainability, 2022](https://arezoushafaghat.github.io/publications.html#pub-19)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Sustainability, 2022](https://arezoushafaghat.github.io/publications.html#pub-19)
 
 ### What is illustrative
 
@@ -3122,7 +3127,7 @@ Shafaghat, A., Ferwati, S., & Keyvanfar, A. (2022). COVID-19-adapted multi-funct
 
 # All Children’s Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-all-childrens.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-all-childrens.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of All Children’s Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3141,7 +3146,7 @@ Interactive Pocket City model of All Children’s Playground in Atlanta, one of 
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3164,7 +3169,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Atlantic Station Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-atlantic-station.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-atlantic-station.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Atlantic Station Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3182,7 +3187,7 @@ Interactive Pocket City model of Atlantic Station Playground in Atlanta, one of 
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3205,7 +3210,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Chastain Park Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-chastain-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-chastain-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Chastain Park Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3223,7 +3228,7 @@ Interactive Pocket City model of Chastain Park Playground in Atlanta, one of ten
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3246,7 +3251,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Historic Fourth Ward Park Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Historic Fourth Ward Park Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3266,7 +3271,7 @@ Interactive Pocket City model of Historic Fourth Ward Park Playground in Atlanta
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3289,7 +3294,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Mayor’s Grove Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mayors-grove.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mayors-grove.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Mayor’s Grove Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3308,7 +3313,7 @@ Interactive Pocket City model of Mayor’s Grove Playground in Atlanta, one of t
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3331,7 +3336,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Memorial Park Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-memorial-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-memorial-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Memorial Park Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3350,7 +3355,7 @@ Interactive Pocket City model of Memorial Park Playground in Atlanta, one of ten
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3373,7 +3378,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Dr. Martin Luther King Jr. Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mlk.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mlk.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Dr. Martin Luther King Jr. Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3391,7 +3396,7 @@ Interactive Pocket City model of Dr. Martin Luther King Jr. Playground in Atlant
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3414,7 +3419,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Noguchi Playscape, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-noguchi-playscape.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-noguchi-playscape.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Noguchi Playscape in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3433,7 +3438,7 @@ Interactive Pocket City model of Noguchi Playscape in Atlanta, one of ten playgr
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3456,7 +3461,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Poncey-Highland Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-poncey-highland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-poncey-highland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Poncey-Highland Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3474,7 +3479,7 @@ Interactive Pocket City model of Poncey-Highland Playground in Atlanta, one of t
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3497,7 +3502,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # West End Park, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of West End Park in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
 
@@ -3515,7 +3520,7 @@ Interactive Pocket City model of West End Park in Atlanta, one of ten playground
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/research.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3538,7 +3543,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Bishan–Ang Mo Kio Park: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Bishan–Ang Mo Kio Park, where the Urban River Park Restoration assessment model was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -3560,7 +3565,7 @@ Her Urban River Park Restoration (URPR) assessment model, built with the Analyti
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [J. Environ. Treat. Tech., 2019](https://arezoushafaghat.github.io/publications.html#pub-24)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [J. Environ. Treat. Tech., 2019](https://arezoushafaghat.github.io/publications.html#pub-24)
 
 ### The river
 
@@ -3681,7 +3686,7 @@ Shafaghat, A., Kiu, S. J., Keyvanfar, A., Jamshidnezhad, A., Lamit, H., & Khoram
 
 # Boneyard Creek, Champaign: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Boneyard Creek, Champaign, where the Urban Retention Pond Index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -3703,7 +3708,7 @@ Her Urban Retention Pond Index (URPI), a decision-support model built with the A
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Ecological Indicators, 2021](https://arezoushafaghat.github.io/publications.html#pub-18)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Ecological Indicators, 2021](https://arezoushafaghat.github.io/publications.html#pub-18)
 
 ### Boneyard Creek
 
@@ -3824,7 +3829,7 @@ Keyvanfar, A., Shafaghat, A., Ismail, N., Mohamad, S., & Ahmad, H. (2021). Multi
 
 # Souq Waqif and Msheireb, Doha: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Souq Waqif and Msheireb in Doha, two of the four districts in Dr. Arezou Shafaghat’s study of how Qatar’s architecture keeps its identity while adopting modernity. Map data from OpenStreetMap.
 
@@ -3848,7 +3853,7 @@ Her study of identity in Doha surveyed four districts: Pearl-Qatar, Souq Waqif, 
 
 ### On her website
 
-One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Building architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-40)
+One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Building architecture projects](https://arezoushafaghat.github.io/projects.html#site-doha-souq-waqif) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-40)
 
 ### Souq Waqif
 
@@ -3939,7 +3944,7 @@ Figures from Ferwati et al. (2020), ACE: Architecture, City and Environment, ope
 
 - [Read the paper](https://doi.org/10.5821/ace.14.42.8362)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-40)
-- [Building architecture projects](https://arezoushafaghat.github.io/research.html#site-doha-souq-waqif)
+- [Building architecture projects](https://arezoushafaghat.github.io/projects.html#site-doha-souq-waqif)
 
 ### Cite
 
@@ -3950,7 +3955,7 @@ Ferwati, M. S., Salman Wadi, R., Ferwati, O., Keyvanfar, A., & Shafaghat, A. (20
 
 # Tanjung Emas, Muar: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Tanjung Emas, Muar, where the Sustainable Waterfront Revitalization index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -3972,7 +3977,7 @@ Her Sustainable Waterfront Revitalization (SWR) index, a decision tool for attra
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27)
 
 ### Tanjung Emas
 
@@ -4091,7 +4096,7 @@ Keyvanfar, A., Shafaghat, A., Mohamad, S., Abdullahi, M. M., Ahmad, H., Mohd Der
 
 # 21 Balançoires, Montréal: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of 21 Balançoires, Montréal, where the Children-Oriented Urban Plaza design toolkit was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -4113,7 +4118,7 @@ Her Children-Oriented Urban Plaza (COUP) design toolkit was validated through a 
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [ASCE J. Urban Plann. Dev., 2022](https://arezoushafaghat.github.io/publications.html#pub-21)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [ASCE J. Urban Plann. Dev., 2022](https://arezoushafaghat.github.io/publications.html#pub-21)
 
 ### 21 Balançoires
 
@@ -4175,7 +4180,7 @@ Keyvanfar, A., Shafaghat, A., & Rosli, N. A. L. (2022). A decision support toolk
 
 # Putrajaya Wetland Park: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Putrajaya Wetland Park, where the Urban Wetland Park index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -4197,7 +4202,7 @@ Her Urban Wetland Park (UWP) index, built with the Analytical Hierarchy Process,
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [J. Environ. Treat. Tech., 2019](https://arezoushafaghat.github.io/publications.html#pub-23)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [J. Environ. Treat. Tech., 2019](https://arezoushafaghat.github.io/publications.html#pub-23)
 
 ### What is illustrative
 
@@ -4302,7 +4307,7 @@ Shafaghat, A., Ooi, J. Y., Keyvanfar, A., Jamshidnezhad, A., Ferwati, M. S., Ahm
 
 # Red Earth overpass, Banff: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Red Earth overpass, Banff, where the Wildlife Corridor Design and Conservation index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -4324,7 +4329,7 @@ Her Wildlife Corridor Design and Conservation (WCDC) index, built with the Analy
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Journal for Nature Conservation, 2022](https://arezoushafaghat.github.io/publications.html#pub-20)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Journal for Nature Conservation, 2022](https://arezoushafaghat.github.io/publications.html#pub-20)
 
 ### Banff's crossings
 
@@ -4388,7 +4393,7 @@ Shafaghat, A., Keyvanfar, A., & Ket, C. W. (2022). A decision support tool for e
 
 # Taman Universiti, Skudai: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of Taman Universiti, Skudai, where walkability models was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -4411,7 +4416,7 @@ Two of her papers use this neighborhood. The Path Walkability Assessment index s
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-49) · [Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44) · [Sci. J. Silesian Univ. Technol., 2018](https://arezoushafaghat.github.io/publications.html#pub-30)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-49) · [Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44) · [Sci. J. Silesian Univ. Technol., 2018](https://arezoushafaghat.github.io/publications.html#pub-30)
 
 ### Shop lots and the mall
 
@@ -4504,7 +4509,7 @@ Keyvanfar, A., Ferwati, M. S., Shafaghat, A., & Lamit, H. (2018). A path walkabi
 
 # UTM Eco-Home, Skudai: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of the UTM Eco-Home in Skudai, Malaysia, where Dr. Arezou Shafaghat’s drone studies photographed the east façade. Map data from OpenStreetMap.
 
@@ -4528,7 +4533,7 @@ Her drone studies used the UTM Eco-Home as their test building: 900 photos of it
 
 ### On her website
 
-One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
+One of eleven building architecture and construction management projects on Dr. Arezou Shafaghat’s website. [Construction management projects](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home) · [Publications](https://arezoushafaghat.github.io/publications.html#pub-11)
 
 ### Where it stands
 
@@ -4611,7 +4616,7 @@ _The two drone papers are published by Springer and SAGE and are not open access
 
 - [Read the paper](https://doi.org/10.1007/s40999-021-00665-1)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-11)
-- [Construction management projects](https://arezoushafaghat.github.io/research.html#site-utm-eco-home)
+- [Construction management projects](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
 
 ### Cite
 
@@ -4622,7 +4627,7 @@ Keyvanfar, A., Shafaghat, A., & Awanghamat, M. A. (2022). Optimization and traje
 
 # VivoCity plaza, Singapore: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive Pocket City model of VivoCity plaza, Singapore, where the Inclusive Urban Plaza Design toolkit was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -4645,7 +4650,7 @@ Her Inclusive Urban Plaza Design (IUPD) toolkit, a decision support tool for des
 
 ### On her website
 
-This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her research page shows the other eight. [All case-study places](https://arezoushafaghat.github.io/research.html#places) · [Architecture and Urban Planning, 2023](https://arezoushafaghat.github.io/publications.html#pub-203)
+This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested a decision-support model. Her project portfolio shows the other eight. [All case-study places](https://arezoushafaghat.github.io/projects.html#places) · [Architecture and Urban Planning, 2023](https://arezoushafaghat.github.io/publications.html#pub-203)
 
 ### What is illustrative
 
@@ -4757,7 +4762,7 @@ Shafaghat, A., Keyvanfar, A., & Rosli, N. A. L. (2023). Urban plaza as a school 
 
 # Adaptive behavior in offices: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of an office floor showing the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index (ABSI), from Dr. Arezou Shafaghat’s research.
 
@@ -4791,7 +4796,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4859,7 +4864,7 @@ Keyvanfar, A., Shafaghat, A., & Abd Majid, M. Z. (2022). Adaptive Behavior Satis
 
 # Building form and energy: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of H-shaped and rectangular commercial buildings in cold, mixed-humid and hot-humid climates, from a DOE-2 simulation study co-authored by Dr. Arezou Shafaghat.
 
@@ -4889,7 +4894,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -4949,7 +4954,7 @@ Mohammadpour, A., Mottahedi, M., Shams Amiri, S., Asadi, S., Riley, D., & Shafag
 
 # Cost and change orders: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a building site showing the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
 
@@ -4980,7 +4985,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -5059,7 +5064,7 @@ Muhammad, N. Z., Keyvanfar, A., Abd Majid, M. Z., Shafaghat, A., Magana, A. M., 
 
 # AI data centers: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a hyperscale data center campus showing the construction-phase choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
 
@@ -5093,7 +5098,7 @@ Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, open access under 
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -5189,7 +5194,7 @@ Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Designing data centers for demand
 
 # Dynamic façades: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from Dr. Arezou Shafaghat’s 2022 review in Renewable and Sustainable Energy Reviews.
 
@@ -5220,7 +5225,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -5283,7 +5288,7 @@ Shafaghat, A., & Keyvanfar, A. (2022). Dynamic façades design typologies, techn
 
 # Open-plan offices: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of an open-plan office floor showing the design features that help or harm staff, from Dr. Arezou Shafaghat’s research.
 
@@ -5313,7 +5318,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/research.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -5372,7 +5377,7 @@ Shafaghat, A., Keyvanfar, A., Ferwati, M. S., & Alizadeh, T. (2015). Enhancing s
 
 # Post-flood settlements: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a post-flood settlement and a construction site beside its neighbors, from Dr. Arezou Shafaghat’s research on construction management after disasters.
 
@@ -5402,7 +5407,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -5465,7 +5470,7 @@ Keyvanfar, A., Shafaghat, A., & Ya’acob Roslan, A. (2021). Sustainable post-di
 
 # Progress monitoring for executives: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a building site, its site meeting and the head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring construction progress.
 
@@ -5496,7 +5501,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
@@ -5555,7 +5560,7 @@ Abd Majid, M. Z., Zakaria, W. Z., Lamit, H., Keyvanfar, A., Shafaghat, A., & Bak
 
 # Safety training games: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-17.
+> Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 Interactive illustration of a construction safety course next to a building site, from Dr. Arezou Shafaghat’s co-authored study of serious games for safety training.
 
@@ -5584,7 +5589,7 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/research.html#site-safety-training-games) · [Publications](https://arezoushafaghat.github.io/publications.html)
+One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-safety-training-games) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
 ### Drawing
 
