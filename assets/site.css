@@ -1123,7 +1123,7 @@ html:has(.finder[open]) { overflow:hidden }
   .phead__in {padding:2.5rem var(--gut) 10.5rem}
   .phead .leads { gap:.45rem .89rem; margin-top:1.1rem }
   .phead .jump {font-size:.87rem}
-  .p-publications .page-landscape::before { display:none }
+  :is(.p-publications,.p-research) .page-landscape::before { display:none }
   .p-publications .phead__in {padding-bottom:1.65rem}
   .shelf {gap:.4rem .55rem;font-size:.83rem}
   .seg button,.seg button+button { font-size:.82rem; padding:.58rem .8rem }
