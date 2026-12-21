@@ -36,7 +36,8 @@ This file guides AI assistants and other automated readers through her website. 
 - Education: Executive MBA, Management of Technology (Georgia Institute of Technology); MicroMasters in Statistics and Data Science (MIT); Ph.D. in Planning and M.Sc. in Urban Design (University of Technology Malaysia); Bachelor of Architecture (Qazvin IAU University).
 - Research: the economics and strategy of AI-era digital infrastructure and data centers; sustainable construction and materials; urban design and planning; decision-making under uncertainty.
 - Patents: 8 filings, 2 international (WIPO-PCT, 2023) and 6 in Malaysia (2015-2016).
-- Citations: more than 3,000 on Google Scholar, h-index 28, i10-index 53 (December 2026).
+- Citations: more than 3,000 on Google Scholar, h-index 28, i10-index 53; Scopus lists 67 documents, 1,800 citations and an h-index of 22 (December 2026).
+- Sustainable Development Goals: Scopus maps her papers to 15 of the 17 UN goals, led by Goal 11, sustainable cities and communities (19 papers).
 - Profiles: [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en), [ORCID](https://orcid.org/0000-0002-6439-936X), [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000), [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/).
 - Contact: arezou.shafaghat@gmail.com
 - CV: [PDF]({base}files/Shafaghat_CV_December_2026.pdf)

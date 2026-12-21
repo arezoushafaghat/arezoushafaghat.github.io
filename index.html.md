@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
+> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 [![Portrait of Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
 **Research Scientist** Kennesaw State University](https://arezoushafaghat.github.io/about.html#profile)
@@ -98,7 +98,7 @@ Screens from the live platforms and slides from the A² data-ecosystem presentat
 
 ## In brief
 
-My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure.
+My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure. Scopus maps my papers to [15 of the 17 UN Sustainable Development Goals](https://arezoushafaghat.github.io/research.html#sdg), led by sustainable cities and communities.
 
 - **Research Scientist**, Department of Civil and Environmental Engineering, Kennesaw State University, Marietta, Georgia (2026–present)
 - **Sustain-X Scale Lab Fellow**, Scheller College of Business, Georgia Institute of Technology, Atlanta (2025–2026)

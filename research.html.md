@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-19.
+> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
 
 # Research projects
 
@@ -804,6 +804,16 @@ Funded research by program cluster. Roles and status as recorded in the CV. Thes
 
 Google Scholar, December 2026.
 
+Scopus indexes a narrower set of peer-reviewed sources. It lists 67 of my documents, cited 1,800 times by 1,532 documents, with an h-index of 22 and 97 co-authors.
+
+**47.2%** 17 of my 36 Scopus papers from 2016 to 2025 appeared in journals in the top 25% by CiteScore
+
+**33.3%** 12 of those 36 papers are among the top 25% most-cited documents worldwide
+
+**77.8%** of my Scopus papers were co-authored with researchers in other countries
+
+Scopus author profile, December 2026. The journal and citation shares cover my papers from 2016 to 2025.
+
 Researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. Engineering, materials science, environmental science and energy make up 70% of their subject areas.
 
 Citing documents by subject area
@@ -833,6 +843,42 @@ The following national and international agencies funded research that cites my 
 - Studies supported by agencies in Brazil (CAPES, CNPq), China (NSFC), Malaysia (MOSTI, MOHE) and Saudi Arabia
 
 [Google Scholar profile](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)   [Scopus author 55326539000](https://www.scopus.com/authid/detail.uri?authorId=55326539000)
+
+## Sustainable Development Goals
+
+Scopus maps my papers to 15 of the 17 UN Sustainable Development Goals. Sustainable cities and communities (Goal 11) leads with 19 papers, followed by responsible consumption and production (Goal 12, 15 papers) and affordable and clean energy (Goal 7, 14 papers). In 2026 I won the [SDG Super Educator award](https://arezoushafaghat.github.io/about.html#honors) of the Global Sustainability Awards, North America Chapter.
+
+Goal 11: Sustainable cities and communities 19 papers
+
+Goal 12: Responsible consumption and production 15 papers
+
+Goal 7: Affordable and clean energy 14 papers
+
+Goal 17: Partnerships for the goals 9 papers
+
+Goal 6: Clean water and sanitation 8 papers
+
+Goal 3: Good health and well-being 6 papers
+
+Goal 8: Decent work and economic growth 6 papers
+
+Goal 13: Climate action 6 papers
+
+Goal 9: Industry, innovation and infrastructure 4 papers
+
+Goal 4: Quality education 2 papers
+
+Goal 15: Life on land 2 papers
+
+Goal 1: No poverty 1 paper
+
+Goal 2: Zero hunger 1 paper
+
+Goal 10: Reduced inequalities 1 paper
+
+Goal 16: Peace, justice and strong institutions 1 paper
+
+One symbol = one paper. A paper can count toward more than one goal, so the rows add up to more than my 67 Scopus documents. Scopus maps none of my papers to Goal 5 (gender equality) or Goal 14 (life below water). Scopus author profile, December 2026.
 
 ## Figures from the papers
 
