@@ -206,7 +206,7 @@
       if(refocus)openNote.focus({preventScroll:true});
       openNote=null;
     }
-    function switchView(step){
+    function switchView(step,auto){
       if(gallery.classList.contains("studying"))return;
       collapseNote(false);
       scene=(scene+step+vistas.length)%vistas.length;
@@ -215,10 +215,46 @@
         v.classList.toggle("current",i===scene);
         v.setAttribute("aria-hidden",String(i!==scene));
       });
-      $(".scene-control span").textContent=vistas[scene].dataset.subject;
+      var name=$(".scene-control span");
+      name.setAttribute("aria-live",auto?"off":"polite");
+      name.textContent=vistas[scene].dataset.subject;
+      restart();
     }
-    $$(".scene-control button").forEach(function(button,i){
-      button.addEventListener("click",function(){switchView(i?1:-1);});
+    /* The scenes move on by themselves. They wait while a note or the drawing is open, while someone points at
+       or tabs into the controls, and while the picture is out of sight; the button stops them. The line under
+       the name is the timer, so what it shows is always the time left. */
+    var HOLD=7000, playButton=$(".scene-play"), bar=$(".scene-bar"), run=null, pointed=false, inView=true;
+    var stopped=matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function waits(){
+      var f=gallery.querySelector(":focus-visible");
+      return stopped||pointed||!inView||doc.hidden||!!openNote||gallery.classList.contains("studying")||!!(f&&f!==playButton);
+    }
+    function pace(){ if(run){ if(waits())run.pause(); else if(run.playState!=="running")run.play(); } }
+    function restart(){
+      if(!bar||!bar.animate)return;
+      if(run){run.onfinish=null;run.cancel();}
+      run=bar.animate([{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{duration:HOLD,fill:"forwards"});
+      run.onfinish=function(){switchView(1,true);};
+      pace();
+    }
+    function showPlay(){
+      playButton.classList.toggle("is-stopped",stopped);
+      playButton.setAttribute("aria-label",stopped?"Play the scenes":"Pause the scenes");
+    }
+    if(playButton){
+      playButton.addEventListener("click",function(){stopped=!stopped;showPlay();pace();});
+      $$(".point,.scene-control",gallery).forEach(function(n){
+        n.addEventListener("pointerenter",function(e){if(e.pointerType==="mouse"&&!playButton.contains(e.target)){pointed=true;pace();}});
+        n.addEventListener("pointerleave",function(){pointed=false;pace();});
+      });
+      ["focusin","focusout","click","keyup"].forEach(function(k){doc.addEventListener(k,function(){setTimeout(pace,0);});});
+      doc.addEventListener("visibilitychange",pace);
+      if("IntersectionObserver" in window)new IntersectionObserver(function(es){inView=es[es.length-1].isIntersecting;pace();},{threshold:.25}).observe(gallery);
+      showPlay();
+      restart();
+    }
+    $$(".scene-control [data-step]").forEach(function(button){
+      button.addEventListener("click",function(){switchView(+button.dataset.step);});
     });
     $$(".point button").forEach(function(button){
       button.addEventListener("click",function(){
@@ -238,7 +274,7 @@
     gallery.addEventListener("keydown",function(e){
       if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
         e.preventDefault();var n=e.key==="ArrowRight"?1:-1;
-        if(e.target.closest(".vista"))$(".scene-control button").focus({preventScroll:true});
+        if(e.target.closest(".vista"))$(".scene-control [data-step]").focus({preventScroll:true});
         switchView(n);
       }
     });

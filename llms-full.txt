@@ -1257,7 +1257,7 @@ How should designers optimize whole-life carbon, cost and circularity when carbo
 
    *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar.
 
-   [Robust multi-objective optimization](https://arezoushafaghat.github.io/research.html#m-optimization)[Figure 2](https://arezoushafaghat.github.io/research.html#plate-whole-life)
+   [Robust multi-objective optimization](https://arezoushafaghat.github.io/research.html#m-robust)[Figure 2](https://arezoushafaghat.github.io/research.html#plate-whole-life)
 2. [6](https://arezoushafaghat.github.io/research.html#marker-r6)
 
    How constraint proximity and migration shape boundary strategy in AI infrastructure
@@ -1269,14 +1269,14 @@ How should designers optimize whole-life carbon, cost and circularity when carbo
 
    Under review
 
-   [Monte Carlo simulation](https://arezoushafaghat.github.io/research.html#m-optimization)
+   [Monte Carlo simulation](https://arezoushafaghat.github.io/research.html#m-montecarlo)
 4. [13](https://arezoushafaghat.github.io/research.html#marker-r13)
 
    Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design
 
    Under review
 
-   [Game theory](https://arezoushafaghat.github.io/research.html#m-economics)
+   [Game theory](https://arezoushafaghat.github.io/research.html#m-game)
 
 ### Construction & delivery
 
@@ -1296,7 +1296,7 @@ Among 18 general contractors active in hyperscale work, process microfoundations
 
    *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article.
 
-   [fsQCA](https://arezoushafaghat.github.io/research.html#m-decisions)[Figures 5 and 6](https://arezoushafaghat.github.io/research.html#plate-fsqca-map)
+   [fsQCA](https://arezoushafaghat.github.io/research.html#m-fsqca)[Figures 5 and 6](https://arezoushafaghat.github.io/research.html#plate-fsqca-map)
 2. [3](https://arezoushafaghat.github.io/research.html#marker-r3)
 
    [Designing data centers for demand response through a construction-phase readiness index](https://doi.org/10.3390/buildings16142884)
@@ -1326,7 +1326,7 @@ Can waste heat pay for itself? I use exergy-economic analysis to examine how ada
 
    *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
 
-   [Exergy-economic analysis](https://arezoushafaghat.github.io/research.html#m-economics)[Figure 3](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
+   [Exergy-economic analysis](https://arezoushafaghat.github.io/research.html#m-exergy)[Figure 3](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
 2. [10](https://arezoushafaghat.github.io/research.html#marker-r10)
 
    Data centers and the transition to LEED v5: threshold fragility in sustainable operations
@@ -1338,7 +1338,7 @@ Can waste heat pay for itself? I use exergy-economic analysis to examine how ada
 
    Under review
 
-   [Stochastic modeling](https://arezoushafaghat.github.io/research.html#m-optimization)
+   [Stochastic modeling](https://arezoushafaghat.github.io/research.html#m-montecarlo)
 
 ### Markets & distribution
 
@@ -1374,25 +1374,83 @@ I draw on my doctoral training in multi-criteria decision modeling under uncerta
 
 ### Optimization under uncertainty
 
-- Robust multi-objective optimization[[4]](https://arezoushafaghat.github.io/research.html#s4)
-- Stochastic modeling and Monte Carlo simulation[[8]](https://arezoushafaghat.github.io/research.html#s8)[[11]](https://arezoushafaghat.github.io/research.html#s11)
+#### Robust multi-objective optimization
+
+Which design is still a good choice when prices and conditions drift from the plan?
+
+**94%** of weightings kept on-site renewables with a full circular-economy strategy as the robust choice, across 192 designs for a 30 MW data center.
+
+- [Paper 4: whole-life carbon, cost and circularity](https://arezoushafaghat.github.io/research.html#s4)
+- [Figure 2 in paper 4](https://arezoushafaghat.github.io/research.html#plate-whole-life)
+
+#### Stochastic modeling and Monte Carlo simulation
+
+What could a project really cost when every price in the plan is an estimate?
+
+Two papers under review work this way. One measures how concentrated data-center infrastructure is; the other models the total cost of owning a data center when workloads, hardware and energy prices keep changing.
+
+- [Paper 8: infrastructure concentration](https://arezoushafaghat.github.io/research.html#s8)
+- [Paper 11: total cost of ownership](https://arezoushafaghat.github.io/research.html#s11)
 
 ### Energy and market economics
 
-- Exergy-economic analysis[[2]](https://arezoushafaghat.github.io/research.html#s2)
-- Game-theoretic formulation[[13]](https://arezoushafaghat.github.io/research.html#s13)
+#### Exergy-economic analysis
+
+How much of the heat a data center throws away could still do useful work?
+
+**31–39%** of the waste heat’s exergy is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates.
+
+- [Paper 2: cascaded waste heat](https://arezoushafaghat.github.io/research.html#s2)
+- [Figure 3 in paper 2](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
+
+#### Game-theoretic formulation
+
+What happens when two sides each make the move that is best for them?
+
+A paper under review treats data-center siting as a two-sided stopping game and studies how to design the best local ordinance for it.
+
+- [Paper 13: data-center siting](https://arezoushafaghat.github.io/research.html#s13)
 
 ### Configurations and decisions
 
-- Fuzzy-set qualitative comparative analysis (fsQCA)[[1]](https://arezoushafaghat.github.io/research.html#s1)
-- Multi-criteria decision methods: AHP, ANP, GGDM, Delphi [Decision analysis, 16 papers](https://arezoushafaghat.github.io/publications.html#theme-B)
+#### Fuzzy-set qualitative comparative analysis (fsQCA)
+
+Which combinations of conditions are enough to produce a result?
+
+Among **18** general contractors active in hyperscale work, process microfoundations and seizing capability were necessary conditions for both strong project delivery and competitive advantage.
+
+- [Paper 1: hyperscale project delivery](https://arezoushafaghat.github.io/research.html#s1)
+- [Figures 5 and 6 in paper 1](https://arezoushafaghat.github.io/research.html#plate-fsqca-map)
+
+#### Multi-criteria decision methods: AHP, ANP, GGDM, Delphi
+
+How do you choose when cost, carbon and comfort pull in different directions?
+
+**16** papers in my publications belong to the decision-analysis theme, where these methods run through the work. The model here uses AHP, the analytic hierarchy process.
+
+- [Decision analysis, 16 papers](https://arezoushafaghat.github.io/publications.html#theme-B)
 
 ### Data and evidence
 
-- Statistical estimation, survey design and scenario analysis
-- Machine learning and data analysis in Python, R and SQL
+#### Statistical estimation, survey design and scenario analysis
 
-Numbers in brackets are papers in the data-center stream whose titles name the method; select one to read about it. The multi-criteria methods run through the decision-analysis theme of my publications.
+How many answers does a survey need before you can trust it?
+
+**56** respondents told us how executives monitor construction work. In Nigeria, we asked clients, consultants and contractors what drives cost escalation.
+
+- [Progress monitoring](https://arezoushafaghat.github.io/projects/progress-monitoring.html)
+- [Cost and change orders](https://arezoushafaghat.github.io/projects/cost-and-change-orders.html)
+
+#### Machine learning and data analysis in Python, R and SQL
+
+When has a model learned the pattern, and when has it only memorized the noise?
+
+I completed MIT’s MicroMasters in Statistics and Data Science (2022–2025), including Machine Learning with Python. A 2024 conference paper looks at machine learning for supporting student engagement.
+
+- [The EduOwl chatbot paper](https://arezoushafaghat.github.io/publications.html#pub-202)
+- [Data science in my work](https://arezoushafaghat.github.io/fields.html#data-science)
+
+Each small model runs on example numbers, not research data, to show how the method works. The results under it come from my papers and projects.
 
 ## Impact
 
