@@ -197,17 +197,11 @@ Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Ph
 
 [Read via DOI](https://doi.org/10.1016/j.rser.2022.112647) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-5)
 
-2 more records
-
-2022 · Civil Engineering and Architecture · In press
-
-Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review
-
-[Full citation](https://arezoushafaghat.github.io/publications.html#pub-6)
+1 more record
 
 2023 · Global Energy Meet · Conference presentation
 
-Information Technology (IT) Impacts to Contemporary Urban Construction and Development
+Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-83)
 

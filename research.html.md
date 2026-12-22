@@ -415,7 +415,7 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 3
 
-9
+8
 
 1
 
@@ -423,11 +423,11 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 1
 
-My 88 papers by year, 2012 to 2026, one symbol each, colored by theme; the last column holds the undated one. The numbers count the papers of each year; select a symbol to open the paper. Further papers, some from 2023 to 2025, are listed under [Also on Google Scholar](https://arezoushafaghat.github.io/publications.html#theme-H).
+My 87 papers by year, 2012 to 2026, one symbol each, colored by theme; the last column holds the undated one. The numbers count the papers of each year; select a symbol to open the paper. Further papers, some from 2023 to 2025, are listed [beyond the CV list](https://arezoushafaghat.github.io/publications.html#theme-H).
 
 - ### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
 
-  **17**
+  **16**
 
   Digital transformation, AI-era data centers, drones and 3D reconstruction for construction performance.
 - ### [Decision Analysis and Multi-Criteria Methods for Strategic Choice](https://arezoushafaghat.github.io/publications.html#theme-B)

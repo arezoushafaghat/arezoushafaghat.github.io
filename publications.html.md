@@ -2,7 +2,7 @@
 
 # Publications
 
-The bibliography lists the 88 journal articles and conference papers named in my CV, plus eight further items from my Google Scholar profile. I am first, second or corresponding author on 56 of the 88. Sort by citation count to see the most-cited papers first. Counts come from Google Scholar, December 2026. The 8 manuscripts under review appear separately.
+The bibliography lists the 87 journal articles and conference papers named in my CV, plus ten further items: eight from my Google Scholar profile and two from Web of Science. I am first, second or corresponding author on 55 of the 87. Sort by citation count to see the most-cited papers first. Counts come from Google Scholar, December 2026. The 8 manuscripts under review appear separately.
 
 ## How the papers connect
 
@@ -10,18 +10,18 @@ Each band joins one of my research themes, on the left, to the scale my papers s
 
 Show these numbers as tables
 
-Papers by research theme and scale of study, for the 88 papers in my CV
+Papers by research theme and scale of study, for the 87 papers in my CV
 
 | Theme | Material | Component | Building | Neighborhood | Infrastructure | Methods and other | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Digital & data centers | 0 | 2 | 7 | 1 | 7 | 0 | 17 |
+| Digital & data centers | 0 | 1 | 7 | 1 | 7 | 0 | 16 |
 | Decision analysis | 0 | 0 | 0 | 12 | 0 | 3 | 15 |
 | Behavior & adoption | 0 | 0 | 7 | 11 | 0 | 0 | 18 |
 | Sustainability & ESG | 0 | 0 | 4 | 8 | 2 | 0 | 14 |
 | Innovation & transfer | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
 | Materials & processes | 10 | 0 | 0 | 0 | 0 | 6 | 16 |
 | Conference papers | 0 | 1 | 3 | 2 | 0 | 0 | 6 |
-| Total | 10 | 3 | 21 | 34 | 9 | 11 | 88 |
+| Total | 10 | 2 | 21 | 34 | 9 | 11 | 87 |
 
 Papers in each research field, as the [Project portfolio](https://arezoushafaghat.github.io/projects.html) groups them. A paper can belong to more than one field, and the counts by theme and scale cover the papers in my CV.
 
@@ -30,7 +30,7 @@ Papers in each research field, as the [Project portfolio](https://arezoushafagha
 | Construction business administration | 8 | Digital & data centers 5, Innovation & transfer 2, Sustainability & ESG 1 | Infrastructure 5, Methods and other 2, Building 1 |
 | Urban architecture (design and planning) | 35 | Decision analysis 12, Behavior & adoption 11, Sustainability & ESG 8, Conference papers 2, Digital & data centers 1 | Neighborhood 34 |
 | Accessibility research | 2 | Decision analysis 1 | Neighborhood 1 |
-| Building architecture | 17 | Behavior & adoption 8, Digital & data centers 3, Sustainability & ESG 3, Conference papers 3 | Building 13, Component 3, Neighborhood 1 |
+| Building architecture | 16 | Behavior & adoption 8, Digital & data centers 2, Sustainability & ESG 3, Conference papers 3 | Building 13, Component 2, Neighborhood 1 |
 | Construction management | 17 | Digital & data centers 12, Sustainability & ESG 2, Conference papers 2, Materials & processes 1 | Building 9, Infrastructure 5, Neighborhood 2, Material 1 |
 
 Visual publication index
@@ -45,7 +45,7 @@ Visual publication index
 
 Each symbol links to its paper’s entry in the publication list. In the field, the arrow keys move between symbols.
 
-**17** Digital & data centers
+**16** Digital & data centers
 
 **15** Decision analysis
 
@@ -64,7 +64,7 @@ Author role
 
 OrderYear
 
-Showing 96 of 96 publications
+Showing 97 of 97 publications
 
 ## AI-Era Digital Transformation, Emerging Technologies, and Operation Performance
 
@@ -74,17 +74,16 @@ Showing 96 of 96 publications
 4. 2026 Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty. Buildings, 16(15), 2961. [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961) Published by MDPI. First author [Project · Whole-life carbon, cost and circularity](https://arezoushafaghat.github.io/projects.html#site-whole-life-carbon)
 5. 2026 Shafaghat, A., Klimenko, M., Hu, D., & Keyvanfar, A. (2026). The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing. Buildings, 16(14), 2813. [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813) Published by MDPI. First author Cited by 5 [Project · The household cost of AI infrastructure](https://arezoushafaghat.github.io/projects.html#site-household-costs)
 6. 2022 Shafaghat A, Keyvanfar A, 2022, Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks, Renewable & Sustainable Energy Reviews. 167. [doi:10.1016/j.rser.2022.112647](https://doi.org/10.1016/j.rser.2022.112647) Published by Elsevier. First author Q1 Cited by 98 [Project · Dynamic façades](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades)
-7. 2022 Keyvanfar A, Shafaghat A, 2022, Emerging Dimensions of Dynamic Facades' Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review, Civil Engineering and Architecture, in press. Corresponding author [Project · Dynamic façades](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades)
-8. 2022 Keyvanfar, A., Shafaghat, A., & Awanghamat, M. A. (2022). Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring. International Journal of Civil Engineering, 20(4), 363-388. [doi:10.1007/s40999-021-00665-1](https://doi.org/10.1007/s40999-021-00665-1) Published by Springer Nature. Corresponding author Cited by 29 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
-9. 2022 Keyvanfar, A., Shafaghat, A., & Rosley, M. S. (2022). Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping. International Journal of Architectural Computing, 1-23. [doi:10.1177/14780771211066876](https://doi.org/10.1177/14780771211066876) Published by SAGE Publishing. Corresponding author Q2 Cited by 19 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
-10. 2022 Keyvanfar, A., & Shafaghat, A. (2022). Emerging Dimensions of Unmanned Aerial Vehicle's (UAV) 3D Reconstruction Modeling and Photogrammetry in Architecture and Construction Management. ACE: Arquitectura, Ciudad y Entorno.16(48), 10492. [doi:10.5821/ace.16.48.10492](https://doi.org/10.5821/ace.16.48.10492) Published by UPC BarcelonaTech. Corresponding author Cited by 15 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
-11. 2017 Nurul Hidayah Muslim, Mohamad Ibrahim Mohamed, Zulkarnaini Mat Amin, Arezou Shafaghat, Ali Keyvanfar, Mohammad Ismail, 2017, Ground Penetrating Radar's (GPR) Imaging and Applications to Pavement Structural Assessment: A Case of Malaysia, Archives Of Transport, 42(2), 39-51. [doi:10.5604/01.3001.0010.0526](https://doi.org/10.5604/01.3001.0010.0526) Corresponding author Q2 Cited by 5
-12. 2017 Nurul Hidayah Muslim, Mohamad Ibrahim Mohamed, Zulkarnaini Mat Amin, Arezou Shafaghat, Ali Keyvanfar, Mohammad Ismail, 2017, Pavement Structural Assessment Using Automated Tools: A Comparative Study, 2016, Malaysian Journal of Civil Engineering, 29(1):119-142. [doi:10.11113/mjce.v29.15688](https://doi.org/10.11113/mjce.v29.15688) Published by UTM Press. Corresponding author Cited by 2
-13. 2015 Muhammad NZ, Keyvanfar A, Majid MZ, Shafaghat A, Magana AM, Lawan H, Balubaid, 2015, Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach, Jurnal Teknologi. 25;74(4). [doi:10.11113/jt.v74.4614](https://doi.org/10.11113/jt.v74.4614) Published by UTM Press. Co-author Q3 Cited by 7 [Project · Cost and change orders](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders)
-14. 2015 Muhammad NZ, Keyvanfar A, Majid MZ, Shafaghat A, Magana AM, Dankaka NS. 2015, Causes of Variation Order in Building and Civil Engineering Projects in Nigeria. Jurnal Teknologi. 23, 77(16). [doi:10.11113/jt.v77.6404](https://doi.org/10.11113/jt.v77.6404) Published by UTM Press. Co-author Q3 Cited by 33 [Project · Cost and change orders](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders)
-15. 2015 Norhazren Izatie Mohd, Kherun Nita Ali, Arezou Shafaghat, 2015, Construction Player's Perception of Training Approach using Serious Game –a Pilot Study, Jurnal Teknologi, 77(16), 137-143. [doi:10.11113/jt.v77.6410](https://doi.org/10.11113/jt.v77.6410) Published by UTM Press. Co-author Q3 Cited by 6 [Project · Safety training games](https://arezoushafaghat.github.io/projects.html#site-safety-training-games)
-16. 2014 Shafaghat, Arezou, Ali Keyvanfar, Wan Zahran Zakaria, Mohd Zaimi Abd Majid, Hasanuddin Lamit, Kherun Nita Ali KN, Mohd Hamdan Ahmad, and Syed Ahmad Iskandar Ariffin, 2014, Investigation of Future Building Performance Factors towards Energy Efficient Travel Plan in Regional Development. Jurnal Teknologi 70 ( 7). [doi:10.11113/jt.v70.3582](https://doi.org/10.11113/jt.v70.3582) Published by UTM Press. First author Q3 Cited by 6
-17. 2012 Muhd Zaimi Abd Majid, Wan Zahran Zakaria, Hasannudin Bin Lamit, Ali Keyvanfar, Arezou Shafaghat, and Erman Surya Bakti, 2012, Construction Information Systems for Executive Management in Monitoring Work Progress, Advanced Science Letters, (15):169-171. [doi:10.1166/asl.2012.4096](https://doi.org/10.1166/asl.2012.4096) Published by American Scientific Publishers. Co-author Q3 Cited by 24 [Project · Progress monitoring for executives](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring)
+7. 2022 Keyvanfar, A., Shafaghat, A., & Awanghamat, M. A. (2022). Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring. International Journal of Civil Engineering, 20(4), 363-388. [doi:10.1007/s40999-021-00665-1](https://doi.org/10.1007/s40999-021-00665-1) Published by Springer Nature. Corresponding author Cited by 29 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
+8. 2022 Keyvanfar, A., Shafaghat, A., & Rosley, M. S. (2022). Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping. International Journal of Architectural Computing, 1-23. [doi:10.1177/14780771211066876](https://doi.org/10.1177/14780771211066876) Published by SAGE Publishing. Corresponding author Q2 Cited by 19 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
+9. 2022 Keyvanfar, A., & Shafaghat, A. (2022). Emerging Dimensions of Unmanned Aerial Vehicle's (UAV) 3D Reconstruction Modeling and Photogrammetry in Architecture and Construction Management. ACE: Arquitectura, Ciudad y Entorno.16(48), 10492. [doi:10.5821/ace.16.48.10492](https://doi.org/10.5821/ace.16.48.10492) Published by UPC BarcelonaTech. Corresponding author Cited by 15 [Project · Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/projects.html#site-utm-eco-home)
+10. 2017 Nurul Hidayah Muslim, Mohamad Ibrahim Mohamed, Zulkarnaini Mat Amin, Arezou Shafaghat, Ali Keyvanfar, Mohammad Ismail, 2017, Ground Penetrating Radar's (GPR) Imaging and Applications to Pavement Structural Assessment: A Case of Malaysia, Archives Of Transport, 42(2), 39-51. [doi:10.5604/01.3001.0010.0526](https://doi.org/10.5604/01.3001.0010.0526) Corresponding author Q2 Cited by 5
+11. 2017 Nurul Hidayah Muslim, Mohamad Ibrahim Mohamed, Zulkarnaini Mat Amin, Arezou Shafaghat, Ali Keyvanfar, Mohammad Ismail, 2017, Pavement Structural Assessment Using Automated Tools: A Comparative Study, 2016, Malaysian Journal of Civil Engineering, 29(1):119-142. [doi:10.11113/mjce.v29.15688](https://doi.org/10.11113/mjce.v29.15688) Published by UTM Press. Corresponding author Cited by 2
+12. 2015 Muhammad NZ, Keyvanfar A, Majid MZ, Shafaghat A, Magana AM, Lawan H, Balubaid, 2015, Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach, Jurnal Teknologi. 25;74(4). [doi:10.11113/jt.v74.4614](https://doi.org/10.11113/jt.v74.4614) Published by UTM Press. Co-author Q3 Cited by 7 [Project · Cost and change orders](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders)
+13. 2015 Muhammad NZ, Keyvanfar A, Majid MZ, Shafaghat A, Magana AM, Dankaka NS. 2015, Causes of Variation Order in Building and Civil Engineering Projects in Nigeria. Jurnal Teknologi. 23, 77(16). [doi:10.11113/jt.v77.6404](https://doi.org/10.11113/jt.v77.6404) Published by UTM Press. Co-author Q3 Cited by 33 [Project · Cost and change orders](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders)
+14. 2015 Norhazren Izatie Mohd, Kherun Nita Ali, Arezou Shafaghat, 2015, Construction Player's Perception of Training Approach using Serious Game –a Pilot Study, Jurnal Teknologi, 77(16), 137-143. [doi:10.11113/jt.v77.6410](https://doi.org/10.11113/jt.v77.6410) Published by UTM Press. Co-author Q3 Cited by 6 [Project · Safety training games](https://arezoushafaghat.github.io/projects.html#site-safety-training-games)
+15. 2014 Shafaghat, Arezou, Ali Keyvanfar, Wan Zahran Zakaria, Mohd Zaimi Abd Majid, Hasanuddin Lamit, Kherun Nita Ali KN, Mohd Hamdan Ahmad, and Syed Ahmad Iskandar Ariffin, 2014, Investigation of Future Building Performance Factors towards Energy Efficient Travel Plan in Regional Development. Jurnal Teknologi 70 ( 7). [doi:10.11113/jt.v70.3582](https://doi.org/10.11113/jt.v70.3582) Published by UTM Press. First author Q3 Cited by 6
+16. 2012 Muhd Zaimi Abd Majid, Wan Zahran Zakaria, Hasannudin Bin Lamit, Ali Keyvanfar, Arezou Shafaghat, and Erman Surya Bakti, 2012, Construction Information Systems for Executive Management in Monitoring Work Progress, Advanced Science Letters, (15):169-171. [doi:10.1166/asl.2012.4096](https://doi.org/10.1166/asl.2012.4096) Published by American Scientific Publishers. Co-author Q3 Cited by 24 [Project · Progress monitoring for executives](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring)
 
 ## Decision Analysis and Multi-Criteria Methods for Strategic Choice
 
@@ -175,9 +174,9 @@ Showing 96 of 96 publications
 5. 2013 Muhd Zaimi Abdul Majid, Mohd Hamdan Ahmad, Ali Keyvanfar, Arezou Shafaghat, 2013, The Need for Benchmarking User's Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication, First Asia Future Conference, Bangkok, Thailand. Co-author [Project · Adaptive behavior in offices](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior)
 6. 2013 A. Shafaghat, A. Jamshidnejad, A. Keyvanfar, M. Z. Abd Majid, H. Lamit, Mohd Hamdan Ahmad, Mohd Warid Hussin, Syed Ahmad Iskandar Bin Syed Ariffin, 2013, Investigation on Future Building Performance Factors towards Energy Efficient Travel Plan in Regional Development, First Asia Future Conference, Bangkok, Thailand. First author Cited by 6
 
-## Also on Google Scholar: further papers, a monograph and theses
+## Beyond the CV list: further papers, a monograph and theses
 
-These eight items appear on my Google Scholar profile but not in my CV’s list.
+These ten items are not in my CV’s list. Eight appear on my Google Scholar profile, and the two from 2011 are indexed in Web of Science.
 
 1. 2025 Muhammad, N.Z., Abd Majid, M.Z., Keyvanfar, A., Shafaghat, A., McCaffer, R., et al., 2025, Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon, Buildings, 15(13), 2227. [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227) Published by MDPI. Co-author Cited by 4
 2. 2024 Shafaghat, A., Jonaidi, M., Lee, H., Chin, C.A., Keyvanfar, A., 2024, Progressive Insights in Use of Machine Learning to Support Student Engagement Diversity: The XYZ EduOwl Chatbot, ASEE 2024 Southeast Section Conference, 1–16. [doi:10.18260/1-2--45554](https://doi.org/10.18260/1-2--45554) Published by ASEE. First author Cited by 1
@@ -185,8 +184,10 @@ These eight items appear on my Google Scholar profile but not in my CV’s list.
 4. 2015 Hazini, S., Hashim, M., Rokni, K., Shafaghat, A., 2015, Identifying the Optimum Locations for Food Industries in Qaemshahr, Iran, Using GIS and Image Processing Techniques, Jurnal Teknologi, 74(4), 153–158. [doi:10.11113/jt.v74.4623](https://doi.org/10.11113/jt.v74.4623) Published by UTM Press. Co-author Cited by 3
 5. 2015 Parapari, D.M., Taslim, S., Shafaghat, A., 2015, Feasibility Assessment of the Implementation of Solar and Wind Energy Technologies in the Current Context of Iran. Case Study: Kerman, Jurnal Teknologi, 74(4), 177–181. [doi:10.11113/jt.v74.4626](https://doi.org/10.11113/jt.v74.4626) Published by UTM Press. Co-author Cited by 1
 6. 2014 Talaiekhozan, A., Keyvanfar, A., Andalib, R., Shafaghat, A., Abd Majid, M.Z., et al., 2014, A Novel Taxonomy on Self-Healing Concrete Research Development, CMRG internal monograph, Universiti Teknologi Malaysia. Co-author
-7. 2009 Shafaghat, A., 2009, Transit-Oriented Development and Urban Placemaking at LRT Stations in the City of Kuala Lumpur, M.Sc. thesis in Urban Design, Universiti Teknologi Malaysia. First author
-8. 2008 Shafaghat, A., 2008, Clean Earth, Clean Sky: Impact of Locating Bus Stations on the Sustainable Transportation Sector in Malaysia, 2nd International Conference on Built Environment in Developing Countries. First author
+7. 2011 Abd Majid, M.Z., Bin Lamit, H., Keyvanfar, A., Shafaghat, A., 2011, Future Building Performance Factors in Regional Development Towards Energy Efficient Travel Plan, International Construction Business & Management Symposium 2011, Kuala Lumpur, 202–209. Web of Science 000393810300022. Co-author
+8. 2011 Bin Lamit, H., Abd Majid, M.Z., Shafaghat, A., Keyvanfar, A., 2011, Sustainable “Road Planning and Design/Traffic Management in Road Infrastructure” Index, International Construction Business & Management Symposium 2011, Kuala Lumpur, 195–201. Web of Science 000393810300021. Co-author
+9. 2009 Shafaghat, A., 2009, Transit-Oriented Development and Urban Placemaking at LRT Stations in the City of Kuala Lumpur, M.Sc. thesis in Urban Design, Universiti Teknologi Malaysia. First author
+10. 2008 Shafaghat, A., 2008, Clean Earth, Clean Sky: Impact of Locating Bus Stations on the Sustainable Transportation Sector in Malaysia, 2nd International Conference on Built Environment in Developing Countries. First author
 
 ## Manuscripts under review
 

@@ -1,13 +1,13 @@
 # Dynamic façades: a project illustration from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from Dr. Arezou Shafaghat’s 2022 review in Renewable and Sustainable Energy Reviews.
 
 - Field: Building architecture
 - Project: Dynamic façades
 - Drawing: An office tower dressed in the three kinds of moving façade
-- Papers shown: 3
+- Papers shown: 2
 - Years: 2022–2023
 - Citations: 98
 
@@ -22,8 +22,7 @@ Dynamic façades tilt, slide or tint as the day changes. Her 2022 review maps ho
 ### The papers
 
 [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks](https://doi.org/10.1016/j.rser.2022.112647)
-[Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review](https://arezoushafaghat.github.io/publications.html#pub-6)
-[Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort (conference version)](https://arezoushafaghat.github.io/publications.html#pub-83)
+[Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review](https://arezoushafaghat.github.io/publications.html#pub-83)
 
 ### What is illustrative
 
@@ -53,8 +52,7 @@ Dynamic façades tilt, slide or tint as the day changes. Her 2022 review maps ho
 
 ### Also in this project
 
-- [Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review](https://arezoushafaghat.github.io/publications.html#pub-6): Civil Engineering and Architecture, in press · Corresponding author
-- [Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort (conference version)](https://arezoushafaghat.github.io/publications.html#pub-83): Global Energy Meet 2023, Boston · First author
+- [Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review](https://arezoushafaghat.github.io/publications.html#pub-83): Global Energy Meet 2023, Boston · First author
 - [Zero Energy Cooling Panel](https://arezoushafaghat.github.io/inventions.html#zec): Her invention, with three Malaysian patent filings, 2015
 
 _The building is illustrated for this website to show the three types side by side; it is not a building from the review._

@@ -119,7 +119,7 @@ View the figures in symbols
 
 **≈ $4.4M** in secured funding one symbol = $250,000
 
-h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV reports more than 95 peer-reviewed articles. The [publication list](https://arezoushafaghat.github.io/publications.html) represents the 88 papers it names with one symbol each. Record as of December 2026.
+h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV reports more than 95 peer-reviewed articles. The [publication list](https://arezoushafaghat.github.io/publications.html) represents the 87 papers it names with one symbol each. Record as of December 2026.
 
 Keywords
 

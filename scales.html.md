@@ -44,7 +44,7 @@ Projects at this scale [Zero Energy Cooling panel](https://arezoushafaghat.githu
 
 3 honors at iCAN 2017, Canada: International Gold Medal, Best Invention, Special Award one symbol = one honor
 
-3 papers on dynamic facades one symbol = one paper
+2 papers on dynamic facades one symbol = one paper
 
 ## Building
 
