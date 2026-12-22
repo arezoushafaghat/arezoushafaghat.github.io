@@ -20,7 +20,7 @@ Built environment
 
 [In brief](https://arezoushafaghat.github.io/#brief)
 
-[**94** journal and conference papers](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $4.4M** in secured funding](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+[**94** journal and conference papers](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
 
 Research and teaching
 
@@ -117,7 +117,7 @@ View the figures in symbols
 
 **8** patents filed one symbol = 1 patent
 
-**≈ $4.4M** in secured funding one symbol = $250,000
+**≈ $4.4M** in grants I worked on, as PI, co-PI, partner or researcher one symbol = $250,000
 
 h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV and the [publication list](https://arezoushafaghat.github.io/publications.html) name the same 94 papers. Record as of December 2026.
 

@@ -153,7 +153,7 @@
       var tr = doc.getElementById(m.getAttribute("data-id")), cell = $$("td", tr).map(function (td) { return td.textContent.trim(); });
       marks.forEach(function (x) { x.classList.toggle("is-on", x === m); });
       var sum = tag("strong", cell[3]);
-      if (m.classList.contains("fm--open")) sum.appendChild(tag("small", "not secured, not counted"));
+      if (m.classList.contains("fm--open")) sum.appendChild(tag("small", "not funded, not counted"));
       card.replaceChildren(tag("b", cell[0]), tag("span", cell[1] + " · " + cell[2].replace(/[-–]/, "\u2060–\u2060")), sum);
       card.hidden = false;
     };

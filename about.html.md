@@ -41,7 +41,7 @@ Position or study  Collaboration or program  Event or award
    Visiting Professor, Institute of Research & Development, Duy Tan University, Da Nang (2019–2020); led virtual research clusters spanning the USA, Qatar and Malaysia.
 10. **Middle East & North Africa** Virtual exchange: Tunisia, Jordan, Egypt, Kurdistan Region of Iraq
 
-    Kennesaw State PI, with Dr. Ali Keyvanfar, on two U.S. Department of State virtual-exchange awards (2023–2025): HIVER with the Institute of International Education, and IREX’s Global Solutions Sustainability Challenge, linking Kennesaw State students with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq.
+    Partner and Kennesaw State facilitator, with Dr. Ali Keyvanfar, on two U.S. Department of State virtual-exchange awards (2023–2025): HIVER with the Institute of International Education, and IREX’s Global Solutions Sustainability Challenge, linking Kennesaw State students with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq.
 11. **Sub-Saharan Africa** Mandela Washington Fellowship reviewer
 
     Application reviewer for the 2027 Mandela Washington Fellowship for Young African Leaders; Certificate of Appreciation from IREX and the U.S. Department of State (2026).
@@ -300,7 +300,7 @@ University of Technology Malaysia · 2013–2014
 
 Responsibilities
 
-- Secured $130k in research funding; published three journal articles and a special issue; filed a patent
+- Secured $130k in research funding; published three journal articles and a special issue
 
 ### Visiting Researcher and International Doctoral Fellow, Construction Research Centre
 
@@ -373,7 +373,7 @@ My 14 medals and awards for inventions are listed with the [inventions](https://
 
 ## International exchange programs
 
-Dr. Ali Keyvanfar and I lead Kennesaw State’s work on two U.S. Department of State virtual-exchange awards focused on leadership and entrepreneurship.
+As partners on two U.S. Department of State virtual-exchange awards, Dr. Ali Keyvanfar and I facilitated Kennesaw State’s part in programs on leadership and entrepreneurship.
 
 In HIVER with the Institute of International Education (IIE) and IREX’s Global Solutions Sustainability Challenge, Kennesaw State students work with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq. Binational teams use design thinking to tackle urban and job-site challenges tied to the UN Sustainable Development Goals.
 
@@ -387,8 +387,8 @@ U.S. Department of State virtual-exchange awards, 2023–2025. Roles and amounts
 
 | Program | Run by | Kennesaw State role | Years | Amount |
 | --- | --- | --- | --- | --- |
-| **HIVER**: Harnessing Innovation through Virtual Exchange for Enhanced Results. Kennesaw State project: HIVER Buddy, a visual-reasoning AI chatbot. | Institute of International Education (IIE), for the U.S. Department of State | KSU PI | 2023–2025 | $1,750,000 |
-| **Global Solutions Sustainability Challenge.** Kennesaw State project: IREX Buddy, a visual-reasoning AI chatbot. | IREX (International Research & Exchanges Board), for the U.S. Department of State | KSU PI; partnered | 2023–2025 | $950,000 |
+| **HIVER**: Harnessing Innovation through Virtual Exchange for Enhanced Results. Kennesaw State project: HIVER Buddy, a visual-reasoning AI chatbot. | Institute of International Education (IIE), for the U.S. Department of State | Partner; Kennesaw State facilitator | 2023–2025 | $1,750,000 |
+| **Global Solutions Sustainability Challenge.** Kennesaw State project: IREX Buddy, a visual-reasoning AI chatbot. | IREX (International Research & Exchanges Board), for the U.S. Department of State | Partner; Kennesaw State facilitator | 2023–2025 | $950,000 |
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Combined | | | | $2,700,000 |
@@ -409,7 +409,7 @@ Each bar runs from the year I joined to today.
 
 ## Institutional service
 
-1. Kennesaw State PI on two U.S. Department of State virtual-exchange awards on leadership and entrepreneurship, HIVER (with the Institute of International Education) and IREX 2023–2025 See [International exchange programs](https://arezoushafaghat.github.io/about.html#exchange)
+1. Partner and Kennesaw State facilitator on two U.S. Department of State virtual-exchange awards on leadership and entrepreneurship, HIVER (with the Institute of International Education) and IREX 2023–2025 See [International exchange programs](https://arezoushafaghat.github.io/about.html#exchange)
 2. Digital Learning Advisory Committee, College of Architecture & Construction Management, KSU 2022–2024
 3. Part-Time Faculty Representative, College of Architecture & Construction Management, KSU 2020–2022 Secured the college’s first professional-development funding line for adjunct faculty and drafted guidelines improving adjunct representation on curriculum committees
 4. Affiliated Faculty, CIFAL Atlanta (UNITAR) and KSU 2020–2021

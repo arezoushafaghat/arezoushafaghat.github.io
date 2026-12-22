@@ -8,13 +8,13 @@ How do performance measurement and management shape investment and operating dec
 - [**3,040** citations on Google Scholar, 1,897 of them since 2021](https://arezoushafaghat.github.io/research.html#reach)
 - [**28** h-index on Google Scholar; 22 on Scopus](https://arezoushafaghat.github.io/research.html#reach)
 - [**15 of 17** UN Sustainable Development Goals in my papers, as Scopus maps them](https://arezoushafaghat.github.io/research.html#sdg)
-- [**$4.4M** in 23 funded projects, 2011 to 2025](https://arezoushafaghat.github.io/research.html#funding)
+- [**$4.4M** in 23 funded projects I worked on, 2011 to 2025](https://arezoushafaghat.github.io/research.html#funding)
 
 ## Research statement
 
 I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
 
-I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 94 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and 23 funded projects totaling approximately $4.4M.
+I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 94 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
 
 Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review.
 
@@ -341,20 +341,20 @@ One dot is one paper. A paper can count toward more than one goal, so the dots a
 
 ## Funded research
 
-My grant work spans 2011 to 2026. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
+My grant work spans 2011 to 2026. I have worked on 23 funded projects totaling $4,431,050, as PI, co-PI, partner or researcher. The two largest, the U.S. Department of State awards HIVER and IREX, make up $2.7M of that; I was a partner on both and facilitated Kennesaw State’s part. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
 
-The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are not secured and not counted: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
+The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are not funded and not counted: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
 
 All 25 projects as a table
 
-Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics.
+Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics. On the two U.S. Department of State awards I was a partner and facilitator for Kennesaw State.
 
 | Project | Sponsor / role | Years | Amount |
 | --- | --- | --- | --- |
 | A. Large-Scale Sponsored Programs & Partnerships | | | |
 | --- | --- | --- | --- |
-| HIVER Buddy visual reasoning AI chatbot for US Department of State, The Institute of International Education Harnessing Innovation through Virtual Exchange for Enhanced Results | US Department of State / KSU PI | 2023-2025 | $1,750,000 |
-| IREX Buddy visual reasoning AI chatbot for US Department of State, International Research & Exchanges Board Global Solutions Sustainability Challenge | US Department of State / KSU PI/ Partnered with | 2023-2025 | $950,000 |
+| HIVER Buddy visual reasoning AI chatbot for US Department of State, The Institute of International Education Harnessing Innovation through Virtual Exchange for Enhanced Results | US Department of State / Partner; facilitator for KSU | 2023-2025 | $1,750,000 |
+| IREX Buddy visual reasoning AI chatbot for US Department of State, International Research & Exchanges Board Global Solutions Sustainability Challenge | US Department of State / Partner; facilitator for KSU | 2023-2025 | $950,000 |
 | NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI (1st round approval) | 2022-2025 | $950,000 |
 | Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI/Partnered with | 2013-2016 | $800,000 |
 | Subtotal (excludes the $950,000 first-round approval) | | | $3,500,000 |
