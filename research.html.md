@@ -341,20 +341,20 @@ One dot is one paper. A paper can count toward more than one goal, so the dots a
 
 ## Funded research
 
-My grant work spans 2011 to 2026. I have worked on 23 funded projects totaling $4,431,050, as PI, co-PI, partner or researcher. The two largest, the U.S. Department of State awards HIVER and IREX, make up $2.7M of that; I was a partner on both and facilitated Kennesaw State’s part. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
+My grant work spans 2011 to 2026. I have worked on 23 funded projects totaling $4,431,050, as PI, co-PI, partner or researcher. The two largest, the U.S. Department of State awards HIVER and IREX, make up $2.7M of that; I was a partner on both and leading facilitator for Kennesaw State. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
 
 The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are not funded and not counted: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
 
 All 25 projects as a table
 
-Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics. On the two U.S. Department of State awards I was a partner and facilitator for Kennesaw State.
+Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics. On the two U.S. Department of State awards I was a partner and leading facilitator for Kennesaw State.
 
 | Project | Sponsor / role | Years | Amount |
 | --- | --- | --- | --- |
 | A. Large-Scale Sponsored Programs & Partnerships | | | |
 | --- | --- | --- | --- |
-| HIVER Buddy visual reasoning AI chatbot for US Department of State, The Institute of International Education Harnessing Innovation through Virtual Exchange for Enhanced Results | US Department of State / Partner; facilitator for KSU | 2023-2025 | $1,750,000 |
-| IREX Buddy visual reasoning AI chatbot for US Department of State, International Research & Exchanges Board Global Solutions Sustainability Challenge | US Department of State / Partner; facilitator for KSU | 2023-2025 | $950,000 |
+| HIVER Buddy visual reasoning AI chatbot for US Department of State, The Institute of International Education Harnessing Innovation through Virtual Exchange for Enhanced Results | US Department of State / Partner; leading facilitator for KSU | 2023-2025 | $1,750,000 |
+| IREX Buddy visual reasoning AI chatbot for US Department of State, International Research & Exchanges Board Global Solutions Sustainability Challenge | US Department of State / Partner; leading facilitator for KSU | 2023-2025 | $950,000 |
 | NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI (1st round approval) | 2022-2025 | $950,000 |
 | Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI/Partnered with | 2013-2016 | $800,000 |
 | Subtotal (excludes the $950,000 first-round approval) | | | $3,500,000 |
