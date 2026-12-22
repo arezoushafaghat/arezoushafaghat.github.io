@@ -6,14 +6,6 @@ Games, simulations and platforms I build with Dr. Ali Keyvanfar for construction
 
 ## Main platforms
 
-[Construction simulations
-
-### A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2)
-
-Make a decision on site, then trace how it changes the project.
-
-[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/)
-
 [Construction heritage
 
 ### Conitage](https://arezoushafaghat.github.io/platforms.html#conitage)
@@ -21,6 +13,14 @@ Make a decision on site, then trace how it changes the project.
 Explore how people built across cultures and six millennia.
 
 [Project details](https://arezoushafaghat.github.io/platforms.html#conitage) [Visit Conitage](https://conitage.org/)
+
+[Construction simulations
+
+### A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2)
+
+Make a decision on site, then trace how it changes the project.
+
+[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/)
 
 [Site safety
 
@@ -38,16 +38,26 @@ Explore how engineers can replay a code check and assess uncertainty.
 
 [Project details](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
-Concept illustrations. Use the project links to open the live platforms. Risk Hunter requires a Google account.
+Screens captured December 2026. Use the project links to open the live platforms. Risk Hunter requires a Google account.
 
+- [Conitage](https://arezoushafaghat.github.io/platforms.html#conitage)
 - [A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2)
 - [EVNN-DC](https://arezoushafaghat.github.io/platforms.html#evnn)
 - [NEXUS-DC](https://arezoushafaghat.github.io/platforms.html#nexus)
 - [BuildSim](https://arezoushafaghat.github.io/platforms.html#buildsim)
-- [Conitage](https://arezoushafaghat.github.io/platforms.html#conitage)
 - [Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
 - [NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 - [ABSiX & Pathora](https://arezoushafaghat.github.io/platforms.html#ventures)
+
+## Conitage: construction heritage
+
+Dr. Ali Keyvanfar and I created Conitage as an independent project of the A² Learning Studio. Its open ID cards document construction across cultures and six millennia, from sites, crews and tools to materials, plans and finished projects.
+
+Screens from Conitage, captured December 2026. Select a screen to enlarge.
+
+Each card explains how people built, what the work meant and what construction managers, engineers and educators can learn from it today. The cards draw on open-access museum, library and archive collections. Each lists its source, rights and reuse status.
+
+[Visit conitage.org](https://conitage.org/)
 
 ## Games and simulations
 
@@ -172,16 +182,6 @@ A free, bilingual game for kids 8 to 14, played with a grown-up at public librar
 [Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
 
 In a spring 2026 survey of 50 students in three course sections taught by Dr. Ali Keyvanfar, 94% said they would recommend the platforms.
-
-## Conitage: construction heritage
-
-Dr. Ali Keyvanfar and I created Conitage as an independent project of the A² Learning Studio. Its open ID cards document construction across cultures and six millennia, from sites, crews and tools to materials, plans and finished projects.
-
-Screens from Conitage, captured December 2026. Select a screen to enlarge.
-
-Each card explains how people built, what the work meant and what construction managers, engineers and educators can learn from it today. The cards draw on open-access museum, library and archive collections. Each lists its source, rights and reuse status.
-
-[Visit conitage.org](https://conitage.org/)
 
 ## NanoLCA-DT
 

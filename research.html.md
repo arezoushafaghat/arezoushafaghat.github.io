@@ -181,24 +181,7 @@ Numbers in brackets are papers in the data-center stream whose titles name the m
 
 ## Impact
 
-Three views of how my work travels: the papers cited most, who cites them and where, and the UN goals they serve.
-
-### Most-cited papers
-
-These ten papers account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
-
-1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367citations](https://arezoushafaghat.github.io/publications.html#pub-71)
-2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285citations](https://arezoushafaghat.github.io/publications.html#pub-72)
-3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255citations](https://arezoushafaghat.github.io/publications.html#pub-78)
-4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158citations](https://arezoushafaghat.github.io/publications.html#pub-70)
-5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132citations](https://arezoushafaghat.github.io/publications.html#pub-36)
-6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98citations](https://arezoushafaghat.github.io/publications.html#pub-5)
-7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83citations](https://arezoushafaghat.github.io/publications.html#pub-60)
-8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81citations](https://arezoushafaghat.github.io/publications.html#pub-64)
-9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80citations](https://arezoushafaghat.github.io/publications.html#pub-74)
-10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77citations](https://arezoushafaghat.github.io/publications.html#pub-47)
-
-[See every paper ordered by citations](https://arezoushafaghat.github.io/publications.html?order=cited#filters)
+Three views of how my work travels: who cites it and where, the papers cited most, and the UN goals they serve.
 
 ### Citation reach
 
@@ -256,6 +239,23 @@ Researchers in 49 countries on six continents cite my work, led by China, the Un
   - China NSFC
   - Malaysia MOSTI, MOHE
   - Saudi Arabia
+
+### Most-cited papers
+
+These ten papers account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
+
+1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367citations](https://arezoushafaghat.github.io/publications.html#pub-71)
+2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285citations](https://arezoushafaghat.github.io/publications.html#pub-72)
+3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255citations](https://arezoushafaghat.github.io/publications.html#pub-78)
+4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158citations](https://arezoushafaghat.github.io/publications.html#pub-70)
+5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132citations](https://arezoushafaghat.github.io/publications.html#pub-36)
+6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98citations](https://arezoushafaghat.github.io/publications.html#pub-5)
+7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83citations](https://arezoushafaghat.github.io/publications.html#pub-60)
+8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81citations](https://arezoushafaghat.github.io/publications.html#pub-64)
+9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80citations](https://arezoushafaghat.github.io/publications.html#pub-74)
+10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77citations](https://arezoushafaghat.github.io/publications.html#pub-47)
+
+[See every paper ordered by citations](https://arezoushafaghat.github.io/publications.html?order=cited#filters)
 
 ### Sustainable Development Goals
 
