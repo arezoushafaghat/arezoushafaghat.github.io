@@ -4,7 +4,11 @@
 
 How do performance measurement and management shape investment and operating decisions in capital-intensive infrastructure under uncertainty? I study this question in AI-era data centers.
 
-All 89 papers in the CV, one symbol each, by theme. Select one to go to its entry.
+- [**13** data-center papers since 2025: 5 published, 8 under review](https://arezoushafaghat.github.io/research.html#stream)
+- [**3,040** citations on Google Scholar, 1,897 of them since 2021](https://arezoushafaghat.github.io/research.html#reach)
+- [**28** h-index on Google Scholar; 22 on Scopus](https://arezoushafaghat.github.io/research.html#reach)
+- [**15 of 17** UN Sustainable Development Goals in my papers, as Scopus maps them](https://arezoushafaghat.github.io/research.html#sdg)
+- [**$4.4M** in more than 30 funded initiatives, 2011 to 2026](https://arezoushafaghat.github.io/research.html#funding)
 
 ## Research statement
 
@@ -24,6 +28,10 @@ I also study the microfoundations of dynamic capabilities in hyperscale project 
 
 Manuscripts under review examine stochastic total cost of ownership, the distributional incidence of data-center load and siting as a two-sided stopping game. [My research overview on LinkedIn](https://www.linkedin.com/posts/activity-7492339068442230785-CL_-).
 
+**Where the consequences are set** design and construction
+
+**Where they show up** operation and markets
+
 **Design & siting** where and what to build
 
 [4](https://arezoushafaghat.github.io/research.html#s4)[6](https://arezoushafaghat.github.io/research.html#s6)[8](https://arezoushafaghat.github.io/research.html#s8)[13](https://arezoushafaghat.github.io/research.html#s13)
@@ -40,41 +48,58 @@ Manuscripts under review examine stochastic total cost of ownership, the distrib
 
 [5](https://arezoushafaghat.github.io/research.html#s5)[7](https://arezoushafaghat.github.io/research.html#s7)[12](https://arezoushafaghat.github.io/research.html#s12)
 
-The stream along a data center’s life, from design and siting to who pays and who benefits. Solid symbols are published; outlined ones are under review. Numbers match the list below.
+The stream along a data center’s life, from design and siting to who pays and who benefits. Solid symbols are published; outlined ones are under review. Numbers match the list below. The band above the stages follows the claim in my [research statement](https://arezoushafaghat.github.io/research.html#statement): the economic and distributional consequences are set at design and construction, and show up in operation and in markets.
 
 ### Published, 2026 (first author)
 
-1. [[1]](https://arezoushafaghat.github.io/research.html#marker-r1)A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery. *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article.
-2. [[2]](https://arezoushafaghat.github.io/research.html#marker-r2)Cascaded waste-heat valorization in data centers through an exergy-economic framework. *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
-3. [[3]](https://arezoushafaghat.github.io/research.html#marker-r3)Designing data centers for demand response through a construction-phase readiness index. *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar.
-4. [[4]](https://arezoushafaghat.github.io/research.html#marker-r4)Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty. *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar.
-5. [[5]](https://arezoushafaghat.github.io/research.html#marker-r5)The hidden net cost of data center construction and operation for household service pricing. *Buildings*, 16(14), 2813 (2026). With M. Klimenko, D. Hu and A. Keyvanfar.
+1. [[1]](https://arezoushafaghat.github.io/research.html#marker-r1)A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery. *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article. [fsQCA](https://arezoushafaghat.github.io/research.html#m-decisions)[Figures 5 and 6](https://arezoushafaghat.github.io/research.html#plate-fsqca-map)
+2. [[2]](https://arezoushafaghat.github.io/research.html#marker-r2)Cascaded waste-heat valorization in data centers through an exergy-economic framework. *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar. [Exergy-economic analysis](https://arezoushafaghat.github.io/research.html#m-economics)
+3. [[3]](https://arezoushafaghat.github.io/research.html#marker-r3)Designing data centers for demand response through a construction-phase readiness index. *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar. [Figures 4 and 5](https://arezoushafaghat.github.io/research.html#plate-fdri-timing)
+4. [[4]](https://arezoushafaghat.github.io/research.html#marker-r4)Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty. *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar. [Robust multi-objective optimization](https://arezoushafaghat.github.io/research.html#m-optimization)
+5. [[5]](https://arezoushafaghat.github.io/research.html#marker-r5)The hidden net cost of data center construction and operation for household service pricing. *Buildings*, 16(14), 2813 (2026). With M. Klimenko, D. Hu and A. Keyvanfar. [Figure 1](https://arezoushafaghat.github.io/research.html#plate-ncpm)
 
 ### Under review
 
 1. [[6]](https://arezoushafaghat.github.io/research.html#marker-r6)How constraint proximity and migration shape boundary strategy in AI infrastructure. Under review
 2. [[7]](https://arezoushafaghat.github.io/research.html#marker-r7)Household edge versus centralized data-center service: an exploratory cost–benefit and two-sided market analysis. Under review
-3. [[8]](https://arezoushafaghat.github.io/research.html#marker-r8)Data center infrastructure concentration analytics using Herfindahl decomposition and Monte Carlo simulation. Under review
+3. [[8]](https://arezoushafaghat.github.io/research.html#marker-r8)Data center infrastructure concentration analytics using Herfindahl decomposition and Monte Carlo simulation. Under review [Monte Carlo simulation](https://arezoushafaghat.github.io/research.html#m-optimization)
 4. [[9]](https://arezoushafaghat.github.io/research.html#marker-r9)Non-preemptive priority and the allocation benchmark for decentralized server relocation, with an application to data center construction. Under review
 5. [[10]](https://arezoushafaghat.github.io/research.html#marker-r10)Data centers and the transition to LEED v5: threshold fragility in sustainable operations. Under review
-6. [[11]](https://arezoushafaghat.github.io/research.html#marker-r11)Stochastic data center total cost of ownership: workload volatility, hardware obsolescence, and energy price uncertainty. Under review
+6. [[11]](https://arezoushafaghat.github.io/research.html#marker-r11)Stochastic data center total cost of ownership: workload volatility, hardware obsolescence, and energy price uncertainty. Under review [Stochastic modeling](https://arezoushafaghat.github.io/research.html#m-optimization)
 7. [[12]](https://arezoushafaghat.github.io/research.html#marker-r12)Data center load and the distributional incidence of capacity cost in regulated infrastructure systems. Under review
-8. [[13]](https://arezoushafaghat.github.io/research.html#marker-r13)Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design. Under review
+8. [[13]](https://arezoushafaghat.github.io/research.html#marker-r13)Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design. Under review [Game theory](https://arezoushafaghat.github.io/research.html#m-economics)
 
 ## Methods
 
 I draw on my doctoral training in multi-criteria decision modeling under uncertainty, post-doctoral work in smart infrastructure management and formal graduate training in statistics and machine learning.
 
-- Robust multi-objective optimization
-- Stochastic modeling and Monte Carlo simulation
-- Exergy-economic analysis
-- Fuzzy-set qualitative comparative analysis (fsQCA)
-- Game-theoretic formulation
-- Multi-criteria decision methods: AHP, ANP, GGDM, Delphi
+### Optimization under uncertainty
+
+- Robust multi-objective optimization[[4]](https://arezoushafaghat.github.io/research.html#s4)
+- Stochastic modeling and Monte Carlo simulation[[8]](https://arezoushafaghat.github.io/research.html#s8)[[11]](https://arezoushafaghat.github.io/research.html#s11)
+
+### Energy and market economics
+
+- Exergy-economic analysis[[2]](https://arezoushafaghat.github.io/research.html#s2)
+- Game-theoretic formulation[[13]](https://arezoushafaghat.github.io/research.html#s13)
+
+### Configurations and decisions
+
+- Fuzzy-set qualitative comparative analysis (fsQCA)[[1]](https://arezoushafaghat.github.io/research.html#s1)
+- Multi-criteria decision methods: AHP, ANP, GGDM, Delphi [Decision analysis, 16 papers](https://arezoushafaghat.github.io/publications.html#theme-B)
+
+### Data and evidence
+
 - Statistical estimation, survey design and scenario analysis
 - Machine learning and data analysis in Python, R and SQL
 
-## Most-cited papers
+Numbers in brackets are papers in the data-center stream whose titles name the method; point to one to find it in the figure above. The multi-criteria methods run through the decision-analysis theme of my publications.
+
+## Impact
+
+Three views of how my work travels: the papers cited most, who cites them and where, and the UN goals they serve.
+
+### Most-cited papers
 
 These ten papers account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
 
@@ -91,7 +116,7 @@ These ten papers account for more than half of the 3,040 citations Google Schola
 
 [See every paper ordered by citations](https://arezoushafaghat.github.io/publications.html?order=cited#filters)
 
-## Citation reach
+### Citation reach
 
 **3,040** citations, all years (1,897 since 2021)
 
@@ -141,7 +166,7 @@ The following national and international agencies funded research that cites my 
 
 [Google Scholar profile](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)   [Scopus author 55326539000](https://www.scopus.com/authid/detail.uri?authorId=55326539000)
 
-## Sustainable Development Goals
+### Sustainable Development Goals
 
 Scopus maps my papers to 15 of the 17 UN Sustainable Development Goals. Sustainable cities and communities (Goal 11) leads with 19 papers, followed by responsible consumption and production (Goal 12, 15 papers) and affordable and clean energy (Goal 7, 14 papers). In 2026 I won the [SDG Super Educator award](https://arezoushafaghat.github.io/about.html#honors) of the Global Sustainability Awards, North America Chapter.
 
@@ -239,49 +264,73 @@ Funded research by program cluster. Roles and status as recorded in the CV. Thes
 
 ## Research themes
 
-Each symbol represents one paper. Select a theme to see its publications.
+Each symbol is one paper, placed in the year it appeared and colored by theme. Trace a theme to follow the work from materials, behavior and sustainability studies to AI-era data centers, or open a theme’s papers from the list below the chart.
 
-### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
+5
 
-Digital transformation, AI-era data centers, drones and 3D reconstruction for construction performance.
+7
 
-**17**
+9
 
-### [Decision Analysis and Multi-Criteria Methods for Strategic Choice](https://arezoushafaghat.github.io/publications.html#theme-B)
+15
 
-Multi-criteria methods (AHP, ANP, GGDM, global sensitivity analysis) for strategic and design choices.
+13
 
-**16**
+7
 
-### [Behavioral Research on Choice, Adoption, and User Satisfaction](https://arezoushafaghat.github.io/publications.html#theme-C)
+8
 
-How people adopt, choose and live with technology: user satisfaction, travel behavior, walkability.
+3
 
-**18**
+3
 
-### [Sustainability Strategy, ESG, and Corporate Responsibility](https://arezoushafaghat.github.io/publications.html#theme-D)
+3
 
-Sustainability assessment, ESG and responsibility in buildings, streets and neighborhoods.
+9
 
-**14**
+1
 
-### [Innovation Commercialization, University–Industry Collaboration, and Technology Transfer](https://arezoushafaghat.github.io/publications.html#theme-E)
+5
 
-University–industry collaboration and the commercialization of academic research.
+1
 
-**2**
+My 89 papers by year, 2012 to 2026, one symbol each, colored by theme; the last column holds the undated one. The number above each column counts its papers; select a symbol to open the paper.
 
-### [Applied Materials and Process Innovation (R&D Portfolio)](https://arezoushafaghat.github.io/publications.html#theme-F)
+- ### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
 
-Applied materials and process innovation: self-healing concrete, nanomaterials, microalgae.
+  **17**
 
-**16**
+  Digital transformation, AI-era data centers, drones and 3D reconstruction for construction performance.
+- ### [Decision Analysis and Multi-Criteria Methods for Strategic Choice](https://arezoushafaghat.github.io/publications.html#theme-B)
 
-### [Conference Papers](https://arezoushafaghat.github.io/publications.html#theme-G)
+  **16**
 
-Conference papers.
+  Multi-criteria methods (AHP, ANP, GGDM, global sensitivity analysis) for strategic and design choices.
+- ### [Behavioral Research on Choice, Adoption, and User Satisfaction](https://arezoushafaghat.github.io/publications.html#theme-C)
 
-**6**
+  **18**
+
+  How people adopt, choose and live with technology: user satisfaction, travel behavior, walkability.
+- ### [Sustainability Strategy, ESG, and Corporate Responsibility](https://arezoushafaghat.github.io/publications.html#theme-D)
+
+  **14**
+
+  Sustainability assessment, ESG and responsibility in buildings, streets and neighborhoods.
+- ### [Innovation Commercialization, University–Industry Collaboration, and Technology Transfer](https://arezoushafaghat.github.io/publications.html#theme-E)
+
+  **2**
+
+  University–industry collaboration and the commercialization of academic research.
+- ### [Applied Materials and Process Innovation (R&D Portfolio)](https://arezoushafaghat.github.io/publications.html#theme-F)
+
+  **16**
+
+  Applied materials and process innovation: self-healing concrete, nanomaterials, microalgae.
+- ### [Conference Papers](https://arezoushafaghat.github.io/publications.html#theme-G)
+
+  **6**
+
+  Conference papers.
 
 ## Figures from the papers
 
@@ -291,26 +340,34 @@ Selected figures from my open-access papers in *Buildings*, reproduced under the
 
 Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI). Figure 4 in Shafaghat, Hu and Keyvanfar, “Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index,” *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[![The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes.](https://arezoushafaghat.github.io/images/plates/ncpm.webp)](https://arezoushafaghat.github.io/images/plates/ncpm.webp)
+[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)[![The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes.](https://arezoushafaghat.github.io/images/plates/ncpm.webp)](https://arezoushafaghat.github.io/images/plates/ncpm.webp)
 
 The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes. Figure 1 in Shafaghat, Klimenko, Hu and Keyvanfar, “The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing,” *Buildings* 16, 2813 (2026). [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[![Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency.](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)
+[Paper [5] · Markets & distribution](https://arezoushafaghat.github.io/research.html#s5)[![Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency.](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)
 
 Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency. Figure 5 in Shafaghat, Hu and Keyvanfar, “A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery,” *Buildings* 16, 2284 (2026), Editor’s Choice Article. [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[![Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery.](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)
+[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)[![Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery.](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)
 
 Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery. Figure 6 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2284 (2026). [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[![Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators.](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)
+[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)[![Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators.](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)
 
 Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators. Figure 5 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[![Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM).](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)
+[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)[![Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM).](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)
 
 Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM). Figure 2 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., “Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon,” *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[![FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon.](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)
+[Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)[![FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon.](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)
 
 FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon. Figure 14 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)
+
+## Correspondence
+
+For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu).
+
+[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf)[Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)[ORCID](https://orcid.org/0000-0002-6439-936X)[LinkedIn](https://www.linkedin.com/in/dr-shafaghat/)[Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000)[Email](mailto:arezou.shafaghat@gmail.com)

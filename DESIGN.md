@@ -48,3 +48,10 @@ Building architecture and Construction management hold five and six projects, ea
 - The Research page reads as a case: statement, the data-center stream that tests its argument, methods, then evidence of impact (most-cited papers, citation reach, Sustainable Development Goals, funded research), then the full map of papers and the figures. "On this page" follows the page order, because its highlight marks the last listed section scrolled past.
 - Each page owns its fragments: gallery fragments live on projects.html, research fragments on research.html.
 
+## Research page (v68)
+
+- The Research page is the argument and its evidence, linked: the numbers at a glance lead to their sections; Figure 1 marks where the statement says consequences are set; methods point to the papers that use them; figures point to their papers and back.
+- Every visual can be explored: stage chips on the stream, tabs for Impact, program chips on the funding table, theme chips on the papers-by-year chart. Chips are the publications filter chips (pill, deep green when pressed) with a count in lighter type, a sentence-case label above and a one-line status below that screen readers announce.
+- Colors carry meaning only where the site already uses them: theme colors on paper symbols, deep green for the set-at-design phase and copper for the shown-in-operation phase.
+- Without scripting the page reads in full; the filter bars are hidden and the tabs show as sections.
+
