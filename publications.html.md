@@ -2,7 +2,7 @@
 
 # Publications
 
-The bibliography lists the 89 journal articles and conference papers named in my CV, plus eight further items from my Google Scholar profile. I am first, second or corresponding author on 57 of the 89. Sort by citation count to see the most-cited papers first. Counts come from Google Scholar, December 2026. The 8 manuscripts under review appear separately.
+The bibliography lists the 88 journal articles and conference papers named in my CV, plus eight further items from my Google Scholar profile. I am first, second or corresponding author on 56 of the 88. Sort by citation count to see the most-cited papers first. Counts come from Google Scholar, December 2026. The 8 manuscripts under review appear separately.
 
 ## How the papers connect
 
@@ -10,25 +10,25 @@ Each band joins one of my research themes, on the left, to the scale my papers s
 
 Show these numbers as tables
 
-Papers by research theme and scale of study, for the 89 papers in my CV
+Papers by research theme and scale of study, for the 88 papers in my CV
 
 | Theme | Material | Component | Building | Neighborhood | Infrastructure | Methods and other | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Digital & data centers | 0 | 2 | 7 | 1 | 7 | 0 | 17 |
-| Decision analysis | 0 | 0 | 0 | 13 | 0 | 3 | 16 |
+| Decision analysis | 0 | 0 | 0 | 12 | 0 | 3 | 15 |
 | Behavior & adoption | 0 | 0 | 7 | 11 | 0 | 0 | 18 |
 | Sustainability & ESG | 0 | 0 | 4 | 8 | 2 | 0 | 14 |
 | Innovation & transfer | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
 | Materials & processes | 10 | 0 | 0 | 0 | 0 | 6 | 16 |
 | Conference papers | 0 | 1 | 3 | 2 | 0 | 0 | 6 |
-| Total | 10 | 3 | 21 | 35 | 9 | 11 | 89 |
+| Total | 10 | 3 | 21 | 34 | 9 | 11 | 88 |
 
 Papers in each research field, as the [Project portfolio](https://arezoushafaghat.github.io/projects.html) groups them. A paper can belong to more than one field, and the counts by theme and scale cover the papers in my CV.
 
 | Research field | Papers | Themes | Scales |
 | --- | --- | --- | --- |
 | Construction business administration | 8 | Digital & data centers 5, Innovation & transfer 2, Sustainability & ESG 1 | Infrastructure 5, Methods and other 2, Building 1 |
-| Urban architecture (design and planning) | 36 | Decision analysis 13, Behavior & adoption 11, Sustainability & ESG 8, Conference papers 2, Digital & data centers 1 | Neighborhood 35 |
+| Urban architecture (design and planning) | 35 | Decision analysis 12, Behavior & adoption 11, Sustainability & ESG 8, Conference papers 2, Digital & data centers 1 | Neighborhood 34 |
 | Accessibility research | 2 | Decision analysis 1 | Neighborhood 1 |
 | Building architecture | 17 | Behavior & adoption 8, Digital & data centers 3, Sustainability & ESG 3, Conference papers 3 | Building 13, Component 3, Neighborhood 1 |
 | Construction management | 17 | Digital & data centers 12, Sustainability & ESG 2, Conference papers 2, Materials & processes 1 | Building 9, Infrastructure 5, Neighborhood 2, Material 1 |
@@ -47,7 +47,7 @@ Each symbol links to its paper’s entry in the publication list. In the field, 
 
 **17** Digital & data centers
 
-**16** Decision analysis
+**15** Decision analysis
 
 **18** Behavior & adoption
 
@@ -64,7 +64,7 @@ Author role
 
 OrderYear
 
-Showing 97 of 97 publications
+Showing 96 of 96 publications
 
 ## AI-Era Digital Transformation, Emerging Technologies, and Operation Performance
 
@@ -98,12 +98,11 @@ Showing 97 of 97 publications
 8. 2018 Ali Keyvanfar, Arezou Shafaghat, Sapura Mohamad, Mu'azu Mohammed Abdullahi, Hamidah Ahmad, Nurul Hidayah Mohd Derus, Majid Khorami, 2018, A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists, Sustainability 10, 215, 1-23; [doi:10.3390/su10020215](https://doi.org/10.3390/su10020215). Published by MDPI. Second author Q2 Cited by 63 [Project · Tanjung Emas, Muar](https://arezoushafaghat.github.io/projects.html#site-muar)
 9. 2018 Ali Keyvanfar, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method, Scientific Journal of Silesian University of Technology. Series Transport, 100, 45-68. ISSN: 0209-3324. DOI: <https://doi.org/10.20858/sjsutst.2018.100.5>. Published by Silesian University of Technology. Corresponding author Q1 Cited by 6 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/projects.html#site-taman-universiti)
 10. 2017 Arezou Shafaghat, Ali Keyvanfar, 2017, A Sustainable Urban Farming Index Assessment Model for Evaluating Food Productivity Applying Multi-Criteria Decision-Making Methods, Agriculture, Ecosystems & Environment. Under review. First author Q1 Cited by 9
-11. 2017 Ali Keyvanfar, Arezou Shafaghat, 2017, A Sustainable Waterfront Revitalization Index for Tourism Attraction in Heritage Cities using Analytical Hierarchy Process (AHP), Sustainability - 10, 215. Published by MDPI. Second author Q2 Cited by 63
-12. 2017 Elahe Anjomshoaa, Hasanuddin Bin Lamit, Arezou Shafaghat, Tareef Hayat Khan, Sharifah Salwa Bt Syed Mahdzar, 2017, Accessibility Measurement Techniques in Urban Studies: a Comprehensive Review, Journal of Biodiversity and Environmental Sciences (JBES), 10 (6), 92-106. Co-author Q4 Cited by 17
-13. 2015 Ali Keyvanfar, Muhd Zaimi Abd Majid, Arezou Shafaghat, Hasanuddin Lamit, Amirreza Talaiekhozan, Mohd Warid Hussin, Chew Tin Lee, Rosli Bin Mohamad Zin, Mohamad Ali Fulazzaky, 2015, Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete, Journal of Desalination and Water Treatment, 52 (19-21), 3594-3599. [doi:10.1080/19443994.2013.854107](https://doi.org/10.1080/19443994.2013.854107) Published by Taylor & Francis. Co-author Q2 Cited by 21
-14. 2013 H. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, A. Shafaghat, Mohd Hamdan Bin Ahmad, and T. A. Malik, 2013, Grounded Group Decision Making (GGDM) Model, Advanced Science Letters, 19(10):3077-3080. [doi:10.1166/asl.2013.5065](https://doi.org/10.1166/asl.2013.5065) Published by American Scientific Publishers. Corresponding author Q3 Cited by 32
-15. 2012 Hasannudin Bin Lamit, Muhd Zaimi Abd. Majid, Arezou Shafaghat, Ali Keyvanfar, Tassaduq Abbas Malik, 2012, Sidewalk Design Decision Support Tool: To Measure Built Environment Variables Influencing Resident Walking Behaviour, OIDA International Journal of Sustainable Development, 4(1), 27-34. Co-author Q4 Cited by 10
-16. 2019 Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit, Majid Khorami, An Urban River Park Restoration Assessment Model using Analytical Network Process (ANP), Journal of Environmental Treatment Techniques, 7(1), 107-117. First author Q4 Cited by 10 [Project · Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/projects.html#site-bishan-park)
+11. 2017 Elahe Anjomshoaa, Hasanuddin Bin Lamit, Arezou Shafaghat, Tareef Hayat Khan, Sharifah Salwa Bt Syed Mahdzar, 2017, Accessibility Measurement Techniques in Urban Studies: a Comprehensive Review, Journal of Biodiversity and Environmental Sciences (JBES), 10 (6), 92-106. Co-author Q4 Cited by 17
+12. 2015 Ali Keyvanfar, Muhd Zaimi Abd Majid, Arezou Shafaghat, Hasanuddin Lamit, Amirreza Talaiekhozan, Mohd Warid Hussin, Chew Tin Lee, Rosli Bin Mohamad Zin, Mohamad Ali Fulazzaky, 2015, Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete, Journal of Desalination and Water Treatment, 52 (19-21), 3594-3599. [doi:10.1080/19443994.2013.854107](https://doi.org/10.1080/19443994.2013.854107) Published by Taylor & Francis. Co-author Q2 Cited by 21
+13. 2013 H. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, A. Shafaghat, Mohd Hamdan Bin Ahmad, and T. A. Malik, 2013, Grounded Group Decision Making (GGDM) Model, Advanced Science Letters, 19(10):3077-3080. [doi:10.1166/asl.2013.5065](https://doi.org/10.1166/asl.2013.5065) Published by American Scientific Publishers. Corresponding author Q3 Cited by 32
+14. 2012 Hasannudin Bin Lamit, Muhd Zaimi Abd. Majid, Arezou Shafaghat, Ali Keyvanfar, Tassaduq Abbas Malik, 2012, Sidewalk Design Decision Support Tool: To Measure Built Environment Variables Influencing Resident Walking Behaviour, OIDA International Journal of Sustainable Development, 4(1), 27-34. Co-author Q4 Cited by 10
+15. 2019 Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit, Majid Khorami, An Urban River Park Restoration Assessment Model using Analytical Network Process (ANP), Journal of Environmental Treatment Techniques, 7(1), 107-117. First author Q4 Cited by 10 [Project · Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/projects.html#site-bishan-park)
 
 ## Behavioral Research on Choice, Adoption, and User Satisfaction
 

@@ -73,7 +73,7 @@ My Ph.D. is in urban transportation planning. The Path Walkability Index (PAWDEX
 
 Projects at this scale [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html)[Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html)[Taman Universiti walkability](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)[Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
 
-35 papers at this scale one symbol = one paper
+34 papers at this scale one symbol = one paper
 
 Credentials
 :   LEED AP Neighborhood Development (2025); M.Sc. in Urban Design, University of Technology Malaysia (2007–2009)
