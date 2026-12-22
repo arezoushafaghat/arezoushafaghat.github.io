@@ -172,7 +172,7 @@ My Ph.D. is in planning. I build assessment models for neighborhoods, waterfront
 2. [Driving Behaviour and Sustainable Mobility—Policies and Approaches RevisitedSustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-47)77 cit.
 3. [A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting TouristsSustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27)63 cit.
 4. [A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) MethodSustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44)44 cit.
-5. [Sustainable Riverscape Preservation Strategy Framework Using Goal-Oriented Method: Case of Historical Heritage Cities in MalaysiaInternational Journal of Sustainable Built Environment-, 2016](https://arezoushafaghat.github.io/publications.html#pub-61)35 cit.
+5. [Sustainable Riverscape Preservation Strategy Framework Using Goal-Oriented Method: Case of Historical Heritage Cities in MalaysiaInternational Journal of Sustainable Built Environment, 2017](https://arezoushafaghat.github.io/publications.html#pub-61)35 cit.
 6. [The Path Walkability Index (PAWDEX) Model: To Measure Built Environment Variables Influencing Residents' Walking BehaviorAdvanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-48)28 cit.
 
 #### Teaching & mentoring
@@ -194,7 +194,7 @@ How does the shape of a street affect urban heat?
 
 My M.Sc. is in urban design. I study streets, plazas and public space: microclimate, heat, health and children’s play.
 
-3 credentials 7 selected papers · 233 citations 3 achievements
+3 credentials 6 selected papers · 233 citations 3 achievements
 
 #### Credentials
 
@@ -210,7 +210,6 @@ My M.Sc. is in urban design. I study streets, plazas and public space: microclim
 4. [A Quality Assessment Directory for Evaluating Multi-Functional Public SpacesRigas Tehniskas Universitates Zinatniskie Raksti, 2021](https://arezoushafaghat.github.io/publications.html#pub-22)24 cit.
 5. [A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning EnvironmentsASCE Journal of Urban Planning and Development, 2022](https://arezoushafaghat.github.io/publications.html#pub-21)7 cit.
 6. [Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban PlazaArchitecture and Urban Planning, 2023](https://arezoushafaghat.github.io/publications.html#pub-203)3 cit.
-7. [Street Geometry and Orientation Analysis of Urban Canyons and Urban Heat Island: A Simulation Study of DohaQatar, 2020](https://arezoushafaghat.github.io/publications.html#pub-56)–
 
 #### Teaching & mentoring
 

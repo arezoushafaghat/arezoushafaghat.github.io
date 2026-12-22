@@ -10,7 +10,7 @@ The concrete in this test cylinder seals its own cracks.
 
 How long will a concrete mix last? I study bacteria that seal cracks in concrete, mortar that keeps water out and aggregates recycled from ceramic waste.
 
-10 papers at this scale one symbol = one paper
+11 papers at this scale one symbol = one paper
 
 Color indicates the research theme.
 
@@ -73,7 +73,7 @@ My Ph.D. is in urban transportation planning. The Path Walkability Index (PAWDEX
 
 Projects at this scale [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html)[Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html)[Taman Universiti walkability](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)[Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
 
-34 papers at this scale one symbol = one paper
+35 papers at this scale one symbol = one paper
 
 Credentials
 :   LEED AP Neighborhood Development (2025); M.Sc. in Urban Design, University of Technology Malaysia (2007–2009)
@@ -100,7 +100,7 @@ Projects at this scale [AI data centers](https://arezoushafaghat.github.io/proje
 
 13 papers in the stream: 5 published in 2026, 8 under review one symbol = one paper; an outlined symbol is under review
 
-4 earlier papers on pavements and green highways one symbol = one paper
+7 earlier papers on roads, green highways, transit and regional energy one symbol = one paper
 
 Decision lab
 :   EVNN-DC, for data-center investment under uncertainty. [About the lab](https://arezoushafaghat.github.io/platforms.html#evnn)

@@ -1658,7 +1658,7 @@
   function say(s) { live.textContent = ""; setTimeout(function () { live.textContent = s; }, 40); }
 
   /* Theme names and their article marks, from the chips and the theme headings. */
-  var names = { H: "Beyond the CV list" }, icons = {};
+  var names = { H: "Monograph & thesis" }, icons = {};
   $$(".chips .chip", filters).forEach(function (c) {
     var t = c.getAttribute("data-theme"), sw = $(".chip__sw", c);
     if (!t || t === "all") return;

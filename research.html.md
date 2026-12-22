@@ -8,13 +8,13 @@ How do performance measurement and management shape investment and operating dec
 - [**3,040** citations on Google Scholar, 1,897 of them since 2021](https://arezoushafaghat.github.io/research.html#reach)
 - [**28** h-index on Google Scholar; 22 on Scopus](https://arezoushafaghat.github.io/research.html#reach)
 - [**15 of 17** UN Sustainable Development Goals in my papers, as Scopus maps them](https://arezoushafaghat.github.io/research.html#sdg)
-- [**$4.4M** in more than 30 funded initiatives, 2011 to 2026](https://arezoushafaghat.github.io/research.html#funding)
+- [**$4.4M** in 23 funded projects, 2011 to 2025](https://arezoushafaghat.github.io/research.html#funding)
 
 ## Research statement
 
 I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
 
-I study the operations, economics and strategy of technology-intensive infrastructure. My record includes more than 95 peer-reviewed articles and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and more than 30 funded initiatives totaling approximately $4.4M.
+I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 94 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and 23 funded projects totaling approximately $4.4M.
 
 Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review.
 
@@ -211,9 +211,9 @@ Among **18** general contractors active in hyperscale work, process microfoundat
 
 How do you choose when cost, carbon and comfort pull in different directions?
 
-**15** papers in my publications belong to the decision-analysis theme, where these methods run through the work. The model here uses AHP, the analytic hierarchy process.
+**16** papers in my publications belong to the decision-analysis theme, where these methods run through the work. The model here uses AHP, the analytic hierarchy process.
 
-- [Decision analysis, 15 papers](https://arezoushafaghat.github.io/publications.html#theme-B)
+- [Decision analysis, 16 papers](https://arezoushafaghat.github.io/publications.html#theme-B)
 
 ### Data and evidence
 
@@ -395,21 +395,25 @@ Funded research by program cluster. Roles and status as recorded in the CV. Thes
 
 Each symbol is one paper, placed in the year it appeared and colored by theme. The work runs from materials, behavior and sustainability studies to AI-era data centers; the list below the chart opens each theme’s papers.
 
+1
+
+2
+
 5
 
 7
 
-9
+10
 
-15
+16
 
-13
+12
 
 6
 
 8
 
-3
+4
 
 3
 
@@ -417,22 +421,24 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 8
 
+2
+
+1
+
 1
 
 5
 
-1
-
-My 87 papers by year, 2012 to 2026, one symbol each, colored by theme; the last column holds the undated one. The numbers count the papers of each year; select a symbol to open the paper. Further papers, some from 2023 to 2025, are listed [beyond the CV list](https://arezoushafaghat.github.io/publications.html#theme-H).
+My 94 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to open the paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
 
 - ### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
 
-  **16**
+  **17**
 
   Digital transformation, AI-era data centers, drones and 3D reconstruction for construction performance.
 - ### [Decision Analysis and Multi-Criteria Methods for Strategic Choice](https://arezoushafaghat.github.io/publications.html#theme-B)
 
-  **15**
+  **16**
 
   Multi-criteria methods (AHP, ANP, GGDM, global sensitivity analysis) for strategic and design choices.
 - ### [Behavioral Research on Choice, Adoption, and User Satisfaction](https://arezoushafaghat.github.io/publications.html#theme-C)
@@ -452,12 +458,12 @@ My 87 papers by year, 2012 to 2026, one symbol each, colored by theme; the last 
   University–industry collaboration and the commercialization of academic research.
 - ### [Applied Materials and Process Innovation (R&D Portfolio)](https://arezoushafaghat.github.io/publications.html#theme-F)
 
-  **16**
+  **17**
 
   Applied materials and process innovation: self-healing concrete, nanomaterials, microalgae.
 - ### [Conference Papers](https://arezoushafaghat.github.io/publications.html#theme-G)
 
-  **6**
+  **10**
 
   Conference papers.
 

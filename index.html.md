@@ -20,7 +20,7 @@ Built environment
 
 [In brief](https://arezoushafaghat.github.io/#brief)
 
-[**95+** peer-reviewed articles](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $4.4M** in secured funding](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+[**94** journal and conference papers](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $4.4M** in secured funding](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
 
 Research and teaching
 
@@ -111,7 +111,7 @@ Ph.D. in Planning · Executive MBA, Management of Technology · MicroMasters in 
 
 View the figures in symbols
 
-**95+** peer-reviewed articles one symbol = 10 articles
+**94** journal and conference papers one symbol = 10 papers
 
 **3,000+** citations one symbol = 100 citations
 
@@ -119,7 +119,7 @@ View the figures in symbols
 
 **≈ $4.4M** in secured funding one symbol = $250,000
 
-h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV reports more than 95 peer-reviewed articles. The [publication list](https://arezoushafaghat.github.io/publications.html) represents the 87 papers it names with one symbol each. Record as of December 2026.
+h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV and the [publication list](https://arezoushafaghat.github.io/publications.html) name the same 94 papers. Record as of December 2026.
 
 Keywords
 

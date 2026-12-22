@@ -341,7 +341,7 @@
       if (!traced) { from = first; to = upto; }
       $("b", side).textContent = total;
       var line = (total === 1 ? "paper" : "papers") + (traced ? " on " + name(traced) : "") + (from === to ? " in " + from : " from " + from + " to " + to);
-      if (!traced && most) line += (upto !== last ? ". Largest theme so far: " : ", one of them undated. Largest theme: ") + name(most) + ", " + counts[most];
+      if (!traced && most) line += (upto !== last ? ". Largest theme so far: " : (years.some(isNaN) ? ", one of them undated" : "") + ". Largest theme: ") + name(most) + ", " + counts[most];
       $("span", side).textContent = line + ".";
       all.hidden = !traced;
       if (!pics.some(function (p) { return p.tabIndex === 0 && !p.classList.contains("is-off"); })) pics.forEach(function (p, i) { p.tabIndex = i ? -1 : 0; });

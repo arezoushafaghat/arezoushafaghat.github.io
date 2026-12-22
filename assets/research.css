@@ -594,6 +594,9 @@ a.rtag:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
   .tl__c { display: none; }
   .tl__y::before { content: "’"; }
   .tl__y, .tl__n { font-size: .7rem; }
+  .tl__y { white-space: nowrap; }
+  /* Nineteen years on a phone: every second one is named. */
+  .tl__col:nth-of-type(even):not(.is-now) .tl__y { color: transparent; }
   .tl__plot .pic { --s: 18px; border-radius: .2rem; }
 }
 @media (max-width: 24em) { .tl__plot .pic { --s: 16px; } }
