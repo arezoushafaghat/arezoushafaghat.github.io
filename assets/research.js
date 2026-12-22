@@ -1,9 +1,11 @@
-/* Research page (v68).
-   1. The data-center stream: show the papers of one life-cycle stage.
+/* Research page (v69).
+   1. One data center, four stages: the scene follows the chapter being read.
    2. Links into the Impact tabs open the tab they point into.
-   3. Funded research: show one program in the table.
+   3. Funding timeline: select a project, or show one program.
    4. Research themes: trace one theme along the years, with a note on each paper.
-   Without scripting the page reads in full and the filter bars stay hidden. */
+   5. Goals chart: select a goal on the chart or in the list.
+   6. The section bar keeps the current section in view on narrow screens.
+   Without scripting the page reads in full: the scene shows the finished site and the bars stay hidden. */
 (function () {
   "use strict";
   var doc = document;
@@ -27,45 +29,98 @@
   }
   function say(bar, text) { var out = $(".fbar__status", bar); if (out) out.textContent = text; }
 
-  /* 1. Data-center stream ------------------------------------------------ */
-  var stageBar = $("#stagebar"), lc = $(".lc");
-  if (stageBar && lc) {
-    var refs = $$(".refs li[data-stage]"), cols = $$(".lc__col[data-stage]");
-    var lists = refs.map(function (li) { return li.parentNode; })
-      .filter(function (ol, i, all) { return all.indexOf(ol) === i; });
-    var stageChips = chipBar(stageBar, function (c) {
-      var stage = c.getAttribute("data-stage"), on = stage !== "all", pub = 0, rev = 0;
-      refs.forEach(function (li) {
-        var hit = !on || li.getAttribute("data-stage") === stage;
-        li.hidden = !hit;
-        if (hit) { if ($(".status", li)) rev++; else pub++; }
+  /* 1. One data center, four stages --------------------------------------- */
+  var story = $(".story");
+  if (story) {
+    var scene = $(".scene", story), box = $(".scene__stage", scene);
+    var chapters = $$(".chap", story), steps = $$(".steps a", story);
+    var narrow = matchMedia("(max-width: 60em)"), now = "", held = 0;
+
+    function setStage(stage) {
+      if (stage === now) return;
+      now = stage;
+      story.setAttribute("data-stage", stage);
+      chapters.forEach(function (c) { c.classList.toggle("is-on", c.getAttribute("data-stage") === stage); });
+      steps.forEach(function (s) {
+        if (s.getAttribute("data-stage") === stage) s.setAttribute("aria-current", "step"); else s.removeAttribute("aria-current");
       });
-      lists.forEach(function (ol) {
-        var any = $$(":scope > li", ol).some(function (li) { return !li.hidden; });
-        ol.hidden = !any;
-        var head = ol.previousElementSibling;
-        if (head && head.matches("h3.sub")) head.hidden = !any;
-      });
-      lc.classList.toggle("is-filtered", on);
-      cols.forEach(function (col) { col.classList.toggle("is-on", on && col.getAttribute("data-stage") === stage); });
-      say(stageBar, (on ? c.getAttribute("data-name") : "All stages") + ": " + plural(pub + rev, "paper") +
-        ", " + pub + " published and " + rev + " under review.");
+      if (paperNote) paperNote.hidden = true;
+      $$(".mk", scene).forEach(function (m) { m.setAttribute("tabindex", m.classList.contains("l" + (steps.map(function (s) { return s.getAttribute("data-stage"); }).indexOf(stage) + 1)) ? "0" : "-1"); });
+    }
+    /* The chapter being read is the last one whose top has passed the reading line. */
+    function follow() {
+      var r = story.getBoundingClientRect();
+      story.classList.toggle("is-tracking", !narrow.matches && r.top < innerHeight * .4 && r.bottom > innerHeight * .4);
+      var line = narrow.matches ? Math.max(scene.getBoundingClientRect().bottom + 40, 0) + (innerHeight - scene.getBoundingClientRect().bottom) * .3 : innerHeight * .55;
+      var stage = chapters[0].getAttribute("data-stage");
+      chapters.forEach(function (c) { if (c.getBoundingClientRect().top < line) stage = c.getAttribute("data-stage"); });
+      setStage(stage);
+    }
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { ticking = false; follow(); });
+    }
+
+    /* The paper's title beside its number. */
+    var paperNote = doc.createElement("span");
+    paperNote.className = "paper-note";
+    paperNote.hidden = true;
+    paperNote.setAttribute("aria-hidden", "true");
+    box.appendChild(paperNote);
+    function noteFor(e) {
+      if (e.pointerType === "touch") return;
+      var m = e.target.closest(".mk");
+      if (!m) return;
+      var li = doc.getElementById(m.getAttribute("data-ref")), title = li && $(".rpaper__t", li);
+      if (!title) return;
+      paperNote.textContent = title.textContent.trim();
+      paperNote.hidden = false;
+      var d = $(".mk__disc", m).getBoundingClientRect(), b = box.getBoundingClientRect();
+      var left = d.left - b.left + d.width / 2 - paperNote.offsetWidth / 2;
+      var above = d.top - b.top - paperNote.offsetHeight - 12;
+      paperNote.style.left = Math.max(0, Math.min(left, b.width - paperNote.offsetWidth)) + "px";
+      paperNote.style.top = (d.top - paperNote.offsetHeight - 12 > 130 ? above : d.bottom - b.top + 12) + "px";
+    }
+    box.addEventListener("pointerover", noteFor);
+    box.addEventListener("focusin", noteFor);
+    ["pointerout", "focusout", "click"].forEach(function (type) {
+      box.addEventListener(type, function (e) { if (e.target.closest(".mk")) paperNote.hidden = true; });
     });
-    /* The stage names in the figure choose a stage too; a second click shows all again. */
-    cols.forEach(function (col) {
-      var head = $(".lc__stage", col);
-      if (!head) return;
-      head.classList.add("is-pick");
-      head.addEventListener("click", function () {
-        var key = col.getAttribute("data-stage"), chip = null, all = null;
-        stageChips.forEach(function (x) {
-          if (x.getAttribute("data-stage") === key) chip = x;
-          if (x.getAttribute("data-stage") === "all") all = x;
-        });
-        if (!chip) return;
-        (chip.getAttribute("aria-pressed") === "true" ? all : chip).click();
+    doc.addEventListener("keydown", function (e) { if (e.key === "Escape") paperNote.hidden = true; });
+
+    /* A paper's number leads back to the scene without leaving the paper. */
+    $$(".rpaper__n", story).forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        var li = a.closest(".rpaper"), mark = doc.getElementById(a.hash.slice(1));
+        setStage(li.getAttribute("data-stage"));
+        mark.classList.add("is-hi");
+        clearTimeout(held);
+        held = setTimeout(function () { mark.classList.remove("is-hi"); }, 2200);
+        mark.focus({ preventScroll: true });
       });
     });
+    /* A figure in a chapter opens in the viewer. */
+    $$("[data-plate]", story).forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        var open = $("#" + a.getAttribute("data-plate") + " .plate__img"), viewer = $("#viewer");
+        if (!open || !viewer || !viewer.showModal) return;
+        e.preventDefault();
+        open.click();
+        viewer.addEventListener("close", function () { a.focus(); }, { once: true });
+      });
+    });
+
+    addEventListener("scroll", onScroll, { passive: true });
+    addEventListener("resize", onScroll);
+    follow();
+    if ("IntersectionObserver" in window && !calm()) {
+      new IntersectionObserver(function (seen) { story.classList.toggle("is-live", seen[seen.length - 1].isIntersecting); }).observe(scene);
+    }
   }
 
   /* 2. Links into a closed Impact tab ------------------------------------- */
@@ -85,33 +140,67 @@
     target.scrollIntoView({ block: "start", behavior: calm() ? "auto" : "smooth" });
   });
 
-  /* 3. Funded research --------------------------------------------------- */
-  var fundBar = $("#fundbar");
-  if (fundBar) {
-    var wrap = fundBar.nextElementSibling, table = wrap && $("table", wrap);
-    var rows = table ? $$("tbody tr", table) : [], group = "";
-    rows.forEach(function (tr) {
+  /* 3. Funding timeline --------------------------------------------------- */
+  var card = $("#grantcard"), fundBar = $("#fundbar"), marks = $$(".fm");
+  if (card && marks.length) {
+    var group = "", body = $$("#fundtable tbody tr");
+    body.forEach(function (tr) {
       if (tr.classList.contains("group")) group = tr.textContent.trim().charAt(0);
       tr.setAttribute("data-group", group);
     });
-    var more = wrap ? $(".clamp-more", wrap) : null;
-    var projects = rows.filter(function (tr) { return !tr.classList.contains("group"); }).length;
-    chipBar(fundBar, function (c) {
-      var pick = c.getAttribute("data-group"), on = pick !== "all", n = 0;
-      var open = more && more.getAttribute("aria-expanded") === "true";
-      rows.forEach(function (tr) {
-        if (on) {
-          tr.hidden = tr.getAttribute("data-group") !== pick;
-          if (!tr.hidden && !tr.classList.contains("group")) n++;
-        } else {
-          tr.hidden = tr.classList.contains("clamp-item") && !open;
-        }
+    var tag = function (name, text) { var el = doc.createElement(name); el.textContent = text; return el; };
+    var pickGrant = function (m) {
+      var tr = doc.getElementById(m.getAttribute("data-id")), cell = $$("td", tr).map(function (td) { return td.textContent.trim(); });
+      marks.forEach(function (x) { x.classList.toggle("is-on", x === m); });
+      var sum = tag("strong", cell[3]);
+      if (m.classList.contains("fm--open")) sum.appendChild(tag("small", "not secured, not counted"));
+      card.replaceChildren(tag("b", cell[0]), tag("span", cell[1] + " · " + cell[2].replace(/[-–]/, "\u2060–\u2060")), sum);
+      card.hidden = false;
+    };
+    marks.forEach(function (m) {
+      m.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        pickGrant(m);
       });
-      if (more) more.hidden = on;
-      say(fundBar, on
-        ? c.getAttribute("data-name") + ": " + plural(n, "project") + " in the table, " + c.getAttribute("data-sum") + " secured."
-        : "All five programs: " + plural(projects, "project") + " in the table.");
+      m.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") pickGrant(m); });
+      m.addEventListener("focus", function () { pickGrant(m); });
     });
+    /* The card opens on the largest secured award among those shown. */
+    var lead = function (list) {
+      var worth = function (m) { return m.classList.contains("fm--open") ? 0 : parseInt($("td.num", doc.getElementById(m.getAttribute("data-id"))).textContent.replace(/\D/g, ""), 10); };
+      return list.reduce(function (a, b) { return worth(b) > worth(a) ? b : a; });
+    };
+    pickGrant(lead(marks));
+    chipBar(fundBar, function (c) {
+      var pick = c.getAttribute("data-group"), shown = [], first;
+      marks.forEach(function (m) {
+        var hit = pick === "all" || m.getAttribute("data-group") === pick;
+        m.classList.toggle("is-dim", !hit);
+        if (hit) shown.push(m);
+      });
+      first = lead(shown);
+      body.forEach(function (tr) { tr.hidden = pick !== "all" && tr.getAttribute("data-group") !== pick; });
+      pickGrant(first);
+      var view = $(".fundmap__scroll"), at = first.getBoundingClientRect(), inside = view.getBoundingClientRect();
+      if (view.scrollWidth > view.clientWidth) view.scrollTo({ left: view.scrollLeft + at.left - inside.left - 24, behavior: calm() ? "auto" : "smooth" });
+    });
+    /* On a narrow screen the timeline opens at its recent end. */
+    var strip = $(".fundmap__scroll");
+    strip.scrollLeft = strip.scrollWidth;
+    /* Program names stay in view while the years scroll. */
+    var map = $(".fundmap__svg");
+    var pin = function () { map.style.setProperty("--sx", (strip.scrollLeft * map.viewBox.baseVal.width / map.clientWidth || 0).toFixed(1) + "px"); };
+    strip.addEventListener("scroll", pin, { passive: true });
+    addEventListener("resize", pin);
+    pin();
+    /* A link to a row opens the table. */
+    var toRow = function () {
+      var row = /^#grant-\d+$/.test(location.hash) && doc.getElementById(location.hash.slice(1));
+      if (row) { $(".fundall").open = true; row.scrollIntoView({ block: "center" }); }
+    };
+    addEventListener("hashchange", toRow);
+    toRow();
   }
 
   /* 4. Research themes over time ------------------------------------------ */
@@ -168,5 +257,39 @@
       tl.addEventListener(type, function (e) { if (e.target.closest(".pic")) note.hidden = true; });
     });
     doc.addEventListener("keydown", function (e) { if (e.key === "Escape") note.hidden = true; });
+  }
+
+  /* 5. Goals chart -------------------------------------------------------- */
+  var goals = $(".goals");
+  if (goals) {
+    var spokes = $$(".gw", goals), rows = $$("button[data-goal]", goals), pickBox = $(".goals__pick", goals), chosen = "11";
+    var paint = function (g) {
+      var row = rows.filter(function (b) { return b.getAttribute("data-goal") === g; })[0];
+      if (!row) return;
+      spokes.forEach(function (s) { s.classList.toggle("is-on", s.getAttribute("data-goal") === g); });
+      var n = parseInt($("i", row).textContent, 10);
+      $("b", pickBox).textContent = n;
+      $("span", pickBox).textContent = (n === 1 ? "paper" : "papers") + " toward Goal " + g;
+      rows.forEach(function (b) { b.setAttribute("aria-pressed", String(b === row)); });
+    };
+    rows.forEach(function (b) {
+      b.addEventListener("click", function () { chosen = b.getAttribute("data-goal"); paint(chosen); });
+      b.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") paint(b.getAttribute("data-goal")); });
+    });
+    spokes.forEach(function (s) {
+      s.addEventListener("click", function () { if (!s.classList.contains("gw--none")) { chosen = s.getAttribute("data-goal"); paint(chosen); } });
+      s.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") paint(s.getAttribute("data-goal")); });
+    });
+    goals.addEventListener("pointerleave", function () { paint(chosen); });
+  }
+
+  /* 6. Section bar --------------------------------------------------------- */
+  var bar = $(".secbar ol");
+  if (bar && "MutationObserver" in window) {
+    new MutationObserver(function () {
+      var cur = $("a[aria-current]", bar);
+      if (!cur || bar.scrollWidth <= bar.clientWidth) return;
+      bar.scrollTo({ left: cur.parentNode.offsetLeft - (bar.clientWidth - cur.offsetWidth) / 2, behavior: calm() ? "auto" : "smooth" });
+    }).observe(bar, { subtree: true, attributes: true, attributeFilter: ["aria-current"] });
   }
 })();

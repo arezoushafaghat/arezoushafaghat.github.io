@@ -1,8 +1,8 @@
 # Red Earth overpass, Banff: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Red Earth overpass, Banff, where the Wildlife Corridor Design and Conservation index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
+Interactive 3D model of the Red Earth overpass, Banff, where Dr. Arezou Shafaghat’s Wildlife Corridor Design and Conservation index was tested.
 
 - Place: Red Earth overpass on the Trans-Canada Highway, Banff, Alberta, Canada
 - Coordinates: 51.21990, -115.80040

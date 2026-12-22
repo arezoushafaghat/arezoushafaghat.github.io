@@ -13,7 +13,7 @@ dialog#paper{width:min(1000px,calc(100vw - 28px));max-height:88dvh;overflow:auto
 #paper .pp-tabs [aria-selected=true]:after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--green)}
 #paper .pp-tabs [role=tab]:focus-visible,#paper .pp-fig:focus-visible,#paper .pp-panel:focus-visible{outline:3px solid #974310;outline-offset:2px;border-radius:5px}
 #paper .dialog-body{padding:4px 24px 22px;font-size:14px;line-height:1.55}
-#paper .pp-venue{margin:14px 0 0;color:var(--rust);font:600 10.5px/1.45 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+#paper .pp-venue{margin:14px 0 0;color:var(--rust);font:600 11px/1.45 var(--mono);letter-spacing:.1em;text-transform:uppercase}
 #paper .pp-venue i{font-style:normal}
 #paper .pp-title{margin:6px 0 6px;max-width:48ch;color:var(--ink);font:normal 23px/1.24 var(--serif);letter-spacing:-.3px;text-transform:none}
 #paper .pp-authors{margin:0 0 4px;color:var(--muted);font-size:13px}
@@ -22,11 +22,11 @@ dialog#paper{width:min(1000px,calc(100vw - 28px));max-height:88dvh;overflow:auto
 #paper .pp-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 0}
 #paper .pp-links a{color:var(--green);font-weight:600;text-underline-offset:3px}
 #paper .pp-facts{margin:0;padding:14px 16px;border:1px solid var(--rule);border-radius:10px;background:#fbf9f0}
-#paper .pp-facts dt{margin:11px 0 2px;color:var(--rust);font:600 10px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+#paper .pp-facts dt{margin:11px 0 2px;color:var(--rust);font:600 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase}
 #paper .pp-facts dt:first-child{margin-top:0}
 #paper .pp-facts dd{margin:0;font-size:13px;line-height:1.45}
 #paper .pp-related{margin:22px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
-#paper .pp-related h4{margin:0 0 4px;color:var(--muted);font:600 10.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+#paper .pp-related h4{margin:0 0 4px;color:var(--muted);font:600 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase}
 #paper .pp-related ul{margin:0;padding:0;list-style:none}
 #paper .pp-related li{margin:12px 0 0}
 #paper .pp-rel-title{display:block;color:var(--ink);font:16px/1.35 var(--serif);text-underline-offset:3px}
@@ -47,7 +47,7 @@ dialog#paper{width:min(1000px,calc(100vw - 28px));max-height:88dvh;overflow:auto
 #paper.pp-viewing .pp-tabs,#paper.pp-viewing .pp-panel{display:none}
 #paper .pp-vbar{display:flex;align-items:center;gap:12px;margin:14px 0 10px}
 #paper .pp-back svg{width:14px;height:14px}
-#paper .pp-count{color:var(--muted);font:600 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+#paper .pp-count{color:var(--muted);font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
 #paper .pp-vnav{display:flex;gap:6px;margin-left:auto}
 #paper .pp-vnav .tool{border:1px solid #c7cbbd;background:var(--panel)}
 #paper .pp-vnav svg{width:18px;height:18px}

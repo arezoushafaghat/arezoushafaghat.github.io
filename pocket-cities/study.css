@@ -94,7 +94,7 @@
 .st-tabs [aria-selected=true]:after{content:"";position:absolute;left:8px;right:8px;bottom:-1px;height:2px;border-radius:2px 2px 0 0;background:var(--rust)}
 .st-body{position:relative;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:2px 18px 20px;scrollbar-width:thin;scrollbar-color:#b7bdac transparent}
 .st-body [role=tabpanel][hidden]{display:none}
-.st-body h3{margin:20px 0 8px;color:var(--muted);font:600 10px/1.4 var(--mono);letter-spacing:.095em;text-transform:uppercase}
+.st-body h3{margin:20px 0 8px;color:var(--muted);font:600 11px/1.4 var(--mono);letter-spacing:.095em;text-transform:uppercase}
 .st-lede{margin:14px 0 0;font:15px/1.55 var(--serif)}
 .st-places,.st-found,.st-recs{margin:0;padding:0;list-style:none}
 .st-places button{display:flex;align-items:flex-start;gap:10px;width:calc(100% + 16px);margin:0 -8px;padding:8px;border:0;border-radius:8px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
@@ -129,7 +129,7 @@
 .st-axis,.st-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(96px,38%) 32px;align-items:center;gap:10px}
 .st-axis{margin-top:6px;height:16px}
 .st-axis b{position:relative;grid-column:2}
-.st-axis em{position:absolute;bottom:-3px;transform:translateX(-50%);color:var(--muted);font:500 10px/1 var(--sans);font-style:normal;font-variant-numeric:tabular-nums}
+.st-axis em{position:absolute;bottom:-3px;transform:translateX(-50%);color:var(--muted);font:500 11px/1 var(--sans);font-style:normal;font-variant-numeric:tabular-nums}
 .st-axis em:first-child{transform:none}
 .st-rows{margin:0;padding:0;list-style:none}
 .st-row{padding:4px 4px;margin:0 -4px;border-radius:5px;outline:none;cursor:default}
@@ -263,3 +263,6 @@
 .move-pad button svg{width:18px;height:18px}
 .move-pad .mp-up{grid-area:1/2}.move-pad .mp-left{grid-area:2/1}.move-pad .mp-right{grid-area:2/3}.move-pad .mp-down{grid-area:3/2}
 #movePadBtn[aria-expanded=true]{background:#e9e4d4;color:#263c35}
+
+/* pins wait, unseen, until the model has drawn and each one has its place */
+.sl-pin:not([style*="translate3d"]){visibility:hidden}

@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 # Teaching
 

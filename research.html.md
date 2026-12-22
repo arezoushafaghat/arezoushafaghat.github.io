@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 # Research program
 
@@ -12,62 +12,146 @@ How do performance measurement and management shape investment and operating dec
 
 ## Research statement
 
+I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
+
 I study the operations, economics and strategy of technology-intensive infrastructure. My record includes more than 95 peer-reviewed articles and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and more than 30 funded initiatives totaling approximately $4.4M.
 
 Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review.
 
-I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
-
 I serve as Lead Guest Editor for [two international special collections](https://arezoushafaghat.github.io/special-issues.html) shaping this field. In November 2026, I delivered a keynote on the subject at the XIII REDU International Congress. I have served as an NSF panel reviewer, completed the NSF-CMMI Game Changer Academy and been an ABET Program Evaluator since 2017.
 
-## Data-center research stream
+## Follow one data center from site to household bill
 
-Each paper tests part of this argument. How should designers optimize whole-life carbon, cost and circularity when carbon prices are uncertain? How does a construction-phase readiness index govern later participation in demand response? How do capacity costs affect household service prices?
+Since 2025 I have written 13 papers on AI-era data centers, five published and eight under review. Each one tests part of my argument at one stage of a facility’s life. Scroll to build the site, or select a number to read about that paper. [My research overview on LinkedIn](https://www.linkedin.com/posts/activity-7492339068442230785-CL_-).
 
-I also study the microfoundations of dynamic capabilities in hyperscale project delivery and use exergy-economic analysis to examine how adaptive business models can put waste heat to use.
+An illustration, not a real site. Solid numbers are published papers; outlined ones are under review.
 
-Manuscripts under review examine stochastic total cost of ownership, the distributional incidence of data-center load and siting as a two-sided stopping game. [My research overview on LinkedIn](https://www.linkedin.com/posts/activity-7492339068442230785-CL_-).
+### Design & siting
 
-**Where the consequences are set** design and construction
+Where and what to build
 
-**Where they show up** operation and markets
+How should designers optimize whole-life carbon, cost and circularity when carbon prices are uncertain? Work under review treats data-center siting as a two-sided stopping game.
 
-**Design & siting** where and what to build
+**94%** of weightings kept on-site renewables with a full circular-economy strategy as the robust choice, across 192 designs for a 30 MW data center. [Paper 4](https://arezoushafaghat.github.io/research.html#s4)
 
-[4](https://arezoushafaghat.github.io/research.html#s4)[6](https://arezoushafaghat.github.io/research.html#s6)[8](https://arezoushafaghat.github.io/research.html#s8)[13](https://arezoushafaghat.github.io/research.html#s13)
+[Figure 2 in paper 4](https://arezoushafaghat.github.io/research.html#plate-whole-life)
 
-**Construction & delivery** how it is procured and built
+1. [4](https://arezoushafaghat.github.io/research.html#marker-r4)
 
-[1](https://arezoushafaghat.github.io/research.html#s1)[3](https://arezoushafaghat.github.io/research.html#s3)[9](https://arezoushafaghat.github.io/research.html#s9)
+   [Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty](https://doi.org/10.3390/buildings16152961)
 
-**Operation** how it runs and what it costs
+   *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar.
 
-[2](https://arezoushafaghat.github.io/research.html#s2)[10](https://arezoushafaghat.github.io/research.html#s10)[11](https://arezoushafaghat.github.io/research.html#s11)
+   [Robust multi-objective optimization](https://arezoushafaghat.github.io/research.html#m-optimization)[Figure 2](https://arezoushafaghat.github.io/research.html#plate-whole-life)
+2. [6](https://arezoushafaghat.github.io/research.html#marker-r6)
 
-**Markets & distribution** who pays, who benefits
+   How constraint proximity and migration shape boundary strategy in AI infrastructure
 
-[5](https://arezoushafaghat.github.io/research.html#s5)[7](https://arezoushafaghat.github.io/research.html#s7)[12](https://arezoushafaghat.github.io/research.html#s12)
+   Under review
+3. [8](https://arezoushafaghat.github.io/research.html#marker-r8)
 
-The stream along a data center’s life, from design and siting to who pays and who benefits. Solid symbols are published; outlined ones are under review. Numbers match the list below. The band above the stages follows the claim in my [research statement](https://arezoushafaghat.github.io/research.html#statement): the economic and distributional consequences are set at design and construction, and show up in operation and in markets.
+   Data center infrastructure concentration analytics using Herfindahl decomposition and Monte Carlo simulation
 
-### Published, 2026 (first author)
+   Under review
 
-1. [[1]](https://arezoushafaghat.github.io/research.html#marker-r1)A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery. *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article. [fsQCA](https://arezoushafaghat.github.io/research.html#m-decisions)[Figures 5 and 6](https://arezoushafaghat.github.io/research.html#plate-fsqca-map)
-2. [[2]](https://arezoushafaghat.github.io/research.html#marker-r2)Cascaded waste-heat valorization in data centers through an exergy-economic framework. *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar. [Exergy-economic analysis](https://arezoushafaghat.github.io/research.html#m-economics)
-3. [[3]](https://arezoushafaghat.github.io/research.html#marker-r3)Designing data centers for demand response through a construction-phase readiness index. *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar. [Figures 4 and 5](https://arezoushafaghat.github.io/research.html#plate-fdri-timing)
-4. [[4]](https://arezoushafaghat.github.io/research.html#marker-r4)Whole-life carbon–cost–circularity optimization for AI-era data centers: a robust multi-objective framework under carbon pricing uncertainty. *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar. [Robust multi-objective optimization](https://arezoushafaghat.github.io/research.html#m-optimization)
-5. [[5]](https://arezoushafaghat.github.io/research.html#marker-r5)The hidden net cost of data center construction and operation for household service pricing. *Buildings*, 16(14), 2813 (2026). With M. Klimenko, D. Hu and A. Keyvanfar. [Figure 1](https://arezoushafaghat.github.io/research.html#plate-ncpm)
+   [Monte Carlo simulation](https://arezoushafaghat.github.io/research.html#m-optimization)
+4. [13](https://arezoushafaghat.github.io/research.html#marker-r13)
 
-### Under review
+   Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design
 
-1. [[6]](https://arezoushafaghat.github.io/research.html#marker-r6)How constraint proximity and migration shape boundary strategy in AI infrastructure. Under review
-2. [[7]](https://arezoushafaghat.github.io/research.html#marker-r7)Household edge versus centralized data-center service: an exploratory cost–benefit and two-sided market analysis. Under review
-3. [[8]](https://arezoushafaghat.github.io/research.html#marker-r8)Data center infrastructure concentration analytics using Herfindahl decomposition and Monte Carlo simulation. Under review [Monte Carlo simulation](https://arezoushafaghat.github.io/research.html#m-optimization)
-4. [[9]](https://arezoushafaghat.github.io/research.html#marker-r9)Non-preemptive priority and the allocation benchmark for decentralized server relocation, with an application to data center construction. Under review
-5. [[10]](https://arezoushafaghat.github.io/research.html#marker-r10)Data centers and the transition to LEED v5: threshold fragility in sustainable operations. Under review
-6. [[11]](https://arezoushafaghat.github.io/research.html#marker-r11)Stochastic data center total cost of ownership: workload volatility, hardware obsolescence, and energy price uncertainty. Under review [Stochastic modeling](https://arezoushafaghat.github.io/research.html#m-optimization)
-7. [[12]](https://arezoushafaghat.github.io/research.html#marker-r12)Data center load and the distributional incidence of capacity cost in regulated infrastructure systems. Under review
-8. [[13]](https://arezoushafaghat.github.io/research.html#marker-r13)Data center siting as a two-sided stopping game with endogenous foreclosure and optimal ordinance design. Under review [Game theory](https://arezoushafaghat.github.io/research.html#m-economics)
+   Under review
+
+   [Game theory](https://arezoushafaghat.github.io/research.html#m-economics)
+
+### Construction & delivery
+
+How it is procured and built
+
+How does a construction-phase readiness index govern later participation in demand response? I also study the microfoundations of dynamic capabilities in hyperscale project delivery.
+
+**$9.9M** funds the four best-value construction choices in the model of a 100 MW reference plant. They are worth roughly $81M in standalone option value: modeled, not realized savings. [Paper 3](https://arezoushafaghat.github.io/research.html#s3)
+
+[Figure 4 in paper 3](https://arezoushafaghat.github.io/research.html#plate-fdri-timing)
+
+Among 18 general contractors active in hyperscale work, process microfoundations and seizing capability were necessary conditions for both strong project delivery and competitive advantage. [Paper 1](https://arezoushafaghat.github.io/research.html#s1)
+
+1. [1](https://arezoushafaghat.github.io/research.html#marker-r1)
+
+   [A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery](https://doi.org/10.3390/buildings16112284)
+
+   *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article.
+
+   [fsQCA](https://arezoushafaghat.github.io/research.html#m-decisions)[Figures 5 and 6](https://arezoushafaghat.github.io/research.html#plate-fsqca-map)
+2. [3](https://arezoushafaghat.github.io/research.html#marker-r3)
+
+   [Designing data centers for demand response through a construction-phase readiness index](https://doi.org/10.3390/buildings16142884)
+
+   *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar.
+
+   [Figures 4 and 5](https://arezoushafaghat.github.io/research.html#plate-fdri-timing)
+3. [9](https://arezoushafaghat.github.io/research.html#marker-r9)
+
+   Non-preemptive priority and the allocation benchmark for decentralized server relocation, with an application to data center construction
+
+   Under review
+
+### Operation
+
+How it runs and what it costs
+
+Can waste heat pay for itself? I use exergy-economic analysis to examine how adaptive business models can put waste heat to use. Work under review examines stochastic total cost of ownership.
+
+**31–39%** of the waste heat’s exergy is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates. It cut operating costs by 15–25% and paid back in 5.8–7.8 years. [Paper 2](https://arezoushafaghat.github.io/research.html#s2)
+
+[Figure 3 in paper 2](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
+
+1. [2](https://arezoushafaghat.github.io/research.html#marker-r2)
+
+   [Cascaded waste-heat valorization in data centers through an exergy-economic framework](https://doi.org/10.3390/su18147362)
+
+   *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
+
+   [Exergy-economic analysis](https://arezoushafaghat.github.io/research.html#m-economics)[Figure 3](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
+2. [10](https://arezoushafaghat.github.io/research.html#marker-r10)
+
+   Data centers and the transition to LEED v5: threshold fragility in sustainable operations
+
+   Under review
+3. [11](https://arezoushafaghat.github.io/research.html#marker-r11)
+
+   Stochastic data center total cost of ownership: workload volatility, hardware obsolescence, and energy price uncertainty
+
+   Under review
+
+   [Stochastic modeling](https://arezoushafaghat.github.io/research.html#m-optimization)
+
+### Markets & distribution
+
+Who pays, who benefits
+
+How do capacity costs affect household service prices? Work under review examines the distributional incidence of data-center load.
+
+**4 channels** pass data-center costs through to household prices for health care, transport, education and banking in my conceptual model. Its parameters are not yet calibrated with data. [Paper 5](https://arezoushafaghat.github.io/research.html#s5)
+
+[Figure 1 in paper 5](https://arezoushafaghat.github.io/research.html#plate-ncpm)
+
+1. [5](https://arezoushafaghat.github.io/research.html#marker-r5)
+
+   [The hidden net cost of data center construction and operation for household service pricing](https://doi.org/10.3390/buildings16142813)
+
+   *Buildings*, 16(14), 2813 (2026). With M. Klimenko, D. Hu and A. Keyvanfar.
+
+   [Figure 1](https://arezoushafaghat.github.io/research.html#plate-ncpm)
+2. [7](https://arezoushafaghat.github.io/research.html#marker-r7)
+
+   Household edge versus centralized data-center service: an exploratory cost–benefit and two-sided market analysis
+
+   Under review
+3. [12](https://arezoushafaghat.github.io/research.html#marker-r12)
+
+   Data center load and the distributional incidence of capacity cost in regulated infrastructure systems
+
+   Under review
 
 ## Methods
 
@@ -93,7 +177,7 @@ I draw on my doctoral training in multi-criteria decision modeling under uncerta
 - Statistical estimation, survey design and scenario analysis
 - Machine learning and data analysis in Python, R and SQL
 
-Numbers in brackets are papers in the data-center stream whose titles name the method; point to one to find it in the figure above. The multi-criteria methods run through the decision-analysis theme of my publications.
+Numbers in brackets are papers in the data-center stream whose titles name the method; select one to read about it. The multi-criteria methods run through the decision-analysis theme of my publications.
 
 ## Impact
 
@@ -138,6 +222,8 @@ Scopus author profile, December 2026. The journal and citation shares cover my p
 
 Researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. Engineering, materials science, environmental science and energy make up 70% of their subject areas.
 
+[Google Scholar profile](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)   [Scopus author 55326539000](https://www.scopus.com/authid/detail.uri?authorId=55326539000)
+
 Citing documents by subject area
 
 | Subject area | Share of citing documents |
@@ -164,59 +250,21 @@ The following national and international agencies funded research that cites my 
 - UK Research and Innovation (UKRI) outputs on green building strategies and performance analytics
 - Studies supported by agencies in Brazil (CAPES, CNPq), China (NSFC), Malaysia (MOSTI, MOHE) and Saudi Arabia
 
-[Google Scholar profile](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)   [Scopus author 55326539000](https://www.scopus.com/authid/detail.uri?authorId=55326539000)
-
 ### Sustainable Development Goals
 
 Scopus maps my papers to 15 of the 17 UN Sustainable Development Goals. Sustainable cities and communities (Goal 11) leads with 19 papers, followed by responsible consumption and production (Goal 12, 15 papers) and affordable and clean energy (Goal 7, 14 papers). In 2026 I won the [SDG Super Educator award](https://arezoushafaghat.github.io/about.html#honors) of the Global Sustainability Awards, North America Chapter.
 
-Goal 11: Sustainable cities and communities 19 papers
+**19** papers toward Goal 11
 
-Goal 12: Responsible consumption and production 15 papers
-
-Goal 7: Affordable and clean energy 14 papers
-
-Goal 17: Partnerships for the goals 9 papers
-
-Goal 6: Clean water and sanitation 8 papers
-
-Goal 3: Good health and well-being 6 papers
-
-Goal 8: Decent work and economic growth 6 papers
-
-Goal 13: Climate action 6 papers
-
-Goal 9: Industry, innovation and infrastructure 4 papers
-
-Goal 4: Quality education 2 papers
-
-Goal 15: Life on land 2 papers
-
-Goal 1: No poverty 1 paper
-
-Goal 2: Zero hunger 1 paper
-
-Goal 10: Reduced inequalities 1 paper
-
-Goal 16: Peace, justice and strong institutions 1 paper
-
-One symbol = one paper. A paper can count toward more than one goal, so the rows add up to more than my 67 Scopus documents. Scopus maps none of my papers to Goal 5 (gender equality) or Goal 14 (life below water). Scopus author profile, December 2026.
+One dot is one paper. A paper can count toward more than one goal, so the dots add up to more than my 67 Scopus documents. Scopus maps none of my papers to Goal 5 (gender equality) or Goal 14 (life below water). Scopus author profile, December 2026.
 
 ## Funded research
 
 My grant work spans 2011 to 2026. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
 
-A. Large-Scale Sponsored Programs & Partnerships $3,500,000
+The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are not secured and not counted: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
 
-B. AI & Data-Driven Decision Support $483,275
-
-C. Behavioral Research on Adoption & Choice $124,500
-
-D. Sustainability Assessment & Standards $213,425
-
-E. Applied Materials & Technology Development $109,850
-
-One symbol = $250,000, by program cluster. Secured funding only: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review are listed in the table but not counted. Amounts, roles and status as recorded in the CV.
+All 25 projects as a table
 
 Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics.
 
@@ -334,9 +382,17 @@ My 89 papers by year, 2012 to 2026, one symbol each, colored by theme; the last 
 
 ## Figures from the papers
 
-Selected figures from my open-access papers in *Buildings*, reproduced under the Creative Commons Attribution 4.0 license. Select a figure to open it at full size.
+Selected figures from my open-access papers in *Buildings* and *Sustainability*, reproduced under the Creative Commons Attribution 4.0 license. Select a figure to open it at full size.
 
-[![Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI).](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
+[![Whole-life cost, whole-life carbon and circularity of the designs, colored by circularity strategy.](https://arezoushafaghat.github.io/images/projects/dc-whole-life-fig-sm.webp)](https://arezoushafaghat.github.io/images/projects/dc-whole-life-fig-sm.webp)
+
+Whole-life cost, whole-life carbon and circularity of the designs, colored by circularity strategy. Figure 2 in Shafaghat, Hu and Keyvanfar, “Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty,” *Buildings* 16, 2961 (2026). [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Paper [4] · Design & siting](https://arezoushafaghat.github.io/research.html#s4)[![Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage.](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)
+
+Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage. Figure 3 in Shafaghat, Hu and Keyvanfar, “Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework,” *Sustainability* 18, 7362 (2026). [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Paper [2] · Operation](https://arezoushafaghat.github.io/research.html#s2)[![Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI).](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
 
 Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI). Figure 4 in Shafaghat, Hu and Keyvanfar, “Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index,” *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -365,6 +421,10 @@ Nano-silicon particles seen through a field-emission scanning electron microscop
 FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon. Figure 14 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 [Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)
+
+## Keep exploring
+
+[**From material to planet** My papers at six scales, from a concrete test cylinder to the planet.](https://arezoushafaghat.github.io/scales.html) [**Inside an AI data center** An illustrated data center. Each number marks a construction choice the readiness index prices, or the contractor who builds it.](https://arezoushafaghat.github.io/projects/data-centers.html) [**Inventions** Eight patent filings, from the Zero Energy Cooling Panel to two aerial-vehicle designs.](https://arezoushafaghat.github.io/inventions.html) [**Open calls for papers** Two special issues I lead: data centers as urban infrastructure, and as next-generation buildings.](https://arezoushafaghat.github.io/special-issues.html)
 
 ## Correspondence
 

@@ -1,6 +1,6 @@
 # UTM Eco-Home, Skudai: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 Interactive Pocket City model of the UTM Eco-Home in Skudai, Malaysia, where Dr. Arezou Shafaghat’s drone studies photographed the east façade. Map data from OpenStreetMap.
 

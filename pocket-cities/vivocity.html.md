@@ -1,6 +1,6 @@
 # VivoCity plaza, Singapore: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 Interactive Pocket City model of VivoCity plaza, Singapore, where the Inclusive Urban Plaza Design toolkit was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 

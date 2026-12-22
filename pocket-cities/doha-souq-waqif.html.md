@@ -1,8 +1,8 @@
 # Souq Waqif and Msheireb, Doha: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Souq Waqif and Msheireb in Doha, two of the four districts in Dr. Arezou Shafaghat’s study of how Qatar’s architecture keeps its identity while adopting modernity. Map data from OpenStreetMap.
+Interactive 3D model of Souq Waqif and Msheireb in Doha, two of four districts in Dr. Arezou Shafaghat’s study of architecture and identity in Qatar.
 
 - Place: Souq Waqif · Al Koot Fort · Msheireb, Doha, Qatar
 - Coordinates: 25.28677, 51.53073

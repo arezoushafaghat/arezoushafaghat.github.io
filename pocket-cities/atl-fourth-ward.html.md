@@ -1,8 +1,8 @@
 # Historic Fourth Ward Park Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Historic Fourth Ward Park Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
+Interactive 3D model of Historic Fourth Ward Park Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
 - Place: Historic Fourth Ward Park playground, Atlanta, Georgia, USA
 - Coordinates: 33.76689, -84.36527

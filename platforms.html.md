@@ -1,8 +1,10 @@
-> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 # Games & platforms
 
 Games, simulations and platforms I build with Dr. Ali Keyvanfar for construction education and research, and the ventures I founded.
+
+## Main platforms
 
 [Construction simulations
 

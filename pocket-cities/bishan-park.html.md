@@ -1,6 +1,6 @@
 # Bishan–Ang Mo Kio Park: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 Interactive Pocket City model of Bishan–Ang Mo Kio Park, where the Urban River Park Restoration assessment model was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 
@@ -26,7 +26,7 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### The river
 
-Under the ABC Waters Programme a 2.7 km straight concrete drainage channel was restored into a 3.2 km meandering river through the park. The 62-hectare park lies along Bishan Road and Ang Mo Kio Ave 1; the redeveloped park opened on 17 March 2012. [NParks](https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park) · [Archify](https://archify.com/project/bishan-ang-mo-kio-park) · [NParks Buzz](https://nparks.gov.sg/nparksbuzz/issue-13-vol-2-2012/main-feature/a-river-runs-through-it)
+Under the ABC Waters Programme a 2.7 km straight concrete drainage channel was restored into a 3.2 km meandering river through the park. The 62-hectare park lies along Bishan Road and Ang Mo Kio Ave 1; the redeveloped park opened on 17 March 2012. [NParks](https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park) · [Archify](https://archify.com/project/bishan-ang-mo-kio-park) · [NParks Buzz (archived)](https://web.archive.org/web/20240610162802/https://www.nparks.gov.sg/nparksbuzz/issue-13-vol-2-2012/main-feature/a-river-runs-through-it)
 
 ### What is illustrative
 

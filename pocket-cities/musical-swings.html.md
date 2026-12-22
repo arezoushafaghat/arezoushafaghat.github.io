@@ -1,6 +1,6 @@
 # 21 Balançoires, Montréal: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 Interactive Pocket City model of 21 Balançoires, Montréal, where the Children-Oriented Urban Plaza design toolkit was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
 

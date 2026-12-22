@@ -48,10 +48,14 @@ Building architecture and Construction management hold five and six projects, ea
 - The Research page reads as a case: statement, the data-center stream that tests its argument, methods, then evidence of impact (most-cited papers, citation reach, Sustainable Development Goals, funded research), then the full map of papers and the figures. "On this page" follows the page order, because its highlight marks the last listed section scrolled past.
 - Each page owns its fragments: gallery fragments live on projects.html, research fragments on research.html.
 
-## Research page (v68)
+## Research page (v69)
 
-- The Research page is the argument and its evidence, linked: the numbers at a glance lead to their sections; Figure 1 marks where the statement says consequences are set; methods point to the papers that use them; figures point to their papers and back.
-- Every visual can be explored: stage chips on the stream, tabs for Impact, program chips on the funding table, theme chips on the papers-by-year chart. Chips are the publications filter chips (pill, deep green when pressed) with a count in lighter type, a sentence-case label above and a one-line status below that screen readers announce.
-- Colors carry meaning only where the site already uses them: theme colors on paper symbols, deep green for the set-at-design phase and copper for the shown-in-operation phase.
-- Without scripting the page reads in full; the filter bars are hidden and the tabs show as sections.
-
+- One picture carries the argument. A single data center is planned, built, run and paid for as the reader scrolls, because the statement says consequences are set at design and construction and show up later. The step buttons keep that split in view: green for where consequences are set, copper for where they show up.
+- Each chapter leads with one finding in large gold figures, says what kind of result it is (modeled, conceptual, surveyed), and shows the figure it comes from. Never enlarge a number that the paper presents with a condition without giving the condition beside it.
+- Bands run the full width of the window and change ground (paper, deep green, wash) so a long page has clear parts. Text keeps the header's left edge.
+- The section bar is part of the page, not a floating panel. It stays under the header on wide screens and scrolls away on phones.
+- Charts are drawn from the page's own tables, never from a second copy of the data. One mark is one paper or one award; a circle's area, not its width, is in proportion to the amount.
+- Chips are the publications filter chips: a pill, deep green when pressed, with a count or an amount in lighter type and a sentence-case label above.
+- On phones, sets of similar cards scroll sideways with the next one showing at the edge. Text never does.
+- With reduced motion the stages change at once. Without scripting the drawing shows the finished site, and every paper, tab and award can be read.
+- Labels and text stay at 11px or larger; only the tags on the small phone maps go below that.

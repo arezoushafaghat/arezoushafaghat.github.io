@@ -119,7 +119,7 @@
           mini = !a.centred && fit(26);
           if (!mini) {
             mini = !a.centred;
-            var forced = { l: x - 13, t: y - lift - a.h, r: x - 13 + (mini ? 26 : a.w), b: y - lift };
+            var fl = a.centred ? x - a.w / 2 : x - 13, forced = { l: fl, t: y - lift - a.h, r: fl + (mini ? 26 : a.w), b: y - lift };
             /* where even its number would cover another label or a camera tool, the place leaves the picture and stays
                in the numbered list (the open place always stays) */
             if (mini && a.id !== current && hits(forced, labels)) crowded = true;

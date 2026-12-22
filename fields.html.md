@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 # Fields of work
 
@@ -10,6 +10,8 @@ I started in architecture and urban design, then carried that training into plan
  [Architecture](https://arezoushafaghat.github.io/fields.html#architecture)
  [Urban planning](https://arezoushafaghat.github.io/fields.html#urban-planning)
  [Urban design](https://arezoushafaghat.github.io/fields.html#urban-design)
+
+## Each field in detail
 
 ### Business
 

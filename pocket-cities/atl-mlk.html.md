@@ -1,8 +1,8 @@
 # Dr. Martin Luther King Jr. Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mlk.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mlk.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Dr. Martin Luther King Jr. Playground in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
+Interactive 3D model of Dr. Martin Luther King Jr. Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
 - Place: Martin Luther King Jr. playground, Atlanta, Georgia, USA
 - Coordinates: 33.75735, -84.37359
