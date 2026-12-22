@@ -1305,7 +1305,11 @@ html:has(#viewer[open]) {overflow:hidden}
   .top__in {padding-inline:3.4vw;gap:1.1rem}
   .nav__list {gap:1.26vw}
 }
-html:not(.js) #systems-art {display:none}
+html:not(.js) .vista + .vista {display:none}
+/* The construction scene: keep the crane's top in view, and open the first note toward the middle. */
+.intro .illustrations #site-art img {object-position:61% 16%}
+@media(min-width:47.5em) { #site-art .point-0 .annotation {left:auto;right:calc(100% + 1.25rem);top:-55%;bottom:auto} }
+@media(max-width:47.49em) { .intro .illustrations #site-art img {object-position:65% 26%} }
 html:not(.js) .intro-inner {z-index:0}
 html:not(.js) .top__in {flex-wrap:wrap;height:auto;padding-block:1rem}
 html:not(.js) .toc .find-papers {display:none}

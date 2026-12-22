@@ -1608,7 +1608,7 @@ Funded research by program cluster. Roles and status as recorded in the CV. Thes
 
 ## Research themes
 
-Each symbol is one paper, placed in the year it appeared and colored by theme. Trace a theme to follow the work from materials, behavior and sustainability studies to AI-era data centers, or open a theme’s papers from the list below the chart.
+Each symbol is one paper, placed in the year it appeared and colored by theme. The work runs from materials, behavior and sustainability studies to AI-era data centers; the list below the chart opens each theme’s papers.
 
 5
 
@@ -1638,7 +1638,7 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 1
 
-My 89 papers by year, 2012 to 2026, one symbol each, colored by theme; the last column holds the undated one. The number above each column counts its papers; select a symbol to open the paper.
+My 89 papers by year, 2012 to 2026, one symbol each, colored by theme; the last column holds the undated one. The numbers count the papers of each year; select a symbol to open the paper. Further papers, some from 2023 to 2025, are listed under [Also on Google Scholar](https://arezoushafaghat.github.io/publications.html#theme-H).
 
 - ### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
 
@@ -2185,7 +2185,13 @@ As Lead Guest Editor I run two open calls on data centers as urban infrastructur
 
 ## Open calls for papers
 
-As Lead Guest Editor, I welcome submissions to two open collections on data centers. My two completed special issues explore urban infrastructure and pandemic risk management.
+As Lead Guest Editor, I welcome submissions to two open collections on data centers. One looks at the data center from the city around it, the other from inside the building.
+
+An illustration, not a real site.
+
+![ASCE](https://arezoushafaghat.github.io/images/publishers/asce.svg)
+
+Lead Guest Editor
 
 ### Data Centers as Urban Infrastructure in the AI Era: Equity-Aware Siting, Lifecycle Decarbonization, and Digital-Twin Decision-Making for Sustainable Cities
 
@@ -2193,9 +2199,29 @@ As Lead Guest Editor, I welcome submissions to two open collections on data cent
 
 Submission deadline: July 31, 2027 · rolling review
 
-Lead Guest Editor
+- **Equity-aware siting**
+
+  Where a data center goes, and what that means for the homes beside it.
+
+  My paper on this: [The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing](https://arezoushafaghat.github.io/publications.html#pub-4) (2026)
+- **Lifecycle decarbonization**
+
+  Carbon counted from the first steel frame through years of operation.
+
+  My paper on this: [Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers](https://arezoushafaghat.github.io/publications.html#pub-3) (2026)
+- **Digital-twin decision-making**
+
+  A digital copy of the site, where choices can be tried before they are built.
+
+  My related paper: [Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping](https://arezoushafaghat.github.io/publications.html#pub-12) (2022)
 
 [Read the call for papers](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
+
+[My ASCE collection announcement on LinkedIn](https://www.linkedin.com/posts/activity-7475929711232241665-ytIt)
+
+![MDPI](https://arezoushafaghat.github.io/images/publishers/mdpi.svg)
+
+Lead Guest Editor
 
 ### AI-Ready Data Centers as Next-Generation Buildings: Lifecycle Performance, Grid Integration, and Decarbonization Pathways
 
@@ -2203,49 +2229,143 @@ Lead Guest Editor
 
 Submission deadline: June 30, 2027
 
-Lead Guest Editor
+- **Lifecycle performance**
+
+  How the racks, the cooling and the building around them perform over a whole service life.
+
+  My paper on this, under review: [Stochastic data center total cost of ownership](https://arezoushafaghat.github.io/research.html#s11)
+- **Grid integration**
+
+  Batteries, transformers and flexible demand, where the building meets the grid.
+
+  My paper on this: [Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index](https://arezoushafaghat.github.io/publications.html#pub-2) (2026)
+- **Decarbonization pathways**
+
+  Clean power on the roof, and waste heat sent on to the homes nearby.
+
+  My paper on this: [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework](https://arezoushafaghat.github.io/publications.html#pub-1) (2026)
 
 [Read the call for papers](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
 
-[My ASCE collection announcement on LinkedIn](https://www.linkedin.com/posts/activity-7475929711232241665-ytIt)
-
 ## Completed special issues
 
-- 2024–2026“Transition Urban Infrastructure: Envisioning Systems for a Sustainable Future,” *Sustainability* (MDPI), special issue. Lead Guest Editor
-- 2021–2024“Urban Physics and COVID-19 Pandemic Risk Management,” *ASCE Journal of Urban Planning and Development*, special issue. Led and published · ISI Q1
+My two completed special issues explore urban infrastructure and pandemic risk management.
+
+My own papers on this subject
+
+- [Multifunctional Retention Pond for Stormwater Management](https://arezoushafaghat.github.io/publications.html#pub-18) *Ecological Indicators*, 2021
+- [A Decision Support Tool for Evaluating the Wildlife Corridor Design and Conservation Performance](https://arezoushafaghat.github.io/publications.html#pub-20) *Journal for Nature Conservation*, 2022
+
+Published separately from the special issue.
+
+![Cover illustration: a city, its street, its water and heat pipes and its rail line drawn as four stacked layers](https://arezoushafaghat.github.io/images/issues/transition.svg)
+
+2024–2026
+
+### “Transition Urban Infrastructure: Envisioning Systems for a Sustainable Future”
+
+*Sustainability* (MDPI), special issue.
+
+Lead Guest Editor
+
+![MDPI](https://arezoushafaghat.github.io/images/publishers/mdpi.svg)
+
+My own papers on this subject
+
+- [COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model](https://arezoushafaghat.github.io/publications.html#pub-19) *Sustainability*, 2022
+- [Environmental-Conscious Factors Affecting Street Microclimate and Individuals’ Respiratory Health in Tropical Coastal Cities](https://arezoushafaghat.github.io/publications.html#pub-59) *Sustainable Cities and Society*, 2016
+
+Published separately from the special issue.
+
+![Cover illustration: air moving through a street while people keep their distance](https://arezoushafaghat.github.io/images/issues/urban-physics.svg)
+
+2021–2024
+
+### “Urban Physics and COVID-19 Pandemic Risk Management”
+
+*ASCE Journal of Urban Planning and Development*, special issue.
+
+Led and published · ISI Q1
+
+![ASCE](https://arezoushafaghat.github.io/images/publishers/asce.svg)
 
 ## Editorial boards
 
-- *ASCE Journal of Urban Planning and Development*, Associate Editor
+I sit on six editorial boards. In some of these journals I am editor, guest editor and author.
+
+### On the editorial board
+
+- *ASCE Journal of Urban Planning and Development* (ASCE), Associate Editor
+
+  I guest-edited [Urban Physics and COVID-19 Pandemic Risk Management](https://arezoushafaghat.github.io/special-issues.html#issue-urban-physics) (2021–2024) and lead the open call [Data Centers as Urban Infrastructure in the AI Era](https://arezoushafaghat.github.io/special-issues.html#call-asce).
+
+  My papers here:
+
+  - [A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning Environments](https://arezoushafaghat.github.io/publications.html#pub-21) (2022)
 - *Frontiers in Energy Research*, Associate Editor
 - *Travel Behaviour and Society* (Elsevier), Associate Editor
 - *Sustainability* (MDPI), Associate Editor
+
+  I guest-edited [Transition Urban Infrastructure](https://arezoushafaghat.github.io/special-issues.html#issue-transition) (2024–2026).
+
+  My papers here:
+
+  - [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework](https://arezoushafaghat.github.io/publications.html#pub-1) (2026)
+  - [COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model](https://arezoushafaghat.github.io/publications.html#pub-19) (2022)
+  - [A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking](https://arezoushafaghat.github.io/publications.html#pub-44) (2018)
+  - [Green Driver: Travel Behaviors Revisited on Fuel Saving and Less Emission](https://arezoushafaghat.github.io/publications.html#pub-45) (2018)
+  - [Driving Behaviour and Sustainable Mobility—Policies and Approaches Revisited](https://arezoushafaghat.github.io/publications.html#pub-47) (2018)
+  - [A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists](https://arezoushafaghat.github.io/publications.html#pub-27) (2018)
 - *Buildings* (MDPI), Associate Editor
+
+  I lead the open call [AI-Ready Data Centers as Next-Generation Buildings](https://arezoushafaghat.github.io/special-issues.html#call-buildings).
+
+  My papers here:
+
+  - [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery](https://arezoushafaghat.github.io/publications.html#pub-0) (2026)
+  - [Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers](https://arezoushafaghat.github.io/publications.html#pub-3) (2026)
+  - [Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index](https://arezoushafaghat.github.io/publications.html#pub-2) (2026)
+  - [The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing](https://arezoushafaghat.github.io/publications.html#pub-4) (2026)
+  - [Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon](https://arezoushafaghat.github.io/publications.html#pub-201) (2025)
 - *Desalination and Water Treatment*, editorial member
 
-I review manuscripts for these journals, among others.
+  My papers here:
 
-- *Clean Technologies and Environmental Policy*
+  - [Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete](https://arezoushafaghat.github.io/publications.html#pub-17) (2015)
+  - [Lipid Production by Microalgae Chlorella Pyrenoidosa Cultivated in Palm Oil Mill Effluent (POME)](https://arezoushafaghat.github.io/publications.html#pub-77) (2015)
+  - [Application of Proteus Mirabilis and Proteus Vulgaris Mixture to Design Self-Healing Concrete](https://arezoushafaghat.github.io/publications.html#pub-74) (2014)
+
+### I review manuscripts for these journals, among others
+
+- *Clean Technologies and Environmental Policy* (Springer Nature)
+
+  My papers here:
+
+  - [Optimum Lipid Production using Agro Industrial Wastewater Treated Microalgae as Biofuel Substrate](https://arezoushafaghat.github.io/publications.html#pub-76) (2016)
 - *Engineering, Construction and Architectural Management*
 - *Journal of Architectural Engineering* (ASCE)
 - *International Journal of Sustainability in Higher Education*
 - *Science of the Total Environment*
 - *Urban Studies*
-- *Environmental & Socio-Economic Studies* (De Gruyter)
+- *Environmental & Socio-Economic Studies*(De Gruyter)
 
 Earlier, as Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016), I oversaw the peer-review workflow for its special-issue journal series and brought the decision time down to three months.
 
+Publisher logos are trademarks of their owners and show who publishes each journal. The covers on this page use my ink drawings and illustrations made for this site, not the journals’ covers.
+
 ## Review panels and juries
 
-- Application reviewer, 2027 Mandela Washington Fellowship for Young African Leaders (U.S. Department of State, with IREX); Certificate of Appreciation, November 2026
-- National Science Foundation, Game Changer Academies, Civil Engineering panel of reviewers (2024–present)
-- National Science Foundation, Faculty Early Career Development (CAREER) Program reviewer (2022–present)
-- National Science Foundation, Engines Program reviewer (2022–present)
-- ABET (Accreditation Board for Engineering and Technology), Program Evaluator, EAC and ETAC (2017–present)
-- Grant proposal review panels, MOHE and MOSTI, Government of Malaysia (2015–present)
-- Ph.D. examination panels at universities internationally (2016–present)
-- Korea Invention Academy, international jury for innovation exhibitions (since 2016)
-- MIT–UTM Sustainable Cities Program, Managing Editor (2015–2016)
+I read proposals, programs, theses and inventions for agencies and universities.
+
+- **2027 Mandela Washington Fellowship for Young African Leaders**, application reviewer (U.S. Department of State, with IREX); Certificate of Appreciation, November 2026
+- **National Science Foundation, Game Changer Academies**, Civil Engineering panel of reviewers (2024–present)
+- **National Science Foundation, Faculty Early Career Development (CAREER) Program** reviewer (2022–present)
+- **National Science Foundation, Engines Program** reviewer (2022–present)
+- **ABET (Accreditation Board for Engineering and Technology)**, Program Evaluator, EAC and ETAC (2017–present)
+- **Ph.D. examination panels** at universities internationally (2016–present)
+- **Korea Invention Academy**, international jury for innovation exhibitions (since 2016)
+- **Grant proposal review panels, MOHE and MOSTI**, Government of Malaysia (2015–present)
+- **MIT–UTM Sustainable Cities Program**, Managing Editor (2015–2016)
 
 ABET commended my assessment reports as exemplary twice, in 2020 and 2023.
 
@@ -2258,17 +2378,123 @@ ABET commended my assessment reports as exemplary twice, in 2020 and 2023.
 
 From the Zero Energy Cooling Panel to sustainable concrete, the walkability index and two aerial-vehicle designs, my product teams pair inventors with business specialists.
 
-**8** patents filed
+- [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)
+- [**2** international filings (WIPO-PCT), 2023](https://arezoushafaghat.github.io/inventions.html#flying-station)
+- [**20+** award-winning product teams founded at UTM](https://arezoushafaghat.github.io/inventions.html#teams)
+- [**3** technologies licensed to industry partners](https://arezoushafaghat.github.io/inventions.html#teams)
 
-**2** international filings (WIPO-PCT), 2023
+## Six inventions, eight patent filings
 
-**20+** award-winning product teams founded at UTM
+Each filing was developed by a cross-functional team pairing technical inventors with commercialization and business-management specialists. I put the ideas on one street. Select a number to walk up to it.
 
-**3** technologies licensed to industry partners
+An isometric illustration made for this site. It shows the idea behind each filing, not the patented design.
 
-## Patents
+### Zero Energy Cooling Panel
 
-At the University of Technology Malaysia I founded more than 20 award-winning product teams and licensed three technologies to industry partners.
+How can a wall keep a room cool without using energy?
+
+1. **Method** What the wall does with the sun’s heat before it reaches the room.
+2. **System** How single panels join into a whole wall.
+3. **Material** What one panel is made of, shown here in layers.
+
+We developed the ZEC panel and its Coolingwall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic façades extends this work to the building envelope.
+
+Coolingwall method
+:   Malaysia, MY PI2015002690, 2015
+
+Coolingwall system
+:   Malaysia, MY PI2015002693, 2015
+
+Coolingwall material
+:   Malaysia, MY PI2015002692 (filed), 2015
+
+Three honors at iCAN 2017, Canada: International Gold Medal, Best Invention award and Special Award. [See the medals](https://arezoushafaghat.github.io/inventions.html#medals)
+
+- [Dynamic façades, illustrated](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
+- [My 2022 review of dynamic façades](https://arezoushafaghat.github.io/publications.html#pub-5)
+
+### Sustainable Concrete
+
+What would make concrete more sustainable?
+
+1. **Self-healing** Can bacteria in the mix help a crack to close? My most-cited work studies how concrete lasts and heals.
+2. **Waterproofing** How can concrete keep water out? Our 2015 paper is a critical review of the approaches.
+3. **Nano silicon** Does nano silicon make cement mortar more waterproof? Our 2025 paper tests it by experiment.
+
+Sustainable Concrete (SUSCRETE) was filed in 2015. The test cylinder, cut open, shows three questions from my published research on concrete.
+
+Sustainable Concrete (SUSCRETE)
+:   Malaysia, MY PI2015002689, 2015
+
+- [Self-healing concrete, a review](https://arezoushafaghat.github.io/publications.html#pub-71)
+- [Waterproof concrete, a review](https://arezoushafaghat.github.io/publications.html#pub-72)
+- [NanoLCA-DT, a tool for low-carbon concrete](https://arezoushafaghat.github.io/platforms.html#nanolca)
+
+### Path Walkability Index
+
+What makes people choose to walk?
+
+1. **Crossings** In our 2018 study of Taman Universiti, Malaysia, pedestrian crossings scored highest: 24.25%.
+2. **Sidewalks** Blocked and broken sidewalks made the walk to the shops awkward, so many residents drove.
+3. **Street watch** Street surveillance scored lowest, at 4.82%. The paper calls for major improvement.
+
+The Path Walkability Index (PAWDEX), published in 2013, measures the built-environment variables that influence residents’ walking. Our 2018 study scored 92 variables on the walk to the shops.
+
+Path Walkability Index (PAWDEX), Social Sustainable Urban Assessment (SSUA)
+:   Malaysia, MY PI2015002691, 2015
+
+- [Taman Universiti in 3D](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)
+- [The 2013 PAWDEX paper](https://arezoushafaghat.github.io/publications.html#pub-48)
+- [The 2018 study](https://arezoushafaghat.github.io/publications.html#pub-44)
+
+### Dronography
+
+How do you show how far a building has come?
+
+1. **Fly** A drone photographs the site. For one study we took 900 photos, 20, 30 and 40 m from a façade.
+2. **Model** Software turns the photos into a 3D model. We compared nine programs on the same building.
+3. **Report** The 3D model shows how far the building has progressed.
+
+Dronography for nD construction reporting was filed in 2016. My later drone studies, at the UTM Eco-Home in Malaysia, found that 30 m from the façade, at noon, gave the best images.
+
+Dronography for nD construction reporting
+:   Malaysia, MY PI2016000001, 2016
+
+- [The UTM Eco-Home in 3D](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
+- [Progress monitoring for executives](https://arezoushafaghat.github.io/projects/progress-monitoring.html)
+- [Drones in construction, a review](https://arezoushafaghat.github.io/publications.html#pub-13)
+
+### Aerial vehicle flying station
+
+Where does a drone start from, and come back to?
+
+1. **On the station** The drones wait on the station between flights.
+2. **In the air** They leave from it, work, and return to it.
+
+An international filing (WIPO-PCT) from November 2023, a year after my papers on drones and 3D modeling of buildings. The illustration follows the title of the filing.
+
+An unmanned aerial vehicle flying station
+:   WIPO-PCT, PCT/IB2023/061984, Nov 2023
+
+- [Nine drone-modeling programs compared](https://arezoushafaghat.github.io/publications.html#pub-12)
+- [Construction management projects](https://arezoushafaghat.github.io/projects.html#construction-management)
+
+### Fluid injector aerial vehicle
+
+How can a fluid reach a place that is hard for people to reach?
+
+1. **Approach** The drone carries its tank to the wall.
+2. **Inject** The nozzle puts the fluid where it is needed, here into a crack.
+
+One of my two international filings (WIPO-PCT) from November 2023. The illustration follows the title of the filing; the cracked wall is only an example.
+
+A fluid injector unmanned aerial vehicle
+:   WIPO-PCT, PCT/IB2023/061980, Nov 2023
+
+- [Self-healing concrete, a review](https://arezoushafaghat.github.io/publications.html#pub-71)
+- [Drones in construction, a review](https://arezoushafaghat.github.io/publications.html#pub-13)
+
+All eight filings in a table
 
 All eight patent filings, 2015–2023. Each was developed by a cross-functional team pairing technical inventors with commercialization and business-management specialists.
 
@@ -2287,6 +2513,8 @@ All eight patent filings, 2015–2023. Each was developed by a cross-functional 
 
 My product teams took their inventions to fairs in Canada, Korea and Malaysia. The 14 entries below are listed as in my CV.
 
+All 14 entries as a list
+
 - Aug 2017 Special Award from iCAN 2017, Canada, for the ZEC panel (with UTM, UTE, IUST and Qatar University)
 - Jul 2017 International Gold Medal & Best Invention award, iCAN 2017, Canada (with UTM, UTE, IUST and Qatar University)
 - 2016 World Scientist Award, Korea Invention Academy
@@ -2304,9 +2532,24 @@ My product teams took their inventions to fairs in Canada, Korea and Malaysia. T
 
 ## Invention community
 
-- **Visiting Professor, Korea Invention Academy** (Seoul, 2016–2017): I served on international jury panels and mentored innovators preparing for commercialization.
-- **Associate member, International Federation of Inventors’ Associations (IFIA)**, since 2014.
-- **Training:** Patent Drafting, MyIPO (Malaysian Intellectual Property Organization), 2015; Valuation of Intellectual Property, UTM, 2013.
+A product team at work: an illustration made for this site.
+
+### Inventors and business specialists at one table
+
+At the University of Technology Malaysia I founded more than 20 award-winning product teams and licensed three technologies to industry partners. Each team paired three kinds of specialist.
+
+- Technical inventors
+- Commercialization specialists
+- Business-management specialists
+
+I have also studied how university research reaches the market: [Enhancing Commercialization Level of Academic Research Outputs in Research University](https://arezoushafaghat.github.io/publications.html#pub-66)
+
+### My path in the invention community
+
+- **Training: Valuation of Intellectual Property** UTM, 2013
+- **Associate member, International Federation of Inventors’ Associations (IFIA)** since 2014
+- **Training: Patent Drafting** MyIPO (Malaysian Intellectual Property Organization), 2015
+- **Visiting Professor, Korea Invention Academy** Seoul, 2016–2017. I served on international jury panels and mentored innovators preparing for commercialization.
 
 
 ---

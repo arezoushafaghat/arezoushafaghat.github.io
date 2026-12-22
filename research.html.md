@@ -393,7 +393,7 @@ Funded research by program cluster. Roles and status as recorded in the CV. Thes
 
 ## Research themes
 
-Each symbol is one paper, placed in the year it appeared and colored by theme. Trace a theme to follow the work from materials, behavior and sustainability studies to AI-era data centers, or open a theme’s papers from the list below the chart.
+Each symbol is one paper, placed in the year it appeared and colored by theme. The work runs from materials, behavior and sustainability studies to AI-era data centers; the list below the chart opens each theme’s papers.
 
 5
 
@@ -423,7 +423,7 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 1
 
-My 89 papers by year, 2012 to 2026, one symbol each, colored by theme; the last column holds the undated one. The number above each column counts its papers; select a symbol to open the paper.
+My 89 papers by year, 2012 to 2026, one symbol each, colored by theme; the last column holds the undated one. The numbers count the papers of each year; select a symbol to open the paper. Further papers, some from 2023 to 2025, are listed under [Also on Google Scholar](https://arezoushafaghat.github.io/publications.html#theme-H).
 
 - ### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
 
