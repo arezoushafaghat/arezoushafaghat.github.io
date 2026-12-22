@@ -78,13 +78,13 @@ Platforms
 
 [All teaching tools](https://arezoushafaghat.github.io/teaching.html#tools)
 
-A narrated, ten-slide tour of how the A² platforms share one data architecture. Co-developed with Dr. Ali Keyvanfar for construction-management courses.
-
-[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
-
 Open ID cards drawn from museum, library and archive collections.
 
 [Project details](https://arezoushafaghat.github.io/platforms.html#conitage) [Visit Conitage](https://conitage.org/)
+
+A narrated, ten-slide tour of how the A² platforms share one data architecture. Co-developed with Dr. Ali Keyvanfar for construction-management courses.
+
+[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
 
 Runs on Google Labs; players sign in with a Google account.
 

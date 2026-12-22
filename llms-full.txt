@@ -85,13 +85,13 @@ Platforms
 
 [All teaching tools](https://arezoushafaghat.github.io/teaching.html#tools)
 
-A narrated, ten-slide tour of how the A² platforms share one data architecture. Co-developed with Dr. Ali Keyvanfar for construction-management courses.
-
-[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
-
 Open ID cards drawn from museum, library and archive collections.
 
 [Project details](https://arezoushafaghat.github.io/platforms.html#conitage) [Visit Conitage](https://conitage.org/)
+
+A narrated, ten-slide tour of how the A² platforms share one data architecture. Co-developed with Dr. Ali Keyvanfar for construction-management courses.
+
+[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
 
 Runs on Google Labs; players sign in with a Google account.
 
@@ -1435,8 +1435,6 @@ Scopus indexes a narrower set of peer-reviewed sources. It lists 67 of my docume
 
 Scopus author profile, December 2026. The journal and citation shares cover my papers from 2016 to 2025.
 
-Researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. Engineering, materials science, environmental science and energy make up 70% of their subject areas.
-
 [Google Scholar profile](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)   [Scopus author 55326539000](https://www.scopus.com/authid/detail.uri?authorId=55326539000)
 
 Citing documents by subject area
@@ -1457,19 +1455,44 @@ Citing documents by subject area
 
 Shares of Scopus subject areas. One document can count in more than one area.
 
-The following national and international agencies funded research that cites my work.
+Engineering, materials science, environmental science and energy make up 70% of the subject areas.
 
-- More than 30 European Commission-funded projects, including Horizon 2020 research on sustainability, smart infrastructure and urban energy systems
-- More than 14 studies supported by the U.S. National Science Foundation on energy efficiency, building automation and resilience planning
-- More than 13 projects of the National Research Foundation of Korea on construction innovation and AI-driven sustainability
+National and international agencies that funded research citing my work
+
+Researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. The agencies on this map funded some of that research.
+
+- 30+ European Commission funded projects, including Horizon 2020 research on sustainability, smart infrastructure and urban energy systems
+- 14+ U.S. National Science Foundation studies on energy efficiency, building automation and resilience planning
+- 13+ National Research Foundation of Korea projects on construction innovation and AI-driven sustainability
 - UK Research and Innovation (UKRI) outputs on green building strategies and performance analytics
-- Studies supported by agencies in Brazil (CAPES, CNPq), China (NSFC), Malaysia (MOSTI, MOHE) and Saudi Arabia
+- Studies supported by agencies in four more countries
+
+  - Brazil CAPES, CNPq
+  - China NSFC
+  - Malaysia MOSTI, MOHE
+  - Saudi Arabia
 
 ### Sustainable Development Goals
 
 Scopus maps my papers to 15 of the 17 UN Sustainable Development Goals. Sustainable cities and communities (Goal 11) leads with 19 papers, followed by responsible consumption and production (Goal 12, 15 papers) and affordable and clean energy (Goal 7, 14 papers). In 2026 I won the [SDG Super Educator award](https://arezoushafaghat.github.io/about.html#honors) of the Global Sustainability Awards, North America Chapter.
 
 **19** papers toward Goal 11
+
+1. Goal 11, Sustainable cities and communities: 19 papers
+2. Goal 12, Responsible consumption and production: 15 papers
+3. Goal 7, Affordable and clean energy: 14 papers
+4. Goal 17, Partnerships for the goals: 9 papers
+5. Goal 6, Clean water and sanitation: 8 papers
+6. Goal 3, Good health and well-being: 6 papers
+7. Goal 8, Decent work and economic growth: 6 papers
+8. Goal 13, Climate action: 6 papers
+9. Goal 9, Industry, innovation and infrastructure: 4 papers
+10. Goal 4, Quality education: 2 papers
+11. Goal 15, Life on land: 2 papers
+12. Goal 1, No poverty: 1 paper
+13. Goal 2, Zero hunger: 1 paper
+14. Goal 10, Reduced inequalities: 1 paper
+15. Goal 16, Peace, justice and strong institutions: 1 paper
 
 One dot is one paper. A paper can count toward more than one goal, so the dots add up to more than my 67 Scopus documents. Scopus maps none of my papers to Goal 5 (gender equality) or Goal 14 (life below water). Scopus author profile, December 2026.
 

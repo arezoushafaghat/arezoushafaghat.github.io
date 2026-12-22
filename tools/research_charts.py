@@ -1,4 +1,4 @@
-"""Draws two charts on research.html from the facts already on the page.
+"""Draws three charts on research.html from the facts already on the page.
 
     python -I tools/research_charts.py
 
@@ -7,6 +7,9 @@
    project. Amounts that are not secured are outlined.
 2. The Sustainable Development Goals chart (between <!-- goals:start --> and <!-- goals:end -->)
    reads the counts in GOALS: one dot per paper on the goal's spoke, and the same counts as a list.
+3. The map of citing funders (between <!-- citemap:start --> and <!-- citemap:end -->) reads CITING:
+   a circle per agency, its area in proportion to the number of projects, open where no number is
+   given. The land (images/research/world-dots.svg) is the dot map of the About page.
 """
 import html
 import math
@@ -18,6 +21,19 @@ GOALS = (
     (13, "Climate action", 6), (9, "Industry, innovation and infrastructure", 4), (4, "Quality education", 2), (15, "Life on land", 2),
     (1, "No poverty", 1), (2, "Zero hunger", 1), (10, "Reduced inequalities", 1), (16, "Peace, justice and strong institutions", 1),
 )
+# Agencies that funded research citing her work: key, count (0 = none given), longitude, latitude,
+# label on the map, side of the label, name, what the research covers.
+CITING = (
+    ("ec", 30, 18, 49, "European Commission", "r", "European Commission", "funded projects, including Horizon 2020 research on sustainability, smart infrastructure and urban energy systems"),
+    ("nsf", 14, -98, 39.5, "U.S. NSF", "b", "U.S. National Science Foundation", "studies on energy efficiency, building automation and resilience planning"),
+    ("nrf", 13, 127.8, 36.4, "NRF Korea", "r", "National Research Foundation of Korea", "projects on construction innovation and AI-driven sustainability"),
+    ("ukri", 0, -3, 54.5, "UKRI", "l", "UK Research and Innovation (UKRI)", "outputs on green building strategies and performance analytics"),
+    ("br", 0, -52, -11, "Brazil", "r", "Brazil", "CAPES, CNPq"),
+    ("cn", 0, 104, 34, "China", "l", "China", "NSFC"),
+    ("my", 0, 102.3, 4, "Malaysia", "l", "Malaysia", "MOSTI, MOHE"),
+    ("sa", 0, 45, 24, "Saudi Arabia", "r", "Saudi Arabia", ""),
+)
+MAPBOX = (157, 1, 782, 433)   # the part of the 1000 x 437 map that is shown
 # Names long enough to stand on the chart; the rest are named when selected.
 SHORT = {"HIVER Buddy": "HIVER Buddy AI chatbot", "IREX Buddy": "IREX Buddy AI chatbot", "NSF ENGINE": "NSF Engines, first round",
          "Sustainable Dam": "Sustainable Dam Value Index", "Application of Intra-Hour": "Solar forecasting", "Malaysian Green Highway": "Malaysian Green Highway Index",
@@ -142,10 +158,51 @@ def goals():
             f'<p class="goals__pick" role="status"><b>19</b><span>papers toward Goal 11</span></p></div><ol class="goals__list" aria-label="Papers toward each goal">{items}</ol></div>')
 
 
+def equal_earth(lon, lat):
+    """Longitude and latitude to the 1000 x 437 frame of the About map (Equal Earth)."""
+    a1, a2, a3, a4 = 1.340264, -0.081106, 0.000893, 0.003796
+    q = math.asin(math.sqrt(3) / 2 * math.sin(math.radians(lat)))
+    x = 2 * math.sqrt(3) * math.radians(lon) * math.cos(q) / (3 * (9 * a4 * q ** 8 + 7 * a3 * q ** 6 + 3 * a2 * q ** 2 + a1))
+    y = a4 * q ** 9 + a3 * q ** 7 + a2 * q ** 3 + a1 * q
+    return 500 + 183.26 * x, 4 + 183.26 * (1.30706 - y)
+
+
+def world_dots():
+    """Writes the land dots of the About map as a picture of their own."""
+    about = open("about.html", encoding="utf-8").read()
+    land = re.search(r'<path d="(M\d+ \d+h0[^"]*)"', about[about.index('class="fpmap__map"'):]).group(1)
+    x, y, w, h = MAPBOX
+    with open("images/research/world-dots.svg", "w", encoding="utf-8", newline="") as f:
+        f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}"><path d="{land}" fill="none" stroke="#b3cbc0" stroke-width="5" stroke-linecap="round"/></svg>')
+
+
+def citemap():
+    x0, y0, w, h = MAPBOX
+    top = max(c[1] for c in CITING)
+    marks, big, small = [], [], []
+    for key, count, lon, lat, label, side, name, what in CITING:
+        x, y = equal_earth(lon, lat)
+        size = f";--k:{math.sqrt(count / top):.3f}" if count else ""
+        num = f"{count}+" if count else ""
+        marks.append(f'<span class="cm cm--{side}{"" if count else " cm--open"}" data-f="{key}" style="--x:{(x - x0) / w * 100:.2f}%;--y:{(y - y0) / h * 100:.2f}%{size}"><b>{num}</b><i>{label}</i></span>')
+        on = ' aria-pressed="false"'
+        if count:
+            big.append(f'<li><button type="button" data-f="{key}"{on}><b class="cl__n">{num}</b><span class="cl__t"><strong>{name}</strong> <span class="cl__w">{what}</span><span class="cl__dots" aria-hidden="true">{"<i></i>" * count}</span></span></button></li>')
+        elif what and len(what) > 20:
+            big.append(f'<li><button type="button" data-f="{key}"{on}><b class="cl__o" aria-hidden="true"></b><span class="cl__t"><strong>{name}</strong> <span class="cl__w">{what}</span></span></button></li>')
+        else:
+            small.append(f'<li><button type="button" data-f="{key}"{on}><b class="cl__o" aria-hidden="true"></b><span class="cl__t"><strong>{name}</strong>{f" <span class=cl__w>{what}</span>" if what else ""}</span></button></li>'.replace("class=cl__w", 'class="cl__w"'))
+    return ('<div class="cmap"><div class="cmap__left"><div class="cmap__map" aria-hidden="true">'
+            f'<img src="images/research/world-dots.svg" alt="" width="{w}" height="{h}" loading="lazy" decoding="async">{"".join(marks)}</div>'
+            '<p class="cmap__key"><span><i class="k-full"></i>The larger the circle, the more projects or studies</span><span><i class="k-dot"></i>One project or study</span><span><i class="k-open"></i>Number not listed</span></p></div>'
+            f'<ul class="cmap__list" role="list">{"".join(big)}<li class="cl__more"><p>Studies supported by agencies in four more countries</p><ul role="list">{"".join(small)}</ul></li></ul></div>')
+
+
 if __name__ == "__main__":
     f = "research.html"
+    world_dots()
     t = open(f, encoding="utf-8").read()
-    for key, make in (("fundmap", lambda: fundmap(t)), ("goals", goals)):
+    for key, make in (("fundmap", lambda: fundmap(t)), ("goals", goals), ("citemap", citemap)):
         out = make()
         t, k = re.subn(rf"(<!-- {key}:start -->).*?(<!-- {key}:end -->)", lambda q: q.group(1) + out + q.group(2), t, flags=re.S)
         assert k == 1, f"research.html needs one {key}:start / {key}:end pair"

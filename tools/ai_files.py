@@ -97,6 +97,15 @@ def page_md(rel):
         strong.string = b.select_one('.pmap__pt').get_text(strip=True) + '.'
         para.append(strong); para.append(' ' + b.select_one('.pmap__px').get_text(strip=True))
         b.replace_with(para)
+    for b in main.select('.goals__list button'):   # Research goals: each button carries a goal and its number of papers
+        num, name, papers = (b.find(x).get_text(strip=True) for x in ('b', 'span', 'i'))
+        b.replace_with(f'Goal {num}, {name}: {papers}')
+    for b in main.select('.cmap__list button'):   # Research funder map: each button carries an agency and what it funded
+        num = b.select_one('.cl__n')
+        text = b.select_one('.cl__t').get_text(' ', strip=True)
+        b.replace_with(re.sub(r'\s+', ' ', f'{num.get_text(strip=True)} {text}' if num else text))
+    for el in main.select('.cmap__key'):           # its key explains marks that a text copy does not have
+        el.decompose()
     for el in main.select('td.cmx__m, th.cmx__mh'):   # Teaching case matrix: phone-only summary of the same dots
         el.decompose()
     for el in main.find_all(['script', 'style', 'svg', 'noscript', 'template', 'button', 'select', 'input', 'textarea', 'form', 'dialog', 'canvas', 'nav']):

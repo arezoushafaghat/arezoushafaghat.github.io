@@ -283,7 +283,24 @@
     goals.addEventListener("pointerleave", function () { paint(chosen); });
   }
 
-  /* 6. Section bar --------------------------------------------------------- */
+  /* 6. Map of citing funders ------------------------------------------------ */
+  var cmap = $(".cmap");
+  if (cmap) {
+    var spots = $$(".cm", cmap), funders = $$("button[data-f]", cmap), kept = "ec";
+    var mark = function (f) {
+      spots.forEach(function (s) { s.classList.toggle("is-on", s.getAttribute("data-f") === f); });
+      funders.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-f") === f)); });
+    };
+    spots.concat(funders).forEach(function (el) {
+      var f = el.getAttribute("data-f");
+      el.addEventListener("click", function () { kept = f; mark(f); });
+      el.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") mark(f); });
+    });
+    cmap.addEventListener("pointerleave", function () { mark(kept); });
+    mark(kept);
+  }
+
+  /* 7. Section bar --------------------------------------------------------- */
   var bar = $(".secbar ol");
   if (bar && "MutationObserver" in window) {
     new MutationObserver(function () {
