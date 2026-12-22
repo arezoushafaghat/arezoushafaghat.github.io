@@ -58,7 +58,7 @@ With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective D
 
 I am a Research Scientist in the Department of Civil and Environmental Engineering at Kennesaw State University (2026–present) and was a Sustain-X Scale Lab Fellow at Georgia Tech’s Scheller College of Business (2025–2026).
 
-Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) · [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) · [Curriculum vitae (PDF)](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf)
+Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) · [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) · [ashafagh@kennesaw.edu](mailto:ashafagh@kennesaw.edu) · [Curriculum vitae (PDF)](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf)
 
 ## Recent
 
@@ -292,7 +292,7 @@ University of Technology Malaysia · 2014–2017
 
 Responsibilities
 
-- Won about $900k in competitive grants; founded more than 20 award-winning product teams; filed seven patents and licensed three technologies to industry
+- Won about $900k in competitive grants; founded more than 20 award-winning product teams; filed six patents and licensed three technologies to industry
 
 ### Postdoctoral Researcher, Smart Infrastructure Management
 

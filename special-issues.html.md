@@ -184,7 +184,7 @@ I read proposals, programs, theses and inventions for agencies and universities.
 - **National Science Foundation, Engines Program** reviewer (2022–present)
 - **ABET (Accreditation Board for Engineering and Technology)**, Program Evaluator, EAC and ETAC (2017–present)
 - **Ph.D. examination panels** at universities internationally (2016–present)
-- **Korea Invention Academy**, international jury for innovation exhibitions (since 2016)
+- **Korea Invention Academy**, international jury for innovation exhibitions (2016–2017)
 - **Grant proposal review panels, MOHE and MOSTI**, Government of Malaysia (2015–present)
 - **MIT–UTM Sustainable Cities Program**, Managing Editor (2015–2016)
 

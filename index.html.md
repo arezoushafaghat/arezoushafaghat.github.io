@@ -176,6 +176,6 @@ Lead Guest Editor
 
 ## Correspondence
 
-For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu).
+For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) or [ashafagh@kennesaw.edu](mailto:ashafagh@kennesaw.edu).
 
 [Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf)[Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)[ORCID](https://orcid.org/0000-0002-6439-936X)[LinkedIn](https://www.linkedin.com/in/dr-shafaghat/)[Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000)[Email](mailto:arezou.shafaghat@gmail.com)
