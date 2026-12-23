@@ -1,8 +1,8 @@
-# VivoCity plaza, Singapore: a Pocket City model from Arezou Shafaghat’s research
+# VivoCity plaza, Singapore: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of VivoCity plaza, Singapore, where the Inclusive Urban Plaza Design toolkit was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
+Interactive 3D model of VivoCity plaza, Singapore, where the Inclusive Urban Plaza Design toolkit was tested. From the research of Dr. Arezou Shafaghat.
 
 - Place: VivoCity's waterfront plaza facing Sentosa, VivoCity, Singapore
 - Coordinates: 1.26452, 103.82146

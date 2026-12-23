@@ -7,7 +7,7 @@
 
 Ph.D.
 
-I study sustainability at every scale of the built environment, from the concrete in a wall to the data centers behind AI.
+Trained in architecture, planning and business, I study sustainability at every scale of the built environment, from the concrete in a wall to the data centers behind AI.
 
 [Explore my work](https://arezoushafaghat.github.io/#selected)
  [Publications](https://arezoushafaghat.github.io/publications.html)
@@ -16,17 +16,15 @@ I study sustainability at every scale of the built environment, from the concret
 
 [Sketchbook](https://arezoushafaghat.github.io/#sketchbook)
 
-Built environment
-
 [In brief](https://arezoushafaghat.github.io/#brief)
 
-[**94** journal and conference papers](https://arezoushafaghat.github.io/publications.html) [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach) [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)[**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding) [**28** h-index (i10-index 53)](https://arezoushafaghat.github.io/research.html#reach) [**13** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+[**94** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
 
 Research and teaching
 
 ## Selected projects
 
-[Fields of work](https://arezoushafaghat.github.io/fields.html) [All projects](https://arezoushafaghat.github.io/projects.html)
+[All projects](https://arezoushafaghat.github.io/projects.html)
 
 [AI infrastructure **Data-center research**](https://arezoushafaghat.github.io/research.html#stream)
 [Inclusive design **Ten Atlanta playgrounds**](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)
@@ -78,9 +76,9 @@ Platforms
 
 [All teaching tools](https://arezoushafaghat.github.io/teaching.html#tools)
 
-Open ID cards drawn from museum, library and archive collections.
+Illustrated ID cards drawn from museum, library and archive collections. Conitage opens to members soon.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#conitage) [Visit Conitage](https://conitage.org/)
+[Project details](https://arezoushafaghat.github.io/platforms.html#conitage) [Preview Conitage](https://conitage.org/)
 
 A narrated, ten-slide tour of how the A² platforms share one data architecture. Co-developed with Dr. Ali Keyvanfar for construction-management courses.
 
@@ -94,7 +92,7 @@ Research prototype; no public link yet.
 
 [Project details](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
-Screens from the live platforms and slides from the A² data-ecosystem presentation, co-developed with Dr. Ali Keyvanfar, captured December 2026. Select a screen to enlarge it.
+Screens from the platforms and slides from the A² data-ecosystem presentation, co-developed with Dr. Ali Keyvanfar, captured December 2026. Select a screen to enlarge it.
 
 ## In brief
 
@@ -103,9 +101,9 @@ My current research focuses on the operations, economics and strategy of AI-era 
 - **Research Scientist**, Department of Civil and Environmental Engineering, Kennesaw State University, Marietta, Georgia (2026–present)
 - **Sustain-X Scale Lab Fellow**, Scheller College of Business, Georgia Institute of Technology, Atlanta (2025–2026)
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf)[Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)[ORCID](https://orcid.org/0000-0002-6439-936X)[LinkedIn](https://www.linkedin.com/in/dr-shafaghat/)[Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000)[Email](mailto:arezou.shafaghat@gmail.com)
+[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
 
-Ph.D. in Planning · Executive MBA, Management of Technology · MicroMasters in Statistics and Data Science (MIT) · LEED AP ND and O+M · ABET Program Evaluator
+Ph.D. in Planning · Executive MBA, Management of Technology · M.Sc. in Urban Design · Bachelor of Architecture · MicroMasters in Statistics and Data Science (MIT) · LEED AP ND and O+M · ABET Program Evaluator
 
 ![Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
 
@@ -150,7 +148,7 @@ Concept drawings by Arezou Shafaghat, ink on paper: fields, meanders, spirals an
 
 ## Open calls for papers
 
-As Lead Guest Editor, I welcome submissions to two open collections on data centers as infrastructure. I also led [two earlier special issues](https://arezoushafaghat.github.io/special-issues.html#completed) on urban infrastructure.
+As Lead Guest Editor, I welcome submissions to two open collections on data centers as infrastructure. I also led [two earlier special issues](https://arezoushafaghat.github.io/special-issues.html#completed), on urban infrastructure and on pandemic risk.
 
 ### Data Centers as Urban Infrastructure in the AI Era: Equity-Aware Siting, Lifecycle Decarbonization, and Digital-Twin Decision-Making for Sustainable Cities
 
@@ -178,4 +176,4 @@ Lead Guest Editor
 
 For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) or [ashafagh@kennesaw.edu](mailto:ashafagh@kennesaw.edu).
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf)[Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)[ORCID](https://orcid.org/0000-0002-6439-936X)[LinkedIn](https://www.linkedin.com/in/dr-shafaghat/)[Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000)[Email](mailto:arezou.shafaghat@gmail.com)
+[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)

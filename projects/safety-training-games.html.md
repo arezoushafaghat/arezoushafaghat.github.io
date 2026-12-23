@@ -1,13 +1,13 @@
-# Safety training games: a project illustration from Arezou Shafaghat’s research
+# Safety training games: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive illustration of a construction safety course next to a building site, from Dr. Arezou Shafaghat’s co-authored study of serious games for safety training.
+Interactive illustration of a construction safety course beside a building site, from a study of serious games co-authored by Dr. Arezou Shafaghat.
 
 - Field: Construction management
 - Project: Safety training games
 - Drawing: A safety course next to a building site with real hazards
-- Papers shown: 1
+- Papers: 1
 - Years: 2015
 - Citations: 6
 
@@ -41,7 +41,7 @@ Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colo
 Norhazren Izatie Mohd, Kherun Nita Ali, Arezou Shafaghat
 Jurnal Teknologi 77(16) (2015) 137–143 · Co-author · 6 citations
 
-Result: **50**, construction players surveyed during a safety training course in southern Peninsular Malaysia, and online.
+Result: **50**, people in the construction industry surveyed during a safety training course in southern Peninsular Malaysia, and online.
 
 Many site hazards cannot be practiced for real, so safety training stays theory-based. Serious games let workers rehearse those hazards in a safe setting.
 
@@ -62,20 +62,20 @@ _The classroom and site are illustrated for this website; they are not the cours
 
 Each number marks part of the training problem the study looks at.
 
-1. **The safety course.** Fifty players at various levels of the construction industry answered a questionnaire during an occupational safety and health (OSH) training course run with the state OSH agency in southern Peninsular Malaysia, and online. (Mohd, Ali and Shafaghat 2015)
+1. **The safety course.** Fifty people at various levels of the construction industry answered a questionnaire during an occupational safety and health (OSH) training course run with the state OSH agency in southern Peninsular Malaysia, and online. (Mohd, Ali and Shafaghat 2015)
 2. **Training with a game.** They had high expectations of serious games for hands-on training in a safer environment, and saw them as affordable, interactive and entertaining. (Mohd, Ali and Shafaghat 2015)
 3. **Hazards you cannot rehearse.** Workers face many hazards on every project, but hands-on practice is impossible for some of them on a real site. That is why training stays theory-oriented. (Mohd, Ali and Shafaghat 2015)
 4. **From study to game.** The same idea drives Risk Hunter and the simulations in A² Learning Studio, which she builds with Dr. Ali Keyvanfar. (Games and platforms page)
 
 ### Method
 
-**Participants.** Fifty players at various levels of the construction industry.
+**Participants.** Fifty people at various levels of the construction industry.
 
 **Where.** An OSH training course with the state OSH agency in southern Peninsular Malaysia, and online.
 
 **Analysis.** Descriptive statistics of the questionnaire.
 
-_Jurnal Teknologi’s license could not be confirmed, so the paper’s figures are not shown here._
+_The paper’s figures are not shown here._
 
 - [Read the paper](https://doi.org/10.11113/jt.v77.6410)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-10)

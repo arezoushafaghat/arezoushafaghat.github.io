@@ -4,10 +4,6 @@
 
 Sustainability ties my research together, at [every scale](https://arezoushafaghat.github.io/scales.html): the comfort and energy use of a single building; the parks, plazas and streets of a city, including places designed for children of every ability; the cost, safety and progress of a construction site; and the AI data centers whose carbon and costs now reach every household.
 
-My professional certifications back the same focus. In sustainability: [LEED AP Operations + Maintenance and Neighborhood Development](https://www.usgbc.org/credentials/leed-ap) and [LEED Green Associate](https://www.usgbc.org/credentials/leed-green-associate) from the U.S. Green Building Council, and [Sustainability Excellence Associate](https://sustainability-excellence.gbci.org/sea) from Green Business Certification Inc. (GBCI). In management and quality: [Lean Six Sigma Green and Black Belts](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/index.html) from Georgia Tech’s Scheller College of Business, the [Google Project Management Certificate](https://grow.google/certificates/project-management/) and [ABET Program Evaluator (PEV)](https://www.abet.org/program-evaluators/) certification. [All my certifications](https://arezoushafaghat.github.io/about.html#certifications).
-
-Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; other studies appear as isometric illustrations made for this site, or through a figure from the paper.
-
 - [![LEED AP Operations + Maintenance credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ap-om.png)](https://www.usgbc.org/credentials/leed-ap)
 - [![LEED AP Neighborhood Development credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ap-nd.png)](https://www.usgbc.org/credentials/leed-ap)
 - [![LEED Green Associate credential badge](https://arezoushafaghat.github.io/images/credentials/leed-ga.png)](https://www.usgbc.org/credentials/leed-green-associate)
@@ -17,9 +13,11 @@ Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; other 
 - [![Lean Six Sigma Green Belt badge, Georgia Tech Scheller College of Business](https://arezoushafaghat.github.io/images/credentials/lss-green-belt.webp)](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/green-belt-cert.html)
 - [![Lean Six Sigma Black Belt badge, Georgia Tech Scheller College of Business](https://arezoushafaghat.github.io/images/credentials/lss-black-belt.webp)](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/black-belt-cert.html)
 
-[Research statement](https://arezoushafaghat.github.io/research.html#statement) [Methods](https://arezoushafaghat.github.io/research.html#methods) [Funding](https://arezoushafaghat.github.io/research.html#funding) [Inventions](https://arezoushafaghat.github.io/inventions.html)
+[My certifications](https://arezoushafaghat.github.io/projects.html#my-certifications) [Research statement](https://arezoushafaghat.github.io/research.html#statement) [Methods](https://arezoushafaghat.github.io/research.html#methods) [Funding](https://arezoushafaghat.github.io/research.html#funding) [Inventions](https://arezoushafaghat.github.io/inventions.html)
 
 ## Project gallery
+
+24 projects
 
 Construction management · Construction business administration  /  2026 · Buildings · AI data centers
 
@@ -73,7 +71,7 @@ Urban architecture · Accessibility  /  2023–2025 · Inclusive playgrounds
 
 How well do Atlanta playgrounds serve children on the autism spectrum?
 
-With Dr. Ali Keyvanfar, I studied ten Atlanta playgrounds with the IUPD Playground Analyst.
+With Dr. Ali Keyvanfar, I studied ten Atlanta playgrounds with the Inclusive Urban Plaza Design (IUPD) Playground Analyst.
 
 Study notes
 
@@ -127,7 +125,7 @@ Performance Comparison Analysis of 3D Reconstruction Modeling Software in Constr
 
 [Read via DOI](https://doi.org/10.1177/14780771211066876) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-12)
 
-2022 · ACE: Arquitectura, Ciudad y Entorno
+2022 · ACE: Architecture, City and Environment
 
 Emerging Dimensions of Unmanned Aerial Vehicle's (UAV) 3D Reconstruction Modeling and Photogrammetry in Architecture and Construction Management
 
@@ -237,7 +235,7 @@ Construction Information Systems for Executive Management in Monitoring Work Pro
 
 2 more records
 
-2013 · OIDA International Journal of Sustainable Development
+2012 · OIDA International Journal of Sustainable Development
 
 Executive Information Site Management System for Monitoring Project Performance: System Requirement Study
 
@@ -327,7 +325,7 @@ Environment Adaptive Behaviors as User Satisfaction Assessment Criteria for Ener
 
 2013 · First Asia Future Conference, Bangkok
 
-The Need for Benchmarking User's Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building
+The Need for Benchmarking User's Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication
 
 [Full citation](https://arezoushafaghat.github.io/publications.html#pub-87)
 
@@ -407,7 +405,7 @@ Parametric Analysis of Building Elements on Building Energy Use
 
 1 more record
 
-2012 · International Journal of Sustainable Development
+2012 · OIDA International Journal of Sustainable Development
 
 Conceptual Intelligent Building (IB) Design Framework to Improve the Level of User Comfort towards Sustainable Energy Efficient Strategies: Proposal Validation
 
@@ -459,7 +457,7 @@ Related publication
 
 2015 · Jurnal Teknologi
 
-Construction Player's Perception of Training Approach using Serious Game –a Pilot Study
+Construction Player's Perception of Training Approach using Serious Game – a Pilot Study
 
 [Read via DOI](https://doi.org/10.11113/jt.v77.6410) [Full citation](https://arezoushafaghat.github.io/publications.html#pub-10)
 
@@ -487,7 +485,7 @@ Urban architecture  /  2013–2018 · Walkability
 
 Which walking routes do residents take to local shops, and what makes those paths walkable?
 
-Three papers test walkability tools in this neighborhood, from a 2013 study of retail walking patterns to a 2018 index built on 120 residents’ walks to three shopping centers. The neighborhood scored 25.22, rated fair.
+Three papers test walkability tools in this neighborhood, from a 2013 study of retail walking patterns to a 2018 index built on 120 residents’ walks to three shopping centers. On the walkable-neighborhood (WIND) tool’s own scale, the neighborhood scored 25.22, rated fair.
 
 Related publications
 
@@ -579,14 +577,28 @@ Data center siting as a two-sided stopping game with endogenous foreclosure and 
 
 [All manuscripts under review](https://arezoushafaghat.github.io/publications.html#under-review)
 
-[Back to filters ↑](https://arezoushafaghat.github.io/projects.html#all-projects) [Publications](https://arezoushafaghat.github.io/publications.html)
+[Back to filters](https://arezoushafaghat.github.io/projects.html#filters)  [Publications](https://arezoushafaghat.github.io/publications.html)
 
 About the models
 
 ### How the places are drawn
+
+Case-study sites are rebuilt from OpenStreetMap as interactive 3D models; other studies appear as isometric illustrations made for this site, or through a figure from the paper.
 
 Streets, building footprints, water and mapped trees come from OpenStreetMap. Building heights, façades, play equipment, people, traffic and weather are illustrative, and each model’s field notes give its sources.
 
 Two of my *Sustainable Cities and Society* papers, on [comfort in open-plan offices](https://arezoushafaghat.github.io/publications.html#pub-35) (2015) and [street factors in respiratory health](https://arezoushafaghat.github.io/publications.html#pub-59) (2016), do not center on one named site, so they have no 3D model here; the office study is shown as an isometric illustration under Building architecture.
 
 Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+
+## My certifications
+
+My professional certifications support this work.
+
+**Sustainability:** [LEED AP Operations + Maintenance and Neighborhood Development](https://www.usgbc.org/credentials/leed-ap) and [LEED Green Associate](https://www.usgbc.org/credentials/leed-green-associate) from the U.S. Green Building Council, and [Sustainability Excellence Associate](https://sustainability-excellence.gbci.org/sea) from Green Business Certification Inc. (GBCI).
+
+**Management and quality:** [Lean Six Sigma Green and Black Belts](https://www.scheller.gatech.edu/explore-programs/executive-edu/lean-six-sigma-cert/index.html) from Georgia Tech’s Scheller College of Business, and the [Google Project Management Certificate](https://grow.google/certificates/project-management/).
+
+**Accreditation:** [ABET Program Evaluator (PEV)](https://www.abet.org/program-evaluators/) since 2017.
+
+[All my certifications](https://arezoushafaghat.github.io/about.html#certifications)

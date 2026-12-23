@@ -1,4 +1,4 @@
-# Souq Waqif and Msheireb, Doha: a Pocket City model from Arezou Shafaghat’s research
+# Souq Waqif and Msheireb, Doha: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
@@ -32,7 +32,7 @@ The market was restored from 2006 to 2008: buildings added after the 1950s were 
 
 ### Al Koot Fort
 
-A square fort with one rectangular and three round towers, topped with Qatari-style battlements, on Jassim bin Mohammed Street. Wikipedia dates it to 1927, built by Sheikh Abdullah bin Jassim Al Thani; it was refurbished as a museum from 1978. [Visit Qatar](https://visitqatar.com/intl-en/things-to-do/art-culture/heritage-sites/al-koot-fort) · [Wikipedia](https://en.wikipedia.org/wiki/Al_Koot_Fort)
+A square fort with one rectangular and three round towers, topped with Qatari-style battlements, on Jasim Bin Mohammed Street. Wikipedia dates it to 1927, built by Sheikh Abdullah bin Jassim Al Thani; it was refurbished as a museum from 1978. [Visit Qatar](https://visitqatar.com/intl-en/things-to-do/art-culture/heritage-sites/al-koot-fort) · [Wikipedia](https://en.wikipedia.org/wiki/Al_Koot_Fort)
 
 ### Msheireb Downtown Doha
 
@@ -48,7 +48,7 @@ Building outlines, mapped heights, streets, tram tracks and trees come from Open
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 480 m square is turned 0° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -66,7 +66,7 @@ Architecture carries culture as well as energy. This study asked how Doha’s di
 
 ### What the study found
 
-- The ranking. Respondents ranked the districts for local identity: 1. Souq Waqif, 2. Msheireb, 3. Pearl Qatar, 4. West Bay.
+- The ranking. Respondents ranked the districts for local identity: 1. Souq Waqif, 2. Msheireb, 3. Pearl-Qatar, 4. West Bay.
 - Msheireb’s mix. Its image was read as 58% Qatari and 29% modern: traditional elements used in a new language, with the overall identity still visible.
 - The elements. The wind catcher was read as 82% Qatari and the traditional wooden roof as 96% Qatari; the pointed arch, the Islamic-pattern screen and the mashrabiya were read as Islamic.
 - For new streets. Traditional buildings provide clues for creating successful contemporary streets.

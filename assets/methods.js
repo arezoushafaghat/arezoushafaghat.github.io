@@ -19,10 +19,24 @@
   function rng(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
   function bell(r) { return Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(6.283185 * r()); }
 
+  /* The sentence of a model changes with every step of a movement. A screen reader gets it once, when the movement
+     has ended, and only after the visitor has used the section. */
+  var voice = el("p", "visually-hidden"), used = false, quiet = 0;
+  voice.setAttribute("role", "status");
+  ["pointerdown", "keydown"].forEach(function (type) { lab.addEventListener(type, function (e) { if (e.key !== "Tab" && e.key !== "Shift") used = true; }, true); });
+  function speak(say) {
+    if (!used || !say.offsetParent) return;   /* a method that has just been closed stays silent */
+    clearTimeout(quiet);
+    quiet = setTimeout(function () {
+      voice.textContent = say.textContent;
+      quiet = setTimeout(function () { voice.textContent = ""; }, 4000);
+    }, 500);
+  }
+
   /* What a model gets: places for its picture, controls, key and sentence. */
   function bench(box) {
     var ui = { say: el("p", "lab__say"), plot: el("div", "lab__plot"), ctl: el("div", "lab__ctl"), key: el("p", "lab__key"), touched: false };
-    ui.say.setAttribute("aria-live", "polite");
+    new MutationObserver(function () { speak(ui.say); }).observe(ui.say, { childList: true });
     var fig = el("div", "lab__fig");
     fig.appendChild(ui.say); fig.appendChild(ui.plot); fig.appendChild(ui.key);
     box.appendChild(fig); box.appendChild(ui.ctl);
@@ -39,8 +53,8 @@
       return s;
     };
     ui.slider = function (label, min, max, step, value, fmt, change) {
-      var wrap = el("label", "lab__s"), top = el("span", "lab__sl", label), out = el("output", "lab__sv"), inp = el("input");
-      set(inp, { type: "range", min: min, max: max, step: step }); inp.value = value;
+      var wrap = el("label", "lab__s"), top = el("span", "lab__sl", label), out = el("span", "lab__sv"), inp = el("input");
+      set(inp, { type: "range", min: min, max: max, step: step, "aria-label": label }); inp.value = value;
       top.appendChild(out); wrap.appendChild(top); wrap.appendChild(inp); ui.ctl.appendChild(wrap);
       function show() { var v = +inp.value; out.textContent = fmt(v); inp.setAttribute("aria-valuetext", fmt(v)); inp.style.setProperty("--p", (v - min) / (max - min) * 100 + "%"); }
       inp.addEventListener("input", function () { show(); change(+inp.value); });
@@ -421,6 +435,12 @@
     });
     rail.appendChild(box);
   });
+  /* The open model is drawn to the width of its place: the first time in a quiet moment, see research.js. */
+  var drawOpen = (window.whenQuiet || function (el, run) { return run; })(lab, function () {
+    var m = live[panels[open].id];
+    m.draw();
+    if (!seenIt && m.rest) m.rest();
+  });
   function model(i) {
     var p = panels[i], id = p.id, box = p.querySelector(".lab__demo");
     if (!live[id]) { var ui = bench(box); live[id] = MODELS[id.replace("m-", "")](ui); live[id].fresh = true; }
@@ -433,8 +453,8 @@
       panels.forEach(function (p, k) { p.hidden = k !== i; });
       groups.forEach(function (g) { g.hidden = !g.contains(panels[i]); });
       var m = model(i);
-      m.draw();
-      if (seenIt) start(m); else if (m.rest) m.rest();
+      drawOpen();
+      if (seenIt) start(m);
     }
     if (focus) tabs[i].focus({ preventScroll: true });
   }
@@ -447,6 +467,7 @@
       e.preventDefault(); select((j + n) % n, true);
     });
   });
+  lab.appendChild(voice);
   lab.classList.add("is-live");
   rail.hidden = false;
   function fromHash(scroll) {
@@ -465,6 +486,6 @@
     io.observe(lab.querySelector(".lab__stage"));
   } else { seenIt = true; start(live[panels[open].id]); }
   var wide = 0, wait = 0;
-  addEventListener("resize", function () { clearTimeout(wait); wait = setTimeout(function () { var w = lab.clientWidth; if (w !== wide) { wide = w; live[panels[open].id].draw(); } }, 120); });
-  if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(function () { live[panels[open].id].draw(); });
+  addEventListener("resize", function () { clearTimeout(wait); wait = setTimeout(function () { var w = lab.clientWidth; if (w !== wide) { wide = w; drawOpen(); } }, 120); });
+  if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(drawOpen);
 })();

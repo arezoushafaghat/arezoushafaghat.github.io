@@ -1,13 +1,13 @@
-# Adaptive behavior in offices: a project illustration from Arezou Shafaghat’s research
+# Adaptive behavior in offices: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive illustration of an office floor showing the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index (ABSI), from Dr. Arezou Shafaghat’s research.
+Interactive illustration of an office floor: the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index. Research of Dr. Arezou Shafaghat.
 
 - Field: Building architecture
 - Project: Adaptive behavior in offices
 - Drawing: An office floor where staff adjust the room to stay comfortable
-- Papers shown: 6
+- Papers: 6
 - Years: 2013–2022
 - Citations: 197
 
@@ -88,7 +88,7 @@ Each number marks a way people adapt the room. Select one to read what the studi
 
 **Case study.** The Low Energy Office (LEO) building in Putrajaya, Malaysia.
 
-_These papers are published by Elsevier, Springer and Jurnal Teknologi; their figures are not shown here because they are not openly licensed or their license could not be confirmed._
+_These papers are published by Elsevier, Springer and Jurnal Teknologi; their figures are not shown here._
 
 - [Read the paper](https://doi.org/10.1007/s40999-022-00744-x)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-33)

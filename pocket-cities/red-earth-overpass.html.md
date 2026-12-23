@@ -1,4 +1,4 @@
-# Red Earth overpass, Banff: a Pocket City model from Arezou Shafaghat’s research
+# Red Earth overpass, Banff: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 

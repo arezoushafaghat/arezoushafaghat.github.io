@@ -6,7 +6,7 @@ From the Zero Energy Cooling Panel to sustainable concrete, the walkability inde
 
 - [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents)
 - [**2** international filings (WIPO-PCT), 2023](https://arezoushafaghat.github.io/inventions.html#flying-station)
-- [**20+** award-winning product teams founded at UTM](https://arezoushafaghat.github.io/inventions.html#teams)
+- [**20+** award-winning product teams founded at Universiti Teknologi Malaysia (UTM)](https://arezoushafaghat.github.io/inventions.html#teams)
 - [**3** technologies licensed to industry partners](https://arezoushafaghat.github.io/inventions.html#teams)
 
 ## Six inventions, eight patent filings
@@ -23,18 +23,18 @@ How can a wall keep a room cool without using energy?
 2. **System** How single panels join into a whole wall.
 3. **Material** What one panel is made of, shown here in layers.
 
-We developed the ZEC panel and its Coolingwall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic façades extends this work to the building envelope.
+We developed the ZEC panel and its cooling-wall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic façades extends this work to the building envelope.
 
-Coolingwall method
+Cooling-wall method
 :   Malaysia, MY PI2015002690, 2015
 
-Coolingwall system
+Cooling-wall system
 :   Malaysia, MY PI2015002693, 2015
 
-Coolingwall material
-:   Malaysia, MY PI2015002692 (filed), 2015
+Cooling-wall material
+:   Malaysia, MY PI2015002692, 2015
 
-Three honors at iCAN 2017, Canada: International Gold Medal, Best Invention award and Special Award. [See the medals](https://arezoushafaghat.github.io/inventions.html#medals)
+Three honors at iCAN 2017, Canada: International Gold Medal, Best Invention Award and Special Award. [See the medals](https://arezoushafaghat.github.io/inventions.html#medals)
 
 - [Dynamic façades, illustrated](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
 - [My 2022 review of dynamic façades](https://arezoushafaghat.github.io/publications.html#pub-5)
@@ -131,9 +131,9 @@ All eight patent filings, 2015–2023. Each was developed by a cross-functional 
 | Dronography for nD construction reporting | Malaysia, MY PI2016000001 | 2016 |
 | Path Walkability Index (PAWDEX), Social Sustainable Urban Assessment (SSUA) | Malaysia, MY PI2015002691 | 2015 |
 | Sustainable Concrete (SUSCRETE) | Malaysia, MY PI2015002689 | 2015 |
-| Zero Energy Cooling Panel (ZEC panel), Coolingwall method | Malaysia, MY PI2015002690 | 2015 |
-| Zero Energy Cooling Panel, Coolingwall system | Malaysia, MY PI2015002693 | 2015 |
-| Zero Energy Cooling Panel (ZEC panel), Coolingwall material | Malaysia, MY PI2015002692 (filed) | 2015 |
+| Zero Energy Cooling Panel (ZEC panel), cooling-wall method | Malaysia, MY PI2015002690 | 2015 |
+| Zero Energy Cooling Panel, cooling-wall system | Malaysia, MY PI2015002693 | 2015 |
+| Zero Energy Cooling Panel (ZEC panel), cooling-wall material | Malaysia, MY PI2015002692 | 2015 |
 
 ## Medals and awards for inventions
 
@@ -141,20 +141,20 @@ My product teams took their inventions to fairs in Canada, Korea and Malaysia. T
 
 All 14 entries as a list
 
-- Aug 2017 Special Award from iCAN 2017, Canada, for the ZEC panel (with UTM, UTE, IUST and Qatar University)
-- Jul 2017 International Gold Medal & Best Invention award, iCAN 2017, Canada (with UTM, UTE, IUST and Qatar University)
+- Aug 2017 Special Award, iCAN 2017, Canada, for the ZEC panel (with UTM, UTE, IUST and Qatar University)
+- Jul 2017 International Gold Medal and Best Invention Award, iCAN 2017, Canada (with UTM, UTE, IUST and Qatar University)
 - 2016 World Scientist Award, Korea Invention Academy
-- Dec 2016 Order Of Merit in "Environmental design" research- World Inventors Award Festival 2016, Korea
-- Nov 2016 3 Special Awards (3 categories) from 7th Korea Cyber International Genius Inventor Fair (CIGIF 2016)
-- Oct 2016 Gold Medals (3 categories) from 7th Korea Cyber International Genius Inventor Fair (CIGIF 2016)
-- May 2016 International Gold Medal (2 categories) of 27th International Invention & Innovation Exhibition (ITEX 2016)
-- Feb 2016 International Silver Medals (2 categories) from Malaysia Technology Expo (MTE 2016)
-- Nov 2015 Gold Medals (4 categories) - Seoul International Invention Fair (SIIF 2015)
-- May 2015 International Gold Medal of 26th International Invention & Innovation Exhibition (ITEX 2015)
-- Oct 2015 Bronze medal- 16th Industrial Art and Technology Exhibition (INATEX 2014)
-- Nov 2014 National Gold Medals (2 categories) of 9th Malaysian Road Conference (MRC 2014)
-- Oct 2014 Gold Medal and Jury Award- 16th Industrial Art and Technology Exhibition (INATEX 2014)
-- Oct 2013 Gold Medal & Best Innovation Award-15th Industrial Art and Technology Exhibition (INATEX 2013)
+- Dec 2016 Order of Merit in “Environmental design” research, World Inventors Award Festival 2016, Korea
+- Nov 2016 Special Awards (3 categories), 7th Korea Cyber International Genius Inventor Fair (CIGIF 2016)
+- Oct 2016 Gold Medals (3 categories), 7th Korea Cyber International Genius Inventor Fair (CIGIF 2016)
+- May 2016 International Gold Medals (2 categories), 27th International Invention & Innovation Exhibition (ITEX 2016)
+- Feb 2016 International Silver Medals (2 categories), Malaysia Technology Expo (MTE 2016)
+- Nov 2015 Gold Medals (4 categories), Seoul International Invention Fair (SIIF 2015)
+- Oct 2015 Bronze Medal, 16th Industrial Art and Technology Exhibition (INATEX 2014)
+- May 2015 International Gold Medal, 26th International Invention & Innovation Exhibition (ITEX 2015)
+- Nov 2014 National Gold Medals (2 categories), 9th Malaysian Road Conference (MRC 2014)
+- Oct 2014 Gold Medal and Jury Award, 16th Industrial Art and Technology Exhibition (INATEX 2014)
+- Oct 2013 Gold Medal and Best Innovation Award, 15th Industrial Art and Technology Exhibition (INATEX 2013)
 
 ## Invention community
 
@@ -162,7 +162,7 @@ A product team at work: an illustration made for this site.
 
 ### Inventors and business specialists at one table
 
-At the University of Technology Malaysia I founded more than 20 award-winning product teams and licensed three technologies to industry partners. Each team paired three kinds of specialist.
+At Universiti Teknologi Malaysia (UTM) I founded more than 20 award-winning product teams and licensed three technologies to industry partners. Each team paired three kinds of specialist.
 
 - Technical inventors
 - Commercialization specialists

@@ -38,6 +38,22 @@
   }
   doc.addEventListener("focusin", function(e) { if (!e.target.closest(".nav")) closeNav(); });
   doc.addEventListener("click", function(e) { if (!e.target.closest(".nav__toggle")) closeNav(); });
+  // A tap beside the open menu only closes it: the link under the finger does not open.
+  var dismissing = false;
+  doc.addEventListener("pointerdown", function(e) { dismissing = root.classList.contains("nav-open") && !e.target.closest(".top"); }, true);
+  doc.addEventListener("click", function(e) {
+    if (!dismissing || !e.detail) return;
+    dismissing = false;
+    e.preventDefault(); e.stopPropagation();
+    closeNav();
+  }, true);
+
+  // A dialog opened by the first click of a double click stays open: clicks beside it count only after half a second.
+  function openDialog(d) { d.showModal(); d.openedAt = Date.now(); }
+  function beside(d, e) {
+    var r = d.getBoundingClientRect();
+    return e.target === d && Date.now() - d.openedAt > 500 && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom);
+  }
 
   // Keep the caption, DOI and license with each enlarged figure.
   var viewer=$("#viewer");
@@ -65,7 +81,7 @@
       link.setAttribute("aria-label","Enlarge figure, "+$("img",plate).alt);
       link.addEventListener("click",function(e){
         if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
-        e.preventDefault();renderPlate(i);viewer.showModal();
+        e.preventDefault();renderPlate(i);openDialog(viewer);
       });
     });
     [zoom,full].forEach(function(btn){btn.addEventListener("click",function(){enlarge(!stage.classList.contains("enlarged"));});});
@@ -79,33 +95,88 @@
         e.preventDefault();renderPlate(currentFigure+(e.key==="ArrowRight"?1:-1));
       }
     });
-    viewer.addEventListener("click",function(e){
-      if(e.target!==viewer)return;
-      var r=viewer.getBoundingClientRect();
-      if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close();
-    });
+    viewer.addEventListener("click",function(e){if(beside(viewer,e))viewer.close();});
   }
 
-  // Section finder. The index is plain HTML so it works from disk too.
+  // Section finder. The index is plain HTML so it works from disk too. Each link holds its name, the page it opens
+  // (small text) and further search words (data-extra), the most telling words first.
   var finder = $("#find"), opener = $(".search-icon");
   if (finder && finder.showModal) {
-    var input = $("#find-section"), choices = $$(".finder-options a");
-    function results() {
-      var words = input.value.toLowerCase().trim().split(/\s+/), n=0;
-      choices.forEach(function(link){
-        var text=(link.textContent+" "+link.dataset.extra).toLowerCase();
-        link.hidden=!words.every(function(w){return text.includes(w);});
-        if(!link.hidden)n++;
+    var input = $("#find-section"), list = $(".finder-options"), papers = $(".finder-papers"), known = {};
+    var paperPage = papers.getAttribute("href").split("#")[0];
+    // Words without accents, periods or apostrophes: "façades" is facades, "Ph.D." is phd; "h-index" is h, index and hindex.
+    function wordsOf(text){
+      var plain = text.normalize("NFKD").replace(/[\u0300-\u036f.'’]/g,"").toLowerCase();
+      var joined = (plain.match(/[^\s-]+(-[^\s-]+)+/g)||[]).join(" ").replace(/-/g,"");
+      return (plain+" "+joined).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    }
+    function telling(words){   // without "of", "the" and so on, unless there is nothing else
+      var kept = words.filter(function(w){return !/^(a|an|and|at|by|for|from|in|of|on|or|the|to|with)$/.test(w);});
+      return kept.length?kept:words;
+    }
+    function stem(w){return w.length>3?w.replace(/s$/,""):w;}
+    var entries = $$("a",list).map(function(link,i){
+      var small = $("small",link), e = {link:link, order:i, page:!!small&&small.textContent==="Page",
+        parts:[{words:wordsOf($("span",link).textContent),whole:4,start:3},{words:wordsOf(link.dataset.extra||""),whole:2,start:1},{words:wordsOf(small?small.textContent:""),whole:.5,start:.4}]};
+      e.parts.forEach(function(p){p.words.forEach(function(w){known[w]=true;});p.text=" "+telling(p.words).join(" ");});
+      return e;
+    });
+    // A search word must begin a word of the entry. A short word that the index has as a whole word (UN, CV, SDG) matches only that.
+    function score(entry,asked){
+      var sum = 0, phrase = " "+asked.map(stem).join(" ");
+      for(var a=0;a<asked.length;a++){
+        var w = asked[a], s = stem(w), best = 0;
+        entry.parts.forEach(function(p){p.words.forEach(function(x,i){
+          var hit = x===w||x===s||x===s+"s"?p.whole : x.indexOf(s)===0&&!(w.length<4&&known[w])?p.start : 0;
+          if(hit)best = Math.max(best,hit-Math.min(i,20)*.01);
+        });});
+        if(!best)return 0;
+        sum += best;
+      }
+      var name = entry.parts[0].text;
+      return sum+(name===" "+asked.join(" ")?10:name.indexOf(phrase)===0?5:name.indexOf(phrase)>0?2:entry.parts[1].text.indexOf(phrase)>=0?2.5:0)+(entry.page?3:0);
+    }
+    // Typing slips. The number of letters to change, add, drop or swap between two words:
+    function slips(a,b){
+      var d=[], i, j;
+      for(i=0;i<=a.length;i++)for(d[i]=[i],j=1;j<=b.length;j++){
+        d[i][j] = i===0?j:Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+        if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1);
+      }
+      return d[a.length][b.length];
+    }
+    // the nearest word of the index with the same first letter: one slip away for a word of five letters or more, two from eight on
+    function mend(w){
+      var best = w, least = w.length<5?0:w.length<8?2:3;
+      Object.keys(known).forEach(function(k){
+        var n = k[0]===w[0]&&Math.abs(k.length-w.length)<least?slips(w,k):least;
+        if(n<least){least=n;best=k;}
       });
-      $(".finder-status").textContent=!input.value.trim()?"Quick links":n===0?"No matching sections":n===1?"Matching section":"Matching sections";
-      $(".finder-options").scrollTop=0;
-      $(".finder-papers").href="publications.html"+(input.value.trim() ? "?q="+encodeURIComponent(input.value.trim()):"")+"#filters";
+      return best;
+    }
+    function results() {
+      var text = input.value.trim(), asked = telling(wordsOf(text)), n = 0, near = false;
+      function ask(words){
+        n = 0;
+        entries.forEach(function(e){
+          e.score = words.length?score(e,words):text?0:1;
+          e.link.hidden = !e.score;
+          if(e.score)n++;
+        });
+      }
+      ask(asked);
+      if(!n){ask(asked.map(mend)); near=n>0;}
+      entries.slice().sort(function(a,b){return b.score-a.score||a.order-b.order;}).forEach(function(e){list.appendChild(e.link);});
+      $(".finder-status").textContent=!text?"Quick links":n===0?"No matching sections":(near?"No exact match. Nearest section":"Matching section")+(n>1?"s":"");
+      list.scrollTop=0;
+      papers.href=paperPage+(text?"?q="+encodeURIComponent(text):"")+"#filters";
+      papers.firstChild.data="Search publications "+(text?"for “"+(text.length>42?text.slice(0,40).trim()+"…":text)+"” ":"");
     }
     function openFinder(){
       closeNav();
       input.value="";
       results();
-      finder.showModal();
+      openDialog(finder);
       input.focus();
     }
     opener.addEventListener("click",openFinder);
@@ -116,7 +187,10 @@
     finder.addEventListener("keydown",function(e){
       if(e.key==="Escape"){e.preventDefault();finder.close();return;}
       var matches=$$("a:not([hidden])",finder), i=matches.indexOf(doc.activeElement);
-      if(e.key==="Enter" && e.target===input){e.preventDefault();matches[0].click();}
+      if(e.key==="Enter" && e.target===input){   // opens the best match; without one it does nothing
+        e.preventDefault();
+        if(input.value.trim()&&matches[0]!==papers)matches[0].click();
+      }
       if(e.key==="ArrowDown"||e.key==="ArrowUp"){
         e.preventDefault();
         var next=i+(e.key==="ArrowUp"?-1:1);
@@ -124,18 +198,14 @@
       }
     });
     finder.addEventListener("click",function(e){
-      if(e.target.closest("button,a"))finder.close();
-      else if(e.target===finder){
-        var r=finder.getBoundingClientRect();
-        if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)finder.close();
-      }
+      if(e.target.closest("button,a")||beside(finder,e))finder.close();
     });
   } else opener.hidden=true;
 
   var back=$(".to-top");
   function showBack(){back.classList.toggle("ready",window.scrollY>innerHeight*1.15);}
   window.addEventListener("scroll",showBack,{passive:true});
-  showBack();
+  requestAnimationFrame(showBack);   // asked at once, the position would cost a slow phone a whole layout of the page
 
   // Readers switch scenes themselves. Each topic is a button and a linked note.
   // The directory is an ordinary set of internal links until scripting is ready.
@@ -206,18 +276,46 @@
       if(refocus)openNote.focus({preventScroll:true});
       openNote=null;
     }
+    /* Scenes two and three are fetched once the page has loaded, or as soon as someone asks for them, so the
+       first picture has the line to itself. A phone gets the smaller copy. */
+    function fetchScene(v){
+      var img=$("img[data-src]",v);
+      if(!img)return;
+      img.src=matchMedia("(max-width:47.49em)").matches?img.dataset.small:img.dataset.src;
+      img.removeAttribute("data-src");
+    }
+    function fetched(i){ var img=$("img",vistas[i]); return img.complete&&img.naturalWidth>1; }
+    function fetchAll(){ vistas.forEach(fetchScene); }
+    if(doc.readyState==="complete")fetchAll(); else window.addEventListener("load",fetchAll);
+    /* On a slow line a press waits for its picture: the scene on show stays, and the name line says that the next
+       one is on its way. "wanted" is the scene last asked for, "scene" the one on show. */
+    var wanted=0;
     function switchView(step,auto){
       if(gallery.classList.contains("studying"))return;
+      var i=wanted=(wanted+step+vistas.length)%vistas.length, img=$("img",vistas[i]);
+      fetchScene(vistas[i]);
+      if(fetched(i)||!img.decode){showScene(auto);return;}
+      gallery.setAttribute("aria-busy","true");
+      nameScene("Loading the picture…",false);
+      function ready(){ if(wanted===i&&gallery.hasAttribute("aria-busy"))showScene(false); }
+      img.decode().then(ready,ready);
+      pace();
+    }
+    function nameScene(text,auto){
+      var name=$(".scene-control span");
+      name.setAttribute("aria-live",auto?"off":"polite");
+      name.textContent=text;
+    }
+    function showScene(auto){
       collapseNote(false);
-      scene=(scene+step+vistas.length)%vistas.length;
+      gallery.removeAttribute("aria-busy");
+      scene=wanted;
       vistas.forEach(function(v,i){
         v.inert=i!==scene;
         v.classList.toggle("current",i===scene);
         v.setAttribute("aria-hidden",String(i!==scene));
       });
-      var name=$(".scene-control span");
-      name.setAttribute("aria-live",auto?"off":"polite");
-      name.textContent=vistas[scene].dataset.subject;
+      nameScene(vistas[scene].dataset.subject,auto);
       restart();
     }
     /* The scenes move on by themselves. They wait while a note or the drawing is open, while someone points at
@@ -227,14 +325,14 @@
     var stopped=matchMedia("(prefers-reduced-motion: reduce)").matches;
     function waits(){
       var f=gallery.querySelector(":focus-visible");
-      return stopped||pointed||!inView||doc.hidden||!!openNote||gallery.classList.contains("studying")||!!(f&&f!==playButton);
+      return stopped||pointed||!inView||doc.hidden||!!openNote||wanted!==scene||gallery.classList.contains("studying")||!!(f&&f!==playButton);
     }
     function pace(){ if(run){ if(waits())run.pause(); else if(run.playState!=="running")run.play(); } }
     function restart(){
       if(!bar||!bar.animate)return;
       if(run){run.onfinish=null;run.cancel();}
       run=bar.animate([{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{duration:HOLD,fill:"forwards"});
-      run.onfinish=function(){switchView(1,true);};
+      run.onfinish=function(){ if(fetched((scene+1)%vistas.length))switchView(1,true); else restart(); };
       pace();
     }
     function showPlay(){
@@ -263,7 +361,11 @@
         if(!opening)return;
         openNote=button;
         button.setAttribute("aria-expanded","true");
-        doc.getElementById(button.getAttribute("aria-controls")).hidden=false;
+        var note=doc.getElementById(button.getAttribute("aria-controls"));
+        note.hidden=false;
+        /* On a low window (a phone held sideways) a note can open past the header or the foot: bring it whole into view. */
+        var r=note.getBoundingClientRect(), head=$(".top").offsetHeight+8, foot=innerHeight-8;
+        if(r.top<head||r.bottom>foot)window.scrollBy(0,r.top<head?r.top-head:Math.min(r.bottom-foot,r.top-head));
       });
     });
     doc.addEventListener("click",function(e){
@@ -433,8 +535,8 @@
         goToPlace(last.place<0?(i?0:places.length-1):last.place+(i?1:-1),false);
       });
     });
-    previous.addEventListener("click",function(){railLinks[Math.max(0,last.step-1)].click();});
-    next.addEventListener("click",function(){railLinks[Math.min(last.step+1,steps.length-1)].click();});
+    previous.addEventListener("click",function(){if(last.step>0)railLinks[last.step-1].click();});
+    next.addEventListener("click",function(){if(last.step<steps.length-1)railLinks[last.step+1].click();});
     rail.addEventListener("keydown",function(e) {
       if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
         e.preventDefault();
@@ -521,10 +623,11 @@
       var k = Math.round(s);
       if (k !== last.step) {
         last.step = k;
-        previous.disabled=k===0;
-        next.disabled=k===steps.length-1;
+        // aria-disabled, not disabled: the arrow just pressed keeps the keyboard focus at either end
+        previous.setAttribute("aria-disabled",String(k===0));
+        next.setAttribute("aria-disabled",String(k===steps.length-1));
         previous.setAttribute("aria-label",k?"Previous scale, "+names[k-1]:"Previous scale");
-        next.setAttribute("aria-label",next.disabled?"Next scale":"Next scale, "+names[k+1]);
+        next.setAttribute("aria-label",k===steps.length-1?"Next scale":"Next scale, "+names[k+1]);
         scaleName.textContent = names[k];
         svg.setAttribute("aria-label", descs[k]);
         railLinks.forEach(function (a, j) { if (j === k) a.setAttribute("aria-current", "step"); else a.removeAttribute("aria-current"); });
@@ -582,7 +685,7 @@
         t.at = t.places.map(function (p) { return [PD[p].xy[0] * k, PD[p].xy[1] * k]; });
         t.x = t.at.reduce(function (sum, p) { return sum + p[0]; }, 0) / t.at.length;
       });
-      // with counts; then without them; then in smaller type
+      // with counts; then without them; then closer together
       vmap.classList.remove("no-count", "is-tight");
       if (!layoutBands(vtags, F, 6, 5)) {
         vmap.classList.add("no-count");
@@ -624,7 +727,7 @@
       $(".vmap__pins", vmap).innerHTML = marks;
     }
 
-    var compact = true, tour = $("#tour-mode");
+    var compact = true, tour = $("#tour-mode"), cue = $(".vf__cue span");
     function pick(k,i) {
       steps.forEach(function(el,j){el.classList.toggle("chosen",j===k);});
       last.s=k;
@@ -640,8 +743,8 @@
     tour.hidden=false;
     tour.addEventListener("click",function(){
       compact=!compact;
-      tour.setAttribute("aria-pressed",String(!compact));
       tour.textContent=compact?"Scroll through scales":"Show one scale";
+      cue.textContent=compact?"Select a scale":"Scroll or select a scale";
       box.classList.toggle("compact",compact);
       if(compact)pick(0);
       else {last.s=-1;}
@@ -956,14 +1059,24 @@
       onlyPill.title = "Clear the diagram selection";
     }
     function setOnly(ids, label) { only = ids ? new Set(ids) : null; onlyLabel = label || "Selected papers"; syncPill(); }
-    function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[-‐‑–—\s]+/g," ").trim(); }
+    /* Plain words, without accents and punctuation. Both spellings count as one: behaviour and behavior, centre and center, optimise and optimize. */
+    function norm(s) {
+      return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f'’]/g,"").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim()
+        .replace(/(avi|hb|ol|ab)our/g,"$1or").replace(/centre/g,"center").replace(/elling/g,"eling").replace(/z/g,"s");
+    }
+    /* The words of a search, in any order, without "of", "the" and so on. A word of up to four letters must begin a word
+       ("AI" is not in "Zaimi"); a longer one may stand inside a word ("water" in "stormwater"). */
+    function asked(s) {
+      return norm(s).split(" ").filter(function (w) { return w && !/^(a|an|and|at|by|for|from|in|of|on|or|the|to|with)$/.test(w); })
+        .map(function (w) { if (w.length > 3) w = w.replace(/s$/, ""); return w.length < 5 ? " " + w : w; });
+    }
     function clearHash() {
       if(location.search.includes("q=")){
         var url=new URL(location.href);url.searchParams.delete("q");history.replaceState(null,"",url.href);
       }
       if (/^#(theme-|pub-|field-)/.test(location.hash)) history.replaceState(null,"",location.href.split("#")[0]);
     }
-    var texts = items.map(function (li) { return norm(li.textContent); });
+    var texts = items.map(function (li) { return " " + norm(li.textContent); });
     var year=$("#year-filter"), savedBtn=$("#saved-only"),saveNote=$("#save-note");
     var saved=new Set(), key="shafaghat-reading-list", savedOnly=false, temporary=false;
     var years=items.map(function(li){return $(".yr",li).textContent.trim();});
@@ -986,9 +1099,9 @@
         var t=($(".ttl",li)||$(".au",li)).textContent, removing=saved.has(t);
         if(removing)saved.delete(t); else saved.add(t);
         try {localStorage.setItem(key,JSON.stringify(Array.from(saved)));temporary=false;} catch(e){temporary=true;}
-        state(li,btn);
+        state(li,btn);tally();
         saveNote.textContent=removing?"Removed from saved papers.":temporary?"Saved for this visit.":"Saved in this browser.";
-        if(savedOnly){
+        if(savedOnly&&mode!=="visual"){
           var list=$$(".pub-group li:not([hidden]) .save-paper");
           var i=list.indexOf(btn);
           apply();
@@ -997,27 +1110,49 @@
       });
       li.appendChild(btn);
     });
+    /* The button says how many papers are saved. */
+    var savedNo=doc.createElement("span");savedBtn.appendChild(savedNo);
+    function tally(){
+      var n=items.filter(function(li){return saved.has(($(".ttl",li)||$(".au",li)).textContent);}).length;
+      savedNo.textContent=n?" ("+n+")":"";
+    }
+    tally();
     function clearExtras(){
       year.value="all";savedOnly=false;savedBtn.setAttribute("aria-pressed","false");saveNote.textContent="";
     }
     year.addEventListener("change",function(){clearHash();apply();});
     savedBtn.addEventListener("click",function(){
-      clearHash();savedOnly=!savedOnly;
+      clearHash();
+      if(mode==="visual"){
+        /* From the diagram the button opens the saved papers in the other tab, and stays where it was on the screen. */
+        var y=savedBtn.getBoundingClientRect().top;
+        clearExtras();q.value="";role.value="all";setTheme("all");savedOnly=true;
+        doc.dispatchEvent(new CustomEvent("pubs:search"));
+        window.scrollBy({top:savedBtn.getBoundingClientRect().top-y,behavior:"instant"});
+      } else savedOnly=!savedOnly;
       savedBtn.setAttribute("aria-pressed",String(savedOnly));saveNote.textContent="";apply();
     });
     var term=new URLSearchParams(location.search).get("q");
     if(term)q.value=term;
     function setTheme(t) { theme = t; chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c.dataset.theme === t)); }); }
     function apply() {
-      var t = norm(q.value.trim()), r = role.value, shown = 0;
+      var words = asked(q.value), r = role.value, shown = 0;
       items.forEach(function (li, i) {
-        var ok = (theme === "all" || li.dataset.theme === theme || (" " + (li.dataset.fields || "") + " ").indexOf(" " + theme + " ") > -1) && (r === "all" || li.dataset.role === r) && (!t || texts[i].indexOf(t) > -1);
+        var ok = (theme === "all" || li.dataset.theme === theme || (" " + (li.dataset.fields || "") + " ").indexOf(" " + theme + " ") > -1) && (r === "all" || li.dataset.role === r) && words.every(function (w) { return texts[i].indexOf(w) > -1; });
         ok=ok && (year.value==="all"||years[i]===year.value) && (!savedOnly||saved.has(($(".ttl",li)||$(".au",li)).textContent));
         if (mode === "visual") ok = !only || only.has(li.id);
         li.hidden = !ok; if (ok) shown++;
       });
       groupsEl.forEach(function (g) { g.hidden = !$$("li:not([hidden])", g).length; });
-      count.textContent = "Showing " + shown + " of " + items.length + " publications";
+      /* The count names every filter in use: its button may be out of sight, on a phone or after a link to one theme. */
+      var chosen = [];
+      if (mode !== "visual") {
+        chips.forEach(function (c) { if (theme !== "all" && c.dataset.theme === theme) chosen.push(c.textContent.trim()); });
+        if (r !== "all") chosen.push(role.options[role.selectedIndex].text.toLowerCase());
+        if (year.value !== "all") chosen.push(year.value);
+        if (savedOnly) chosen.push("saved papers");
+      }
+      count.textContent = "Showing " + shown + " of " + items.length + " publications" + (chosen.length ? ": " + chosen.join(", ") : "");
       empty.hidden = shown > 0;
       empty.textContent=savedOnly && !saved.size?"Select the bookmark beside a paper to save it here.":"No papers match these filters. Try a different search or reset the filters.";
       reset.disabled = mode === "visual" || (!savedOnly && year.value==="all" && theme === "all" && !q.value && role.value === "all");
@@ -1030,7 +1165,11 @@
       var row = doc.querySelector("#reading-room .pr-row[tabindex='0']"); if (row) row.focus();
     });
     doc.addEventListener("pubs:only", function (e) { var d = e.detail || {}; setOnly(d.ids || null, d.label); apply(); });
-    doc.addEventListener("pubs:mode", function (e) { mode = e.detail === "visual" ? "visual" : "manual"; syncPill(); apply(); });
+    doc.addEventListener("pubs:mode", function (e) {
+      mode = e.detail === "visual" ? "visual" : "manual";
+      savedBtn.setAttribute("aria-pressed", String(savedOnly && mode !== "visual"));
+      syncPill(); apply();
+    });
     role.addEventListener("change", function(){ clearHash(); apply(); });
     reset.addEventListener("click", function () { clearHash(); clearExtras(); q.value = ""; role.value = "all"; setTheme("all"); apply(); q.focus(); });
     function fromHash() {
@@ -1066,14 +1205,16 @@
   if (toc) {
     var links = $$("a", toc);
     var heads = links.map(function (a) { return doc.getElementById(decodeURIComponent(a.getAttribute("href").slice(1))); });
+    // Where a chosen heading stops under the fixed bars; on a low window this is further down than 30% of it.
+    var stop = function (h) { return (parseFloat(getComputedStyle(root).scrollPaddingTop) || 0) + (parseFloat(getComputedStyle(h).scrollMarginTop) || 0) + 12; };
     var spy = function () {
       var cur = -1, lim = window.innerHeight * 0.3;
-      heads.forEach(function (h, i) { if (h && !h.closest("[hidden]") && h.getBoundingClientRect().top < lim) cur = i; });
+      heads.forEach(function (h, i) { if (h && !h.closest("[hidden]") && h.getBoundingClientRect().top < Math.max(lim, stop(h))) cur = i; });
       links.forEach(function (a, i) { if (i === cur) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
     };
     var spyTick = false;
     window.addEventListener("scroll", function () { if (!spyTick) { spyTick = true; requestAnimationFrame(function () { spyTick = false; spy(); }); } }, { passive: true });
-    spy();
+    requestAnimationFrame(spy);
   }
 
   /* 6. symbol and reference light up together ---------------------------- */
@@ -1140,12 +1281,13 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
   /* ---- Image viewer ---- */
-  var box, boxImg, boxCap, group = [], at = 0, opener = null;
+  var box, boxImg, boxCap, group = [], at = 0, opener = null, openedAt = 0;
   function buildBox() {
     box = document.createElement("dialog");
     box.className = "lightbox";
     box.setAttribute("aria-label", "Image viewer");
-    box.innerHTML = '<figure><img alt=""><figcaption></figcaption></figure>' +
+    box.setAttribute("aria-describedby", "lightbox-text");   // the caption is the description: read on opening and at each step
+    box.innerHTML = '<figure><img alt=""><figcaption id="lightbox-text" aria-live="polite"></figcaption></figure>' +
       '<button type="button" class="lightbox__btn lightbox__close" aria-label="Close viewer">×</button>' +
       '<button type="button" class="lightbox__btn lightbox__prev" aria-label="Previous image">‹</button>' +
       '<button type="button" class="lightbox__btn lightbox__next" aria-label="Next image">›</button>';
@@ -1155,7 +1297,7 @@
     $(".lightbox__close", box).addEventListener("click", function () { box.close(); });
     $(".lightbox__prev", box).addEventListener("click", function () { step(-1); });
     $(".lightbox__next", box).addEventListener("click", function () { step(1); });
-    box.addEventListener("click", function (e) { if (e.target === box) box.close(); });
+    box.addEventListener("click", function (e) { if (e.target === box && Date.now() - openedAt > 500) box.close(); });   // not the second click of a double click
     box.addEventListener("keydown", function (e) {
       if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
       if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
@@ -1168,7 +1310,6 @@
   function show(el) {
     var cap = el.getAttribute("data-caption") || "";
     boxImg.src = el.getAttribute("data-viewer");
-    boxImg.alt = cap;
     boxCap.textContent = cap;
     box.classList.toggle("is-paper", el.hasAttribute("data-paper"));
     var many = group.length > 1;
@@ -1191,6 +1332,7 @@
     show(el);
     document.documentElement.classList.add("has-lightbox");
     if (typeof box.showModal === "function") box.showModal(); else box.setAttribute("open", "");
+    openedAt = Date.now();
   });
 
   /* ---- Platform console: tabs on the left, live screen on the right ---- */
@@ -1321,6 +1463,11 @@
         b.tabIndex = i === j ? 0 : -1;
         panels[j].hidden = i !== j;
       });
+      // on a phone the tabs are one row that scrolls sideways: bring the chosen one into view
+      if (remember || location.hash) {
+        var row = list.getBoundingClientRect(), tab = tabs[i].getBoundingClientRect();
+        if (tab.left < row.left || tab.right > row.right) list.scrollLeft += tab.left - row.left - (row.width - tab.width) / 2;
+      }
       if (remember && history.replaceState) history.replaceState(null, "", "#" + panels[i].id);
     }
     function fromHash() {
@@ -1446,7 +1593,7 @@
   copy.querySelector(".map-head").appendChild(dismiss);
   dialog.appendChild(copy);
   document.body.appendChild(dialog);
-  var opener;
+  var opener, openedAt = 0;
   document.querySelectorAll('a[href="#site-map"]').forEach(function (link) {
     link.setAttribute("aria-haspopup", "dialog");
     link.setAttribute("aria-controls", dialog.id);
@@ -1458,10 +1605,12 @@
       document.documentElement.classList.remove("nav-open");
       if (toggle) toggle.setAttribute("aria-expanded", "false");
       dialog.showModal();
+      openedAt = Date.now();
       dialog.scrollTop = 0;
     });
   });
   dialog.addEventListener("click", function (e) {
+    if (e.target === dialog && Date.now() - openedAt < 500) return;   // the second click of a double click
     if (e.target === dialog || e.target === dismiss || e.target.closest("a")) dialog.close();
   });
   dialog.addEventListener("close", function () {
@@ -1648,6 +1797,7 @@
   var room = el("section", "room"), side = el("div", "room__side"), index = el("div", "room__index"), pane = el("aside", "room__pane");
   room.id = "reading-room"; room.setAttribute("aria-label", "Browse papers");
   pane.id = "paper-view"; pane.setAttribute("aria-label", "Selected paper");
+  index.setAttribute("role", "group"); index.setAttribute("aria-label", "List of papers. The up and down arrow keys move through it");
   main.insertBefore(room, filters);
   side.appendChild(filters); side.appendChild(index); room.appendChild(side); room.appendChild(pane);
   var empty = $(".empty", main); if (empty) index.appendChild(empty);
@@ -1681,7 +1831,7 @@
   }
 
   /* What each paper says, read once from its static entry. */
-  var HER = /Arezou\s+Shafaghat|Shafaghat,\s*A\.?|A\.\s*Shafaghat|Shafegat,?\s*A\.?|Shafaghat/g;
+  var HER = /Arezou\s+Shafaghat|\bA\.?\s+Shafaghat|Shafaghat,?\s+(?:Arezou|A\b\.?)|Shafaghat/g;
   function info(li) {
     if (li._pv) return li._pv;
     var au = text($(".au", li)), pub = $(".badge.pub", li), img = pub && $("img", pub);
@@ -1803,7 +1953,9 @@
   /* The sheet keeps one body and one browse bar, so focus survives Previous and Next. */
   var sheet = el("div", "room__sheet"), nav = el("nav", "pv__nav"), pos = el("span", "pv__pos");
   var prev = btn("pv__step", "prev", "Previous"), next = btn("pv__step", "next", "Next", true);
-  nav.setAttribute("aria-label", "Browse papers"); nav.appendChild(prev); nav.appendChild(pos); nav.appendChild(next);
+  var mid = el("span", "pv__mid"), keys = el("span", "pv__keys", "or use the arrow keys");   // shown while the keyboard is in the list
+  keys.setAttribute("aria-hidden", "true"); mid.appendChild(pos); mid.appendChild(keys);
+  nav.setAttribute("aria-label", "Browse papers"); nav.appendChild(prev); nav.appendChild(mid); nav.appendChild(next);
   pane.appendChild(sheet); pane.appendChild(nav);
   prev.addEventListener("click", function () { step(-1); });
   next.addEventListener("click", function () { step(1); });
@@ -1812,7 +1964,8 @@
   function count(rows) {
     rows = rows || shown();
     var i = rows.indexOf(current);
-    prev.disabled = i <= 0; next.disabled = i < 0 || i >= rows.length - 1;
+    /* At the first and last paper a button is only marked as off: a disabled one would drop the keyboard focus. */
+    prev.setAttribute("aria-disabled", String(i <= 0)); next.setAttribute("aria-disabled", String(i < 0 || i >= rows.length - 1));
     pos.textContent = i < 0 ? "" : (i + 1) + " of " + rows.length;
     nav.hidden = !rows.length;
   }
@@ -1838,6 +1991,10 @@
     var c = $(".pv--inline", li), r = rowOf(li); if (c) c.remove();
     li.classList.remove("is-open"); r.setAttribute("aria-expanded", "false"); r.removeAttribute("aria-controls");
   }
+  /* The keyboard moves the selection, so the window follows it: the sheet, the list beside it and the row come into view. */
+  function follow(li) {
+    [pane, index, rowOf(li)].forEach(function (n) { n.scrollIntoView({ block: "nearest", behavior: "instant" }); });
+  }
   function select(li, how) {
     how = how || {};
     if (!li) return;
@@ -1847,26 +2004,36 @@
       sheet.textContent = ""; sheet.appendChild(card(li, false)); sheet.scrollTop = 0; count();
       if (how.reveal) reveal(rowOf(li));
     } else {
-      var open = $(".pv--inline", li);
-      if (current && current !== li) shut(current);
+      var open = $(".pv--inline", li), y = rowOf(li).getBoundingClientRect().top;
+      if (current && current !== li) {
+        shut(current);
+        /* A record above has closed: the chosen paper stays where it was on the screen. */
+        window.scrollBy({ top: rowOf(li).getBoundingClientRect().top - y, behavior: "instant" });
+      }
       if (open && how.toggle) { shut(li); current = li; stops(); return; }
       current = li;
       if (!open) { var c = card(li, true); c.id = li.id + "-card"; li.appendChild(c); rowOf(li).setAttribute("aria-controls", c.id); }
       rowOf(li).setAttribute("aria-expanded", "true"); li.classList.add("is-open");
       if (how.reveal) li.scrollIntoView({ block: "nearest" });
     }
-    if (how.hash && location.hash !== "#" + li.id) history.replaceState(null, "", "#" + li.id);
+    if (how.hash && location.hash !== "#" + li.id) try { history.replaceState(null, "", "#" + li.id); } catch (e) { /* too many in a row, the address can wait */ }
     stops();
-    if (how.focus) rowOf(li).focus({ preventScroll: true });
+    if (how.focus) { rowOf(li).focus({ preventScroll: true }); follow(li); }
+    if (how.tell && wide.matches) say((how.focus ? "" : info(li).title + ", ") + pos.textContent);
   }
   function step(dir) {
     var rows = shown(), t = rows[rows.indexOf(current) + dir];
-    if (t) select(t, { reveal: true, hash: true });
+    if (t) select(t, { reveal: true, hash: true, tell: true });
   }
 
-  /* Keep the room in step with search, filters, saving and re-ordering. */
+  /* Keep the room in step with search, filters, saving and re-ordering. Another list starts again from its first paper;
+     only when one paper leaves the saved papers does everything else stay in place. */
+  var listed = [];
   function tidy() {
     var rows = shown(), mode = order ? order.value : "theme", last = null;
+    var was = listed; listed = rows.map(function (li) { return li.id; });
+    var one = was.length - listed.length === 1 && !!$("#saved-only[aria-pressed='true']") && listed.every(function (id) { return was.indexOf(id) > -1; });
+    var fresh = !one && listed.join() !== was.join();
     $$("li.pr", index).forEach(function (li) { li.classList.remove("pr-cont", "pr-first"); });
     if (mode === "new") rows.forEach(function (li, i) {
       var y = info(li).year;
@@ -1879,9 +2046,13 @@
     });
     if (wide.matches) {
       if (!rows.length) none();
-      else if (!current || rows.indexOf(current) < 0) select(rows[0]);
+      else if (fresh) {
+        var held = index.contains(doc.activeElement) && doc.activeElement.classList.contains("pr-row");
+        index.scrollTop = 0; if (current === rows[0]) count(rows); else select(rows[0]);
+        if (held) rowOf(rows[0]).focus({ preventScroll: true });
+      } else if (!current || rows.indexOf(current) < 0) select(rows[Math.min(Math.max(current ? was.indexOf(current.id) : 0, 0), rows.length - 1)]);
       else count(rows);
-    } else if (current && rows.indexOf(current) < 0) { shut(current); current = null; }
+    } else if (current && (fresh || rows.indexOf(current) < 0)) { shut(current); current = null; }
     stops(rows);
   }
   function relayout() {
@@ -1899,7 +2070,7 @@
 
   index.addEventListener("click", function (e) {
     var row = e.target.closest(".pr-row");
-    if (row) { select(row.parentNode, { hash: true, toggle: true }); return; }
+    if (row) { select(row.parentNode, { hash: true, toggle: true, tell: true }); return; }
     var k = e.target.closest(".save-paper");
     if (k && current && k.closest("li") === current) {
       var sv = $(".pv__save", wide.matches ? pane : current); if (sv) sync(sv, current);
@@ -1914,9 +2085,38 @@
     else if (e.key === "End") t = rows[rows.length - 1];
     else return;
     e.preventDefault(); if (!t) return;
-    if (wide.matches) select(t, { focus: true, reveal: true, hash: true });
+    if (wide.matches) select(t, { focus: true, reveal: true, hash: true, tell: true });
     else { row.tabIndex = -1; rowOf(t).tabIndex = 0; rowOf(t).focus(); }
   });
+
+  /* The wheel first moves the page until the whole box under the pointer is in view, and only then the list (or the
+     record) inside it. At the end of the list the page goes on by itself. */
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)"), goal = null, last = 0;
+  function glide(now) {
+    if (goal === null) return;
+    var y = window.scrollY, left = goal - y, by = left * (1 - Math.exp((last - now) / 60)); last = now;
+    if (Math.abs(left) < 1) { goal = null; return; }
+    window.scrollTo({ top: y + (left > 0 ? Math.max(by, 1) : Math.min(by, -1)), behavior: "instant" });
+    if (window.scrollY === y) goal = null; else requestAnimationFrame(glide);
+  }
+  function dock(e) {
+    var box = e.currentTarget, dy = e.deltaY, high = doc.documentElement.clientHeight, y = window.scrollY;
+    if (!wide.matches || !e.cancelable || e.ctrlKey || e.shiftKey || Math.abs(dy) <= Math.abs(e.deltaX)) return;
+    /* With nothing left to scroll in the box, or no page left, the browser does it right alone. */
+    if (dy > 0 ? box.scrollTop + box.clientHeight > box.scrollHeight - 2 || y + high > doc.documentElement.scrollHeight - 2 : box.scrollTop < 1 || y < 1) return;
+    var edge = parseFloat(getComputedStyle(doc.documentElement).scrollPaddingTop) || 0;
+    var r = pane.getBoundingClientRect();   // as high as the list, or higher, and in view with it
+    var left = Math[dy > 0 ? "min" : "max"](r.top - edge, r.bottom + 8 - high);
+    if (dy > 0 ? left < 1 : left > -1) return;
+    e.preventDefault();
+    if (e.deltaMode) dy *= e.deltaMode === 1 ? 20 : high;
+    var from = goal !== null && (goal - y) * dy > 0 ? goal : y, moving = goal !== null;
+    goal = Math[dy > 0 ? "min" : "max"](from + dy, y + left);
+    if (calm.matches || Math.abs(dy) < 50) { window.scrollTo({ top: goal, behavior: "instant" }); goal = null; }
+    else if (!moving) { last = performance.now(); requestAnimationFrame(glide); }
+  }
+  [index, sheet].forEach(function (b) { b.addEventListener("wheel", dock, { passive: false }); });
+
   var queued = 0;
   new MutationObserver(function () {
     if (!queued) queued = requestAnimationFrame(function () { queued = 0; tidy(); });
@@ -1929,12 +2129,21 @@
     var id = location.hash.slice(1), li = /^pub-\d+$/.test(id) && doc.getElementById(id);
     if (li && li.classList.contains("pr")) {
       if (li.closest("[hidden]")) return;
-      select(li, { reveal: true });
-      (wide.matches ? room : li).scrollIntoView({ block: "start" });
+      if (current !== li || !(wide.matches || li.classList.contains("is-open"))) select(li);
+      if (wide.matches) reveal(rowOf(li));
+      (wide.matches ? pane : li).scrollIntoView({ block: "start" });
     } else if (/^(theme-[A-H]|field-(arch|cm)|filters|reading-room)$/.test(id)) room.scrollIntoView({ block: "start" });
   }
   window.addEventListener("hashchange", function () { requestAnimationFrame(toTarget); });
-  if (/^#(pub-\d+|theme-[A-H]|field-(arch|cm))$/.test(location.hash)) window.addEventListener("load", function () { requestAnimationFrame(toTarget); });
+  /* A page opened with such a link: the paper shows at once, the page moves as soon as the diagram above is drawn,
+     and once more when everything has loaded, unless the visitor has already moved on. */
+  if (/^#(pub-\d+|theme-[A-H]|field-(arch|cm))$/.test(location.hash)) {
+    var busy = false, asked = doc.getElementById(location.hash.slice(1));
+    ["wheel", "touchmove", "pointerdown", "keydown"].forEach(function (t) { window.addEventListener(t, function () { busy = true; }, { once: true, passive: true, capture: true }); });
+    if (asked && asked.classList.contains("pr") && !asked.closest("[hidden]")) select(asked);
+    requestAnimationFrame(toTarget);
+    window.addEventListener("load", function () { requestAnimationFrame(function () { if (!busy) toTarget(); }); });
+  }
   doc.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[href*='#pub-']");
     if (a && a.hash === location.hash && a.pathname === location.pathname) requestAnimationFrame(toTarget);
@@ -2114,7 +2323,7 @@
         if (it.kind === "theme") { it.ix = it.x - 13; it.tx = it.x - 19; } else it.tx = it.x;
         it.anchor = sign < 0 ? "end" : "start";
         var o = P(R + T + 3, it.am), e = [it.x - sign * 2, it.y];
-        it.lead = Math.abs(it.y - it.want) > 3 ? "M" + f(o) + "L" + f(e) : null;
+        it.lead = Math.abs(it.y - it.want) > 3 && sign * (it.x - o[0]) > 0 ? "M" + f(o) + "L" + f(e) : null;   // no line where the arc sits right over its label
         geo.nodes.push(it);
       });
     });
@@ -2236,6 +2445,8 @@
       s.appendChild(gx);
     }
     var gn = sv("g", { "class": "ln-nodes" }); nodes = [];
+    /* A space that takes no room between two lines of a label, so its words stay apart when read as text. */
+    function gap(t) { var g = sv("tspan", { style: "font-size:0" }); g.textContent = " "; t.appendChild(g); }
     geo.moons.forEach(function (m) {
       var fd = F[m.key], g = sv("g", { "class": "ln-node ln-node--field", role: "button", tabindex: "-1", "aria-pressed": "false",
         "aria-label": fd.name + ", research field, " + papersN(fd.ids.length) });
@@ -2246,14 +2457,14 @@
       g.appendChild(sv("use", { "class": "ln-moon__ico", href: "#i-" + fd.icon, x: (m.x - is / 2).toFixed(1), y: (m.y - is / 2).toFixed(1), width: is, height: is }));
       var LH = m.above ? 13.5 : 12.5, y0 = m.above ? m.y - m.r - 8 - (m.ls.length - 1) * LH : m.y + m.r + 14;
       var tx = sv("text", { "class": "ln-label ln-label--field", x: m.x.toFixed(1), y: y0.toFixed(1), "text-anchor": "middle", "aria-hidden": "true" });
-      m.ls.forEach(function (line, i) { var ts = sv("tspan", { x: m.x.toFixed(1), dy: i ? LH : null }); ts.textContent = line; tx.appendChild(ts); });
+      m.ls.forEach(function (line, i) { var ts = sv("tspan", { x: m.x.toFixed(1), dy: i ? LH : null }); ts.textContent = line; if (i) gap(tx); tx.appendChild(ts); });
       g.appendChild(tx);
       gn.appendChild(g); nodes.push(g);
     });
     geo.nodes.sort(function (a, b) { return (a.kind === b.kind ? 0 : a.kind === "theme" ? -1 : 1) || a.want - b.want; });
     geo.nodes.forEach(function (nd) {
       var g = sv("g", { "class": "ln-node ln-node--" + nd.kind, role: "button", tabindex: "-1", "aria-pressed": "false",
-        "aria-label": (nd.kind === "theme" ? tName(nd.key) : sTitle(nd.key)) + ", " + papersN(nd.n) });
+        "aria-label": (nd.kind === "theme" ? tName(nd.key) : sName(nd.key)) + ", " + papersN(nd.n) + (nd.kind === "theme" || nd.key === "other" ? "" : ", scale of study") });
       g._o = { kind: nd.kind, key: nd.key };
       g.appendChild(sv("path", { "class": "ln-node__hit", d: nd.hit }));
       var arc = sv("path", { "class": "ln-node__arc", d: nd.d }); arc.style.setProperty("--c", nd.kind === "theme" ? "#314945" : COLOR[nd.key]);
@@ -2264,6 +2475,7 @@
       nd.ls.forEach(function (line, i) {
         var ts = sv("tspan", { x: nd.tx.toFixed(1), dy: i ? 16 : null }); ts.textContent = line;
         if (i === nd.ls.length - 1) { var c = sv("tspan", { "class": "ln-n" }); c.textContent = "\u00a0" + nd.n; ts.appendChild(c); }
+        if (i) gap(tx);
         tx.appendChild(ts);
       });
       g.appendChild(tx);
@@ -2386,8 +2598,8 @@
   function chip(o, main, n, sw) {
     var b = el("button", "lp__link"); b.type = "button";
     if (sw) b.appendChild(sw);
-    b.appendChild(el("span", null, main)); b.appendChild(el("b", null, String(n)));
-    b.setAttribute("aria-label", label(o) + ", " + papersN(n));
+    b.append(el("span", null, main), " ", el("b", null, String(n)));
+    b.setAttribute("aria-label", main + ", " + papersN(n) + (o.kind !== "link" ? "" : " " + (main === tName(o.t) ? sPhrase(o.s) : "in " + tName(o.t))));
     b.addEventListener("click", pick(o));
     return b;
   }
@@ -2398,6 +2610,12 @@
       var r = doc.querySelector("#reading-room .pr-row[tabindex='0']") || doc.querySelector("#reading-room li.pr:not([hidden]) .pr-row");
       if (r) r.focus({ preventScroll: true });
     }); });
+  }
+  function listButton(words) {
+    var acts = el("div", "lp__actions"), go = el("button", "pv__btn pv__btn--go lp__open"); go.type = "button";
+    go.appendChild(icon("down")); go.appendChild(el("span", null, words));
+    go.addEventListener("click", toList);
+    acts.appendChild(go); return acts;
   }
   function fill(focus) {
     panel.textContent = ""; panel.hidden = false;
@@ -2410,15 +2628,16 @@
         var lo = { kind: "link", t: l.t, s: l.s }, li = el("li"), b = el("button", "lp__pair"); b.type = "button";
         var a = el("span", "lp__pair-t"); a.appendChild(mark(l.t)); a.appendChild(el("span", null, tName(l.t)));
         var c = el("span", "lp__pair-s"); c.appendChild(swatch(l.s)); c.appendChild(el("span", null, sPhrase(l.s)));
-        b.appendChild(a); b.appendChild(c); b.appendChild(el("b", "lp__pair-n", String(l.n)));
+        b.append(a, " ", c, " ", el("b", "lp__pair-n", String(l.n)));
         b.setAttribute("aria-label", label(lo) + ", " + papersN(l.n));
         b.addEventListener("click", pick(lo)); li.appendChild(b); ol.appendChild(li);
       });
       panel.appendChild(ol);
       var rest = doc.querySelectorAll(".pub-group li[id^='pub-']").length - N;
-      panel.appendChild(el("p", "lp__note", (FK.length ? "Select a research field above the ring, or a theme, a scale or a band, to filter the list below." :
+      panel.appendChild(el("p", "lp__note", (FK.length ? "Select a research field above the diagram, or a theme, a scale or a band, to filter the list below." :
         "Select a theme, a scale or a band to filter the list below.") + " The diagram covers the " + N +
         " papers in my CV" + (rest > 0 ? "; with nothing selected, the list also shows the " + (WORD[rest] || rest) + " further items from Google Scholar." : ".")));
+      panel.appendChild(listButton("See all " + (N + rest) + " publications"));
       if (focus) h.focus();
       return;
     }
@@ -2466,10 +2685,7 @@
       box.appendChild(chip({ kind: "scale", key: o.s }, o.s === "other" ? "All methods and other" : "All " + sName(o.s).toLowerCase() + " scale", nS[o.s], swatch(o.s)));
     }
     if (box.childNodes.length) panel.appendChild(box);
-    var acts = el("div", "lp__actions"), go = el("button", "pv__btn pv__btn--go lp__open"); go.type = "button";
-    go.appendChild(icon("down")); go.appendChild(el("span", null, n === 1 ? "See the paper" : "See the " + n + " papers"));
-    go.addEventListener("click", toList);
-    acts.appendChild(go);
+    var acts = listButton(n === 1 ? "See the paper" : "See the " + n + " papers");
     if (o.kind === "field" && F[o.key].href) {
       var pj = el("a", "pv__btn lp__proj"); pj.href = F[o.key].href;
       pj.appendChild(icon("ne")); pj.appendChild(el("span", null, "See the projects")); acts.appendChild(pj);
@@ -2479,31 +2695,21 @@
   }
 
   /* Two tabs over one list: the diagram, or the search box and filters. Each keeps its own selection. */
-  var roomEl = doc.getElementById("reading-room"), tabBtns = {}, tab = "";
-  var TABS = { visual: ["Visual filter"], search: ["Search and filter"] };
-  var bar = el("div", "finder-tabs"); bar.setAttribute("role", "group"); bar.setAttribute("aria-label", "Filter the list of papers");
-  Object.keys(TABS).forEach(function (k) {
-    var b = el("button", "finder-tab"); b.type = "button"; b.setAttribute("aria-pressed", "false");
-    b.setAttribute("aria-controls", k === "visual" ? "connections" : "filters");
-    var s = sv("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false", "class": k === "visual" ? "ft-fill" : "ft-line" });
-    if (k === "visual") s.appendChild(sv("use", { href: "#i-screen" }));
-    else { s.appendChild(sv("circle", { cx: "10.5", cy: "10.5", r: "7.5" })); s.appendChild(sv("path", { d: "M16 16l5 5" })); }
-    b.appendChild(s); b.appendChild(el("span", null, TABS[k][0]));
-    b.addEventListener("click", function () { setTab(k); });
-    bar.appendChild(b); tabBtns[k] = b;
-  });
-  section.parentNode.insertBefore(bar, section);
+  /* The tab bar is in the page itself (hidden without scripting), so nothing moves when this file has loaded. */
+  var roomEl = doc.getElementById("reading-room"), tabBtns = doc.querySelectorAll(".finder-tab"), goList = doc.querySelector(".finder-go"), tab = "";
+  Array.prototype.forEach.call(tabBtns, function (b) { b.addEventListener("click", function () { setTab(b.getAttribute("data-tab")); }); });
+  if (goList) goList.addEventListener("click", toList);
   function setTab(k) {
     if (k === tab) return;
     tab = k;
     var vis = k === "visual";
-    tabBtns.visual.setAttribute("aria-pressed", String(vis)); tabBtns.search.setAttribute("aria-pressed", String(!vis));
-    section.hidden = !vis;
+    Array.prototype.forEach.call(tabBtns, function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-tab") === k)); });
+    section.hidden = !vis; if (goList) goList.hidden = !vis;
     if (roomEl) roomEl.classList.toggle("is-visual", vis);
     doc.dispatchEvent(new CustomEvent("pubs:mode", { detail: vis ? "visual" : "manual" }));
     if (vis) requestAnimationFrame(function () { render(false); });
   }
-  function wantsSearch() { return /^#(filters|theme-)/.test(location.hash) || /[?&]q=/.test(location.search); }
+  function wantsSearch() { return /^#(filters$|theme-|field-(arch|cm)$)/.test(location.hash) || /[?&]q=/.test(location.search); }
   function showIndex() {
     if (!/^#(pubs-index|field-pubs)$/.test(location.hash)) return;
     var d = doc.getElementById("pubs-index"); if (d) d.open = true;
@@ -2514,6 +2720,7 @@
   });
   Array.prototype.forEach.call(doc.querySelectorAll('a[href="#filters"]'), function (a) { a.addEventListener("click", function () { setTab("search"); }); });
   doc.addEventListener("pubs:cleared", function () { if (!sel) return; sel = null; paint(); fill(false); });
+  doc.addEventListener("pubs:search", function () { setTab("search"); });   // the Saved papers button, pressed below the diagram
 
   setTab(wantsSearch() ? "search" : "visual"); showIndex();
   render(true); fill(false);
@@ -2560,6 +2767,7 @@
   var svg = root.querySelector('.pmap__threads');
   var status = root.querySelector('.pmap__status');
   var clear = root.querySelector('.pmap__clear');
+  var evidence = root.querySelector('.pmap__col--e');
   var ps = Array.prototype.slice.call(root.querySelectorAll('.pmap__p'));
   var es = Array.prototype.slice.call(root.querySelectorAll('.pmap__e'));
   var NS = 'http://www.w3.org/2000/svg';
@@ -2606,15 +2814,34 @@
     paint();
   }
 
+  // In one column the rows that do not match are hidden, so only a chosen practice may filter them there:
+  // a touch, hover or focus on a link must never move that link.
   function active() {
-    if (hoverE) return { p: keysOf(hoverE), e: [hoverE] };
-    var k = hoverP || pinned;
+    if (wide.matches && hoverE) return { p: keysOf(hoverE), e: [hoverE] };
+    var k = (wide.matches && hoverP) || pinned;
     if (!k) return null;
     return { p: [k], e: es.filter(function (e) { return keysOf(e).indexOf(k) > -1; }) };
   }
 
+  // In one column the evidence opens right under the chosen practice, where the tap happened.
+  function place() {
+    var home = !wide.matches && pinned ? practice(pinned).parentNode : cols;
+    if (evidence.parentNode === home) return;
+    var held = evidence.contains(document.activeElement) ? document.activeElement : null;
+    home.appendChild(evidence);
+    if (held) held.focus({ preventScroll: true });
+  }
+
+  // The chosen practice stays where it was on the screen, then its evidence comes into view.
+  function settle(p, y) {
+    if (wide.matches) return;
+    window.scrollBy({ top: p.getBoundingClientRect().top - y, behavior: 'instant' });
+    if (pinned) p.parentNode.scrollIntoView({ block: 'nearest', behavior: still.matches ? 'auto' : 'smooth' });
+  }
+
   function paint() {
     var a = active();
+    place();
     root.classList.toggle('has-active', !!a);
     ps.forEach(function (p) {
       var k = p.getAttribute('data-p');
@@ -2658,10 +2885,12 @@
   ps.forEach(function (p) {
     var k = p.getAttribute('data-p');
     p.addEventListener('click', function () {
+      var y = p.getBoundingClientRect().top;
       pinned = pinned === k ? null : k;
       hoverP = null;
       paint(); announce();
       if (pinned) trace(pinned);
+      settle(p, y);
     });
     p.addEventListener('mouseenter', function () { hoverP = k; paint(); });
     p.addEventListener('mouseleave', function () { hoverP = null; paint(); });
@@ -2675,7 +2904,9 @@
   });
   clear.addEventListener('click', function () { pinned = null; paint(); announce(); ps[0].focus(); });
   root.addEventListener('keydown', function (ev) {
-    if (ev.key === 'Escape' && pinned) { pinned = null; paint(); announce(); }
+    if (ev.key !== 'Escape' || !pinned) return;
+    if (!wide.matches) practice(pinned).focus({ preventScroll: true });
+    pinned = null; paint(); announce();
   });
 
   var raf = 0;
@@ -2883,14 +3114,19 @@
   var chips = Array.prototype.slice.call(root.querySelectorAll(".cmx__chips button"));
   var rows = Array.prototype.slice.call(root.querySelectorAll("tbody tr"));
   function has(list, d) { return (" " + (list || "") + " ").indexOf(" " + d + " ") > -1; }
+  /* "4 modules and the semester project" */
+  function where(list) {
+    var sem = list.filter(function (r) { return r.classList.contains("is-sem"); }).length, n = list.length - sem;
+    return (n ? n + (n === 1 ? " module" : " modules") : "") + (n && sem ? " and " : "") + (sem ? "the semester project" : "");
+  }
   function apply(d) {
-    var c = 0, s = 0, name = "";
+    var c = [], s = [], name = "";
     root.setAttribute("data-d", d);
     root.classList.toggle("is-filtered", d !== "all");
     rows.forEach(function (r) {
       var central = has(r.getAttribute("data-c"), d), sup = has(r.getAttribute("data-s"), d);
-      if (central) c++;
-      if (sup) s++;
+      if (central) c.push(r);
+      if (sup) s.push(r);
       r.classList.toggle("is-off", d !== "all" && !central && !sup);
       Array.prototype.forEach.call(r.querySelectorAll(".cmx__tag"), function (t) { t.classList.toggle("is-hit", t.getAttribute("data-d") === d); });
     });
@@ -2900,8 +3136,8 @@
       if (on) name = b.firstChild.textContent.trim();
     });
     if (status) status.textContent = d === "all"
-      ? "All seven disciplines, across eight module cases and the semester project"
-      : name + ": central to " + c + (c === 1 ? " case" : " cases") + (s ? ", supporting in " + s : "");
+      ? "All seven disciplines, across the eight modules and the semester project"
+      : name + ": central in " + where(c) + (s.length ? ", supporting in " + where(s) : "");
   }
   chips.forEach(function (b) {
     b.addEventListener("click", function () { if (b.getAttribute("aria-pressed") !== "true") apply(b.getAttribute("data-d")); });

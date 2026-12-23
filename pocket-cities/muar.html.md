@@ -1,8 +1,8 @@
-# Tanjung Emas, Muar: a Pocket City model from Arezou Shafaghat’s research
+# Tanjung Emas, Muar, Malaysia: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Tanjung Emas, Muar, where the Sustainable Waterfront Revitalization index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
+3D model of Tanjung Emas, Muar, Malaysia, where the Sustainable Waterfront Revitalization index was tested. From the research of Dr. Arezou Shafaghat.
 
 - Place: Bandar Maharani waterfront at Tanjung Emas, Muar, Johor, Malaysia
 - Coordinates: 2.04840, 102.55400

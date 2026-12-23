@@ -1,8 +1,8 @@
-# Boneyard Creek, Champaign: a Pocket City model from Arezou Shafaghat’s research
+# Boneyard Creek, Champaign: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Boneyard Creek, Champaign, where the Urban Retention Pond Index was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
+Interactive 3D model of Boneyard Creek, Champaign, where the Urban Retention Pond Index was tested. From the research of Dr. Arezou Shafaghat.
 
 - Place: Boneyard Creek Second Street Basin, Champaign, Illinois, USA
 - Coordinates: 40.11380, -88.23750
@@ -34,7 +34,7 @@ The basin, streets, footprints and street trees (with species) come from OpenStr
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 260 m square is turned 0° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
@@ -101,7 +101,7 @@ Each bar is one of the 20 sub-criteria. Its full length is the weight from the e
 | Vegetation C3.6 · flagged | 0.004 | 0.571 | 0.002 |
 | Landscape habitat retention C3.7 | 0.005 | 0.806 | 0.004 |
 
-_Weights from Table 3 and scores (Final WSM) from Table 4 of the paper. The number after each bar is the score, from 0 to 1._
+_Weights from Table 3 and scores (Final WSM) from Table 4 of the paper. The number after each bar is the score, from 0 to 1. The 20 earned parts shown here add up to 0.839; the paper reports 0.809 for the index._
 
 ### Method
 
@@ -109,7 +109,7 @@ _Weights from Table 3 and scores (Final WSM) from Table 4 of the paper. The numb
 
 **Weights.** Five experts in urban ecology, landscape design and environmental planning compared the items in pairs, from 1 (equally important) to 9 (extremely important). The Analytic Network Process, which lets items influence one another, turned the comparisons into weights that add up to 1.
 
-**Scores.** The same experts rated the pond on each item from 1 (weak) to 5 (excellent), using the Weighted Sum Method. Each score, times its weight, adds to the index.
+**Scores.** The same experts rated the pond on each item from 1 (weak) to 5 (excellent), using the Weighted Sum Method. Each score, times its weight, adds to the index; the Scores tab says how the parts shown compare with the paper’s 0.809.
 
 **Sensitivity.** A global sensitivity analysis examined the model’s 400 weight values with five techniques, including cumulative distribution and bootstrapped box plots (Figures 3 and 6). It tested the model, not the pond’s score.
 

@@ -1,13 +1,13 @@
-# Open-plan offices: a project illustration from Arezou Shafaghat’s research
+# Open-plan offices: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
 Interactive illustration of an open-plan office floor showing the design features that help or harm staff, from Dr. Arezou Shafaghat’s research.
 
 - Field: Building architecture
 - Project: Open-plan offices
 - Drawing: An open-plan floor with benches, a team table and a busy aisle
-- Papers shown: 2
+- Papers: 2
 - Years: 2014–2015
 - Citations: 132
 

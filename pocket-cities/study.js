@@ -14,7 +14,7 @@
 
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var dockQuery = matchMedia("(min-width: 1180px)");
-  var K = Math.sqrt(1.5), frame = null, on = false, current = null, KEY = "pocketcity.study";
+  var K = Math.sqrt(1.5), frame = null, on = false, current = null;
   var $$ = function (sel, root) { return [].slice.call((root || d).querySelectorAll(sel)); };
   var nums = function (s) { return String(s).split(",").map(Number); };
   var fire = function (name, detail) { dispatchEvent(new CustomEvent(name, { detail: detail })); };
@@ -77,12 +77,13 @@
       o.el.style.opacity = o.face ? seen[o.face] : 1;
     });
     /* first where every anchor falls, then the labels: each keeps off the labels already placed, the camera
-       tools and compass in the stage's corner, and the other places' anchor points and the foot of their poles */
+       tools, compass and name tag in the stage's corners, the map legend (which lies over the model on a phone), and the
+       other places' anchor points and the foot of their poles */
     tools = [];
     var sr = stage.getBoundingClientRect();
-    [].slice.call(stage.querySelectorAll(".tools,.compass")).forEach(function (t) {
+    $$(".stage .tools,.stage .compass,.stage .map-code,.field-key").forEach(function (t) {
       var q = t.getBoundingClientRect();
-      if (q.width) tools.push({ l: q.left - sr.left, t: q.top - sr.top, r: q.right - sr.left, b: q.bottom - sr.top });
+      if (q.width && q.right > sr.left && q.top < sr.bottom) tools.push({ l: q.left - sr.left, t: q.top - sr.top, r: q.right - sr.left, b: q.bottom - sr.top });
     });
     anchors.forEach(function (a) {
       var s = project(f, b, a.at);
@@ -90,27 +91,32 @@
       a.el.classList.toggle("is-off", !a.in);
       a.el.classList.toggle("is-far", !!a.face && seen[a.face] < 0.5);
     });
+    var sc = d.querySelector(".stage .scale"), sq = sc && sc.getBoundingClientRect();   /* a name does not stand on the 20 m scale */
+    var bar = sq && sq.width ? [{ l: sq.left - sr.left, t: sq.top - sr.top, r: sq.right - sr.left, b: sq.bottom - sr.top }] : [];
     var taken = tools.slice(), labels = tools.slice();   /* labels: the placed labels and the camera tools, which a place may never cover */
     var hits = function (r, list) { return list.some(function (o) { return r.l < o.r + 4 && r.r > o.l - 4 && r.t < o.b + 3 && r.b > o.t - 3; }); };
-    /* the grade plaque first, so it always keeps its place; then the numbered places, which give way.
+    /* the grade plaque first, so it always keeps its place; then the open place, so its name is not covered; then the others, which give way.
        Poles are shorter on a small stage. */
     var scale = Math.max(0.62, Math.min(1, H / 600));
-    anchors.filter(function (a) { return a.centred; }).concat(anchors.filter(function (a) { return !a.centred; })).forEach(function (a) {
+    var rank = function (a) { return a.centred ? 0 : a.id === current ? 1 : 2; };
+    anchors.slice().sort(function (a, b) { return rank(a) - rank(b); }).forEach(function (a) {
       if (!a.in) return;
-      var x = a.x, y = a.y, lift = Math.round(a.lift * scale), mini = false, flip = false, crowded = false;
+      var x = a.x, y = a.y, lift = Math.round(a.lift * scale), mini = false, flip = false, crowded = false, slide = 0;
       var feet = anchors.filter(function (o) { return o !== a && o.in; }).map(function (o) { return { l: o.x - 4, t: o.y - Math.min(o.lift, 22), r: o.x + 4, b: o.y + 5 }; });
       if (a.flag) {
         /* the label goes right of its pole, else left, else one or two rows higher; when no place fits the
            words, the number alone tries the same places; only if that fails too does it stay where it is */
         var step = a.h + 6, base = lift,
-            tries = a.centred ? [[0, 0], [1, 0], [-1, 0], [2, 0], [3, 0]] : [[0, 0], [0, 1], [1, 0], [1, 1], [2, 0], [2, 1]];
+            tries = a.centred ? [[0, 0], [1, 0], [-.35, 0], [-.7, 0], [-1, 0], [2, 0], [3, 0]] : [[0, 0], [0, 1], [1, 0], [1, 1], [2, 0], [2, 1]];
+        /* the plaque stands centred over its pole, but slides sideways along it rather than be cut at the picture's edge */
+        var slid = function (w) { return Math.max(x - w + 14, Math.min(x - 14, Math.max(4, Math.min(W - w - 4, x - w / 2)))); };
         var fit = function (w) {
           for (var k = 0; k < tries.length; k++) {
-            var L = base + tries[k][0] * step, left = tries[k][1] === 1;
+            var L = Math.round(base + tries[k][0] * step), left = tries[k][1] === 1;
             if (L < 12) continue;
-            var l0 = a.centred ? x - w / 2 : left ? x + 13 - w : x - 13;
+            var l0 = a.centred ? slid(w) : left ? x + 13 - w : x - 13;
             var r = { l: l0, t: y - L - a.h, r: l0 + w, b: y - L }, pole = { l: x - 1, t: y - L, r: x + 1, b: y - 6 };
-            if (r.l < 2 || r.r > W - 2 || r.t < 2 || hits(r, taken) || hits(r, feet) || hits(pole, taken)) continue;
+            if (r.l < 2 || r.r > W - 2 || r.t < 2 || hits(r, taken) || hits(r, bar) || hits(r, feet) || hits(pole, taken)) continue;
             lift = L; flip = left; taken.push(r); labels.push(r); return true;
           }
           return false;
@@ -119,15 +125,18 @@
           mini = !a.centred && fit(26);
           if (!mini) {
             mini = !a.centred;
-            var fl = a.centred ? x - a.w / 2 : x - 13, forced = { l: fl, t: y - lift - a.h, r: fl + (mini ? 26 : a.w), b: y - lift };
-            /* where even its number would cover another label or a camera tool, the place leaves the picture and stays
-               in the numbered list (the open place always stays) */
-            if (mini && a.id !== current && hits(forced, labels)) crowded = true;
+            var fl = a.centred ? slid(a.w) : x - 13, forced = { l: fl, t: y - lift - a.h, r: fl + (mini ? 26 : a.w), b: y - lift };
+            /* where even its number would be cut at the top edge, or cover another label or a camera tool, the place leaves
+               the picture and stays in the numbered list (the open place always stays) */
+            if (mini && a.id !== current && (forced.t < 0 || hits(forced, labels))) crowded = true;
+            /* the same for the plaque on a picture too small to show it whole: its number and grade also stand in the study bar */
+            else if (a.centred && (forced.t < 0 || forced.l < 0 || forced.r > W || hits(forced, tools))) crowded = true;
             else { taken.push(forced); labels.push(forced); }
           }
         }
         if (!crowded) taken.push({ l: x - 2, t: y - lift, r: x + 2, b: y });   /* its pole, so later labels keep off it */
       }
+      if (a.centred && a.flag) { slide = Math.round(slid(a.w) - (x - a.w / 2)); a.el.style.setProperty("--slide", slide + "px"); }
       a.el.classList.toggle("is-crowded", crowded);
       a.el.classList.toggle("is-mini", mini);
       a.el.classList.toggle("is-flip", flip);
@@ -135,15 +144,20 @@
       a.el.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
       a.top = y - lift - a.h;
       var lw = mini ? 26 : a.w;   /* the label's left and right edges, so a note can keep clear of its own place */
-      a.l = a.centred ? x - lw / 2 : flip ? x + 13 - lw : x - 13; a.r = a.l + lw;
+      a.l = a.centred ? slide + x - lw / 2 : flip ? x + 13 - lw : x - 13; a.r = a.l + lw;
     });
     placeCard();
   }
   var tools = [];
 
   function placeCard() {
-    if (!card || card.hidden || !current) return;
+    if (!card || card.hidden || !current || !frame) return;
     var a = anchors.filter(function (o) { return o.id === current; })[0];
+    /* a model squeezed to a strip is too low for any note, and on a phone held upright a note would often lie on its own place:
+       there it opens at the bottom, above the study bar */
+    var low = frame.height < 200 || innerWidth < 600 && innerHeight > innerWidth;
+    card.classList.toggle("is-low", low);
+    if (low) { card.classList.remove("is-adrift"); return; }
     if (!a || a.el.classList.contains("is-off")) { card.classList.add("is-adrift"); return; }
     card.classList.remove("is-adrift");
     var W = frame.width, H = frame.height, cw = card.offsetWidth, ch = card.offsetHeight;
@@ -191,18 +205,30 @@
           var im = ph.querySelector("img");
           im.width = +li.getAttribute("data-photo-w"); im.height = +li.getAttribute("data-photo-h");
           im.src = li.getAttribute("data-photo-sm"); im.alt = li.getAttribute("data-photo-alt") || "";
-          ph.setAttribute("aria-label", "Open the photo larger: " + im.alt);
+          ph.setAttribute("aria-label", "Photo in the paper, open larger: " + im.alt);
         }
       }
-      card.hidden = false; placeCard();
+      card.hidden = false; card.scrollTop = 0; layer.classList.add("is-note"); placeCard();
     }
     if (fly && a && a.el.getAttribute("data-cam")) {
-      try { fire("pocketcity:fly", { camera: JSON.parse(a.el.getAttribute("data-cam")), label: li ? li.querySelector(".st-pl-t").textContent : "" }); } catch (err) {}
+      try { fire("pocketcity:fly", { camera: aside(JSON.parse(a.el.getAttribute("data-cam")), a), label: li ? li.querySelector(".st-pl-t").textContent : "" }); } catch (err) {}
     } else fire("pocketcity:redraw");
+  }
+  /* with its note open above the study bar, a place would often stand behind the note: the camera then aims a little nearer, which lifts
+     the place into the part of the picture still free */
+  function aside(cam, a) {
+    if (!frame || !card || card.hidden || !card.classList.contains("is-low")) return cam;
+    var f = { width: frame.width, height: frame.height, camera: Object.assign({}, frame.camera, cam) }, b = basis(f.camera);
+    var free = card.getBoundingClientRect().top - stage.getBoundingClientRect().top, over = project(f, b, a.at)[1] + 14 - free;
+    if (over > 0 && free > 60) {
+      var k = over / (K * Math.min(f.width / 302, f.height / 202) * f.camera.zoom * (b.D0 * b.D0 + b.D1 * b.D1));
+      cam.x = f.camera.x + k * b.D0; cam.y = f.camera.y + k * b.D1;
+    }
+    return cam;
   }
   function closeCard() {
     if (!card || card.hidden) return;
-    card.hidden = true; current = null;
+    card.hidden = true; current = null; layer.classList.remove("is-note");
     anchors.forEach(function (o) { o.el.classList.remove("is-on"); });
     places.forEach(function (p) { var b = p.querySelector("button"); if (b) b.setAttribute("aria-pressed", "false"); });
     expand(null);
@@ -221,7 +247,7 @@
       var id = li.getAttribute("data-pin");
       if (current === id) { closeCard(); return; }
       select(id, true);
-      if (!docked()) setDrawer("peek");
+      if (!docked()) { setDrawer("peek"); if (grab) grab.focus({ preventScroll: true }); }   /* the keyboard keeps its place */
     });
   });
   if (card) card.querySelector(".sl-card-close").addEventListener("click", function () {
@@ -229,17 +255,29 @@
     var a = anchors.filter(function (o) { return o.id === id; })[0];
     if (a && a.flag && !a.el.classList.contains("is-off")) a.flag.focus();
   });
+  /* a click or tap on the picture itself closes the open note too; a drag, which turns or moves the view, does not */
+  var press = null;
+  stage.addEventListener("pointerdown", function (e) { press = [e.clientX, e.clientY]; });
+  stage.addEventListener("click", function (e) {
+    if (press && e.target.closest("#fig") && Math.hypot(e.clientX - press[0], e.clientY - press[1]) < 6) closeCard();
+  });
 
   /* ---------- the sheet: tabs ---------- */
   var tabs = $$("[role=tab]", sheet), panels = tabs.map(function (t) { return d.getElementById(t.getAttribute("aria-controls")); });
   function selectTab(name, focus) {
     var i = Math.max(0, tabs.map(function (t) { return t.getAttribute("data-tab"); }).indexOf(name));
     tabs.forEach(function (t, k) { var o = k === i; t.setAttribute("aria-selected", String(o)); t.tabIndex = o ? 0 : -1; panels[k].hidden = !o; });
-    var body = sheet.querySelector(".st-body"); if (body) body.scrollTop = 0;
-    /* on short screens the whole sheet scrolls under its pinned tabs: bring the new tab's start up under them */
-    var bar = sheet.querySelector(".st-tabs");
-    if (body && bar && sheet.scrollTop > body.offsetTop - bar.offsetHeight) sheet.scrollTop = body.offsetTop - bar.offsetHeight;
-    if (focus) tabs[i].focus();
+    var body = sheet.querySelector(".st-body"), bar = sheet.querySelector(".st-tabs"), foot = sheet.querySelector(".st-foot");
+    if (body) body.scrollTop = 0;
+    /* where the whole sheet scrolls, the new tab starts right under the tab row; and where the title, the result and the
+       pinned links leave it less than about ten lines, the sheet moves up until the tab row is at its top (in the drawer
+       just below the close button, if that would cover a tab) */
+    if (body && bar) {
+      var close = !docked() && grab && tabs[tabs.length - 1].getBoundingClientRect().right > grab.getBoundingClientRect().left ? grab.offsetHeight + 12 : 0;
+      var top = body.offsetTop - bar.offsetHeight - close, pinned = foot && getComputedStyle(foot).position === "sticky" ? foot.offsetHeight : 0;
+      if (sheet.scrollTop > top || sheet.clientHeight - pinned - (body.offsetTop - sheet.scrollTop) < 200) sheet.scrollTop = top;
+    }
+    if (focus) tabs[i].focus({ preventScroll: true });
   }
   tabs.forEach(function (t, i) {
     t.addEventListener("click", function () { selectTab(t.getAttribute("data-tab")); });
@@ -296,7 +334,7 @@
     figView.querySelector(".sl-fig-full").href = src;
     figView.hidden = false; layer.classList.add("is-fig"); figView.querySelector(".sl-fig-close").focus();
   }
-  function closeFig() { if (!figView || figView.hidden) return; figView.hidden = true; layer.classList.remove("is-fig"); if (figOpener) figOpener.focus(); }
+  function closeFig() { if (!figView || figView.hidden) return; figView.hidden = true; layer.classList.remove("is-fig"); if (figOpener) { if (!docked() && sheet.contains(figOpener)) setDrawer("open"); figOpener.focus(); } }
   $$("[data-fig]", sheet).forEach(function (b) {
     b.addEventListener("click", function () {
       var fig = b.closest("figure"), im = fig && fig.querySelector("img");
@@ -329,6 +367,10 @@
 
   var peekH = 0;
   function sizes() {
+    /* the header button says what it will do: it hides or shows the docked sheet, and opens or closes the drawer */
+    var shown = on && (docked() || sheet.getAttribute("data-state") === "open");
+    btn.setAttribute("aria-expanded", String(shown));
+    btn.title = (docked() ? (shown ? "Hide" : "Show") : (shown ? "Close" : "Open")) + " the study";
     var foot = d.querySelector(".foot"), peek = sheet.querySelector(".st-peek");
     d.body.style.setProperty("--st-foot", (foot ? foot.offsetHeight : 0) + "px");
     var ph = peek ? peek.offsetHeight : 0; if (ph) peekH = ph;   /* the open drawer folds its peek bar away: keep the height it last had */
@@ -339,18 +381,16 @@
     fire("pocketcity:redraw");
   }
   (dockQuery.addEventListener ? dockQuery.addEventListener("change", sizes) : dockQuery.addListener(sizes));
-  addEventListener("resize", function () { measure(); });
+  addEventListener("resize", sizes);
   /* once everything has loaded, measure and lay the labels out again, so every load ends in the same layout */
-  addEventListener("load", function () { measure(); fire("pocketcity:redraw"); });
+  addEventListener("load", sizes);
 
-  /* ---------- on and off; the choice is remembered on this device ---------- */
-  function setOn(v, init) {
+  /* ---------- on and off, for this page only: the next page opens with its study again ---------- */
+  function setOn(v) {
     on = v;
-    btn.setAttribute("aria-pressed", String(v));
     sheet.hidden = !v; layer.hidden = !v;
     d.body.classList.toggle("study-on", v);
     if (!v) { closeCard(); closeFig(); hideTip(); }
-    if (!init) { try { localStorage.setItem(KEY, v ? "on" : "off"); } catch (err) {} }
     if (v && !docked() && !sheet.getAttribute("data-state")) sheet.setAttribute("data-state", "peek");
     sizes();
     if (v) overview();
@@ -369,7 +409,18 @@
     menu.value = want;
     menu.dispatchEvent(new Event("change", { bubbles: true }));
   }
-  btn.addEventListener("click", function () { setOn(!on); });
+  /* into the study: the sheet is shown or the drawer opened, and the focus moves to it */
+  function enter() { openSheet(); sheet.focus({ preventScroll: true }); }
+  btn.addEventListener("click", function () {
+    if (docked()) setOn(!on);
+    else if (on && sheet.getAttribute("data-state") === "open") setDrawer("peek");
+    else enter();
+  });
+  /* the first Tab stop leads past the header, the views and the camera tools straight to the study */
+  var skip = d.createElement("a");
+  skip.className = "st-skip"; skip.href = "#study"; skip.textContent = "Skip to the study";
+  skip.addEventListener("click", function (e) { e.preventDefault(); enter(); });
+  d.body.insertBefore(skip, d.body.firstChild);
 
   d.addEventListener("keydown", function (e) {
     if (e.key !== "Escape" || !on) return;
@@ -379,11 +430,11 @@
   });
 
   /* ---------- start ---------- */
-  var saved = null; try { saved = localStorage.getItem(KEY); } catch (err) {}
   var h = location.hash, wanted = /^#(study|paper|figures|scores|method)$/.test(h);
-  if (h === "#figures" || h === "#method") selectTab("method"); else if (h === "#scores") selectTab("scores");
+  btn.removeAttribute("aria-pressed"); sheet.tabIndex = -1;
   setDrawer(wanted && !docked() ? "open" : "peek");
-  setOn(wanted || saved !== "off", true);
+  setOn(true);
+  if (h === "#figures" || h === "#method") selectTab("method"); else if (h === "#scores") selectTab("scores");
   if (h === "#figures") { var fg = d.getElementById("st-figure"); if (fg) fg.scrollIntoView({ block: "start" }); }
   if (reduce) layer.classList.add("is-still");
 })();
@@ -421,4 +472,30 @@
   btn.addEventListener("click", function () { open(pad.hidden); });
   pad.addEventListener("keydown", function (e) { if (e.key === "Escape") { open(false); btn.focus(); } });
   tools.appendChild(btn); tools.appendChild(pad);
+  /* a drawing's zoom number runs through every value while the view moves. A screen reader hears only the one it ends on,
+     and only once the reader has done something (a model page's own script does the same for its number) */
+  var zoom = d.getElementById("zoom");
+  if (!draw || !zoom) return;
+  var said = d.createElement("p"), wait = 0;
+  said.className = "st-sr"; said.setAttribute("role", "status"); tools.parentNode.appendChild(said);
+  zoom.setAttribute("aria-live", "off");
+  new MutationObserver(function () {
+    clearTimeout(wait);
+    wait = setTimeout(function () {
+      var t = "Zoom " + zoom.textContent, u = navigator.userActivation;
+      if ((!u || u.hasBeenActive) && said.textContent !== t) said.textContent = t;
+    }, 500);
+  }).observe(zoom, { childList: true });
+})();
+
+/* in very low windows the title card scrolls: then the keyboard can reach it too */
+(function () {
+  "use strict";
+  var rail = document.querySelector(".rail");
+  if (!rail) return;
+  var fit = function () {
+    if (rail.scrollHeight > rail.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(rail).overflowY)) rail.tabIndex = 0;
+    else rail.removeAttribute("tabindex");
+  };
+  fit(); addEventListener("load", fit); addEventListener("resize", fit);
 })();

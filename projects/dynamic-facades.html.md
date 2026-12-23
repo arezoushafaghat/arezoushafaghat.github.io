@@ -1,13 +1,13 @@
-# Dynamic façades: a project illustration from Arezou Shafaghat’s research
+# Dynamic façades: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from Dr. Arezou Shafaghat’s 2022 review in Renewable and Sustainable Energy Reviews.
+Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from the 2022 review by Dr. Arezou Shafaghat.
 
 - Field: Building architecture
 - Project: Dynamic façades
 - Drawing: An office tower dressed in the three kinds of moving façade
-- Papers shown: 2
+- Papers: 2
 - Years: 2022–2023
 - Citations: 98
 
@@ -66,7 +66,7 @@ Each number marks a part of the tower that stands for something the review compa
 3. **Semi-transparent fins.** Rotating fins and screens that let some light through: the semi-transparent type. (Shafaghat and Keyvanfar 2022)
 4. **Operable vents.** Openings that let fresh air in. Ventilation is one of the four outlooks across which the review compares façades. (Shafaghat and Keyvanfar 2022)
 5. **Solar louvres.** Louvres that carry solar panels. Electricity generation is the fourth outlook in the review. (Shafaghat and Keyvanfar 2022)
-6. **Zero-energy cooling panel.** The review builds on the zero-energy cooling panel (Coolingwall) that she and Dr. Ali Keyvanfar developed and filed for patent in Malaysia in 2015: method, system and material. (Patent filings MY PI2015002690, PI2015002692, PI2015002693)
+6. **Zero-energy cooling panel.** The review builds on the zero-energy cooling panel that she and Dr. Ali Keyvanfar developed and filed for patent in Malaysia in 2015: method, system and material. (Patent filings MY PI2015002690, PI2015002692, PI2015002693)
 
 ### Method
 

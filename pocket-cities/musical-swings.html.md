@@ -1,8 +1,8 @@
-# 21 Balançoires, Montréal: a Pocket City model from Arezou Shafaghat’s research
+# 21 Balançoires, Montréal: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of 21 Balançoires, Montréal, where the Children-Oriented Urban Plaza design toolkit was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
+3D model of 21 Balançoires, Montréal, where the Children-Oriented Urban Plaza toolkit was tested. From the research of Dr. Arezou Shafaghat.
 
 - Place: Promenade des Artistes, Quartier des spectacles, Montréal, Québec, Canada
 - Coordinates: 45.50851, -73.56707

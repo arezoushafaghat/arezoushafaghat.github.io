@@ -2,19 +2,17 @@
 
 # Ten Atlanta playgrounds
 
-How well do playgrounds serve children on the autism spectrum? From 2023 to 2025, Dr. Ali Keyvanfar and I studied ten Atlanta playgrounds with the IUPD Playground Analyst. Explore each site in an interactive Pocket City model.
+How well do playgrounds serve children on the autism spectrum? From 2023 to 2025, Dr. Ali Keyvanfar and I studied ten Atlanta playgrounds with the Inclusive Urban Plaza Design (IUPD) Playground Analyst. Explore each site in an interactive Pocket City model.
 
 [Historic Fourth Ward Park Playground](https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html)
 
 ## The study
 
-The IUPD Playground Analyst is an AI service we built to evaluate playgrounds for children on the autism spectrum. A user uploads photographs of a playground; the analyst runs an ASD-focused IUPD assessment, gives the playground an IUPD score and returns a report with recommendations.
+The IUPD Playground Analyst is an AI service we built to evaluate playgrounds for children on the autism spectrum. IUPD stands for Inclusive Urban Plaza Design, the [assessment tool my co-authors and I published in 2023](https://arezoushafaghat.github.io/publications.html#pub-203). A user uploads photographs of a playground; the analyst runs an assessment focused on autism, gives the playground an IUPD score and returns a report with recommendations.
 
 The analysis compares the playgrounds on criteria such as sensory-friendly equipment, quiet zones, safety and security, visual supports, a predictable layout and inclusive play equipment, with dot plots, radar charts, a correlation matrix and a similarity network.
 
 I presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so this page shows where the study took place, not how each playground scored. It is one of my [case-study places](https://arezoushafaghat.github.io/projects.html#places).
-
-Atlanta · Interactive models
 
 ## The playgrounds
 
@@ -100,7 +98,7 @@ A neighborhood playground in West End Park, at 1111 Oak Street SW.
 
 [Explore the model of West End Park](https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html)
 
-[Back to playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models)[Other case studies](https://arezoushafaghat.github.io/projects.html#site-atlanta-playgrounds)
+[Back to playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html#models) [Other case studies](https://arezoushafaghat.github.io/projects.html#site-atlanta-playgrounds)
 
 ## About the models
 

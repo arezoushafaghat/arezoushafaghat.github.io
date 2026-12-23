@@ -16,7 +16,7 @@ I argue that the economic and distributional consequences of hyperscale computin
 
 I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 94 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
 
-Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review.
+Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review. My earlier work covers [comfort and façades in buildings](https://arezoushafaghat.github.io/fields.html#architecture), [walkable streets](https://arezoushafaghat.github.io/fields.html#urban-planning), and [concrete, construction cost and site safety](https://arezoushafaghat.github.io/fields.html#construction).
 
 I serve as Lead Guest Editor for [two international special collections](https://arezoushafaghat.github.io/special-issues.html) shaping this field. In November 2026, I delivered a keynote on the subject at the XIII REDU International Congress. I have served as an NSF panel reviewer, completed the NSF-CMMI Game Changer Academy and been an ABET Program Evaluator since 2017.
 
@@ -42,7 +42,7 @@ How should designers optimize whole-life carbon, cost and circularity when carbo
 
    *Buildings*, 16(15), 2961 (2026). With D. Hu and A. Keyvanfar.
 
-   [Robust multi-objective optimization](https://arezoushafaghat.github.io/research.html#m-robust)[Figure 2](https://arezoushafaghat.github.io/research.html#plate-whole-life)
+   [Robust multi-objective optimization](https://arezoushafaghat.github.io/research.html#m-robust) [Figure 2](https://arezoushafaghat.github.io/research.html#plate-whole-life)
 2. [6](https://arezoushafaghat.github.io/research.html#marker-r6)
 
    How constraint proximity and migration shape boundary strategy in AI infrastructure
@@ -81,14 +81,14 @@ Among 18 general contractors active in hyperscale work, process microfoundations
 
    *Buildings*, 16(11), 2284 (2026). With D. Hu and A. Keyvanfar. Editor’s Choice Article.
 
-   [fsQCA](https://arezoushafaghat.github.io/research.html#m-fsqca)[Figures 5 and 6](https://arezoushafaghat.github.io/research.html#plate-fsqca-map)
+   [fsQCA](https://arezoushafaghat.github.io/research.html#m-fsqca) [Figure 5](https://arezoushafaghat.github.io/research.html#plate-fsqca-map) [Figure 6](https://arezoushafaghat.github.io/research.html#plate-fsqca-flow)
 2. [3](https://arezoushafaghat.github.io/research.html#marker-r3)
 
    [Designing data centers for demand response through a construction-phase readiness index](https://doi.org/10.3390/buildings16142884)
 
    *Buildings*, 16(14), 2884 (2026). With D. Hu and A. Keyvanfar.
 
-   [Figures 4 and 5](https://arezoushafaghat.github.io/research.html#plate-fdri-timing)
+   [Figure 4](https://arezoushafaghat.github.io/research.html#plate-fdri-timing) [Figure 5](https://arezoushafaghat.github.io/research.html#plate-fdri-npv)
 3. [9](https://arezoushafaghat.github.io/research.html#marker-r9)
 
    Non-preemptive priority and the allocation benchmark for decentralized server relocation, with an application to data center construction
@@ -111,7 +111,7 @@ Can waste heat pay for itself? I use exergy-economic analysis to examine how ada
 
    *Sustainability*, 18(14), 7362 (2026). With D. Hu and A. Keyvanfar.
 
-   [Exergy-economic analysis](https://arezoushafaghat.github.io/research.html#m-exergy)[Figure 3](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
+   [Exergy-economic analysis](https://arezoushafaghat.github.io/research.html#m-exergy) [Figure 3](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
 2. [10](https://arezoushafaghat.github.io/research.html#marker-r10)
 
    Data centers and the transition to LEED v5: threshold fragility in sustainable operations
@@ -341,51 +341,51 @@ One dot is one paper. A paper can count toward more than one goal, so the dots a
 
 ## Funded research
 
-My grant work spans 2011 to 2026. I have worked on 23 funded projects totaling $4,431,050, as PI, co-PI, partner or researcher. The two largest, the U.S. Department of State awards HIVER and IREX, make up $2.7M of that; I was a partner on both and leading facilitator for Kennesaw State. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
+My grant work spans 2011 to 2026. I have worked on 23 funded projects totaling $4,431,050: as principal investigator on 4 ($108,500), co-principal investigator on 16 ($1,472,550), partner on 2 ($2,700,000) and researcher on 1 ($150,000). The two partner projects, the U.S. Department of State awards HIVER and IREX, are the largest; on both I was also the leading facilitator for Kennesaw State. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
 
 The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are not funded and not counted: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
 
 All 25 projects as a table
 
-Funded research by program cluster. Roles and status as recorded in the CV. These awards were run as managed programs with budget ownership, cross-functional teams, agency and industry sponsors, and defined performance metrics. On the two U.S. Department of State awards I was a partner and leading facilitator for Kennesaw State.
+Funded research by program cluster. Roles and amounts follow the CV. On the two U.S. Department of State awards I was a partner and leading facilitator for Kennesaw State. UTM is Universiti Teknologi Malaysia; GUP is its Research University Grant and PAS its Potential Academic Staff grant. MOHE is Malaysia’s Ministry of Higher Education and FRGS its Fundamental Research Grant Scheme. MOSTI is Malaysia’s Ministry of Science, Technology and Innovation. LLM is Lembaga Lebuhraya Malaysia, the Malaysian Highway Authority.
 
 | Project | Sponsor / role | Years | Amount |
 | --- | --- | --- | --- |
 | A. Large-Scale Sponsored Programs & Partnerships | | | |
 | --- | --- | --- | --- |
-| HIVER Buddy visual reasoning AI chatbot for US Department of State, The Institute of International Education Harnessing Innovation through Virtual Exchange for Enhanced Results | US Department of State / Partner; leading facilitator for KSU | 2023-2025 | $1,750,000 |
-| IREX Buddy visual reasoning AI chatbot for US Department of State, International Research & Exchanges Board Global Solutions Sustainability Challenge | US Department of State / Partner; leading facilitator for KSU | 2023-2025 | $950,000 |
+| HIVER: Harnessing Innovation through Virtual Exchange for Enhanced Results. Kennesaw State project: HIVER Buddy, a visual-reasoning AI chatbot. | Institute of International Education (IIE), for the U.S. Department of State / Partner and leading facilitator for Kennesaw State | 2023-2025 | $1,750,000 |
+| Global Solutions Sustainability Challenge. Kennesaw State project: IREX Buddy, a visual-reasoning AI chatbot. | IREX (International Research & Exchanges Board), for the U.S. Department of State / Partner and leading facilitator for Kennesaw State | 2023-2025 | $950,000 |
 | NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI (1st round approval) | 2022-2025 | $950,000 |
-| Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI/Partnered with | 2013-2016 | $800,000 |
+| Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI, in partnership | 2013-2016 | $800,000 |
 | Subtotal (excludes the $950,000 first-round approval) | | | $3,500,000 |
 | B. AI & Data-Driven Decision Support | | | |
 | GDOT Little-BIM Guardrail Pilot: Readiness Interoperability and Requirement Proof of Concept Using IFC | GDOT | 2026 (under review) | $150,000 |
-| Application of Intra-Hour Solar Forecasting for Smart Built Environment Use | Kingdom University Bahrain / Co-PI/ Secured | 2018-2020 | $400,000 |
-| A Prototype Development of Sidewalk Design Support Tool: Based on Pedestrian Decision Pattern Recognition | MOSTI Malaysia / Co-PI/ Secured | 2013-2015 | $35,275 |
-| A Decision Support Tool for DEI Assessment of KSU Buildings: Moving Beyond Accessibility | Kennesaw State University / Co-PI/ Secured | 2022-2023 | $18,000 |
-| Prediction Model on Hydration Temperature of Palm Oil Fuel Ash Concrete Using Advanced Software | UTM-Hanyang University / Co-PI/ Secured | 2016-2017 | $15,000 |
-| Real-Time Monitoring of Geo-Disaster Due to Climate Change | UTM-Yonsei University / Co-PI/ Secured | 2016-2017 | $15,000 |
+| Application of Intra-Hour Solar Forecasting for Smart Built Environment Use | Kingdom University Bahrain / Co-PI | 2018-2020 | $400,000 |
+| A Prototype Development of Sidewalk Design Support Tool: Based on Pedestrian Decision Pattern Recognition | MOSTI Malaysia / Co-PI | 2013-2015 | $35,275 |
+| A Decision Support Tool for DEI Assessment of KSU Buildings: Moving Beyond Accessibility | Kennesaw State University / Co-PI | 2022-2023 | $18,000 |
+| Prediction Model on Hydration Temperature of Palm Oil Fuel Ash Concrete Using Advanced Software | UTM-Hanyang University / Co-PI | 2016-2017 | $15,000 |
+| Real-Time Monitoring of Geo-Disaster Due to Climate Change | UTM-Yonsei University / Co-PI | 2016-2017 | $15,000 |
 | Subtotal (excludes the $150,000 proposal under review) | | | $483,275 |
 | C. Behavioral Research on Adoption & Choice | | | |
-| Development of Drivers Green Travel Behaviors Assessment Model Towards Low-Energy and Low-Emission Urban Transportation | MOSTI Malaysia / PI/ Secured | 2015-2017 | $80,000 |
-| Eco-Driving Licence Index Manual for Promoting Low-Energy and Low-Emission Driving Style | UTM GUP Tier 1 / PI/ Secured | 2016-2017 | $12,500 |
-| Eco-Driver's Adaptive Behavior Assessment Model for Energy Efficient Car Design | UTM GUP Tier 2 / PI/ Secured | 2015-2016 | $8,000 |
-| Green Adaptive Travel Behaviors of Drivers in Low-Energy Urban Development | UTM PAS / PI/ Secured | 2014-2015 | $8,000 |
-| Adaptive Energy Behaviors: Design for Sustainable Energy Efficiency Behaviour in Cooling Indoor Environment of Office Building in Tropical Regions | UTM GUP Tier 2 / Co-PI/ Secured | 2015-2016 | $8,000 |
-| Sustainable Energy Efficient: Energy Intensity of Users Satisfaction from Energy Behavior in Building Design | UTM PAS / Co-PI/ Secured | 2014-2015 | $8,000 |
+| Development of Drivers Green Travel Behaviors Assessment Model Towards Low-Energy and Low-Emission Urban Transportation | MOSTI Malaysia / PI | 2015-2017 | $80,000 |
+| Eco-Driving Licence Index Manual for Promoting Low-Energy and Low-Emission Driving Style | UTM GUP Tier 1 / PI | 2016-2017 | $12,500 |
+| Eco-Driver's Adaptive Behavior Assessment Model for Energy Efficient Car Design | UTM GUP Tier 2 / PI | 2015-2016 | $8,000 |
+| Green Adaptive Travel Behaviors of Drivers in Low-Energy Urban Development | UTM PAS / PI | 2014-2015 | $8,000 |
+| Adaptive Energy Behaviors: Design for Sustainable Energy Efficiency Behaviour in Cooling Indoor Environment of Office Building in Tropical Regions | UTM GUP Tier 2 / Co-PI | 2015-2016 | $8,000 |
+| Sustainable Energy Efficient: Energy Intensity of Users Satisfaction from Energy Behavior in Building Design | UTM PAS / Co-PI | 2014-2015 | $8,000 |
 | Subtotal | | | $124,500 |
 | D. Sustainability Assessment & Standards | | | |
-| Malaysian Green Highway Index | MOHE and LLM Malaysia / RA | 2011-2015 | $150,000 |
-| Sustainable Flood Resistant Housing Development in Malaysia: Towards Development of Building Assessment Tool | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $19,500 |
-| Innovative Design and Technology for Sustainable Post-Disaster Settlement | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $18,925 |
-| Assessment Model for Technological Labeling of Sustainable Affordable Housing | MOHE Malaysia / Co-PI/ Secured | 2016-2017 | $12,500 |
-| Effect of Asymmetrical Street Aspect Ratios in Micro-Climate in Hot Humid Region | UTM GUP Tier 1 / Co-PI/ Secured | 2013-2015 | $12,500 |
+| Malaysian Green Highway Index | MOHE and LLM Malaysia / Researcher | 2011-2015 | $150,000 |
+| Sustainable Flood Resistant Housing Development in Malaysia: Towards Development of Building Assessment Tool | MOHE Malaysia FRGS / Co-PI | 2016-2017 | $19,500 |
+| Innovative Design and Technology for Sustainable Post-Disaster Settlement | MOHE Malaysia FRGS / Co-PI | 2016-2017 | $18,925 |
+| Assessment Model for Technological Labeling of Sustainable Affordable Housing | MOHE Malaysia / Co-PI | 2016-2017 | $12,500 |
+| Effect of Asymmetrical Street Aspect Ratios in Micro-Climate in Hot Humid Region | UTM GUP Tier 1 / Co-PI | 2013-2015 | $12,500 |
 | Subtotal | | | $213,425 |
 | E. Applied Materials & Technology Development | | | |
-| Development of Bio-Material for Strengthening Reinforced Concrete Structure | MOSTI Malaysia / Co-PI/ Secured | 2013-2015 | $67,500 |
-| Innovative Construction of Floating Light-Weight Affordable House Designed for Flood Resistant | MOHE Malaysia FRGS / Co-PI/ Secured | 2016-2017 | $17,350 |
-| Development of Cooling Storage Wall with Application of Nanophase Change Material (PCM) Suitable for Housing Development in Malaysia | UTM GUP Tier 1 / Co-PI/ Secured | 2014-2016 | $12,500 |
-| Short Term Performance of Waterproof Concrete Admixture Using Crystalline Nanomaterial | UTM GUP Tier 1 / Co-PI/ Secured | 2016-2017 | $12,500 |
+| Development of Bio-Material for Strengthening Reinforced Concrete Structure | MOSTI Malaysia / Co-PI | 2013-2015 | $67,500 |
+| Innovative Construction of Floating Light-Weight Affordable House Designed for Flood Resistant | MOHE Malaysia FRGS / Co-PI | 2016-2017 | $17,350 |
+| Development of Cooling Storage Wall with Application of Nanophase Change Material (PCM) Suitable for Housing Development in Malaysia | UTM GUP Tier 1 / Co-PI | 2014-2016 | $12,500 |
+| Short Term Performance of Waterproof Concrete Admixture Using Crystalline Nanomaterial | UTM GUP Tier 1 / Co-PI | 2016-2017 | $12,500 |
 | Subtotal | | | $109,850 |
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -399,9 +399,9 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 2
 
-5
+6
 
-7
+6
 
 10
 
@@ -429,7 +429,7 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 5
 
-My 94 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to open the paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
+My 94 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to see its paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
 
 - ### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
 
@@ -465,7 +465,7 @@ My 94 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbe
 
   **10**
 
-  Conference papers.
+  Papers on buildings and their users, transport, construction and AI in teaching.
 
 ## Figures from the papers
 
@@ -517,4 +517,4 @@ FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano 
 
 For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) or [ashafagh@kennesaw.edu](mailto:ashafagh@kennesaw.edu).
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf)[Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en)[ORCID](https://orcid.org/0000-0002-6439-936X)[LinkedIn](https://www.linkedin.com/in/dr-shafaghat/)[Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000)[Email](mailto:arezou.shafaghat@gmail.com)
+[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)

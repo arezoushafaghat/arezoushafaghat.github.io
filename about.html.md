@@ -8,16 +8,20 @@ I am a Research Scientist at Kennesaw State University. Trained as an architect 
 
 Select a country to open it in the timeline.
 
-[Malaysia](https://arezoushafaghat.github.io/about.html#tl-malaysia)[Qatar](https://arezoushafaghat.github.io/about.html#tl-qatar)[Korea](https://arezoushafaghat.github.io/about.html#tl-korea)[Canada](https://arezoushafaghat.github.io/about.html#tl-canada)[Ecuador](https://arezoushafaghat.github.io/about.html#tl-ecuador)[United States](https://arezoushafaghat.github.io/about.html#tl-united-states)[Bahrain](https://arezoushafaghat.github.io/about.html#tl-bahrain)[Vietnam](https://arezoushafaghat.github.io/about.html#tl-vietnam)[Middle East & North Africa](https://arezoushafaghat.github.io/about.html#tl-mena)[Sub-Saharan Africa](https://arezoushafaghat.github.io/about.html#tl-africa)
+[Malaysia](https://arezoushafaghat.github.io/about.html#tl-malaysia) [Qatar](https://arezoushafaghat.github.io/about.html#tl-qatar) [Korea](https://arezoushafaghat.github.io/about.html#tl-korea) [Canada](https://arezoushafaghat.github.io/about.html#tl-canada) [Ecuador](https://arezoushafaghat.github.io/about.html#tl-ecuador) [United States](https://arezoushafaghat.github.io/about.html#tl-united-states) [Bahrain](https://arezoushafaghat.github.io/about.html#tl-bahrain) [Vietnam](https://arezoushafaghat.github.io/about.html#tl-vietnam) [Middle East & North Africa](https://arezoushafaghat.github.io/about.html#tl-mena) [Sub-Saharan Africa](https://arezoushafaghat.github.io/about.html#tl-africa)
 
 Position or study  Collaboration or program  Event or award
+
+## Timeline
+
+Select a place for details.
 
 1. **Architectural practice** Design work at an architecture firm
 
    Architectural design work at an architecture firm (2004–2007), before graduate study and teaching in Malaysia.
-2. **Malaysia** University of Technology Malaysia: M.Sc. to tenured Senior Lecturer
+2. **Malaysia** Universiti Teknologi Malaysia (UTM): M.Sc. to tenured Senior Lecturer
 
-   University of Technology Malaysia (2007–2018): M.Sc. in Urban Design, Ph.D. in Planning, postdoctoral fellow, tenured Senior Lecturer at the Construction Research Centre and Adjunct Associate Professor; Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016).
+   Universiti Teknologi Malaysia (2007–2018): M.Sc. in Urban Design, Ph.D. in Planning, postdoctoral fellow, tenured Senior Lecturer at the Construction Research Centre and Adjunct Associate Professor; Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016).
 3. **Qatar** Research on Doha and Qatar; Qatar Green Building Council nominee
 
    Co-authored research on Doha and Qatar (2015–2022), including the Qatar Sustainability Assessment System (QSAS) neighborhood-development model (2019) and a path-cyclability index for Doha (2017); Green Research nominee, Qatar Sustainability Award, Qatar Green Building Council (2016).
@@ -26,7 +30,7 @@ Position or study  Collaboration or program  Event or award
    Visiting Professor and international jury, Korea Invention Academy (2016–2017); gold medals at the Seoul International Invention Fair (2015) and the Korea Cyber International Genius Inventor Fair (2016); World Scientist Award (2016).
 5. **Canada** iCAN 2017 gold medal and Best Invention
 
-   International Gold Medal and Best Invention award, iCAN 2017, for the Zero Energy Cooling panel (with UTM, UTE, IUST and Qatar University).
+   International Gold Medal and Best Invention Award, iCAN 2017, for the Zero Energy Cooling panel (with UTM, UTE, IUST and Qatar University).
 6. **Ecuador** UTE: iCAN 2017 partner; REDU keynote
 
    Universidad UTE, Quito: partner on the iCAN 2017 Zero Energy Cooling panel; keynote speaker, XIII REDU International Congress (November 2026).
@@ -46,13 +50,13 @@ Position or study  Collaboration or program  Event or award
 
     Application reviewer for the 2027 Mandela Washington Fellowship for Young African Leaders; Certificate of Appreciation from IREX and the U.S. Department of State (2026).
 
-Position or study  Collaboration or program  Event or award Select a place for details.
+Position or study  Collaboration or program  Event or award
 
 ## Profile
 
 My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure.
 
-I trained as an architect and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
+I trained as an architect and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
 
 With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a main reference for Persian-speaking architecture students that has run to five printings. My architecture books in Persian have sold more than 20,000 copies.
 
@@ -77,9 +81,9 @@ Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) 
 
 1. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025
 2. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025
-3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** University of Technology Malaysia, Construction Research Centre 2013–2014
-4. **Ph.D. in Planning (urban transportation planning)** University of Technology Malaysia, Construction Research Centre 2009–2013
-5. **M.Sc. in Urban Design** University of Technology Malaysia, College of Built Environment 2007–2009
+3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** Universiti Teknologi Malaysia, Construction Research Centre 2013–2014
+4. **Ph.D. in Planning (urban transportation planning)** Universiti Teknologi Malaysia, Construction Research Centre 2009–2013
+5. **M.Sc. in Urban Design** Universiti Teknologi Malaysia, College of Built Environment 2007–2009
 6. **Bachelor of Architecture** Qazvin IAU University, School of Architecture 2000–2004
 
 Degrees and graduate training.  Built environment  Business and data science Each bar runs from the first to the last year of study.
@@ -102,7 +106,7 @@ Degrees and graduate training.  Built environment  Business and data science Eac
    - Google Project Management Certificate issued by Google [Verify 6 courses](https://arezoushafaghat.github.io/about.html#google-courses)
    - LEED AP Operations + Maintenance issued by U.S. Green Building Council
 
-Each earned by comprehensive examination.
+The LEED and SEA credentials were earned by examination.
 
 I completed all six courses of the **Google Project Management Certificate** on March 2, 2026. Each course links to its verification page on Coursera.
 
@@ -136,16 +140,16 @@ I completed all six courses of the **Google Project Management Certificate** on 
 
 1. Certified Product Manager, IBM 2026
 2. Leadership Coaching Certificate, TalentSage, Georgia Tech 2025
-3. Supervisory Self-Assessment Course, University of Technology Malaysia 2016
-4. Supervisory Orientation Course, University of Technology Malaysia 2015
+3. Supervisory Self-Assessment Course, Universiti Teknologi Malaysia 2016
+4. Supervisory Orientation Course, Universiti Teknologi Malaysia 2015
 
 ### Teaching, research and intellectual property 2009–2022
 
 1. Online Course Facilitation Program, Kennesaw State University 2022
 2. Teaching Academy for Part-Time Faculty, CETL, Kennesaw State University 2022
-3. Online Course Development, University of Technology Malaysia / OpenLearning.com 2017
+3. Online Course Development, Universiti Teknologi Malaysia / OpenLearning.com 2017
 4. Patent Drafting, Malaysia Intellectual Property Organization 2015
-5. Valuation of Intellectual Property, University of Technology Malaysia 2013
+5. Valuation of Intellectual Property, Universiti Teknologi Malaysia 2013
 6. Journal Publication, Loughborough University 2009
 
 Each dot marks the year listed for that course or program.
@@ -264,7 +268,7 @@ Responsibilities
 
 ### Adjunct Associate Professor
 
-University of Technology Malaysia · 2017–2018
+Universiti Teknologi Malaysia · 2017–2018
 
 Responsibilities
 
@@ -288,7 +292,7 @@ Responsibilities
 
 ### Senior Lecturer (Assistant Professor, tenured), Construction Research Centre
 
-University of Technology Malaysia · 2014–2017
+Universiti Teknologi Malaysia · 2014–2017
 
 Responsibilities
 
@@ -296,7 +300,7 @@ Responsibilities
 
 ### Postdoctoral Researcher, Smart Infrastructure Management
 
-University of Technology Malaysia · 2013–2014
+Universiti Teknologi Malaysia · 2013–2014
 
 Responsibilities
 
@@ -304,7 +308,7 @@ Responsibilities
 
 ### Visiting Researcher and International Doctoral Fellow, Construction Research Centre
 
-University of Technology Malaysia · 2010–2013
+Universiti Teknologi Malaysia · 2010–2013
 
 Responsibilities
 
@@ -339,13 +343,17 @@ Responsibilities
 
 - Applied green and black belt methods to streamline energy-performance workflows and quantify efficiency gains for client buildings
 
-### Marketing Strategy Contributor, Impacfat (Executive MBA capstone)
+### Marketing Strategy Contributor, ImpacFat (Executive MBA capstone)
 
 Georgia Tech Scheller College of Business · 2024–2025
 
 Responsibilities
 
 - Delivered market analysis, segmentation and go-to-market recommendations for AI-driven product offerings to company leadership
+
+### Architectural design, architecture firm
+
+2004–2007 · before graduate study
 
 Each bar runs from the first to the last year in the role.
 
@@ -355,21 +363,50 @@ Ventures I founded are listed under [Games & platforms](https://arezoushafaghat.
 
 - Dec 2026 Editor’s Choice Article, Buildings (MDPI), for the fsQCA study of hyperscale data-center project delivery
 - 2026 Winner, SDG Super Educator, Global Sustainability Awards 2026, North America Chapter
-- Nov 2026 Keynote Speaker, XIII REDU International Congress — “Social impact and social ethics for sustainability in AI data center development,” UTE University, Ecuador
-- Jun 2026 Lead Guest Editor, Special Collection on “Data Centers as Urban Infrastructure in the AI Era,” ASCE Journal of Urban Planning and Development
+- Nov 2026 Keynote speaker, XIII REDU International Congress, UTE University, Ecuador: “Social impact and social ethics for sustainability in AI data center development”
 - Jul 2026 Lead Guest Editor, Special Collection on “AI-Ready Data Centers as Next-Generation Buildings,” Buildings
+- Jun 2026 Lead Guest Editor, Special Collection on “Data Centers as Urban Infrastructure in the AI Era,” ASCE Journal of Urban Planning and Development
 - Mar 2025 Selected by Georgia Tech’s CREATE-X accelerator to develop the ABSiX startup
-- Jan 2025 Nominated for MIT (Massachusetts Institute of Technology) AI Negotiation Competition
-- Aug 2024 Affiliated to NSF-CMMI Game Changer Academy
-- Jan 2024 Dean nominated for KSU Madhuri and Jagdish N. Sheth Faculty Award for Distinguished International Achievement
-- Jan 2023 ABET recognition letter
-- Jan 2020 ABET recognition letter
-- Nov 2016 Green Research Nominee of Qatar Sustainability Award by Qatar Green Building Council, Qatar
-- Jul 2016 Intellectual Award 2015 – Best faculty award, UTM (FKA 2016)
-- Oct 2013 Best Ph.D. student award-Academic college award 2013 at 51st Convocation of UTM
-- Jan 2012 International Doctoral Fellowships, University of Technology Malaysia (2010–2012)
+- Jan 2025 Nominated for the MIT AI Negotiation Competition
+- Aug 2024 Completed the NSF-CMMI Game Changer Academy
+- Jan 2024 Nominated by the dean for Kennesaw State’s Madhuri and Jagdish N. Sheth Faculty Award for Distinguished International Achievement
+- Jan 2023 ABET letter commending my assessment report
+- Jan 2020 ABET letter commending my assessment report
+- Nov 2016 Green Research nominee, Qatar Sustainability Award, Qatar Green Building Council
+- Jul 2016 Best Faculty Award (Intellectual Award 2015), UTM
+- Oct 2013 Best Ph.D. Student award (Academic College Award 2013), 51st Convocation of UTM
+- Jan 2012 International Doctoral Fellowships, Universiti Teknologi Malaysia (2010–2012)
 
 My 14 medals and awards for inventions are listed with the [inventions](https://arezoushafaghat.github.io/inventions.html#medals).
+
+## Editorial boards and review panels
+
+I sit on six editorial boards and review proposals, programs and theses for agencies and universities.
+
+Associate Editor
+:   - ASCE Journal of Urban Planning and Development
+    - Frontiers in Energy Research
+    - Travel Behaviour and Society
+    - Sustainability
+    - Buildings
+
+Editorial board member
+:   - Desalination and Water Treatment
+
+National Science Foundation reviewer
+:   - Faculty Early Career Development (CAREER), since 2022
+    - Engines, since 2022
+    - Game Changer Academies, Civil Engineering panel, since 2024
+
+Accreditation
+:   - ABET Program Evaluator, EAC and ETAC, since 2017
+
+Other panels
+:   - Ph.D. examinations, since 2016
+    - Malaysian research grants (ministries of higher education and of science), since 2015
+    - 2027 Mandela Washington Fellowship applications
+
+[My editorial boards, journal by journal](https://arezoushafaghat.github.io/special-issues.html#editorial) · [Review panels by year](https://arezoushafaghat.github.io/special-issues.html#review) · [Open calls for papers](https://arezoushafaghat.github.io/special-issues.html#open-calls)
 
 ## International exchange programs
 

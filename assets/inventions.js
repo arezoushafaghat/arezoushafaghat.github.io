@@ -21,7 +21,7 @@
       "pawdex": [[540, 420, 450], [530, 425, 440], [520, 420, 440]], "dronography": [[612, 214, 370], [612, 214, 350], [612, 184, 390]],
       "flying-station": [[335, 408, 320], [335, 372, 360]], "fluid-injector": [[706, 282, 390], [716, 268, 330]]
     };
-    var now = -1, step = 1, mode = 0, timer = 0, seen = false;   // mode: 0 still, 1 this idea, 2 the whole tour
+    var now = -1, step = 1, mode = 0, timer = 0, rest = 0, seen = false, near = false, held = false;   // mode: 0 still, 1 this idea, 2 the whole tour
     ist.classList.add("is-on");
     ist.style.setProperty("--hold", HOLD + "ms");
 
@@ -82,9 +82,15 @@
     }
     function face() {
       play.innerHTML = mode ? PAUSE + "Pause" : PLAY + (now < 0 ? "Play the tour" : "Play");
-      play.setAttribute("aria-label", mode ? "Pause the steps" : now < 0 ? "Play the tour of all six inventions" : "Play the steps of this invention and go on");
+      play.setAttribute("aria-label", mode ? "Pause the steps and the motion" : now < 0 ? "Play the tour of all six inventions" : "Play the steps of this invention and go on");
     }
-    function stop() { mode = 0; clearTimeout(timer); $$(".bar", ist).forEach(function (b) { b.remove(); }); face(); }
+    function stop(hold) { mode = 0; held = !!hold; clearTimeout(timer); $$(".bar", ist).forEach(function (b) { b.remove(); }); face(); move(!hold); }
+    // the picture moves while the steps play, and for five seconds when it comes into view or something is chosen; Pause holds all of it
+    function move(on) {
+      clearTimeout(rest);
+      ist.classList.toggle("is-still", !on);
+      if (on && !mode) rest = setTimeout(function () { move(false); }, 5000);
+    }
     function wait() {
       clearTimeout(timer);
       timer = setTimeout(function () {
@@ -96,7 +102,7 @@
         else stop();
       }, HOLD);
     }
-    function run(m) { mode = m; if (now < 0) pick(0); else show(step); face(); wait(); }
+    function run(m) { mode = m; held = false; if (now < 0) pick(0); else show(step); face(); wait(); move(true); }
     function open(id, n) {
       var i = ids.indexOf(id);
       if (i < 0) return false;
@@ -105,7 +111,7 @@
       if (!n && !reduce.matches) run(1);
       return true;
     }
-    play.addEventListener("click", function () { if (mode) stop(); else run(2); });
+    play.addEventListener("click", function () { if (mode) stop(true); else run(2); });
     back.addEventListener("click", function () { stop(); pick(-1); play.focus({ preventScroll: true }); });
 
     // any link on the page to an invention opens it on the street
@@ -137,9 +143,12 @@
       });
     });
     new IntersectionObserver(function (es) {
-      seen = es[0].isIntersecting;
+      var e = es[0];
+      seen = e.intersectionRatio >= .15;
       ist.classList.toggle("is-run", seen && !reduce.matches);
-    }, { threshold: .15 }).observe(stage);
+      if (!seen) near = false;
+      else if (!near && e.intersectionRect.height > Math.min(e.boundingClientRect.height, innerHeight) / 2) { near = true; if (!mode && !held) move(true); }
+    }, { threshold: [.15, .3, .5, .7] }).observe(stage);
     if (window.ResizeObserver) new ResizeObserver(function () { camera(true); }).observe(stage);
     pick(-1, 0, true);
     fromHash();
@@ -202,7 +211,7 @@
           hung.push({ el: s, a: 0, v: 0, k: .021 + (count % 4) * .0022, x: 0, y: 0, h: 0 });
         }
         count++;
-        b.addEventListener("click", function () { choose(d.i); push(b, 7); });
+        b.addEventListener("click", function () { choose(d.i); push(b, 7); card.scrollIntoView({ block: "nearest", behavior: reduce.matches ? "auto" : "smooth" }); });
         d.b = b;
         li.appendChild(b); ul.appendChild(li);
       });
@@ -263,7 +272,7 @@
     function sift(f) {
       filter = f;
       chips.forEach(function (c) { c[0].setAttribute("aria-pressed", String(c[1] === f)); });
-      items.forEach(function (d) { d.b.classList.toggle("is-off", !fits(d)); if (fits(d) && f) push(d.b, 3); });
+      items.forEach(function (d) { d.b.disabled = !fits(d); if (fits(d) && f) push(d.b, 3); });
       var n = items.filter(fits).length;
       say.textContent = n + (n === 1 ? " entry" : " entries") + " shown";
       if (!fits(items[at])) choose(items.filter(fits)[0].i); else choose(at);
@@ -293,7 +302,11 @@
       $(".mtxt__c span", card).textContent = LAND[d.c];
       $(".mtxt__go", card).hidden = d.c !== "ca";
     }
-    function turn(s) { var set = items.filter(fits), p = set.indexOf(items[at]); var d = set[(p + s + set.length) % set.length]; choose(d.i); push(d.b, 7); }
+    function turn(s) {
+      var set = items.filter(fits), p = set.indexOf(items[at]), d = set[(p + s + set.length) % set.length];
+      choose(d.i); push(d.b, 7);
+      say.textContent = d.when + ": " + d.what + ", " + $(".mnav span", card).textContent;
+    }
     prev.addEventListener("click", function () { turn(1); });
     next.addEventListener("click", function () { turn(-1); });
     $$('.inv a[href="#medals"]').forEach(function (a) { a.addEventListener("click", function () { sift(["c", "ca"]); chips.forEach(function (c) { c[0].setAttribute("aria-pressed", String(!!c[1] && c[1][1] === "ca")); }); }); });

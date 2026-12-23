@@ -36,9 +36,9 @@ Nano-silicon particles under the electron microscope, from our 2025 study of wat
 
 The Zero Energy Cooling panel: three patent filings and three honors at iCAN 2017.
 
-We developed the ZEC panel and its Coolingwall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic facades extends this work to the building envelope.
+We developed the ZEC panel and its cooling-wall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic facades extends this work to the building envelope.
 
-Projects at this scale [Zero Energy Cooling panel](https://arezoushafaghat.github.io/inventions.html#zec)[Dynamic façades](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
+Projects at this scale [Zero Energy Cooling panel](https://arezoushafaghat.github.io/inventions.html#zec) [Dynamic façades](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
 
 3 Malaysian patent filings, 2015 one symbol = one filing
 
@@ -52,7 +52,7 @@ How comfortable are people in energy-efficient offices, and how are those buildi
 
 I study how comfortable and satisfied people are in energy-efficient offices, how designers plan intelligent buildings and how teams manage construction. My work on construction ranges from cost escalation to drone-based 3D reconstruction of job sites.
 
-Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html)[Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html)[Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html)[Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
+Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html) [Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html) [Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html) [Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
 
 21 papers at this scale one symbol = one paper
 
@@ -71,12 +71,12 @@ What makes a street walkable?
 
 My Ph.D. is in urban transportation planning. The Path Walkability Index (PAWDEX), published in 2013 and filed as a Malaysian patent in 2015 (MY PI2015002691), measures the built-environment variables that influence residents’ walking. My subsequent research covers cycling paths and street heat in Doha, waterfronts and river parks, children’s outdoor learning, and the QSAS neighborhood-development model for Qatar.
 
-Projects at this scale [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html)[Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html)[Taman Universiti walkability](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html)[Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
+Projects at this scale [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html) [Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) [Taman Universiti walkability](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html) [Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
 
 35 papers at this scale one symbol = one paper
 
 Credentials
-:   LEED AP Neighborhood Development (2025); M.Sc. in Urban Design, University of Technology Malaysia (2007–2009)
+:   LEED AP Neighborhood Development (2025); M.Sc. in Urban Design, Universiti Teknologi Malaysia (2007–2009)
 
 Editorial
 :   Associate Editor, *ASCE Journal of Urban Planning and Development* and *Travel Behaviour and Society*
@@ -96,7 +96,7 @@ I use robust multi-objective optimization, stochastic modeling, exergy-economic 
 
 [Explore the papers in Figure 1](https://arezoushafaghat.github.io/research.html#stream)
 
-Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html)[Data-center waste heat](https://arezoushafaghat.github.io/projects.html#site-waste-heat)[The household cost of AI infrastructure](https://arezoushafaghat.github.io/projects.html#site-household-costs)
+Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html) [Data-center waste heat](https://arezoushafaghat.github.io/projects.html#site-waste-heat) [The household cost of AI infrastructure](https://arezoushafaghat.github.io/projects.html#site-household-costs)
 
 13 papers in the stream: 5 published in 2026, 8 under review one symbol = one paper; an outlined symbol is under review
 
@@ -178,4 +178,4 @@ One symbol = one place with a 3D model.
 
 My positions, partnerships and awards by country are on my [international footprint](https://arezoushafaghat.github.io/about.html#footprint). See also my [virtual-exchange programs](https://arezoushafaghat.github.io/about.html#exchange), [recent news](https://arezoushafaghat.github.io/about.html#recent) and the [platforms](https://arezoushafaghat.github.io/platforms.html) I built with colleagues.
 
-Scroll or select a scale
+Select a scale

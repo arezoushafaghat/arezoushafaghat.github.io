@@ -8,6 +8,8 @@
   function $$(s, r) { return Array.prototype.slice.call((r || doc).querySelectorAll(s)); }
   function el(tag, cls, html) { var n = doc.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; }
   function button(cls, html) { var b = el("button", cls, html); b.type = "button"; return b; }
+  // moves the page only as far as needed to bring what was asked for into view
+  function reveal(n) { n.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   /* 1. Open calls ---------------------------------------------------------- */
@@ -52,7 +54,7 @@
         pin.dataset.topic = li.dataset.topic;
         pin.style.setProperty("--x", at[0] + "%");
         pin.style.setProperty("--y", at[1] + "%");
-        pin.addEventListener("click", function () { choose(li.dataset.topic, pin); });
+        pin.addEventListener("click", function () { choose(li.dataset.topic, pin); reveal(li); });
         frame.appendChild(pin);
         pins.push(pin);
       });
@@ -151,7 +153,7 @@
       issue.classList.toggle("is-open", open);
       inside.inert = !open;
       b.setAttribute("aria-expanded", String(open));
-      b.lastChild.textContent = open ? "Close the issue" : "Look inside";
+      b.lastChild.textContent = open ? "Close my papers" : "My related papers";
     }
     b.addEventListener("click", function () {
       set(!issue.classList.contains("is-open"));
@@ -159,7 +161,7 @@
       if (issue.classList.contains("is-open") && issue.firstElementChild.getBoundingClientRect().top < 110) issue.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     });
     cover.addEventListener("click", function () { set(!issue.classList.contains("is-open")); });
-    $(".issue__txt", issue).appendChild(b);
+    ($(".issue__go", issue) || $(".issue__txt", issue)).appendChild(b);
     issue.classList.add("is-live");
     set(false);
   });
@@ -197,7 +199,7 @@
       var b = button("jr__b"), more = $(".jr__more", j);
       b.setAttribute("aria-label", $(".jr__name", j).textContent);
       b.setAttribute("aria-controls", record.id);
-      b.addEventListener("click", function () { show(j); });
+      b.addEventListener("click", function () { show(j); reveal(record.firstChild); });
       j.insertBefore(b, j.firstChild);
       if (more) more.hidden = true;
     });

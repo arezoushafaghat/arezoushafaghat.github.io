@@ -1,13 +1,13 @@
-# Building form and energy: a project illustration from Arezou Shafaghat’s research
+# Building form and energy: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive illustration of H-shaped and rectangular commercial buildings in cold, mixed-humid and hot-humid climates, from a DOE-2 simulation study co-authored by Dr. Arezou Shafaghat.
+Interactive illustration of H-shaped and rectangular buildings in three climates, from a simulation study co-authored by Dr. Arezou Shafaghat.
 
 - Field: Building architecture
 - Project: Building form and energy
 - Drawing: H-shaped and rectangular buildings in three climates
-- Papers shown: 2
+- Papers: 2
 - Years: 2012–2015
 - Citations: 27
 
@@ -26,7 +26,7 @@ Much of a building’s energy use is decided early, by its form and its systems.
 
 ### What is illustrative
 
-Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The abstract does not say which shape used less energy, so this page does not either. The buildings are illustrated for this website at the same floor area.
+Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The buildings are illustrated for this website at the same floor area.
 
 ### On her website
 
@@ -54,9 +54,9 @@ Much of a building’s energy use is decided early, by its form and its systems.
 
 ### Also in this project
 
-- [Conceptual Intelligent Building (IB) Design Framework to Improve the Level of User Comfort towards Sustainable Energy Efficient Strategies: Proposal Validation](https://arezoushafaghat.github.io/publications.html#pub-39): International Journal of Sustainable Development, 2012 · Co-author · 12 citations
+- [Conceptual Intelligent Building (IB) Design Framework to Improve the Level of User Comfort towards Sustainable Energy Efficient Strategies: Proposal Validation](https://arezoushafaghat.github.io/publications.html#pub-39): OIDA International Journal of Sustainable Development, 2012 · Co-author · 12 citations
 
-_The abstract does not say which shape used less energy, so this page does not either. The buildings are illustrated for this website at the same floor area._
+_The buildings are illustrated for this website at the same floor area._
 
 ### On the illustration
 
@@ -76,7 +76,7 @@ Each number marks one side of the comparison. Select one to read what was simula
 
 **Runs.** 10,000 simulations for each building shape and climate zone.
 
-_Jurnal Teknologi’s license could not be confirmed, so the paper’s figures are not shown here._
+_The paper’s figures are not shown here._
 
 - [Read the paper](https://doi.org/10.11113/jt.v74.4613)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-63)

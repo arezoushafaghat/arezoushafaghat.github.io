@@ -91,6 +91,8 @@ Lead Guest Editor
 
 ![MDPI](https://arezoushafaghat.github.io/images/publishers/mdpi.svg)
 
+[View the issue at MDPI](https://www.mdpi.com/journal/sustainability/special_issues/3570JQ3380)
+
 My own papers on this subject
 
 - [COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model](https://arezoushafaghat.github.io/publications.html#pub-19) *Sustainability*, 2022
@@ -106,9 +108,11 @@ Published separately from the special issue.
 
 *ASCE Journal of Urban Planning and Development*, special issue.
 
-Led and published · ISI Q1
+Lead Guest Editor · Q1 journal (Web of Science)
 
 ![ASCE](https://arezoushafaghat.github.io/images/publishers/asce.svg)
+
+[View the issue at ASCE](https://ascelibrary.org/jupddm/urban-physics-covid-19-risk-management)
 
 ## Editorial boards
 
@@ -152,8 +156,8 @@ I sit on six editorial boards. In some of these journals I am editor, guest edit
 
   My papers here:
 
-  - [Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete](https://arezoushafaghat.github.io/publications.html#pub-17) (2015)
   - [Lipid Production by Microalgae Chlorella Pyrenoidosa Cultivated in Palm Oil Mill Effluent (POME)](https://arezoushafaghat.github.io/publications.html#pub-77) (2015)
+  - [Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete](https://arezoushafaghat.github.io/publications.html#pub-17) (2014)
   - [Application of Proteus Mirabilis and Proteus Vulgaris Mixture to Design Self-Healing Concrete](https://arezoushafaghat.github.io/publications.html#pub-74) (2014)
 
 ### I review manuscripts for these journals, among others
@@ -168,7 +172,7 @@ I sit on six editorial boards. In some of these journals I am editor, guest edit
 - *International Journal of Sustainability in Higher Education*
 - *Science of the Total Environment*
 - *Urban Studies*
-- *Environmental & Socio-Economic Studies*(De Gruyter)
+- *Environmental & Socio-Economic Studies* (De Gruyter)
 
 Earlier, as Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016), I oversaw the peer-review workflow for its special-issue journal series and brought the decision time down to three months.
 

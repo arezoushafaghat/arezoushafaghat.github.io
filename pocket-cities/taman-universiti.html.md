@@ -1,8 +1,8 @@
-# Taman Universiti, Skudai: a Pocket City model from Arezou Shafaghat’s research
+# Taman Universiti, Skudai, Malaysia: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Taman Universiti, Skudai, where walkability models was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
+Interactive 3D model of Taman Universiti, Skudai, Malaysia, where walkability models were tested. From the research of Dr. Arezou Shafaghat.
 
 - Place: AEON Taman Universiti and the Pendidikan shop lots, Taman Universiti, Johor, Malaysia
 - Coordinates: 1.54171, 103.62947
@@ -19,7 +19,7 @@ Interactive Pocket City model of Taman Universiti, Skudai, where walkability mod
 
 ### The case study
 
-Two of her papers use this neighborhood. The Path Walkability Assessment index surveyed 120 residents about their walking routes to three shopping centers 400–900 m apart (Shopping Center A was Jusco, now AEON), and a walkable-neighborhood decision tool scored the neighborhood 25.22, which it rates as fair. [Sustainability 10(4) 1035 (2018)](https://www.mdpi.com/2071-1050/10/4/1035) · [Sci. J. Silesian Univ. Technol. 100 (2018)](https://doi.org/10.20858/sjsutst.2018.100.5)
+Three of her papers use this neighborhood. The first, from 2013, studied retail walking. The Path Walkability Assessment index surveyed 120 residents about their walking routes to three shopping centers 400–900 m apart (Shopping Center A was Jusco, now AEON), and a walkable-neighborhood decision tool scored the neighborhood 25.22, which it rates as fair on its own scale. [Sustainability 10(4) 1035 (2018)](https://www.mdpi.com/2071-1050/10/4/1035) · [Sci. J. Silesian Univ. Technol. 100 (2018)](https://doi.org/10.20858/sjsutst.2018.100.5)
 
 ### On her website
 
@@ -63,7 +63,7 @@ Planners want more people to walk instead of drive, but most walkability tools c
 
 ### Her other studies of Taman Universiti
 
-- [A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method](https://arezoushafaghat.github.io/publications.html#pub-30): Keyvanfar, Shafaghat and Lamit (2018). Its walkable-neighborhood (WIND) tool scored Taman Universiti 25.22, rated fair.
+- [A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method](https://arezoushafaghat.github.io/publications.html#pub-30): Keyvanfar, Shafaghat and Lamit (2018). Its walkable-neighborhood (WIND) tool scored Taman Universiti 25.22, rated fair on the tool’s own scale.
 - [Application of the Path Walkability Index (PAWDEX) Model: A Case Study of Retail Walking Pattern Recognition in Taman University Skudai, Johor, Malaysia](https://arezoushafaghat.github.io/publications.html#pub-49): Lamit, Shafaghat, Abd. Majid, Keyvanfar and others (2013). An earlier study of retail walking in the same neighborhood.
 
 _Summary written for this site; the paper has the authors’ own abstract._
@@ -86,7 +86,7 @@ Taman Universiti is a neighborhood of 2,500 households in Skudai, Malaysia. Its 
 
 **Scores.** Rank counts become percentages for each center and for the neighborhood as a whole. For example, sense of safety and security scored 65.62% for Shopping Center A.
 
-**Grades.**
+**Grades on the PWA index.**
 
 - 25 to 30 Superior: pedestrian-friendly; only minor improvements, if any.
 - 20 to 25 Good: serves users well; minor improvements could make it superior.

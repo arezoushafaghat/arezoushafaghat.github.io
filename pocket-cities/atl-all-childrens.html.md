@@ -1,4 +1,4 @@
-# All Children’s Playground, Atlanta: a Pocket City model from Arezou Shafaghat’s research
+# All Children’s Playground, Atlanta: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-all-childrens.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
@@ -19,7 +19,7 @@ Interactive 3D model of All Children’s Playground in Atlanta, one of ten in Dr
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -31,7 +31,7 @@ The paths, buildings, water and mapped trees come from OpenStreetMap, and so doe
 
 ### Map data
 
-Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 0° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
+Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 

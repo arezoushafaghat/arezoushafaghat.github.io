@@ -1,13 +1,13 @@
-# Cost and change orders: a project illustration from Arezou Shafaghat’s research
+# Cost and change orders: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive illustration of a building site showing the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
+Interactive illustration of the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
 
 - Field: Construction management
 - Project: Cost and change orders
 - Drawing: A building site where plans, prices and ground conditions change
-- Papers shown: 3
+- Papers: 3
 - Years: 2015–2016
 - Citations: 41
 
@@ -40,7 +40,7 @@ Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colo
 ## The paper
 
 **Causes of Variation Order in Building and Civil Engineering Projects in Nigeria**
-Nuruddeen Usman Muhammad, Ali Keyvanfar, Muhd Zaimi Abd Majid, Arezou Shafaghat, Aliyu Mohammed Magana, Nuruddeen Sani Dankaka
+Nasiru Zakari Muhammad, Ali Keyvanfar, Muhd Zaimi Abd Majid, Arezou Shafaghat, Aliyu Muhammad Magana, Nafisa Sabiu Dankaka
 Jurnal Teknologi 77(16) (2015) · Co-author · 33 citations
 
 Result: **58%**, Change of plan, the most frequent cause of variation orders reported by clients, consultants and contractors in Nigeria.
@@ -96,7 +96,7 @@ _Frequencies from the paper’s abstract (Muhammad et al. 2015)._
 
 **Cost escalation.** Mean scores, agreement between the three groups, and multiple linear regression models built in SPSS.
 
-_Jurnal Teknologi’s license could not be confirmed, so the papers’ figures are not shown here._
+_The papers’ figures are not shown here._
 
 - [Read the paper](https://doi.org/10.11113/jt.v77.6404)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-8)

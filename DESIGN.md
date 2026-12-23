@@ -16,7 +16,7 @@ The site map is a navigation landmark and opens as a dialog when supported. Esca
 
 ## Study layer (case-study models)
 
-A paper about a place is read on the model of that place. The study draws the paper's reading onto the live model: dashed rust bands for the zones it names, numbered places on poles and the grade on a plaque. Beside the model (a drawer below 1180px) the study sheet holds the overview, the places, the scores and the method. Each score bar's full length is the criterion's weight and its filled part is what the place earned; criteria the authors flagged are rust and say so in words. Labels move aside, rise or shrink to their number rather than cover each other, and the plaque keeps its place. Figures appear only when they are the authors' own and openly licensed. All nine case pages use it. A place's note can carry the authors' own photo of that place, cut from an openly licensed figure, and it opens beside its place without covering it. Where a paper reports how far experts agreed rather than an earned score, the bars show weight and agreement (Muar); where a paper gives no overall result, there is no plaque and no Scores tab (Al Wakrah, Taman Universiti, Musical Swings). On short laptop screens the sheet scrolls as one under pinned tabs, so a long title never squeezes the reading space.
+A paper about a place is read on the model of that place. The study draws the paper's reading onto the live model: dashed rust bands for the zones it names, numbered places on poles and the grade on a plaque. Beside the model (a drawer below 1180px) the study sheet holds the overview, the places, the scores and the method. Each score bar's full length is the criterion's weight and its filled part is what the place earned; criteria the authors flagged are rust and say so in words. Labels move aside, rise or shrink to their number rather than cover each other, and the plaque keeps its place. Figures appear only when they are the authors' own and openly licensed. All nine case pages use it. A place's note can carry the authors' own photo of that place, cut from an openly licensed figure, and it opens beside its place without covering it; on a phone held upright it opens at the bottom, its photo whole beside the text. Where a paper reports how far experts agreed rather than an earned score, the bars show weight and agreement (Muar); where a paper gives no overall result, there is no plaque and no Scores tab (Al Wakrah, Taman Universiti, Musical Swings). On short laptop screens the sheet scrolls as one under pinned tabs, so a long title never squeezes the reading space.
 
 ## Project pages (Architecture and Construction management)
 
@@ -27,7 +27,7 @@ Building architecture and Construction management hold five and six projects, ea
 - Small labels on drawings and models (view name, scale) sit on a `#fffcf3` chip with `#263c35` text, about 11.5:1.
 - The study drawer (below 1180 px) is one scroll container; only the close button stays fixed, in the top corner.
 - The Move pad is a 3 × 3 grid of 40 px buttons under the camera tools, in the tools’ own border and shadow.
-- The credit line under illustrations and models is 11 px mono (10.5 px on phones, wrapping); the page is a flex column of header, workspace and credit line.
+- The credit line under illustrations and models is 12 px mono at every width and starts with her name as a link to the home page; on phones it may wrap to two lines. The page is a flex column of header, workspace and credit line.
 - On phones the research filters sit in two columns and wrap only between words.
 
 
@@ -36,9 +36,9 @@ Building architecture and Construction management hold five and six projects, ea
 - One list, not separate tabs: a row is the picture (with an Illustration, 3D model, 10 models or Paper figure label; the monograph card names itself), the copy (fields / year · topic in sentence case, title, the research question, the finding for urban case studies and the data-center papers, the open cue) and a sources column of related papers. The sources column sits beside the copy on laptops and under it on phones, on a soft `#f1f5f0` card with no colored edge.
 - The finding line is 0.95rem in the muted green-gray `#475f59`, under the question, at most 62 characters wide.
 - Words: the illustrated projects are isometric illustrations, never drawings; “drawing” is kept for her sketchbook. The filters are Construction business administration, Urban architecture (design and planning), Accessibility research, Building architecture and Construction management, and a project can sit under several.
-- The opening paragraph is in her voice: sustainability across scales, then her certifications, each linked to the issuer’s explanation. Inline links there are underlined in the accent green.
+- The opening paragraph is in her voice: sustainability across scales. Her credential badges stand beside it in one compact row, and her certifications have their own short section below the gallery, each linked to the issuer’s explanation. Inline links are underlined in the accent green.
 - A paper figure sits whole on a light mat (contain, never cropped), with its CC BY credit in the sources column. The monograph row is a typographic card on warm paper, so it never reads as a publisher’s cover.
-- Arrows are the site's own SVG icons: `g-ne` on links to other pages and sites, `g-down` on jumps within the page. No text arrows.
+- Arrows are the site's own SVG icons: `g-ne` on links to other pages and sites, `g-down` on jumps within the page, `g-up` on Back to filters. No text arrows.
 - Page headings carry no eyebrow label; the breadcrumb sits at the top of the page.
 - Below the gallery come the notes on how the places are drawn, then the research program header with the spiral drawing.
 
@@ -58,4 +58,6 @@ Building architecture and Construction management hold five and six projects, ea
 - Chips are the publications filter chips: a pill, deep green when pressed, with a count or an amount in lighter type and a sentence-case label above.
 - On phones, sets of similar cards scroll sideways with the next one showing at the edge. Text never does.
 - With reduced motion the stages change at once. Without scripting the drawing shows the finished site, and every paper, tab and award can be read.
-- Labels and text stay at 11px or larger; only the tags on the small phone maps go below that.
+- Text on the main pages, the place models and the study panel stays at 12px or larger; a few small labels on the illustration pages are 11px, and only the tags on the small phone maps go below that.
+- Running text uses `max-width: var(--measure)` (35em, about 75 characters a line); lists, tables and figures keep their own width. One to three lines under a heading are balanced, so no few words are left over. Rows of a long list get no `content-visibility`: tools that read the visible text would miss them.
+- Printing a main page includes every tab, method group and design studio; the footer prints in black on white.

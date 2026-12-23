@@ -1,8 +1,8 @@
-# UTM Eco-Home, Skudai: a Pocket City model from Arezou Shafaghat’s research
+# UTM Eco-Home, Skudai, Malaysia: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of the UTM Eco-Home in Skudai, Malaysia, where Dr. Arezou Shafaghat’s drone studies photographed the east façade. Map data from OpenStreetMap.
+Interactive 3D model of the UTM Eco-Home in Skudai, Malaysia, where Dr. Arezou Shafaghat’s drone studies photographed the east façade.
 
 - Place: Jalan Kolam, UTM Skudai campus, UTM Eco-Home, Johor Bahru · Malaysia
 - Coordinates: 1.55604, 103.64174
@@ -28,7 +28,7 @@ One of eleven building architecture and construction management projects on Dr. 
 
 ### Where it stands
 
-OpenStreetMap names this one-story building 'UTM Eco-Home' (way 692979148), on Jalan Kolam in the Skudai campus. The 2022 IJAC study says its research was conducted in an eco-home building at UTM; the IJCE study photographed the Eco-Home's east-facing façade. [OpenStreetMap way 692979148](https://www.openstreetmap.org/way/692979148) · [IJAC abstract (OpenAlex)](https://api.openalex.org/works/doi:10.1177/14780771211066876) · [IJCE abstract (KSU Digital Commons)](https://digitalcommons.kennesaw.edu/facpubs/6347)
+OpenStreetMap names this one-story building 'UTM Eco-Home' (way 692979148), on Jalan Kolam in the Skudai campus. The 2022 IJAC study says its research was conducted in an eco-home building at UTM; the IJCE study photographed the Eco-Home's east-facing façade. [OpenStreetMap way 692979148](https://www.openstreetmap.org/way/692979148) · [IJAC paper](https://doi.org/10.1177/14780771211066876) · [IJCE abstract (KSU Digital Commons)](https://digitalcommons.kennesaw.edu/facpubs/6347)
 
 ### UTM Eco-Home
 
@@ -44,7 +44,7 @@ Two studies by Keyvanfar, Shafaghat and co-authors used drone photographs of thi
 
 ### Ground and water
 
-Lawns, the grass-banked drainage channel to the west, the UTM Equin Park sand arenas (mapped surface=sand) and the roads come from OpenStreetMap. The channel is drawn 9 m wide, measured on Esri aerial imagery (the map gives no width); unmapped open ground is drawn as lawn, as the imagery shows. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.55604/103.64174) · [Esri World Imagery](https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9)
+Lawns, the grass-banked drainage channel to the west, the UTM Equine Park sand arenas (mapped surface=sand) and the roads come from OpenStreetMap. The channel is drawn 9 m wide, measured on Esri aerial imagery (the map gives no width); unmapped open ground is drawn as lawn, as the imagery shows. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.55604/103.64174) · [Esri World Imagery](https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9)
 
 ### What is illustrative
 

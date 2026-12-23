@@ -7,15 +7,21 @@
 
 /* ---------- the toggle in the top bar ---------- */
 #studyBtn svg{width:14px;height:14px}
-#studyBtn[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fffcf3}
+#studyBtn[aria-expanded=true]{background:var(--ink);border-color:var(--ink);color:#fffcf3}
 #studyBtn:focus-visible{outline:3px solid var(--st-focus);outline-offset:2px}
-@media(max-width:1180px){.top .status{display:none}}
-@media(max-width:950px){#studyBtn,#notesBtn{min-width:40px;min-height:40px;justify-content:center;border:0;background:transparent}#studyBtn svg,#notesBtn svg{width:19px;height:19px}#studyBtn span,#notesBtn span{display:none}#studyBtn[aria-pressed=true]{background:#e9e4d4;color:var(--ink)}}
+@media(max-width:1279px){.top .status{display:none}}
+@media(max-width:950px){#studyBtn,#notesBtn{min-width:40px;min-height:40px;justify-content:center;border:0;background:transparent}#studyBtn svg,#notesBtn svg{width:19px;height:19px}#studyBtn span,#notesBtn span{display:none}#studyBtn[aria-expanded=true]{background:#e9e4d4;color:var(--ink)}}
+/* the first Tab stop, seen only while it has the focus */
+.st-skip{position:absolute;left:8px;bottom:100%;z-index:100;padding:10px 14px;background:var(--ink);color:#fff;font:600 14px/1.3 var(--sans);text-decoration:none}
+.st-skip:focus{top:8px;bottom:auto}
 
 /* ---------- the layer over the model ---------- */
 .sl{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
 .sl[hidden]{display:none}
 .sl.is-fig{z-index:6}
+/* on a small screen an open note may have to lie over the camera tools and the map legend: then it lies on top, so its
+   text and its close button stay in reach */
+@media(max-width:760px),(max-height:480px){.sl.is-note:not(.is-fig){z-index:5}.stage>.tools:has(.move-pad:not([hidden])){z-index:6}}
 .sl-zones{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .sl-band{fill:#ac49312b;stroke:#ac4931;stroke-width:1.4;stroke-dasharray:7 4;stroke-linejoin:round}
 .sl-pin{position:absolute;left:0;top:0;width:0;height:0}
@@ -26,7 +32,7 @@
 .sl-flag{position:absolute;left:-13px;bottom:var(--lift,30px);display:flex;align-items:center;gap:7px;margin:0;padding:3px 11px 3px 3px;border:1px solid #b7bdac;border-radius:999px;background:#fffcf3;color:var(--ink);font:600 12px/1.2 var(--sans);white-space:nowrap;pointer-events:auto;cursor:pointer;box-shadow:0 2px 0 #55644312,0 6px 16px #263c3526}
 .sl-flag:hover{border-color:#7f8b78}
 .sl-flag:focus-visible{outline:3px solid var(--st-focus);outline-offset:2px}
-.sl-n,.st-pl-n,.sl-card-n{display:grid;place-items:center;flex:none;width:20px;height:20px;border-radius:50%;background:var(--rust);color:#fff;font:700 11px/1 var(--sans)}
+.sl-n,.st-pl-n,.sl-card-n{display:grid;place-items:center;flex:none;width:20px;height:20px;border-radius:50%;background:var(--rust);color:#fff;font:700 12px/1 var(--sans)}
 .sl-pin.is-mini .sl-t{display:none}
 .sl-pin.is-mini .sl-flag{padding-right:3px}
 .sl-pin.is-flip .sl-flag{left:auto;right:-13px;flex-direction:row-reverse;padding:3px 3px 3px 11px}
@@ -34,16 +40,18 @@
 .sl-pin.is-on .sl-n{background:#fffcf3;color:var(--rust)}
 .sl-pin.is-on .sl-stem,.sl-pin.is-on .sl-dot{background:var(--rust)}
 /* the grade, on a plaque above the mall */
-.sl-plaque .sl-flag{left:0;transform:translateX(-50%);display:grid;grid-template-columns:auto auto;align-items:center;gap:3px 9px;padding:8px 12px 9px;border-color:#c4a865;border-radius:10px}
+.sl-plaque .sl-flag{left:0;transform:translateX(calc(-50% + var(--slide,0px)));display:grid;grid-template-columns:auto auto;align-items:center;gap:3px 9px;padding:8px 12px 9px;border-color:#c4a865;border-radius:10px}
 .sl-pq-n{font:650 20px/1 var(--sans);letter-spacing:-.01em}
-.sl-pq-g,.st-score-g{padding:3px 7px 4px;border:1px solid #c9ad6a;border-radius:5px;background:var(--st-gold-wash);color:var(--st-gold-ink);font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase}
-.sl-pq-c{grid-column:1/-1;color:var(--muted);font:600 11px/1.2 var(--sans)}
+.sl-pq-g,.st-score-g{padding:3px 7px 4px;border:1px solid #c9ad6a;border-radius:5px;background:var(--st-gold-wash);color:var(--st-gold-ink);font:700 12px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.sl-pq-c{grid-column:1/-1;color:var(--muted);font:600 12px/1.2 var(--sans)}
 .sl-plaque.is-on .sl-flag{background:#fffcf3;color:var(--ink);border-color:#c4a865}
 /* a place's note, pinned beside it on the model */
-.sl-card{position:absolute;left:0;top:0;z-index:3;width:min(292px,calc(100% - 20px));padding:12px 13px 12px;border:1px solid #b7bdac;border-radius:10px;background:#fffcf3;color:var(--ink);box-shadow:0 4px 0 #5564430d,0 16px 36px #263c3533;pointer-events:auto}
+.sl-card{position:absolute;left:0;top:0;z-index:3;width:min(292px,calc(100% - 20px));max-height:calc(100% - 20px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b7bdac transparent;padding:0 13px 12px;border:1px solid #b7bdac;border-radius:10px;background:#fffcf3;color:var(--ink);box-shadow:0 4px 0 #5564430d,0 16px 36px #263c3533;pointer-events:auto}
 .sl-card[hidden]{display:none}
 .sl-card.is-adrift{visibility:hidden}
-.sl-card-head{display:flex;align-items:flex-start;gap:9px}
+.sl-card.is-low{position:fixed;left:10px;top:auto;right:10px;bottom:calc(var(--st-foot,24px) + var(--st-peek,0px) + 14px);width:auto;max-height:46dvh;transform:none!important}   /* see placeCard() */
+@media(min-width:600px) and (max-height:480px) and (orientation:landscape){.sl-card.is-low{left:221px}}   /* beside the title card, not over it */
+.sl-card-head{position:sticky;top:0;z-index:1;display:flex;align-items:flex-start;gap:9px;padding:12px 0 0;background:#fffcf3}   /* a note taller than the model scrolls under its title and close button */
 .sl-card-t{margin:1px 0 0;font:600 16px/1.25 var(--serif)}
 .sl-card-close{margin:-4px -5px 0 auto}
 .sl-card-x{margin:8px 0 0;font:13px/1.5 var(--sans)}
@@ -62,11 +70,16 @@
 /* ---------- the study sheet ---------- */
 .study{color:var(--ink);font:13px/1.5 var(--sans);background:var(--panel);border:1px solid #c8cbba;border-radius:10px;box-shadow:0 3px 0 #5564430a,0 5px 12px #414d3510;display:flex;flex-direction:column;overflow:hidden}
 .study[hidden]{display:none}
+.study:focus-visible{outline:3px solid var(--st-focus);outline-offset:-3px}
 .study ::selection{background:#ecd8cb}
 .study a:focus-visible,.study button:focus-visible,.study summary:focus-visible,.study [role=tab]:focus-visible{outline:3px solid var(--st-focus);outline-offset:2px;border-radius:5px}
 .st-peek{display:none}
 .st-head{position:relative;padding:16px 50px 13px 18px;border-bottom:1px solid var(--rule)}
 .st-title{margin:0;font:normal 23px/1.14 var(--serif);letter-spacing:-.3px;text-wrap:balance}
+/* the title opens the paper: the paper links at the end of the panel lie out of sight on a low window */
+.st-title a{color:inherit;text-decoration:none}
+.st-title a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.st-out{white-space:nowrap}.st-out>span{color:var(--green);font:600 .7em/1 var(--sans);vertical-align:.08em}
 .st-sub{margin:5px 0 0;font:15px/1.32 var(--serif);text-wrap:balance}
 .st-by{margin:9px 0 0;color:var(--muted);font-size:12px;line-height:1.45}
 .st-hide{position:absolute;top:11px;right:10px}
@@ -82,7 +95,7 @@
 .st-band:first-child::before{border-radius:4px 2px 2px 4px}
 .st-band:last-of-type::before{border-radius:2px 4px 4px 2px}
 .st-band.is-got::before{background:var(--st-gold)}
-.st-band em{position:absolute;top:13px;left:50%;transform:translateX(-50%);color:var(--muted);font:600 11px/1 var(--sans);font-style:normal;white-space:nowrap}
+.st-band em{position:absolute;top:13px;left:50%;transform:translateX(-50%);color:var(--muted);font:600 12px/1 var(--sans);font-style:normal;white-space:nowrap}
 .st-band:first-child em{left:0;transform:none}
 .st-band:last-of-type em{left:auto;right:0;transform:none}
 .st-band.is-got em{color:var(--st-gold-ink)}
@@ -94,7 +107,7 @@
 .st-tabs [aria-selected=true]:after{content:"";position:absolute;left:8px;right:8px;bottom:-1px;height:2px;border-radius:2px 2px 0 0;background:var(--rust)}
 .st-body{position:relative;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:2px 18px 20px;scrollbar-width:thin;scrollbar-color:#b7bdac transparent}
 .st-body [role=tabpanel][hidden]{display:none}
-.st-body h3{margin:20px 0 8px;color:var(--muted);font:600 11px/1.4 var(--mono);letter-spacing:.095em;text-transform:uppercase}
+.st-body h3{margin:20px 0 8px;color:var(--muted);font:600 12px/1.4 var(--mono);letter-spacing:.095em;text-transform:uppercase}
 .st-lede{margin:14px 0 0;font:15px/1.55 var(--serif)}
 .st-places,.st-found,.st-recs{margin:0;padding:0;list-style:none}
 .st-places button{display:flex;align-items:flex-start;gap:10px;width:calc(100% + 16px);margin:0 -8px;padding:8px;border:0;border-radius:8px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
@@ -116,27 +129,27 @@
 .st-lede-sm{font:13px/1.55 var(--sans)}
 .st-more{margin:16px 0 0}
 .st-more a{color:var(--green);font-weight:600;text-underline-offset:3px}
-.st-code{color:var(--muted);font-size:11px}
+.st-code{color:var(--muted);font-size:12px}
 /* scores: each bar is one criterion; the bar's length is its weight, the dark part what VivoCity earned */
-.st-key{display:flex;flex-wrap:wrap;gap:5px 14px;margin:12px 0 0;color:var(--muted);font-size:11.5px}
+.st-key{display:flex;flex-wrap:wrap;gap:5px 14px;margin:12px 0 0;color:var(--muted);font-size:12px}
 .st-key span{display:inline-flex;align-items:center;gap:6px}
 .st-key i{width:16px;height:8px;border-radius:0 3px 3px 0;background:var(--st-fill)}
 .st-key i.is-track{background:var(--st-track)}
 .st-key i.is-flag{background:var(--rust)}
 .st-group{margin-top:16px}
-.st-group h4{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0;font:650 12.5px/1.3 var(--sans)}
-.st-group h4 span{flex:none;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.st-group :is(h3,h4){display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0;color:inherit;font:650 12.5px/1.3 var(--sans);letter-spacing:normal;text-transform:none}
+.st-group :is(h3,h4) span{flex:none;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
 .st-axis,.st-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(96px,38%) 32px;align-items:center;gap:10px}
 .st-axis{margin-top:6px;height:16px}
 .st-axis b{position:relative;grid-column:2}
-.st-axis em{position:absolute;bottom:-3px;transform:translateX(-50%);color:var(--muted);font:500 11px/1 var(--sans);font-style:normal;font-variant-numeric:tabular-nums}
+.st-axis em{position:absolute;bottom:-3px;transform:translateX(-50%);color:var(--muted);font:500 12px/1 var(--sans);font-style:normal;font-variant-numeric:tabular-nums}
 .st-axis em:first-child{transform:none}
 .st-rows{margin:0;padding:0;list-style:none}
 .st-row{padding:4px 4px;margin:0 -4px;border-radius:5px;outline:none;cursor:default}
 .st-row:hover{background:#f0eee3}
 .st-row:focus-visible{background:#f0eee3;box-shadow:inset 0 0 0 2px var(--st-focus)}
 .st-name{font-size:12.5px;line-height:1.25}
-.st-name small{display:inline-flex;align-items:center;gap:4px;margin-left:5px;color:var(--muted);font-size:11px;white-space:nowrap}
+.st-name small{display:inline-flex;align-items:center;gap:4px;margin-left:5px;color:var(--muted);font-size:12px;white-space:nowrap}
 .st-name small:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--rust)}
 /* gridlines sit under the axis ticks; a group sets --g1 and --g2 when its scale differs from VivoCity's */
 .st-bar{position:relative;height:10px;background-image:linear-gradient(90deg,transparent calc(var(--g1,38.46%) - .5px),var(--st-grid) 0,var(--st-grid) calc(var(--g1,38.46%) + .5px),transparent 0),linear-gradient(90deg,transparent calc(var(--g2,76.92%) - .5px),var(--st-grid) 0,var(--st-grid) calc(var(--g2,76.92%) + .5px),transparent 0)}
@@ -157,13 +170,13 @@
 .st-tip{position:absolute;left:0;top:0;z-index:4;max-width:250px;padding:7px 10px 8px;border-radius:7px;background:var(--ink);color:#fffcf3;box-shadow:0 6px 18px #263c3540;pointer-events:none}
 .st-tip[hidden]{display:none}
 .st-tip strong{display:block;font:650 13px/1.3 var(--sans)}
-.st-tip span{display:block;margin-top:2px;color:#d9dfd2;font-size:11.5px;line-height:1.35}
+.st-tip span{display:block;margin-top:2px;color:#d9dfd2;font-size:12px;line-height:1.35}
 .st-table{margin-top:16px}
 .st-table summary,.st-cite summary{cursor:pointer;color:var(--green);font-weight:600;width:max-content}
 .st-table table{width:100%;margin-top:8px;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
 .st-table th,.st-table td{padding:4px 6px;border-bottom:1px solid #e4e1d4;text-align:right}
 .st-table th:first-child,.st-table td:first-child{text-align:left;padding-left:0}
-.st-table thead th{color:var(--muted);font-weight:600;font-size:11px}
+.st-table thead th{color:var(--muted);font-weight:600;font-size:12px}
 .st-table tfoot td{font-weight:650;border-bottom:0}
 /* method */
 .st-method dt{margin:16px 0 3px;font-weight:650}
@@ -175,6 +188,7 @@
 /* figures */
 .st-figs{margin:4px 0 0}
 .st-figs figure{margin:0}
+.st-figs figure+figure{margin-top:18px}
 .st-fig-btn{display:block;width:100%;padding:8px;border:1px solid var(--rule);border-radius:8px;background:#fff;cursor:zoom-in}
 .st-fig-btn img{display:block;width:100%;height:auto}
 .st-fig-btn:hover{border-color:#9caca0;box-shadow:0 4px 14px #263c351f}
@@ -188,7 +202,7 @@
 .st-cite{flex-basis:100%;order:3}
 .st-cite[open]{padding-bottom:2px}
 .st-cite p{margin:8px 0 6px;font-size:12px;line-height:1.5}
-.st-copy{font:600 11.5px/1 var(--sans)}
+.st-copy{font:600 12px/1 var(--sans)}
 
 /* ---------- wide screens: the sheet docks beside the model ---------- */
 @media(min-width:1180px){
@@ -202,7 +216,7 @@
   .st-peek{display:flex;align-items:center;gap:10px;padding:9px 8px 9px 14px;border-bottom:1px solid transparent}
   .study[data-state=open] .st-peek{border-bottom-color:var(--rule)}
   .st-peek-n{font:600 22px/1 var(--sans);letter-spacing:-.02em}
-  .st-peek-t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:15px/1.2 var(--serif)}
+  .st-peek-t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:15px/1.5 var(--serif)}
   .st-grab{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 10px;border:1px solid #c7cbbd;border-radius:8px;background:var(--panel);color:var(--ink);font:600 12px/1 var(--sans);cursor:pointer}
   .st-grab svg{width:14px;height:14px;transition:transform .2s}
   .st-grab[aria-expanded=true] svg{transform:rotate(180deg)}
@@ -216,7 +230,7 @@
   body.study-drawer .stage{bottom:auto;margin-bottom:calc(var(--st-peek,0px) + 80px)}
   .st-title{font-size:21px}
   .st-axis,.st-row{grid-template-columns:minmax(0,1fr) minmax(84px,34%) 30px;gap:8px}
-  .sl-flag{font-size:11.5px}
+  .sl-flag{font-size:12px}
 }
 @media(prefers-reduced-motion:no-preference){
   .sl-flag,.st-places button,.st-fig-btn,.st-row{transition:background-color .15s,border-color .15s,box-shadow .15s,color .15s}
@@ -226,20 +240,28 @@
 /* a place's photo from the paper, in its note on the model */
 .sl-card-ph{position:relative;display:block;width:100%;margin:10px 0 0;padding:0;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff;cursor:zoom-in}
 .sl-card-ph[hidden]{display:none}
+@media(min-width:1180px) and (max-width:1439.98px){.sl-card:has(.sl-card-ph:not([hidden])){width:244px}}   /* narrow enough to stand beside its place on a small laptop */
 .sl-card-ph img{display:block;width:100%;height:auto}
-.sl-card-ph span{position:absolute;left:8px;bottom:8px;padding:3px 7px;border-radius:5px;background:#fffcf3e6;color:var(--ink);font:600 11px/1.2 var(--sans)}
+.sl-card-ph span{position:absolute;left:8px;bottom:8px;padding:3px 7px;border-radius:5px;background:#fffcf3e6;color:var(--ink);font:600 12px/1.2 var(--sans)}
 .sl-card-ph:hover{border-color:#9caca0;box-shadow:0 4px 14px #263c351f}
-.st-pl-ph{display:block;margin-top:3px;color:var(--green);font:600 11.5px/1.3 var(--sans)}
+/* above the study bar the photo stands, whole, beside the text, so the note stays low and its place in view */
+.sl-card.is-low:not([hidden]):has(.sl-card-ph:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) 42%;grid-template-rows:auto auto 1fr;column-gap:12px}
+.is-low .sl-card-head{grid-column:1/-1}
+.is-low .sl-card-ph{grid-column:2;grid-row:2/4;align-self:start;margin-top:10px}
+.is-low .sl-card-ph span{position:static;display:block;padding:5px 4px 6px;border-radius:0;background:none;text-align:center}
+.st-pl-ph{display:block;margin-top:3px;color:var(--green);font:600 12px/1.3 var(--sans)}
 /* short laptop screens: the docked sheet scrolls as one, so a long title and author list scroll away and leave the
-   reading room to the study; the tabs stay pinned at the top and the paper links at the bottom */
+   reading room to the study; the tabs stay pinned at the top. The paper links are pinned at the bottom only where the
+   window is tall enough for them not to cover the text */
 @media(min-width:1180px) and (max-height:1000px){
   .study{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b7bdac transparent}
   .study>*{flex:none}
   .st-tabs{position:sticky;top:0;z-index:3;background:var(--panel)}
   .st-body{overflow:visible;min-height:0}
   .st-body [id]{scroll-margin-top:52px}
-  .st-foot{position:sticky;bottom:0;z-index:3;margin-top:auto}
+  .st-foot{margin-top:auto}
 }
+@media(min-width:1180px) and (min-height:800.02px) and (max-height:1000px){.st-foot{position:sticky;bottom:0;z-index:3}}
 
 /* ---------- audit fixes, December 2026 ---------- */
 /* the open drawer scrolls as one piece, so on a short or narrow screen the title, result and tabs no longer squeeze the
@@ -247,11 +269,18 @@
 @media(max-width:1179.98px){
   .study[data-state=open]{display:block;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b7bdac transparent}
   .study[data-state=open] .st-peek{position:sticky;top:0;z-index:3;display:block;height:0;padding:0;border:0}
-  .study[data-state=open] .st-peek-n,.study[data-state=open] .st-peek-t{display:none}
+  .study[data-state=open] .st-peek-n,.study[data-state=open] .st-peek-t,.study[data-state=open] .st-peek .st-score-g{display:none}
   .study[data-state=open] .st-grab{position:absolute;top:8px;right:8px;box-shadow:0 1px 4px #263c3526}
   .study[data-state=open] .st-head{padding-right:104px}
   .study[data-state=open] .st-body{overflow:visible;min-height:auto}
 }
+/* a very short window (a phone on its side, a page zoomed to 300 or 400%): the open drawer takes its whole height,
+   over the page's header too */
+@media(max-width:1179.98px) and (max-height:30em){
+  .study[data-state=open]{top:0;right:0;bottom:0;max-height:none;border-radius:0}
+  .workspace:has(>.study[data-state=open]){z-index:6}
+}
+@media(max-width:760px) and (max-height:30em){.study[data-state=open]{left:0}}
 /* a place with no room for even its number leaves the picture; it stays in the numbered list */
 .sl-pin.is-crowded{visibility:hidden}
 /* the tap alternative to dragging: the arrow keys' steps as buttons */
@@ -266,3 +295,5 @@
 
 /* pins wait, unseen, until the model has drawn and each one has its place */
 .sl-pin:not([style*="translate3d"]){visibility:hidden}
+#chips .chip{height:auto;min-height:33px;padding-block:6px;line-height:1.2}   /* a two-line season name keeps air above and below */
+@media(max-width:760px){body .events .select-wrap{height:33px}}   /* the list of special scenes beside them is as high */

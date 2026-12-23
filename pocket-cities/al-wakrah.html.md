@@ -1,8 +1,8 @@
-# Al Wakrah Corniche: a Pocket City model from Arezou Shafaghat’s research
+# Al Wakrah Corniche, Qatar: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Al Wakrah Corniche, where a COVID-19-adapted corniche street design model was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
+Interactive 3D model of Al Wakrah Corniche, Qatar, where a street design model adapted to COVID-19 was tested. From the research of Dr. Arezou Shafaghat.
 
 - Place: Corniche and Souq Al Wakrah, Al Wakrah, Al Wakrah, Qatar
 - Coordinates: 25.17100, 51.61070

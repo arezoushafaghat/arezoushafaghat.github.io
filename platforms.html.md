@@ -6,39 +6,31 @@ Games, simulations and platforms I build with Dr. Ali Keyvanfar for construction
 
 ## Main platforms
 
-[Construction heritage
+[### Conitage](https://arezoushafaghat.github.io/platforms.html#conitage)
 
-### Conitage](https://arezoushafaghat.github.io/platforms.html#conitage)
+Illustrated ID cards on how people built, across cultures and six millennia. It opens to members soon.
 
-Explore how people built across cultures and six millennia.
+[Details about Conitage](https://arezoushafaghat.github.io/platforms.html#conitage) [Preview Conitage](https://conitage.org/)
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#conitage) [Visit Conitage](https://conitage.org/)
+[### A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2)
 
-[Construction simulations
+Construction simulations: make a decision on site, then trace how it changes the project.
 
-### A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2)
+[Details about A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/)
 
-Make a decision on site, then trace how it changes the project.
-
-[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/)
-
-[Site safety
-
-### Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
+[### Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
 
 Inspect a virtual site, rate the risks and choose controls.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#risk-hunter) [Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
+[Details about Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter) [Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
 
-[Low-carbon concrete
+[### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
-### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
+Low-carbon concrete: see how engineers can replay a code check and assess uncertainty.
 
-Explore how engineers can replay a code check and assess uncertainty.
+[Details about NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#nanolca)
-
-Screens captured December 2026. Use the project links to open the live platforms. Risk Hunter requires a Google account.
+Screens captured December 2026. Use the project links to open the live platforms. Conitage opens to members soon, so its link shows a preview. Risk Hunter requires a Google account.
 
 - [Conitage](https://arezoushafaghat.github.io/platforms.html#conitage)
 - [A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2)
@@ -51,13 +43,13 @@ Screens captured December 2026. Use the project links to open the live platforms
 
 ## Conitage: construction heritage
 
-Dr. Ali Keyvanfar and I created Conitage as an independent project of the A² Learning Studio. Its open ID cards document construction across cultures and six millennia, from sites, crews and tools to materials, plans and finished projects.
+Dr. Ali Keyvanfar and I created Conitage as an independent project of the A² Learning Studio. It is a growing archive of illustrated ID cards that document construction across cultures and six millennia, from sites, crews and tools to materials, plans and finished projects. Conitage opens to members soon.
 
 Screens from Conitage, captured December 2026. Select a screen to enlarge.
 
-Each card explains how people built, what the work meant and what construction managers, engineers and educators can learn from it today. The cards draw on open-access museum, library and archive collections. Each lists its source, rights and reuse status.
+Each card explains how people built, what the work meant and what construction managers, engineers and educators can learn from it today. The cards draw on open-access museum, library and archive collections. Each lists its source, rights and reuse status. Members will be able to search the cards, compare up to four side by side, collect them in sets and turn a set into slides, posters or flashcards.
 
-[Visit conitage.org](https://conitage.org/)
+[See the preview at conitage.org](https://conitage.org/) Shows a sample card and a free waitlist; joining asks for a Google sign-in.
 
 ## Games and simulations
 

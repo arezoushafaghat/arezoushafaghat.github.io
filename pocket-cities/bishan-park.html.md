@@ -1,8 +1,8 @@
-# Bishan–Ang Mo Kio Park: a Pocket City model from Arezou Shafaghat’s research
+# Bishan–Ang Mo Kio Park, Singapore: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Bishan–Ang Mo Kio Park, where the Urban River Park Restoration assessment model was tested. From the research of Dr. Arezou Shafaghat. Map data from OpenStreetMap.
+3D model of Bishan–Ang Mo Kio Park, Singapore, where the Urban River Park Restoration model was tested. From the research of Dr. Arezou Shafaghat.
 
 - Place: Kallang River in Bishan–Ang Mo Kio Park, Bishan Park, Singapore
 - Coordinates: 1.36280, 103.84400
@@ -11,14 +11,14 @@ Interactive Pocket City model of Bishan–Ang Mo Kio Park, where the Urban River
 
 ## Map legend
 
-- Naturalised Kallang River (OpenStreetMap · PUB)
+- Naturalized Kallang River (OpenStreetMap · PUB)
 - Park trees (OpenStreetMap)
 
 ## Field notes
 
 ### The case study
 
-Her Urban River Park Restoration (URPR) assessment model, built with the Analytical Network Process, was applied to Bishan River Park. It earned grade B (Good), meaning some minor restoration improvements were needed; river slope stabilisation carried the most weight in the model. [J. Environ. Treat. Tech. 7(1) 107–117 (2019)](https://www.researchgate.net/publication/334308541_An_Urban_River_Park_Restoration_Assessment_Model_using_Analytical_Network_Process_ANP)
+Her Urban River Park Restoration (URPR) assessment model, built with the Analytical Network Process, was applied to Bishan River Park. It earned grade B (Good), meaning some minor restoration improvements were needed; river slope stabilization carried the most weight in the model. [J. Environ. Treat. Tech. 7(1) 107–117 (2019)](https://www.researchgate.net/publication/334308541_An_Urban_River_Park_Restoration_Assessment_Model_using_Analytical_Network_Process_ANP)
 
 ### On her website
 
@@ -26,7 +26,7 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 ### The river
 
-Under the ABC Waters Programme a 2.7 km straight concrete drainage channel was restored into a 3.2 km meandering river through the park. The 62-hectare park lies along Bishan Road and Ang Mo Kio Ave 1; the redeveloped park opened on 17 March 2012. [NParks](https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park) · [Archify](https://archify.com/project/bishan-ang-mo-kio-park) · [NParks Buzz (archived)](https://web.archive.org/web/20240610162802/https://www.nparks.gov.sg/nparksbuzz/issue-13-vol-2-2012/main-feature/a-river-runs-through-it)
+Under the ABC Waters Programme a 2.7 km straight concrete drainage channel was restored into a 3.2 km meandering river through the park. The 62-hectare park lies along Bishan Road and Ang Mo Kio Ave 1; the redeveloped park opened on 17 March 2012. [NParks](https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park) · [Henning Larsen project page](https://henninglarsen.com/projects/bishan-ang-mo-kio-park-and-kallang-river) · [NParks Buzz (archived)](https://web.archive.org/web/20240610162802/https://www.nparks.gov.sg/nparksbuzz/issue-13-vol-2-2012/main-feature/a-river-runs-through-it)
 
 ### What is illustrative
 
@@ -46,9 +46,9 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit and Majid Khorami
 Journal of Environmental Treatment Techniques 7(1), 107–117 · 2019
 
-Result: **0.582** (Grade B), Bishan – Ang Mo Kio Park on the URPR index, which runs to 0.750.
+Result: **0.582** (Grade B), Bishan – Ang Mo Kio Park on the URPR index, whose grade scale ends at 0.750.
 
-This study built the Urban River Park Restoration (URPR) assessment model, which uses the Analytic Network Process to weigh what makes a restored river park perform well: its stream buffer, river slope stabilization, environmental design and landscape design, through 30 sub-criteria. Applied to Bishan – Ang Mo Kio Park in Singapore, where the Kallang River was freed from a concrete canal, the model scored 0.582, grade B (good): only minor improvements were needed. The four criteria weighed almost the same, river slope stabilization slightly the most.
+This study built the Urban River Park Restoration (URPR) assessment model, which uses the Analytic Network Process to weigh what makes a restored river park perform well: its stream buffer, river slope stabilization, environmental design and landscape design, through 30 sub-criteria. Applied to Bishan – Ang Mo Kio Park in Singapore, where the Kallang River was freed from a concrete canal, the model scored 0.582, grade B (good): only minor improvements were needed. River slope stabilization weighed most among the four criteria.
 
 ### What the experts found
 
@@ -111,7 +111,7 @@ Each bar is one of the 30 sub-criteria. Its full length is the weight from the e
 | Boardwalks C4.6 | 0.0236 | 0.809 | 0.0191 |
 | Picnic areas and overlooks C4.7 | 0.0252 | 0.846 | 0.0213 |
 
-_Weights from Table 2 and final ratings from Table 3 of the paper. The number after each bar is the rating, from 0 to 1._
+_Weights from Table 2 and final ratings from Table 3 of the paper. The number after each bar is the rating, from 0 to 1. The full weights add up to about 0.77; the paper’s grade scale ends at 0.750._
 
 ### Method
 

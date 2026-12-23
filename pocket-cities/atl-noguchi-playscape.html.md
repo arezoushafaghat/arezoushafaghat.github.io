@@ -1,8 +1,8 @@
-# Noguchi Playscape, Atlanta: a Pocket City model from Arezou Shafaghat’s research
+# Noguchi Playscape, Atlanta: Arezou Shafaghat
 
 > Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-noguchi-playscape.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive Pocket City model of Noguchi Playscape in Atlanta, one of ten playgrounds in her IUPD Playground Analyst study of play for children on the autism spectrum. Map data from OpenStreetMap.
+Interactive 3D model of Noguchi Playscape in Atlanta, one of ten playgrounds in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
 - Place: Noguchi Playscape, Piedmont Park, Atlanta, Georgia, USA
 - Coordinates: 33.78480, -84.37763
@@ -19,7 +19,7 @@ Interactive Pocket City model of Noguchi Playscape in Atlanta, one of ten playgr
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the IUPD Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 

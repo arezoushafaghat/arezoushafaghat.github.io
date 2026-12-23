@@ -136,7 +136,7 @@ Site analysis
 Masterplan
 :   Phasing · circulation · program, presented as an animation
 
-### CM 3400 Construction Risk and Quality Management Kennesaw State, 2021–2024 · hybrid-flipped and fully online
+### CM 3400 Risk and Quality Management Kennesaw State, 2021–2024 · hybrid-flipped and fully online
 
 Eight modules over 14 weeks, nine narrated lessons, ten real project cases and one risk register built in six parts. The same materials run hybrid-flipped or fully online.
 
@@ -166,14 +166,14 @@ The semester’s risk register is built in six parts, one in each module from M2
 One cycle in every module
 
 1. **Watch** A narrated lesson, with a Quick Check after each clip
-2. **Read** One real project case per lesson
+2. **Read** Real project cases, in modules 1 to 7
 3. **Interact** Students question Jack Mo, an AI project manager
-4. **Apply** Build one part of the risk register
+4. **Apply** Build one part of the risk register, in modules 2 to 7
 5. **Check** Module quiz and micro-certificates
 
-A real project case in every lesson, by the disciplines each case draws on
+Ten real project cases in modules 1 to 7, by the disciplines each case draws on
 
-| Module | Case in the lesson | Civil | Safety | Law | Finance | Cost | MEP | Survey |
+| Module | Case or topic | Civil | Safety | Law | Finance | Cost | MEP | Survey |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **M1** Framing risk | Boston Big Dig · Sydney Opera House | Central | Central |  | Central | Central |  |  |
 | **M2** Spotting risk | Hyatt Regency walkway collapse |  | Central | Central |  |  |  |  |
@@ -185,7 +185,7 @@ A real project case in every lesson, by the disciplines each case draws on
 | **M8** Controlling quality | Lean construction · ISO 9001 / TQM |  |  |  | Supporting |  |  |  |
 | **Semester project** | Midtown MOB risk register, all term | Supporting | Central | Central | Central | Supporting | Central | Supporting |
 
-Central to the case Supporting Ten real cases across eight modules; six are heavy-civil infrastructure: tunnels, airports, rail and tram.
+Central to the case Supporting Ten real cases in modules 1 to 7; six are heavy-civil infrastructure: tunnels, airports, rail and tram.
 
 #### Semester project: Midtown Medical Office Building
 
@@ -206,7 +206,7 @@ Students identify, compound, assess, respond to and control its risks, then writ
 
 - **Lessons.** Narrated lessons tracked in the LMS; a Quick Check unlocks after each short clip.
 - **Contact.** Live online consults in place of class time.
-- **Cases.** A real project case in every lesson, as in the hybrid-flipped section.
+- **Cases.** The same ten real project cases as in the hybrid-flipped section.
 
 ## Courses taught
 
@@ -218,7 +218,7 @@ Civil Engineering
 
 Construction Management
 
-1. **CM 3400** Risk & Quality Management 2021–2024
+1. **CM 3400** Risk and Quality Management 2021–2024
 2. **CM 3910** Sustainable Residential Practices 2021–2024
 
 Architecture
@@ -228,19 +228,19 @@ Architecture
 3. **ARCH 1002 / 2003** Architecture Studios 2022–2024
 4. **ARCH 4014** Urban Lab 2022–2024
 
-### University of Technology Malaysia 2017–2018
+### Universiti Teknologi Malaysia 2017–2018
 
 1. **Postgraduate** Thesis supervision 2017–2018
 
-Kennesaw State University  University of Technology Malaysia Each bar runs from the first to the last year taught.
+Kennesaw State University  Universiti Teknologi Malaysia Each bar runs from the first to the last year taught.
 
 ## Student evaluations
 
 **4.8 out of 5** ENGR 3305, first semester Data Collection & Analysis in Engineering
 
-**Above 4.5 out of 5** Construction-management and architecture courses Consistently above the faculty average
+**Above 4.5 out of 5** CM 3400, CM 3910 and ARCH 1000 January 2021 to August 2022, consistently above the faculty average
 
-One symbol = one point on the five-point student-evaluation scale. Students rated ENGR 3305 4.8 out of 5 in its first semester. My construction-management and architecture courses consistently scored above the faculty average, above 4.5 out of 5.
+Each bar shows the score on the five-point student-evaluation scale. The striped end of the second bar stands for the range above 4.5.
 
 ## Games & tools
 
@@ -310,11 +310,11 @@ Build a six-part risk register for a medical office building and question an AI 
 
 [### Conitage](https://conitage.org/)
 
-Explore the history of construction across cultures.
+Illustrated ID cards on the history of construction across cultures. It opens to members soon.
 
 - Heritage
 
-[Visit Conitage](https://conitage.org/) [Details](https://arezoushafaghat.github.io/platforms.html#conitage)
+[Preview Conitage](https://conitage.org/) [Details](https://arezoushafaghat.github.io/platforms.html#conitage)
 
 [### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
@@ -345,7 +345,7 @@ AI tools I use in my courses, by teaching task
 | **Scite.ai, Elicit and Research Rabbit** Literature mapping and citation integrity |  |  |  |  | Research and citations: Literature mapping and citation integrity |  |
 | **Google Colab with AI, DataCamp AI and geospatial reasoning tools** Data and programming tutorials |  |  |  |  |  | Data and coding: Data and programming tutorials |
 
-Each dot is a use I name for that tool. Select a task to see the tools I use for it.
+Each mark shows a use I name for that tool. Select a task to see the tools I use for it.
 
 The A² Learning Studio’s tutors, simulations and games have served more than 500 students, and instructors can review more than 380 logged student–AI assignment sessions.
 
@@ -377,7 +377,7 @@ Each dot marks how far an initiative reached: student teams, one course, several
 1. Leadership Coaching Certificate, TalentSage, Georgia Tech 2025
 2. Online Course Facilitation Program, Kennesaw State University 2022
 3. Teaching Academy for Part-Time Faculty, CETL, Kennesaw State University 2022
-4. Online Course Development, University of Technology Malaysia / OpenLearning.com 2017
-5. Supervisory Self-Assessment (2016) and Supervisory Orientation (2015) courses, University of Technology Malaysia 2015–2016
+4. Online Course Development, Universiti Teknologi Malaysia / OpenLearning.com 2017
+5. Supervisory Self-Assessment (2016) and Supervisory Orientation (2015) courses, Universiti Teknologi Malaysia 2015–2016
 
-Kennesaw State University  University of Technology Malaysia  Georgia Tech Each dot marks the year listed for that program.
+Kennesaw State University  Universiti Teknologi Malaysia  Georgia Tech Each dot marks the year listed for that program.

@@ -17,6 +17,9 @@
   var cam = { yaw: meta.yaw, pitch: meta.pitch, zoom: home.zoom, x: home.x, y: home.y, z: home.z || 0 };
   var W = 0, H = 0, raf = 0, anim = null;
   var zoomOut = d.getElementById("zoom");
+  /* a finger neither scrolls to zoom nor double-clicks: the hint names what works there, as on the Pocket City pages */
+  var hint = d.getElementById("hint");
+  if (hint && matchMedia("(hover: none) and (pointer: coarse)").matches) hint.textContent = "Drag to move · Pinch to zoom";
 
   var ppu = function (c) { return Math.min(W / 302, H / 202) * c.zoom; };
   var uv = function (x, y, z) { return [K * (x * R[0] + y * R[1] + z * R[2]), K * (x * D[0] + y * D[1] + z * D[2])]; };

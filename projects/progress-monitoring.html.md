@@ -1,13 +1,13 @@
-# Progress monitoring for executives: a project illustration from Arezou Shafaghat’s research
+# Progress monitoring for executives: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-21.
+> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
 
-Interactive illustration of a building site, its site meeting and the head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring construction progress.
+Interactive illustration of a building site and its head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring progress.
 
 - Field: Construction management
 - Project: Progress monitoring for executives
 - Drawing: A frame going up, the site office and the head office
-- Papers shown: 3
+- Papers: 3
 - Years: 2012–2016
 - Citations: 44
 
@@ -55,7 +55,7 @@ Executives monitoring construction need clear, timely information from the site.
 
 ### Also in this project
 
-- [Executive Information Site Management System for Monitoring Project Performance: System Requirement Study](https://arezoushafaghat.github.io/publications.html#pub-86): OIDA International Journal of Sustainable Development, 2013 · Co-author · 20 citations
+- [Executive Information Site Management System for Monitoring Project Performance: System Requirement Study](https://arezoushafaghat.github.io/publications.html#pub-86): OIDA International Journal of Sustainable Development, 2012 · Co-author · 20 citations
 - [Information Technology (IT) Impacts to Contemporary Urban Construction and Development](https://arezoushafaghat.github.io/publications.html#pub-84): SEPKA-ISEED 2016 conference · Second author
 
 _The site and offices are illustrated for this website; they are not a project from the studies._
@@ -67,7 +67,7 @@ Each number marks a link in the chain from the site to the executives. Select on
 1. **Work in progress.** What executives need to follow: construction work progress on site. (Abd Majid et al. 2012)
 2. **The site meeting.** The most common method of monitoring construction progress among the respondents. (Abd Majid et al. 2012)
 3. **Ineffective communication.** Information has to travel from site to head office. Ineffective communication was a main problem executives faced in monitoring progress. (Abd Majid et al. 2012)
-4. **Site management system.** A 2013 study set the system requirements for an executive information site management system that monitors project performance. (Abd Majid et al. 2013)
+4. **Site management system.** A 2012 study set the system requirements for an executive information site management system that monitors project performance. (Abd Majid et al. 2012, OIDA journal)
 5. **Executive management.** The study’s readers: executive management, who use information systems to monitor progress. (Abd Majid et al. 2012)
 
 ### Method
@@ -76,7 +76,7 @@ Each number marks a link in the chain from the site to the executives. Select on
 
 **Analysis.** High Research Power (HRP) analysis and the Average Index method.
 
-_No figures are shown: the papers are not openly licensed or their licenses could not be confirmed._
+_The papers’ figures are not shown here._
 
 - [Read the paper](https://doi.org/10.1166/asl.2012.4096)
 - [In her publication list](https://arezoushafaghat.github.io/publications.html#pub-9)

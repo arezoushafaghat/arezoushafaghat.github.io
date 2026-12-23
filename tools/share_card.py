@@ -5,7 +5,7 @@
 import os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageChops, ImageOps
 DST = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOMAIN = "dr-shafaghat.com"          # unchanged from the current card
+DOMAIN = "arezoushafaghat.github.io"  # the address the site is served from
 INK, GREEN, INK2, COPPER, DEEP, IVORY = "#132f2c", "#126558", "#314945", "#8c4927", "#104d44", (250, 247, 240)
 F = "C:/Windows/Fonts/"
 georgia, georgia_i = ImageFont.truetype(F + "georgia.ttf", 98), ImageFont.truetype(F + "georgiai.ttf", 98)

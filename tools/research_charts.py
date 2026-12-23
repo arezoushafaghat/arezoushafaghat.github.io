@@ -4,7 +4,9 @@
 
 1. The funding timeline (between <!-- fundmap:start --> and <!-- fundmap:end -->) reads the rows of
    #fundtable: one bubble per project, its area in proportion to the amount, its line as long as the
-   project. Amounts that are not secured are outlined.
+   project. Amounts that are not funded are outlined. The height is kept in units (--h, and --n for
+   the number of programs) and each program carries its own place (data-y, data-h), so the page can
+   show one program alone.
 2. The Sustainable Development Goals chart (between <!-- goals:start --> and <!-- goals:end -->)
    reads the counts in GOALS: one dot per paper on the goal's spoke, and the same counts as a list.
 3. The map of citing funders (between <!-- citemap:start --> and <!-- citemap:end -->) reads CITING:
@@ -35,7 +37,7 @@ CITING = (
 )
 MAPBOX = (157, 1, 782, 433)   # the part of the 1000 x 437 map that is shown
 # Names long enough to stand on the chart; the rest are named when selected.
-SHORT = {"HIVER Buddy": "HIVER Buddy AI chatbot", "IREX Buddy": "IREX Buddy AI chatbot", "NSF ENGINE": "NSF Engines, first round",
+SHORT = {"HIVER": "HIVER virtual exchange", "Global Solutions": "IREX sustainability challenge", "NSF ENGINE": "NSF Engines, first round",
          "Sustainable Dam": "Sustainable Dam Value Index", "Application of Intra-Hour": "Solar forecasting", "Malaysian Green Highway": "Malaysian Green Highway Index",
          "GDOT": "GDOT pilot"}
 Y0, Y1, W, TOP = 2011, 2026, 1180, 30
@@ -79,7 +81,7 @@ def fundmap(page):
     data = rows(page)
     sums = {g: (nm, s) for kind, g, nm, s in [d for d in data if d[0] == "sum"]}
     y, body, grid_to = TOP, "", 0
-    for g, (nm, total) in sums.items():
+    for i, (g, (nm, total)) in enumerate(sums.items()):
         items = [d for d in data if d[0] == "row" and d[1] == g]
         items.sort(key=lambda d: (-d[8], d[6]))
         lanes = []
@@ -94,7 +96,12 @@ def fundmap(page):
                 lanes.append(lane)
             lane["items"].append((d, a, b, r))
             lane["r"] = max(lane["r"], r)
-        body += f'<text class="fm__prog" x="0" y="{n(y + 17)}">{html.escape(nm)}<tspan class="fm__sum" dx="12">{total}</tspan></text>'
+        # on a phone the amount moves to a line of its own, with the years it covers, and the rows below make room (research.css)
+        paid = [d for d in items if not d[9]]        # proposals are drawn, but they are not in the amount
+        when = f"{min(d[6] for d in paid)}\u2013{max(d[7] for d in paid)}"
+        y_, at = y, len(body)
+        body += (f'<g class="fm__grp" style="--i:{i}" data-group="{g}" data-y="{n(y)}" data-h="@"><text class="fm__prog" x="0" y="{n(y + 17)}">{html.escape(nm)} <tspan class="fm__sum" dx="8">{total}</tspan></text>'
+                 f'<text class="fm__prog fm__line" x="0" y="{n(y + 37)}"><tspan class="fm__sum">{total}, {when}</tspan></text><g class="fm__rows">')
         y += 33
         for lane in lanes:
             h = max(21, lane["r"] * 2 + 5)
@@ -105,22 +112,33 @@ def fundmap(page):
                 x1 = max(x1, x0)
                 money = f"${amount:,}"
                 label = next((v for k, v in SHORT.items() if title.startswith(k)), "")
+                short = short_money(amount)
+                inside, under = r > 30, 22 < r <= 30   # where the amount stands; after the name of the small ones
                 s = f'<rect class="fm__hit" x="{n(x0 - max(r, 10))}" y="{n(cy - max(r, 10.5))}" width="{n(x1 - x0 + max(r, 10) + 8)}" height="{n(max(r, 10.5) * 2)}"/>'
                 s += f'<path class="fm__span" d="M{n(x0)} {n(cy)}H{n(x1)}"/><circle class="fm__end" cx="{n(x1)}" cy="{n(cy)}" r="3"/><circle class="fm__dot" cx="{n(x0)}" cy="{n(cy)}" r="{n(r)}"/>'
-                if r > 23:
-                    s += f'<text class="fm__amt"{"" if r > 30 else ' style="font-size:12.5px"'} x="{n(x0)}" y="{n(cy + 4.5)}" text-anchor="middle">{short_money(amount)}</text>'
+                if inside:
+                    s += f'<text class="fm__amt" x="{n(x0)}" y="{n(cy + 5)}" text-anchor="middle">{short}</text> '
                 if label:
                     late = x0 > W - 160   # no room to the right: the name goes before the circle
                     where = f'x="{n(x0 - r - 8)}" y="{n(cy + 4.5)}" text-anchor="end"' if late else f'x="{n(x0 + r + 7)}" y="{n(cy - 7)}"'
-                    s += f'<text class="fm__name" {where}>{html.escape(label)}{"" if r > 23 else " " + short_money(amount)}</text>'
+                    s += f'<text class="fm__name" {where}>{html.escape(label)}{"" if inside or under else " " + short}</text>'
+                if under:
+                    s += f' <text class="fm__name fm__name--amt" x="{n(x0 + r + 7)}" y="{n(cy + 19)}">{short}</text>'
+                # The link's name starts with the words seen on the chart, so it can be called by them.
+                seen = " ".join(q for q in (short if inside else "", label, "" if inside or not label else short) if q)
+                full = title.rstrip(".")
+                name = f"{seen}{'. ' if title == label else ': ' + full + '. ' if seen else full + '. '}{who}, {when}"
+                if not seen or amount % (10_000 if amount >= 1e6 else 1000):
+                    name += f", {money}"
                 body += (f'<a class="fm{" fm--open" if open_ else ""}" href="#{rid}" data-group="{g}" data-id="{rid}" '
-                         f'aria-label="{html.escape(title, quote=True)}. {html.escape(who, quote=True)}, {when}, {money}">{s}</a>')
+                         f'aria-label="{html.escape(name, quote=True)}">{s}</a>')
             y += h
         y += 15
+        body = body[:at] + body[at:].replace('data-h="@"', f'data-h="{n(y - y_)}"') + "</g></g>"
     H = y + 4
-    axis = "".join(f'<path d="M{n(k * YW)} {TOP - 6}V{n(H)}"/>' for k in range(Y1 - Y0 + 2))
+    axis = "".join(f'<path d="M{n(k * YW)} {TOP - 6}V{n(H + 22 * len(sums))}"/>' for k in range(Y1 - Y0 + 2))
     years = "".join(f'<text x="{n((k + .5) * YW)}" y="15" text-anchor="middle">{Y0 + k}</text>' for k in range(Y1 - Y0 + 1))
-    return (f'<svg class="fundmap__svg" viewBox="-2 0 {W + 4} {n(H)}" role="group" aria-label="Funded projects by year and amount" data-roving>'
+    return (f'<svg class="fundmap__svg" style="--h:{n(H)};--n:{len(sums)}" viewBox="-2 0 {W + 4} {n(H)}" preserveAspectRatio="xMinYMin" role="group" aria-label="Funded projects by year and amount" tabindex="-1" data-roving>'
             f'<g class="fm__grid" aria-hidden="true">{axis}</g><g class="fm__years" aria-hidden="true">{years}</g>{body}</svg>')
 
 
@@ -145,7 +163,7 @@ def goals():
         s += "".join(f'<circle cx="{n(C + q * math.cos(a))}" cy="{n(C + q * math.sin(a))}" r="{n(rr)}"/>' for q, rr in rings[:k])
         s += f'<text x="{n(C + (R0 - 19) * math.cos(a))}" y="{n(C + (R0 - 19) * math.sin(a) + 5.5)}" text-anchor="middle">{g}</text>'
         spokes += f'<g class="gw{"" if k else " gw--none"}{" is-on" if g == 11 else ""}" data-goal="{g}">{s}</g>'
-    items = "".join(f'<li><button type="button" data-goal="{g}" aria-pressed="{"true" if g == 11 else "false"}"><b>{g}</b><span>{nm}</span><i>{k} paper{"" if k == 1 else "s"}</i></button></li>' for g, nm, k in GOALS)
+    items = "".join(f'<li><button type="button" data-goal="{g}" aria-pressed="{"true" if g == 11 else "false"}"><b>{g}</b> <span>{nm}</span> <i>{k} paper{"" if k == 1 else "s"}</i></button></li>' for g, nm, k in GOALS)
     # crop to the shell: the short spokes need less room
     ang = [math.radians(q * 360 / 17 - 90) for q in range(17)]
     ext = [rings[k - 1][0] + 14 if k else R0 for _, k in order]
@@ -155,7 +173,7 @@ def goals():
     VB = f"{n(x0)} {n(y0)} {n(x1 - x0)} {n(y1 - y0)}"
     mid = f"--cx:{n((C - x0) / (x1 - x0) * 100)}%;--cy:{n((C - y0) / (y1 - y0) * 100)}%"
     return (f'<div class="goals"><div class="goals__wheel" style="{mid}"><svg viewBox="{VB}" aria-hidden="true" focusable="false">{spokes}</svg>'
-            f'<p class="goals__pick" role="status"><b>19</b><span>papers toward Goal 11</span></p></div><ol class="goals__list" aria-label="Papers toward each goal">{items}</ol></div>')
+            f'<p class="goals__pick" role="status"><b>19</b> <span>papers toward Goal 11</span></p></div><ol class="goals__list" aria-label="Papers toward each goal">{items}</ol></div>')
 
 
 def equal_earth(lon, lat):
@@ -184,17 +202,17 @@ def citemap():
         x, y = equal_earth(lon, lat)
         size = f";--k:{math.sqrt(count / top):.3f}" if count else ""
         num = f"{count}+" if count else ""
-        marks.append(f'<span class="cm cm--{side}{"" if count else " cm--open"}" data-f="{key}" style="--x:{(x - x0) / w * 100:.2f}%;--y:{(y - y0) / h * 100:.2f}%{size}"><b>{num}</b><i>{label}</i></span>')
+        marks.append(f'<span class="cm cm--{side}{"" if count else " cm--open"}" data-f="{key}" style="--x:{(x - x0) / w * 100:.2f}%;--y:{(y - y0) / h * 100:.2f}%{size}"><b>{num}</b>{" " if num else ""}<i>{label}</i></span>')
         on = ' aria-pressed="false"'
         if count:
-            big.append(f'<li><button type="button" data-f="{key}"{on}><b class="cl__n">{num}</b><span class="cl__t"><strong>{name}</strong> <span class="cl__w">{what}</span><span class="cl__dots" aria-hidden="true">{"<i></i>" * count}</span></span></button></li>')
+            big.append(f'<li><button type="button" data-f="{key}"{on}><b class="cl__n">{num}</b> <span class="cl__t"><strong>{name}</strong> <span class="cl__w">{what}</span><span class="cl__dots" aria-hidden="true">{"<i></i>" * count}</span></span></button></li>')
         elif what and len(what) > 20:
             big.append(f'<li><button type="button" data-f="{key}"{on}><b class="cl__o" aria-hidden="true"></b><span class="cl__t"><strong>{name}</strong> <span class="cl__w">{what}</span></span></button></li>')
         else:
             small.append(f'<li><button type="button" data-f="{key}"{on}><b class="cl__o" aria-hidden="true"></b><span class="cl__t"><strong>{name}</strong>{f" <span class=cl__w>{what}</span>" if what else ""}</span></button></li>'.replace("class=cl__w", 'class="cl__w"'))
     return ('<div class="cmap"><div class="cmap__left"><div class="cmap__map" aria-hidden="true">'
-            f'<img src="images/research/world-dots.svg" alt="" width="{w}" height="{h}" loading="lazy" decoding="async">{"".join(marks)}</div>'
-            '<p class="cmap__key"><span><i class="k-full"></i>The larger the circle, the more projects or studies</span><span><i class="k-dot"></i>One project or study</span><span><i class="k-open"></i>Number not listed</span></p></div>'
+            f'<img src="images/research/world-dots.svg" alt="" width="{w}" height="{h}" loading="lazy" decoding="async">{" ".join(marks)}</div>'
+            '<p class="cmap__key"><span><i class="k-full"></i>The larger the circle, the more projects or studies</span> <span><i class="k-dot"></i>One project or study</span> <span><i class="k-open"></i>Number not listed</span></p></div>'
             f'<ul class="cmap__list" role="list">{"".join(big)}<li class="cl__more"><p>Studies supported by agencies in four more countries</p><ul role="list">{"".join(small)}</ul></li></ul></div>')
 
 

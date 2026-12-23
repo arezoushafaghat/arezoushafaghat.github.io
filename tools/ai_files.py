@@ -106,6 +106,10 @@ def page_md(rel):
         b.replace_with(re.sub(r'\s+', ' ', f'{num.get_text(strip=True)} {text}' if num else text))
     for el in main.select('.cmap__key'):           # its key explains marks that a text copy does not have
         el.decompose()
+    for el in main.select('.scene-name'):          # the label of the home scenes, which change by themselves
+        el.decompose()
+    for el in main.select('.papers__m'):           # Fields of work: the journal stands on its own line under the title
+        el.insert_before(' · ')
     for el in main.select('td.cmx__m, th.cmx__mh'):   # Teaching case matrix: phone-only summary of the same dots
         el.decompose()
     for el in main.find_all(['script', 'style', 'svg', 'noscript', 'template', 'button', 'select', 'input', 'textarea', 'form', 'dialog', 'canvas', 'nav']):

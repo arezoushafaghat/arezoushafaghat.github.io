@@ -6,7 +6,7 @@
 /* ---- Page frame ---- */
 .p-inventions .phead__in { max-width: none; padding-inline: var(--edge); }
 .p-inventions .phead__fig { max-width: none; padding: 1.8rem var(--edge) 1.6rem; }
-.iglance { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--hair); border-radius: var(--curve); background: var(--paper); overflow: hidden; }
+.iglance { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1fr); border: 1px solid var(--hair); border-radius: var(--curve); background: var(--paper); overflow: hidden; }
 .iglance li { margin: 0; border-left: 1px solid var(--hair); }
 .iglance li:first-child { border-left: 0; }
 .iglance a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .2rem .95rem; height: 100%; padding: 1.05rem 1.2rem; color: var(--ink); text-decoration: none; transition: background-color .2s; }
@@ -26,6 +26,11 @@
 .p-inventions .ibar a:hover { color: var(--blue-deep); }
 .p-inventions .ibar a[aria-current="true"] { color: var(--blue-deep); border-bottom-color: var(--copper); font-weight: 600; }
 .p-inventions .ibar a:focus-visible { outline: 2px solid var(--copper); outline-offset: -4px; border-radius: .5rem; }
+/* a low window, or a page zoomed far in: one sticky bar is enough */
+@media (max-height: 30em) {
+  .p-inventions .ibar { position: static; }
+  .p-inventions :is(h2, .ist__rail, .inv, .mcard, .iteam) { scroll-margin-block: 0; }
+}
 
 .iband__in { padding: clamp(2.8rem, 5vw, 4.6rem) var(--edge); }
 .iband--ivory { background: var(--ivory); border-bottom: 1px solid var(--hair); }
@@ -56,7 +61,7 @@
 .ist__fig { margin: 0; min-width: 0; }
 .ist__stage { position: relative; border-radius: calc(var(--curve) + 5px); overflow: hidden; background: radial-gradient(ellipse 70% 62% at 50% 46%, #2b6d5e, #17493f 62%, #123f37); }
 .istreet { display: block; width: 100%; height: auto; }
-.ist figcaption { margin-top: .75rem; font-size: .84rem; line-height: 1.45; color: var(--on-deep-2); }
+.ist figcaption { max-width: var(--measure); margin-top: .75rem; font-size: .84rem; line-height: 1.45; color: var(--on-deep-2); }
 
 /* what waits until an idea is opened */
 .istreet :is(.zh, .zx, .s-cloud, .s-rep, .cn, .cc, .ch, .cb, .cw, .p-old, .p-block, .t-sig, .j-fill, .j-flow) { opacity: 0; visibility: hidden; }
@@ -110,7 +115,7 @@
 .inv__l .glyph { flex: none; width: .82rem; height: .82rem; }
 
 .ist__table { margin-top: 1.4rem; border-top: 1px solid var(--edge-deep); }
-.ist__table > summary { display: inline-flex; align-items: center; min-height: 3.1rem; cursor: pointer; font: 600 .97rem/1.3 var(--f); color: #fff; }
+.ist__table > summary { display: list-item; list-style: revert; width: fit-content; padding: .95rem 0; cursor: pointer; font: 600 .97rem/1.3 var(--f); color: #fff; }
 .ist__table > summary:hover { text-decoration: underline; text-underline-offset: .25em; }
 .ist__table .table-wrap { margin: .3rem 0 0; padding: clamp(.9rem, 2vw, 1.5rem); border-radius: var(--curve); background: var(--sheet); color: var(--ink); }
 
@@ -238,6 +243,10 @@
 .is-run:is(:not([data-inv]), [data-inv="dronography"]) .s-fly .rot, .is-run:is(:not([data-inv]), [data-inv="fluid-injector"]) .j-dr .rot, .is-run[data-inv="flying-station"][data-s="2"] .t-dr .rot { animation: rotor .22s linear infinite; }
 @keyframes rotor { 50% { transform: scaleX(.2); } }
 
+/* at rest or on pause (assets/inventions.js): what travels holds its place, what arrives once is complete */
+.is-still .istreet * { animation-play-state: paused !important; }
+.is-still .istreet :is(.zp, .cn path, .p-lamp, .s-cloud path, .s-lv, .t-sig) { animation: none !important; }
+
 /* ---- Medals ---- */
 .iband--ivory [hidden] { display: none !important; }
 .mwall { --mw: 2.75rem; position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.6rem 1.1rem; margin: clamp(1.8rem, 3.4vw, 2.8rem) 0 0; touch-action: pan-y; }
@@ -247,11 +256,11 @@
 .myear li { margin: 0 0 .4rem; }
 .mbtn { position: relative; transform-origin: 50% 0; display: flex; align-items: flex-start; min-width: 2.75rem; min-height: 8.6rem; padding: 0 .3rem .3rem; border: 0; border-radius: 0 0 1rem 1rem; background: none; cursor: pointer; transition: opacity .35s, transform .5s var(--ease-out), background-color .25s; }
 .mbtn::before { content: ""; position: absolute; left: .2rem; right: .2rem; top: -7px; height: 7px; border-radius: 3px; background: var(--copper); opacity: 0; transition: opacity .2s; }
-.mbtn:hover { background: #ffffffb3; }
+.mbtn:enabled:hover { background: #ffffffb3; }
 .mbtn[aria-pressed="true"] { background: #fff; box-shadow: 0 10px 26px -12px #5b43213d; }
 .mbtn[aria-pressed="true"]::before { opacity: 1; }
 .mbtn:focus-visible { outline: 3px solid var(--copper); outline-offset: 1px; }
-.mbtn.is-off { opacity: .17; transform: scale(.86); }
+.mbtn:disabled { opacity: .17; transform: scale(.86); cursor: default; }
 .mdl { display: block; width: var(--mw); transform-origin: 50% 0; transform: rotate(var(--r, 0deg)); }
 .mdl + .mdl { margin-left: calc(var(--mw) * -.34); }
 .mdl svg, .mbig svg { display: block; width: 100%; height: auto; overflow: visible; }
@@ -272,7 +281,7 @@
 .mc-special { background: linear-gradient(135deg, #5c9b86, #104d44 75%); }
 
 .mrow { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 1.4rem clamp(1.4rem, 3vw, 3rem); align-items: center; margin-top: 1.2rem; }
-.mcard { position: relative; display: grid; grid-template-columns: 13rem minmax(0, 1fr); min-height: 19rem; border-radius: calc(var(--curve) + 5px); background: var(--sheet); box-shadow: 0 22px 50px -30px #5b432170, 0 0 0 1px #e6dcc6; overflow: hidden; }
+.mcard { position: relative; display: grid; grid-template-columns: 13rem minmax(0, 1fr); min-height: 19rem; border-radius: calc(var(--curve) + 5px); background: var(--sheet); box-shadow: 0 22px 50px -30px #5b432170, 0 0 0 1px #e6dcc6; overflow: hidden; scroll-margin: 3.1rem 0 1rem; }
 .mbig { position: relative; overflow: hidden; background: radial-gradient(circle at 50% 66%, #f8efd9, #efe3c8 75%); perspective: 700px; }
 .mbig span { position: absolute; left: 50%; top: -1.6rem; width: 7.4rem; margin-left: -3.7rem; transform-origin: 50% 0; transform: rotate(var(--r, 0deg)); }
 .mbig span.is-new { animation: hang 1.6s cubic-bezier(.3, .8, .3, 1) both; }
@@ -306,7 +315,7 @@
 .mpin::before { content: ""; position: absolute; width: .8rem; height: .8rem; margin: -.4rem; border-radius: 50%; background: var(--r1); border: 2px solid #fff; }
 
 .mlist { margin-top: 1.5rem; }
-.mlist > summary { display: inline-flex; align-items: center; min-height: 2.9rem; cursor: pointer; font: 600 .97rem/1.3 var(--f); color: var(--blue-deep); }
+.mlist > summary { display: list-item; list-style: revert; width: fit-content; padding: .85rem 0; cursor: pointer; font: 600 .97rem/1.3 var(--f); color: var(--blue-deep); }
 .mlist > summary:hover { text-decoration: underline; text-underline-offset: .25em; }
 .mlist > summary:focus-visible { outline: 3px solid var(--copper); outline-offset: 2px; }
 .mlist ul { list-style: none; margin: .3rem 0 0; padding: 0; columns: 2; column-gap: clamp(1.6rem, 4vw, 4rem); }
@@ -411,11 +420,39 @@ li[data-r="b"] i { background: #e0a63c; }
   .mpin button { font-size: .86rem; padding-right: .7rem; }
   .mlist li { grid-template-columns: 4.6rem minmax(0, 1fr); }
 }
+/* Windows high contrast: what speaks only through its background gets a system color */
+@media (forced-colors: active) {
+  .p-inventions .ibar a { border-bottom-color: Canvas; }
+  .p-inventions .ibar a[aria-current="true"] { border-bottom-color: Highlight; }
+  .ist__rail a[aria-current="true"]:not(:focus-visible) { outline: 2px solid Highlight; outline-offset: -3px; }
+  .ify a { outline: 1px solid CanvasText; }
+  .ipath li::before { background: CanvasText !important; }
+  .iteam__r i { forced-color-adjust: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   .p-inventions .ist *, .p-inventions .iband * { animation: none !important; transition: none !important; }
 }
+/* on paper: the whole street, all six ideas with every step, the table of filings and the list of medals */
 @media print {
   .ist { background: none; color: #000; }
-  .ist :is(h2, h3, p, b, dt, dd, span, li, summary) { color: #000 !important; }
-  .ist__ui, .mwall, .mrow, .ist__rail { display: none !important; }
+  .ist :is(h2, h3, p, b, dt, dd, span, li, summary, figcaption) { color: #000 !important; }
+  .p-inventions :is(.leads, .ibar), .ist__ui, .ist__rail, .ist__intro, .inv__s :is(.stp, .bar), .mwall, .mbar, .mrow { display: none !important; }
+  .is-on .ist__body { display: block; }
+  .is-on .ist__fig { display: block; max-width: 34rem; margin: 0 auto; break-inside: avoid; }
+  .ist.is-on .ist__stage { position: static; aspect-ratio: auto; box-shadow: none; }
+  .is-on .istreet { position: static; transform: none !important; }
+  .is-on[data-inv] .ipin { opacity: 1; visibility: visible; }
+  .ipin .ipin__b { transform: none; }
+  .ist .inv[hidden] { display: block !important; }
+  .is-on .inv { margin-top: 1.8rem; break-inside: avoid; animation: none; }
+  .is-on .inv__s li > b { display: inline; }
+  .is-on .inv__s li > span, .is-on .inv__s li.is-on > span { display: inline; height: auto; margin: 0; padding: 0; opacity: 1; visibility: visible; }
+  .inv .ico { fill: currentColor; }
+  .inv h3 i { margin-top: 0; }
+  .inv h3 i, .iteam__r i, .ipath li::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .ipath.is-wait li::before { transform: none; }
+  .ist__table > summary, .mlist > summary { list-style: none; break-after: avoid; }
+  :is(.ist__table, .mlist)::details-content { content-visibility: visible; }
+  .iband h2, .ipath__h { break-after: avoid; }
+  .ipath, .mlist li, .ist__table tr { break-inside: avoid; }
 }
