@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Inventions
 
@@ -150,10 +150,10 @@ All 14 entries as a list
 - May 2016 International Gold Medals (2 categories), 27th International Invention & Innovation Exhibition (ITEX 2016)
 - Feb 2016 International Silver Medals (2 categories), Malaysia Technology Expo (MTE 2016)
 - Nov 2015 Gold Medals (4 categories), Seoul International Invention Fair (SIIF 2015)
-- Oct 2015 Bronze Medal, 16th Industrial Art and Technology Exhibition (INATEX 2014)
 - May 2015 International Gold Medal, 26th International Invention & Innovation Exhibition (ITEX 2015)
 - Nov 2014 National Gold Medals (2 categories), 9th Malaysian Road Conference (MRC 2014)
 - Oct 2014 Gold Medal and Jury Award, 16th Industrial Art and Technology Exhibition (INATEX 2014)
+- Oct 2014 Bronze Medal, 16th Industrial Art and Technology Exhibition (INATEX 2014)
 - Oct 2013 Gold Medal and Best Innovation Award, 15th Industrial Art and Technology Exhibition (INATEX 2013)
 
 ## Invention community

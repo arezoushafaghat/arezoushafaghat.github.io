@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/projects.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Project portfolio
 
@@ -75,7 +75,7 @@ With Dr. Ali Keyvanfar, I studied ten Atlanta playgrounds with the Inclusive Urb
 
 Study notes
 
-Preliminary findings were presented at Emory University in 2024. The study uses anonymous site labels and reports no individual scores on the map.
+The study was presented at Emory University in spring 2024. The map shows where the playgrounds are and gives no scores.
 
 [Read the study overview](https://arezoushafaghat.github.io/atlanta-playgrounds.html#study)
 

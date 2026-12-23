@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # From material *to planet*
 
@@ -54,7 +54,7 @@ I study how comfortable and satisfied people are in energy-efficient offices, ho
 
 Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html) [Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html) [Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html) [Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
 
-21 papers at this scale one symbol = one paper
+20 papers at this scale one symbol = one paper
 
 Credentials
 :   LEED AP Operations + Maintenance (2026) and LEED Green Associate (2024), U.S. Green Building Council; Sustainability Excellence Associate (2025), Green Business Certification Inc. (GBCI)

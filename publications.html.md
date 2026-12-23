@@ -1,8 +1,8 @@
-> Markdown copy of https://arezoushafaghat.github.io/publications.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/publications.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Publications
 
-The bibliography lists the 94 journal articles and conference papers in my CV, plus a monograph and a thesis. I am first, second or corresponding author on 57 of the 94. Sort by citation count to see the most-cited papers first. Counts come from Google Scholar, December 2026. The 8 manuscripts under review appear separately.
+The bibliography lists the 93 journal articles and conference papers in my CV, plus a monograph and a thesis. I am first, second or corresponding author on 57 of the 93. Sort by citation count to see the most-cited papers first. Counts come from Google Scholar, December 2026. The 8 manuscripts under review appear separately.
 
 ## How the papers connect
 
@@ -10,18 +10,18 @@ Select a research field, a theme, a scale or a band, and the list of papers belo
 
 Show these numbers as tables
 
-Papers by research theme and scale of study, for the 94 papers in my CV
+Papers by research theme and scale of study, for the 93 papers in my CV
 
 | Theme | Material | Component | Building | Neighborhood | Infrastructure | Methods and other | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Digital & data centers | 0 | 1 | 7 | 1 | 7 | 1 | 17 |
 | Decision analysis | 0 | 0 | 0 | 13 | 0 | 3 | 16 |
 | Behavior & adoption | 0 | 0 | 7 | 11 | 0 | 0 | 18 |
-| Sustainability & ESG | 0 | 0 | 4 | 7 | 3 | 0 | 14 |
+| Sustainability & ESG | 0 | 0 | 3 | 7 | 3 | 0 | 13 |
 | Innovation & transfer | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
 | Materials & processes | 11 | 0 | 0 | 0 | 0 | 6 | 17 |
 | Conference papers | 0 | 1 | 3 | 3 | 2 | 1 | 10 |
-| Total | 11 | 2 | 21 | 35 | 12 | 13 | 94 |
+| Total | 11 | 2 | 20 | 35 | 12 | 13 | 93 |
 
 Papers in each research field, as the [Project portfolio](https://arezoushafaghat.github.io/projects.html) groups them. A paper can belong to more than one field, and the counts by theme and scale cover the papers in my CV.
 
@@ -30,7 +30,7 @@ Papers in each research field, as the [Project portfolio](https://arezoushafagha
 | Construction business administration | 8 | Digital & data centers 5, Innovation & transfer 2, Sustainability & ESG 1 | Infrastructure 5, Methods and other 2, Building 1 |
 | Urban architecture (design and planning) | 36 | Decision analysis 13, Behavior & adoption 11, Sustainability & ESG 7, Conference papers 4, Digital & data centers 1 | Neighborhood 35, Infrastructure 1 |
 | Accessibility research | 2 | Decision analysis 2 | Neighborhood 2 |
-| Building architecture | 16 | Behavior & adoption 8, Sustainability & ESG 3, Conference papers 3, Digital & data centers 2 | Building 13, Component 2, Neighborhood 1 |
+| Building architecture | 15 | Behavior & adoption 8, Conference papers 3, Digital & data centers 2, Sustainability & ESG 2 | Building 12, Component 2, Neighborhood 1 |
 | Construction management | 17 | Digital & data centers 12, Sustainability & ESG 2, Conference papers 2, Materials & processes 1 | Building 9, Infrastructure 5, Neighborhood 2, Material 1 |
 
 Visual publication index
@@ -51,7 +51,7 @@ Each symbol links to its paper’s entry in the publication list. In the field, 
 
 **18** Behavior & adoption
 
-**14** Sustainability & ESG
+**13** Sustainability & ESG
 
 **2** Innovation & transfer
 
@@ -64,7 +64,7 @@ Author role
 
 Order Year
 
-Showing 96 of 96 publications
+Showing 95 of 95 publications
 
 ## AI-Era Digital Transformation, Emerging Technologies, and Operation Performance
 
@@ -140,8 +140,7 @@ Showing 96 of 96 publications
 10. 2015 S Taslim, DM Parapari, A Shafaghat, 2015, Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry Cities, Jurnal Teknologi, 74(4), 119–124. [doi:10.11113/jt.v74.4619](https://doi.org/10.11113/jt.v74.4619) Published by UTM Press. Corresponding author Q3 Cited by 76
 11. 2015 Atefeh Mohammadpour, Mohammad Mottahedi, Shideh Shams Amiri, Somayeh Asadi, David Riley, Arezou Shafaghat, 2015, Parametric Analysis of Building Elements on Building Energy Use, Jurnal Teknologi, 74(4), 79–83. [doi:10.11113/jt.v74.4613](https://doi.org/10.11113/jt.v74.4613) Published by UTM Press. Co-author Q3 Cited by 15 [Project · Building form and energy](https://arezoushafaghat.github.io/projects.html#site-building-form-energy)
 12. 2015 Parapari, D.M., Taslim, S., Shafaghat, A., 2015, Feasibility Assessment of the Implementation of Solar and Wind Energy Technologies in the Current Context of Iran. Case Study: Kerman, Jurnal Teknologi, 74(4), 177–181. [doi:10.11113/jt.v74.4626](https://doi.org/10.11113/jt.v74.4626) Published by UTM Press. Co-author Cited by 1
-13. 2012 Mohd Hamdan Ahmad, T. A. Malik, H. Lamit, A. Keyvanfar, A. Shafaghat, 2012, A Social Sustainable Assessment Model for Mosque Development in Malaysia, OIDA International Journal of Sustainable Development, 4(9), 29–34. Co-author Q4 Cited by 10
-14. 2012 M. Z. Abd. Majid, H. Lamit, A. Keyvanfar, Arezou Shafaghat, 2012, A Proposal for Prototype Package of Green Affordable Home: Using Fast Track Wall System, OIDA International Journal of Sustainable Development, 3(12), 107–116. Co-author Q4
+13. 2012 M. Z. Abd. Majid, H. Lamit, A. Keyvanfar, Arezou Shafaghat, 2012, A Proposal for Prototype Package of Green Affordable Home: Using Fast Track Wall System, OIDA International Journal of Sustainable Development, 3(12), 107–116. Co-author Q4
 
 ## Innovation Commercialization, University–Industry Collaboration, and Technology Transfer
 
@@ -183,7 +182,7 @@ Showing 96 of 96 publications
 
 ## A monograph and a thesis
 
-These two items appear on my Google Scholar profile. They are not counted with the 94 papers.
+These two items appear on my Google Scholar profile. They are not counted with the 93 papers.
 
 1. 2014 Talaiekhozan, A., Keyvanfar, A., Andalib, R., Shafaghat, A., Abd Majid, M.Z., et al., 2014, A Novel Taxonomy on Self-Healing Concrete Research Development, CMRG internal monograph, Universiti Teknologi Malaysia. Co-author
 2. 2009 Shafaghat, A., 2009, Transit-Oriented Development and Urban Placemaking at LRT Stations in the City of Kuala Lumpur, M.Sc. thesis in Urban Design, Universiti Teknologi Malaysia. First author

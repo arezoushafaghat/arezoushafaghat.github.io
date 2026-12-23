@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Research program
 
@@ -14,7 +14,7 @@ How do performance measurement and management shape investment and operating dec
 
 I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
 
-I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 94 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
+I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 93 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
 
 Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review. My earlier work covers [comfort and façades in buildings](https://arezoushafaghat.github.io/fields.html#architecture), [walkable streets](https://arezoushafaghat.github.io/fields.html#urban-planning), and [concrete, construction cost and site safety](https://arezoushafaghat.github.io/fields.html#construction).
 
@@ -399,7 +399,7 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 2
 
-6
+5
 
 6
 
@@ -429,7 +429,7 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 5
 
-My 94 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to see its paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
+My 93 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to see its paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
 
 - ### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
 
@@ -448,7 +448,7 @@ My 94 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbe
   How people adopt, choose and live with technology: user satisfaction, travel behavior, walkability.
 - ### [Sustainability Strategy, ESG, and Corporate Responsibility](https://arezoushafaghat.github.io/publications.html#theme-D)
 
-  **14**
+  **13**
 
   Sustainability assessment, ESG and responsibility in buildings, streets and neighborhoods.
 - ### [Innovation Commercialization, University–Industry Collaboration, and Technology Transfer](https://arezoushafaghat.github.io/publications.html#theme-E)

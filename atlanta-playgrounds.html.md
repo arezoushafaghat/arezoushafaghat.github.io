@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Ten Atlanta playgrounds
 
@@ -10,13 +10,13 @@ How well do playgrounds serve children on the autism spectrum? From 2023 to 2025
 
 The IUPD Playground Analyst is an AI service we built to evaluate playgrounds for children on the autism spectrum. IUPD stands for Inclusive Urban Plaza Design, the [assessment tool my co-authors and I published in 2023](https://arezoushafaghat.github.io/publications.html#pub-203). A user uploads photographs of a playground; the analyst runs an assessment focused on autism, gives the playground an IUPD score and returns a report with recommendations.
 
-The analysis compares the playgrounds on criteria such as sensory-friendly equipment, quiet zones, safety and security, visual supports, a predictable layout and inclusive play equipment, with dot plots, radar charts, a correlation matrix and a similarity network.
+The criteria include sensory-friendly equipment, quiet zones, safety and security, visual supports, a predictable layout and inclusive play equipment.
 
-I presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so this page shows where the study took place, not how each playground scored. It is one of my [case-study places](https://arezoushafaghat.github.io/projects.html#places).
+I presented the study at Emory University in spring 2024. Our overall view: playgrounds are not yet designed with diversity in mind, and they need improvement. This page shows where the study took place and gives no playground a score. It is one of my [case-study places](https://arezoushafaghat.github.io/projects.html#places).
 
 ## The playgrounds
 
-Choose a playground to rotate the model, zoom in, change seasons or read the field notes. The models illustrate the sites. They don’t show individual study scores.
+Choose a playground to rotate the model, zoom in, change seasons or read the field notes. The models illustrate the sites. They don’t rate the playgrounds.
 
 Centennial Olympic Park
 

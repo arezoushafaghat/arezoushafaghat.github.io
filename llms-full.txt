@@ -1,11 +1,11 @@
 # Arezou Shafaghat, Ph.D.: all pages
 
-> Every page of https://arezoushafaghat.github.io/ as Markdown, joined. Updated 2026-12-22.
+> Every page of https://arezoushafaghat.github.io/ as Markdown, joined. Updated 2026-12-23.
 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 [![Portrait of Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
 **Research Scientist** Kennesaw State University](https://arezoushafaghat.github.io/about.html#profile)
@@ -25,7 +25,7 @@ Trained in architecture, planning and business, I study sustainability at every
 
 [In brief](https://arezoushafaghat.github.io/#brief)
 
-[**94** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+[**93** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
 
 Research and teaching
 
@@ -116,7 +116,7 @@ Ph.D. in Planning · Executive MBA, Management of Technology · M.Sc. in Urban D
 
 View the figures in symbols
 
-**94** journal and conference papers one symbol = 10 papers
+**93** journal and conference papers one symbol = 10 papers
 
 **3,000+** citations one symbol = 100 citations
 
@@ -124,7 +124,7 @@ View the figures in symbols
 
 **≈ $4.4M** in grants I worked on, as PI, co-PI, partner or researcher one symbol = $250,000
 
-h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV and the [publication list](https://arezoushafaghat.github.io/publications.html) name the same 94 papers. Record as of December 2026.
+h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV and the [publication list](https://arezoushafaghat.github.io/publications.html) name the same 93 papers. Record as of December 2026.
 
 Keywords
 
@@ -188,7 +188,7 @@ For research collaborations, editorial inquiries or speaking invitations, email 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # About
 
@@ -421,7 +421,7 @@ Kennesaw State University · 2024–2025
 
 Responsibilities
 
-- Taught ENGR 3305 Data Collection & Analysis in Engineering with Python, R, Excel and real-world cases; 4.8 / 5 in the first semester
+- Taught ENGR 3305 Data Collection & Analysis in Engineering with Python, R, Excel and real-world cases; student evaluations of 3.8 out of 4 (faculty average 3.5)
 
 ### Limited-Term Assistant Professor, College of Architecture & Construction Management
 
@@ -638,7 +638,7 @@ Each bar runs from the year I joined to today.
 
 1. Partner and leading facilitator for Kennesaw State on two U.S. Department of State virtual-exchange awards on leadership and entrepreneurship, HIVER (with the Institute of International Education) and IREX 2023–2025 See [International exchange programs](https://arezoushafaghat.github.io/about.html#exchange)
 2. Digital Learning Advisory Committee, College of Architecture & Construction Management, KSU 2022–2024
-3. Part-Time Faculty Representative, College of Architecture & Construction Management, KSU 2020–2022 Secured the college’s first professional-development funding line for adjunct faculty and drafted guidelines improving adjunct representation on curriculum committees
+3. Part-Time Faculty Representative, College of Architecture & Construction Management, KSU 2021–2022 Secured the college’s first professional-development funding line for adjunct faculty and drafted guidelines improving adjunct representation on curriculum committees
 4. Affiliated Faculty, CIFAL Atlanta (UNITAR) and KSU 2020–2021
 
 Each bar runs from the first to the last year of service.
@@ -646,7 +646,7 @@ Each bar runs from the first to the last year of service.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/projects.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Project portfolio
 
@@ -723,7 +723,7 @@ With Dr. Ali Keyvanfar, I studied ten Atlanta playgrounds with the Inclusive Urb
 
 Study notes
 
-Preliminary findings were presented at Emory University in 2024. The study uses anonymous site labels and reports no individual scores on the map.
+The study was presented at Emory University in spring 2024. The map shows where the playgrounds are and gives no scores.
 
 [Read the study overview](https://arezoushafaghat.github.io/atlanta-playgrounds.html#study)
 
@@ -1254,7 +1254,7 @@ My professional certifications support this work.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Research program
 
@@ -1270,7 +1270,7 @@ How do performance measurement and management shape investment and operating dec
 
 I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
 
-I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 94 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
+I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 93 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
 
 Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review. My earlier work covers [comfort and façades in buildings](https://arezoushafaghat.github.io/fields.html#architecture), [walkable streets](https://arezoushafaghat.github.io/fields.html#urban-planning), and [concrete, construction cost and site safety](https://arezoushafaghat.github.io/fields.html#construction).
 
@@ -1655,7 +1655,7 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 2
 
-6
+5
 
 6
 
@@ -1685,7 +1685,7 @@ Each symbol is one paper, placed in the year it appeared and colored by theme. T
 
 5
 
-My 94 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to see its paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
+My 93 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to see its paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
 
 - ### [AI-Era Digital Transformation, Emerging Technologies, and Operation Performance](https://arezoushafaghat.github.io/publications.html#theme-A)
 
@@ -1704,7 +1704,7 @@ My 94 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbe
   How people adopt, choose and live with technology: user satisfaction, travel behavior, walkability.
 - ### [Sustainability Strategy, ESG, and Corporate Responsibility](https://arezoushafaghat.github.io/publications.html#theme-D)
 
-  **14**
+  **13**
 
   Sustainability assessment, ESG and responsibility in buildings, streets and neighborhoods.
 - ### [Innovation Commercialization, University–Industry Collaboration, and Technology Transfer](https://arezoushafaghat.github.io/publications.html#theme-E)
@@ -1778,7 +1778,7 @@ For research collaborations, editorial inquiries or speaking invitations, email 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Fields of work
 
@@ -1854,7 +1854,7 @@ Statistics, simulation and machine learning run through my decision models, from
 
 #### Teaching & mentoring
 
-- [ENGR 3305 Data Collection & Analysis in Engineering, Kennesaw State, 2024–2025: 4.8 / 5 in my first semester](https://arezoushafaghat.github.io/teaching.html#engr-3305)
+- [ENGR 3305 Data Collection & Analysis in Engineering, Kennesaw State, 2024–2025: student evaluations of 3.8 out of 4](https://arezoushafaghat.github.io/teaching.html#engr-3305)
 - [Faculty mentoring on AI tools for teaching and research](https://arezoushafaghat.github.io/teaching.html#ai)
 
 #### Achievements
@@ -2012,11 +2012,11 @@ My M.Sc. is in urban design. I study streets, plazas and public space: microclim
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/publications.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/publications.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Publications
 
-The bibliography lists the 94 journal articles and conference papers in my CV, plus a monograph and a thesis. I am first, second or corresponding author on 57 of the 94. Sort by citation count to see the most-cited papers first. Counts come from Google Scholar, December 2026. The 8 manuscripts under review appear separately.
+The bibliography lists the 93 journal articles and conference papers in my CV, plus a monograph and a thesis. I am first, second or corresponding author on 57 of the 93. Sort by citation count to see the most-cited papers first. Counts come from Google Scholar, December 2026. The 8 manuscripts under review appear separately.
 
 ## How the papers connect
 
@@ -2024,18 +2024,18 @@ Select a research field, a theme, a scale or a band, and the list of papers belo
 
 Show these numbers as tables
 
-Papers by research theme and scale of study, for the 94 papers in my CV
+Papers by research theme and scale of study, for the 93 papers in my CV
 
 | Theme | Material | Component | Building | Neighborhood | Infrastructure | Methods and other | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Digital & data centers | 0 | 1 | 7 | 1 | 7 | 1 | 17 |
 | Decision analysis | 0 | 0 | 0 | 13 | 0 | 3 | 16 |
 | Behavior & adoption | 0 | 0 | 7 | 11 | 0 | 0 | 18 |
-| Sustainability & ESG | 0 | 0 | 4 | 7 | 3 | 0 | 14 |
+| Sustainability & ESG | 0 | 0 | 3 | 7 | 3 | 0 | 13 |
 | Innovation & transfer | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
 | Materials & processes | 11 | 0 | 0 | 0 | 0 | 6 | 17 |
 | Conference papers | 0 | 1 | 3 | 3 | 2 | 1 | 10 |
-| Total | 11 | 2 | 21 | 35 | 12 | 13 | 94 |
+| Total | 11 | 2 | 20 | 35 | 12 | 13 | 93 |
 
 Papers in each research field, as the [Project portfolio](https://arezoushafaghat.github.io/projects.html) groups them. A paper can belong to more than one field, and the counts by theme and scale cover the papers in my CV.
 
@@ -2044,7 +2044,7 @@ Papers in each research field, as the [Project portfolio](https://arezoushafagha
 | Construction business administration | 8 | Digital & data centers 5, Innovation & transfer 2, Sustainability & ESG 1 | Infrastructure 5, Methods and other 2, Building 1 |
 | Urban architecture (design and planning) | 36 | Decision analysis 13, Behavior & adoption 11, Sustainability & ESG 7, Conference papers 4, Digital & data centers 1 | Neighborhood 35, Infrastructure 1 |
 | Accessibility research | 2 | Decision analysis 2 | Neighborhood 2 |
-| Building architecture | 16 | Behavior & adoption 8, Sustainability & ESG 3, Conference papers 3, Digital & data centers 2 | Building 13, Component 2, Neighborhood 1 |
+| Building architecture | 15 | Behavior & adoption 8, Conference papers 3, Digital & data centers 2, Sustainability & ESG 2 | Building 12, Component 2, Neighborhood 1 |
 | Construction management | 17 | Digital & data centers 12, Sustainability & ESG 2, Conference papers 2, Materials & processes 1 | Building 9, Infrastructure 5, Neighborhood 2, Material 1 |
 
 Visual publication index
@@ -2065,7 +2065,7 @@ Each symbol links to its paper’s entry in the publication list. In the field, 
 
 **18** Behavior & adoption
 
-**14** Sustainability & ESG
+**13** Sustainability & ESG
 
 **2** Innovation & transfer
 
@@ -2078,7 +2078,7 @@ Author role
 
 Order Year
 
-Showing 96 of 96 publications
+Showing 95 of 95 publications
 
 ## AI-Era Digital Transformation, Emerging Technologies, and Operation Performance
 
@@ -2154,8 +2154,7 @@ Showing 96 of 96 publications
 10. 2015 S Taslim, DM Parapari, A Shafaghat, 2015, Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry Cities, Jurnal Teknologi, 74(4), 119–124. [doi:10.11113/jt.v74.4619](https://doi.org/10.11113/jt.v74.4619) Published by UTM Press. Corresponding author Q3 Cited by 76
 11. 2015 Atefeh Mohammadpour, Mohammad Mottahedi, Shideh Shams Amiri, Somayeh Asadi, David Riley, Arezou Shafaghat, 2015, Parametric Analysis of Building Elements on Building Energy Use, Jurnal Teknologi, 74(4), 79–83. [doi:10.11113/jt.v74.4613](https://doi.org/10.11113/jt.v74.4613) Published by UTM Press. Co-author Q3 Cited by 15 [Project · Building form and energy](https://arezoushafaghat.github.io/projects.html#site-building-form-energy)
 12. 2015 Parapari, D.M., Taslim, S., Shafaghat, A., 2015, Feasibility Assessment of the Implementation of Solar and Wind Energy Technologies in the Current Context of Iran. Case Study: Kerman, Jurnal Teknologi, 74(4), 177–181. [doi:10.11113/jt.v74.4626](https://doi.org/10.11113/jt.v74.4626) Published by UTM Press. Co-author Cited by 1
-13. 2012 Mohd Hamdan Ahmad, T. A. Malik, H. Lamit, A. Keyvanfar, A. Shafaghat, 2012, A Social Sustainable Assessment Model for Mosque Development in Malaysia, OIDA International Journal of Sustainable Development, 4(9), 29–34. Co-author Q4 Cited by 10
-14. 2012 M. Z. Abd. Majid, H. Lamit, A. Keyvanfar, Arezou Shafaghat, 2012, A Proposal for Prototype Package of Green Affordable Home: Using Fast Track Wall System, OIDA International Journal of Sustainable Development, 3(12), 107–116. Co-author Q4
+13. 2012 M. Z. Abd. Majid, H. Lamit, A. Keyvanfar, Arezou Shafaghat, 2012, A Proposal for Prototype Package of Green Affordable Home: Using Fast Track Wall System, OIDA International Journal of Sustainable Development, 3(12), 107–116. Co-author Q4
 
 ## Innovation Commercialization, University–Industry Collaboration, and Technology Transfer
 
@@ -2197,7 +2196,7 @@ Showing 96 of 96 publications
 
 ## A monograph and a thesis
 
-These two items appear on my Google Scholar profile. They are not counted with the 94 papers.
+These two items appear on my Google Scholar profile. They are not counted with the 93 papers.
 
 1. 2014 Talaiekhozan, A., Keyvanfar, A., Andalib, R., Shafaghat, A., Abd Majid, M.Z., et al., 2014, A Novel Taxonomy on Self-Healing Concrete Research Development, CMRG internal monograph, Universiti Teknologi Malaysia. Co-author
 2. 2009 Shafaghat, A., 2009, Transit-Oriented Development and Urban Placemaking at LRT Stations in the City of Kuala Lumpur, M.Sc. thesis in Urban Design, Universiti Teknologi Malaysia. First author
@@ -2225,7 +2224,7 @@ For current citation data, see [Google Scholar](https://scholar.google.com/citat
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/special-issues.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/special-issues.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Special issues
 
@@ -2424,7 +2423,7 @@ ABET commended my assessment reports as exemplary twice, in 2020 and 2023.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Inventions
 
@@ -2576,10 +2575,10 @@ All 14 entries as a list
 - May 2016 International Gold Medals (2 categories), 27th International Invention & Innovation Exhibition (ITEX 2016)
 - Feb 2016 International Silver Medals (2 categories), Malaysia Technology Expo (MTE 2016)
 - Nov 2015 Gold Medals (4 categories), Seoul International Invention Fair (SIIF 2015)
-- Oct 2015 Bronze Medal, 16th Industrial Art and Technology Exhibition (INATEX 2014)
 - May 2015 International Gold Medal, 26th International Invention & Innovation Exhibition (ITEX 2015)
 - Nov 2014 National Gold Medals (2 categories), 9th Malaysian Road Conference (MRC 2014)
 - Oct 2014 Gold Medal and Jury Award, 16th Industrial Art and Technology Exhibition (INATEX 2014)
+- Oct 2014 Bronze Medal, 16th Industrial Art and Technology Exhibition (INATEX 2014)
 - Oct 2013 Gold Medal and Best Innovation Award, 15th Industrial Art and Technology Exhibition (INATEX 2013)
 
 ## Invention community
@@ -2606,7 +2605,7 @@ I have also studied how university research reaches the market: [Enhancing Comme
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Ten Atlanta playgrounds
 
@@ -2618,13 +2617,13 @@ How well do playgrounds serve children on the autism spectrum? From 2023 to 2025
 
 The IUPD Playground Analyst is an AI service we built to evaluate playgrounds for children on the autism spectrum. IUPD stands for Inclusive Urban Plaza Design, the [assessment tool my co-authors and I published in 2023](https://arezoushafaghat.github.io/publications.html#pub-203). A user uploads photographs of a playground; the analyst runs an assessment focused on autism, gives the playground an IUPD score and returns a report with recommendations.
 
-The analysis compares the playgrounds on criteria such as sensory-friendly equipment, quiet zones, safety and security, visual supports, a predictable layout and inclusive play equipment, with dot plots, radar charts, a correlation matrix and a similarity network.
+The criteria include sensory-friendly equipment, quiet zones, safety and security, visual supports, a predictable layout and inclusive play equipment.
 
-I presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so this page shows where the study took place, not how each playground scored. It is one of my [case-study places](https://arezoushafaghat.github.io/projects.html#places).
+I presented the study at Emory University in spring 2024. Our overall view: playgrounds are not yet designed with diversity in mind, and they need improvement. This page shows where the study took place and gives no playground a score. It is one of my [case-study places](https://arezoushafaghat.github.io/projects.html#places).
 
 ## The playgrounds
 
-Choose a playground to rotate the model, zoom in, change seasons or read the field notes. The models illustrate the sites. They don’t show individual study scores.
+Choose a playground to rotate the model, zoom in, change seasons or read the field notes. The models illustrate the sites. They don’t rate the playgrounds.
 
 Centennial Olympic Park
 
@@ -2719,7 +2718,7 @@ Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free f
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Games & platforms
 
@@ -2927,7 +2926,7 @@ A consultancy framework for sustainable business models and market-entry strateg
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Teaching
 
@@ -3165,11 +3164,11 @@ Kennesaw State University  Universiti Teknologi Malaysia Each bar runs from the 
 
 ## Student evaluations
 
-**4.8 out of 5** ENGR 3305, first semester Data Collection & Analysis in Engineering
+**3.8 out of 4** My courses at Kennesaw State ENGR 3305, CM 3400, CM 3910 and ARCH 1000
 
-**Above 4.5 out of 5** CM 3400, CM 3910 and ARCH 1000 January 2021 to August 2022, consistently above the faculty average
+**3.5 out of 4** Faculty average for comparison, on the same scale
 
-Each bar shows the score on the five-point student-evaluation scale. The striped end of the second bar stands for the range above 4.5.
+Student evaluations at Kennesaw State use a four-point scale.
 
 ## Games & tools
 
@@ -3276,7 +3275,7 @@ AI tools I use in my courses, by teaching task
 
 Each mark shows a use I name for that tool. Select a task to see the tools I use for it.
 
-The A² Learning Studio’s tutors, simulations and games have served more than 500 students, and instructors can review more than 380 logged student–AI assignment sessions.
+The A² Learning Studio’s tutors, simulations and games have served more than 300 students, and instructors can review more than 380 logged student–AI assignment sessions.
 
 Student survey, spring 2026: 50 students in three course sections taught by Dr. Ali Keyvanfar
 
@@ -3314,7 +3313,7 @@ Kennesaw State University  Universiti Teknologi Malaysia  Georgia Tech Each dot 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # From material *to planet*
 
@@ -3370,7 +3369,7 @@ I study how comfortable and satisfied people are in energy-efficient offices, ho
 
 Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html) [Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html) [Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html) [Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
 
-21 papers at this scale one symbol = one paper
+20 papers at this scale one symbol = one paper
 
 Credentials
 :   LEED AP Operations + Maintenance (2026) and LEED Green Associate (2024), U.S. Green Building Council; Sustainability Excellence Associate (2025), Green Business Certification Inc. (GBCI)
@@ -3612,7 +3611,7 @@ Shafaghat, A., Ferwati, S., & Keyvanfar, A. (2022). COVID-19-adapted multi-funct
 
 # All Children’s Playground, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-all-childrens.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-all-childrens.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of All Children’s Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3631,7 +3630,7 @@ Interactive 3D model of All Children’s Playground in Atlanta, one of ten in Dr
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3654,7 +3653,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Atlantic Station Playground, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-atlantic-station.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-atlantic-station.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Atlantic Station Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3672,7 +3671,7 @@ Interactive 3D model of Atlantic Station Playground in Atlanta, one of ten in Dr
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3695,7 +3694,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Chastain Park Playground, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-chastain-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-chastain-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Chastain Park Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3713,7 +3712,7 @@ Interactive 3D model of Chastain Park Playground in Atlanta, one of ten in Dr. A
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3736,7 +3735,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Historic Fourth Ward Park, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Historic Fourth Ward Park Playground, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3756,7 +3755,7 @@ Interactive 3D model of Historic Fourth Ward Park Playground, one of ten in Dr. 
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3779,7 +3778,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Mayor’s Grove Playground, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mayors-grove.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mayors-grove.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Mayor’s Grove Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3798,7 +3797,7 @@ Interactive 3D model of Mayor’s Grove Playground in Atlanta, one of ten in Dr.
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3821,7 +3820,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Memorial Park Playground, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-memorial-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-memorial-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Memorial Park Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3840,7 +3839,7 @@ Interactive 3D model of Memorial Park Playground in Atlanta, one of ten in Dr. A
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3863,7 +3862,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Martin Luther King Jr. Playground, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mlk.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mlk.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 3D model of Dr. Martin Luther King Jr. Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3881,7 +3880,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3904,7 +3903,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Noguchi Playscape, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-noguchi-playscape.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-noguchi-playscape.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Noguchi Playscape in Atlanta, one of ten playgrounds in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3923,7 +3922,7 @@ Interactive 3D model of Noguchi Playscape in Atlanta, one of ten playgrounds in 
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3946,7 +3945,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # Poncey-Highland Playground, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-poncey-highland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-poncey-highland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Poncey-Highland Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -3964,7 +3963,7 @@ Interactive 3D model of Poncey-Highland Playground in Atlanta, one of ten in Dr.
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 
@@ -3987,7 +3986,7 @@ Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
 
 # West End Park, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-west-end-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of West End Park in Atlanta, one of ten playgrounds in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 
@@ -4005,7 +4004,7 @@ Interactive 3D model of West End Park in Atlanta, one of ten playgrounds in Dr. 
 
 ### The study
 
-Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the preliminary findings at Emory University in 2024. The study refers to the playgrounds as PG1 to PG10, so no results are shown here. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
+Dr. Arezou Shafaghat and Dr. Ali Keyvanfar studied ten Atlanta playgrounds from 2023 to 2025 with the Inclusive Urban Plaza Design (IUPD) Playground Analyst, which assesses how well a playground serves children on the autism spectrum. She presented the study at Emory University in spring 2024. This page shows the site and gives it no score. [All ten playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) · [Case-study places](https://arezoushafaghat.github.io/projects.html#places)
 
 ### The playground
 

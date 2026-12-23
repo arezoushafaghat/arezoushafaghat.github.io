@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Teaching
 
@@ -236,11 +236,11 @@ Kennesaw State University  Universiti Teknologi Malaysia Each bar runs from the 
 
 ## Student evaluations
 
-**4.8 out of 5** ENGR 3305, first semester Data Collection & Analysis in Engineering
+**3.8 out of 4** My courses at Kennesaw State ENGR 3305, CM 3400, CM 3910 and ARCH 1000
 
-**Above 4.5 out of 5** CM 3400, CM 3910 and ARCH 1000 January 2021 to August 2022, consistently above the faculty average
+**3.5 out of 4** Faculty average for comparison, on the same scale
 
-Each bar shows the score on the five-point student-evaluation scale. The striped end of the second bar stands for the range above 4.5.
+Student evaluations at Kennesaw State use a four-point scale.
 
 ## Games & tools
 
@@ -347,7 +347,7 @@ AI tools I use in my courses, by teaching task
 
 Each mark shows a use I name for that tool. Select a task to see the tools I use for it.
 
-The A² Learning Studio’s tutors, simulations and games have served more than 500 students, and instructors can review more than 380 logged student–AI assignment sessions.
+The A² Learning Studio’s tutors, simulations and games have served more than 300 students, and instructors can review more than 380 logged student–AI assignment sessions.
 
 Student survey, spring 2026: 50 students in three course sections taught by Dr. Ali Keyvanfar
 

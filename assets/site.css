@@ -2886,9 +2886,9 @@ html:not(.js) .vmap { display:none }
 .t-evals .irow__label strong { display: block; margin-bottom: .2rem; font: 400 clamp(2.4rem, 3.4vw, 3.5rem)/1.04 var(--title); letter-spacing: -.045em; color: var(--blue-deep); }
 .t-evals .irow__label strong small { font: 500 1rem/1 var(--f); letter-spacing: 0; color: var(--ink-3); }
 .t-evals .irow__label span { margin-top: .15rem; font-size: .86rem; font-weight: 400; color: var(--ink-3); }
-.score { display: block; height: 14px; border-radius: 4px; background: repeating-linear-gradient(90deg, transparent 0 calc(20% - 2px), var(--sheet) 0 20%) 0 0 / calc(100% + 2px) 100%, linear-gradient(var(--blue), var(--blue)) 0 0 / calc(var(--s) * 20%) 100% no-repeat, var(--rest, var(--hair)); }
-.score.is-above { --rest: repeating-linear-gradient(135deg, var(--blue) 0 3px, var(--light) 3px 7px); }
-.score__n { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: .4rem; color: var(--ink-3); font: 600 .76rem/1 var(--f); font-variant-numeric: tabular-nums; text-align: right; }
+.score { display: block; height: 14px; border-radius: 4px; background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 2px), var(--sheet) 0 25%) 0 0 / calc(100% + 2px) 100%, linear-gradient(var(--bar, var(--blue)), var(--bar, var(--blue))) 0 0 / calc(var(--s) * 25%) 100% no-repeat, var(--hair); }
+.score.is-avg { --bar: #6f8d83; }
+.score__n { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: .4rem; color: var(--ink-3); font: 600 .76rem/1 var(--f); font-variant-numeric: tabular-nums; text-align: right; }
 
 /* v53 Teaching. Games and tools: one grid, a topic tag row on each card, filter chips like the Research projects filters. */
 .rp .rp-lab p { flex: 1 0 100%; margin: 0; color: var(--muted); font-size: 1rem; }   /* its two links stay together on the next line */

@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # Fields of work
 
@@ -74,7 +74,7 @@ Statistics, simulation and machine learning run through my decision models, from
 
 #### Teaching & mentoring
 
-- [ENGR 3305 Data Collection & Analysis in Engineering, Kennesaw State, 2024–2025: 4.8 / 5 in my first semester](https://arezoushafaghat.github.io/teaching.html#engr-3305)
+- [ENGR 3305 Data Collection & Analysis in Engineering, Kennesaw State, 2024–2025: student evaluations of 3.8 out of 4](https://arezoushafaghat.github.io/teaching.html#engr-3305)
 - [Faculty mentoring on AI tools for teaching and research](https://arezoushafaghat.github.io/teaching.html#ai)
 
 #### Achievements

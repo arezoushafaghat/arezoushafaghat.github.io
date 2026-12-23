@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 # About
 
@@ -231,7 +231,7 @@ Kennesaw State University · 2024–2025
 
 Responsibilities
 
-- Taught ENGR 3305 Data Collection & Analysis in Engineering with Python, R, Excel and real-world cases; 4.8 / 5 in the first semester
+- Taught ENGR 3305 Data Collection & Analysis in Engineering with Python, R, Excel and real-world cases; student evaluations of 3.8 out of 4 (faculty average 3.5)
 
 ### Limited-Term Assistant Professor, College of Architecture & Construction Management
 
@@ -448,7 +448,7 @@ Each bar runs from the year I joined to today.
 
 1. Partner and leading facilitator for Kennesaw State on two U.S. Department of State virtual-exchange awards on leadership and entrepreneurship, HIVER (with the Institute of International Education) and IREX 2023–2025 See [International exchange programs](https://arezoushafaghat.github.io/about.html#exchange)
 2. Digital Learning Advisory Committee, College of Architecture & Construction Management, KSU 2022–2024
-3. Part-Time Faculty Representative, College of Architecture & Construction Management, KSU 2020–2022 Secured the college’s first professional-development funding line for adjunct faculty and drafted guidelines improving adjunct representation on curriculum committees
+3. Part-Time Faculty Representative, College of Architecture & Construction Management, KSU 2021–2022 Secured the college’s first professional-development funding line for adjunct faculty and drafted guidelines improving adjunct representation on curriculum committees
 4. Affiliated Faculty, CIFAL Atlanta (UNITAR) and KSU 2020–2021
 
 Each bar runs from the first to the last year of service.
