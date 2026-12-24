@@ -62,7 +62,6 @@
     var stage=$(".view-img",viewer);
     function enlarge(on){
       zoom.textContent=on?"Zoom out":"Zoom in";
-      zoom.setAttribute("aria-pressed",String(on));
       stage.classList.toggle("enlarged",on);
       stage.scrollTo(0,0);
     }
@@ -167,7 +166,7 @@
       ask(asked);
       if(!n){ask(asked.map(mend)); near=n>0;}
       entries.slice().sort(function(a,b){return b.score-a.score||a.order-b.order;}).forEach(function(e){list.appendChild(e.link);});
-      $(".finder-status").textContent=!text?"Quick links":n===0?"No matching sections":(near?"No exact match. Nearest section":"Matching section")+(n>1?"s":"");
+      $(".finder-status").textContent=!text?"Quick links":n===0?"No matching sections":near?"No exact match. "+n+" nearest section"+(n>1?"s":""):n+" matching section"+(n>1?"s":"");
       list.scrollTop=0;
       papers.href=paperPage+(text?"?q="+encodeURIComponent(text):"")+"#filters";
       papers.firstChild.data="Search publications "+(text?"for “"+(text.length>42?text.slice(0,40).trim()+"…":text)+"” ":"");
@@ -373,6 +372,9 @@
     });
     doc.addEventListener("focusin",function(e){if(openNote && !openNote.parentNode.contains(e.target))collapseNote(false);});
     doc.addEventListener("keydown",function(e){if(e.key==="Escape"&&openNote)collapseNote(true);});
+    /* Escape puts away the name beside a marker until the pointer or the focus leaves it. */
+    doc.addEventListener("keydown",function(e){if(e.key==="Escape"&&$$(".point button",gallery).some(function(b){return b.matches(":hover,:focus-visible");}))gallery.classList.add("labels-off");});
+    $$(".point button",gallery).forEach(function(b){["pointerleave","blur"].forEach(function(k){b.addEventListener(k,function(){gallery.classList.remove("labels-off");});});});
     gallery.addEventListener("keydown",function(e){
       if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
         e.preventDefault();var n=e.key==="ArrowRight"?1:-1;
@@ -730,6 +732,7 @@
     var compact = true, tour = $("#tour-mode"), cue = $(".vf__cue span");
     function pick(k,i) {
       steps.forEach(function(el,j){el.classList.toggle("chosen",j===k);});
+      if(last.step>=0&&last.step!==k)$("#scale-status").textContent=names[k]+", scale "+(k+1)+" of "+steps.length+". "+$(".step__deck",steps[k]).textContent;
       last.s=k;
       camera(k);
       if(k===steps.length-1){
@@ -891,7 +894,10 @@
           marks += '<g class="fpm is-' + t.kind + (on ? " is-on" : "") + (t.region ? " is-region" : "") +
             '" transform="translate(' + p[0].toFixed(1) + " " + p[1].toFixed(1) + ')">' +
             (on ? '<circle class="fpm__ring" r="11"/>' : "") +
-            '<circle class="fpm__halo" r="' + (cluster ? 4.6 : 6.5) + '"/><circle class="fpm__dot" r="' + (cluster ? 2.2 : 3.2) + '"/></g>';
+            '<circle class="fpm__halo" r="' + (cluster ? 4.6 : 6.5) + '"/>' +
+            /* an event is a dot; a position or a collaboration is a square, filled or outlined, as in the key */
+            (t.kind === "ev" ? '<circle class="fpm__dot" r="' + (cluster ? 2.2 : 3.2) + '"/>' :
+              '<rect class="fpm__dot" x="' + (cluster ? -2.2 : -3.2) + '" y="' + (cluster ? -2.2 : -3.2) + '" width="' + (cluster ? 4.4 : 6.4) + '" height="' + (cluster ? 4.4 : 6.4) + '"/>') + '</g>';
         });
       });
       layer.innerHTML = lines + marks;
@@ -1011,12 +1017,18 @@
       if (pr.top - h - 8 < 72) y = pr.bottom - fr.top + 8;
       tip.style.left = x + "px"; tip.style.top = y + "px";
     }
-    function hide() { tip.hidden = true; }
-    f.addEventListener("keydown", function(e){ if (e.key === "Escape") hide(); });
-    body.addEventListener("pointerover", function (e) { var p = e.target.closest(".pic"); if (p) show(p); });
-    body.addEventListener("pointerleave", hide);
-    body.addEventListener("focusin", function (e) { var p = e.target.closest(".pic"); if (p) show(p); });
-    body.addEventListener("focusout", hide);
+    /* The label waits a moment, so the pointer can move onto it; Escape puts it away until another symbol is chosen. */
+    var leaving = 0, shown = null, muted = null;
+    function stay() { window.clearTimeout(leaving); leaving = 0; }
+    function hide() { stay(); tip.hidden = true; shown = null; }
+    function open(p) { stay(); if (p === muted) return; muted = null; shown = p; show(p); }
+    doc.addEventListener("keydown", function (e) { if (e.key === "Escape" && !tip.hidden) { muted = shown; hide(); } });
+    body.addEventListener("pointerover", function (e) { var p = e.target.closest(".pic"); if (p) open(p); });
+    body.addEventListener("pointerleave", function () { muted = null; stay(); leaving = window.setTimeout(hide, 250); });
+    tip.addEventListener("pointerenter", stay);
+    tip.addEventListener("pointerleave", hide);
+    body.addEventListener("focusin", function (e) { var p = e.target.closest(".pic"); if (p) open(p); });
+    body.addEventListener("focusout", function () { muted = null; hide(); });
   }
 
   // one tab stop for a group of symbols; arrow keys move between them
@@ -1037,7 +1049,30 @@
       items().forEach(function (x) { x.tabIndex = x === el ? 0 : -1; });
     });
   }
-  $$("[data-roving]").forEach(function (box) { roving(box, "a"); });
+  $$("[data-roving]").forEach(function (box) {
+    roving(box, "a");
+    box.setAttribute("role", "group");
+    box.setAttribute("aria-label", (box.getAttribute("aria-label") || "Papers by year") + ". The arrow keys move between them");
+  });
+
+  /* These groups are one tab stop. When the keyboard gets into one, a line at the edge of the window says that the arrow keys move inside it,
+     until they have been used (screen readers get it with the name of the group). */
+  var KEYS = [[".pr-row", "Up and down arrow keys move through the list"], [".ln-node", "Arrow keys move in the diagram, Enter filters the list"],
+    [".fm", "Arrow keys move between the projects"], [".tl__plot .pic", "Arrow keys move between the papers"]], keyLine = null;
+  doc.addEventListener("focusin", function (e) {
+    var el = e.target, k = KEYS.filter(function (x) { return !x.used && el.matches(x[0] + ":focus-visible"); })[0];
+    if (!k) return;
+    if (!keyLine) { keyLine = doc.createElement("p"); keyLine.className = "key-line"; keyLine.setAttribute("aria-hidden", "true"); doc.body.appendChild(keyLine); }
+    keyLine.textContent = k[1]; keyLine.classList.remove("is-up"); keyLine.hidden = false;
+    requestAnimationFrame(function () {   // not on top of the chosen item, if the window has room elsewhere
+      var r = el.getBoundingClientRect(), on = function () { var l = keyLine.getBoundingClientRect(); return r.bottom > l.top - 4 && r.top < l.bottom + 4; };
+      if (!on()) return;
+      keyLine.classList.add("is-up");
+      if (on()) keyLine.classList.remove("is-up");
+    });
+  });
+  doc.addEventListener("focusout", function () { if (keyLine) keyLine.hidden = true; });
+  doc.addEventListener("keydown", function (e) { if (/^Arrow/.test(e.key)) KEYS.forEach(function (x) { if (e.target.matches(x[0])) { x.used = true; if (keyLine) keyLine.hidden = true; } }); }, true);
 
   /* 4. publication filters --------------------------------------------- */
   var q = $("#q");
@@ -1287,8 +1322,8 @@
     box.className = "lightbox";
     box.setAttribute("aria-label", "Image viewer");
     box.setAttribute("aria-describedby", "lightbox-text");   // the caption is the description: read on opening and at each step
-    box.innerHTML = '<figure><img alt=""><figcaption id="lightbox-text" aria-live="polite"></figcaption></figure>' +
-      '<button type="button" class="lightbox__btn lightbox__close" aria-label="Close viewer">×</button>' +
+    box.innerHTML = '<figure tabindex="0" aria-labelledby="lightbox-text"><img alt=""><figcaption id="lightbox-text" aria-live="polite"></figcaption><a class="lightbox__full">Open full-size picture</a></figure>' +
+      '<button type="button" class="lightbox__btn lightbox__close" autofocus aria-label="Close viewer">×</button>' +
       '<button type="button" class="lightbox__btn lightbox__prev" aria-label="Previous image">‹</button>' +
       '<button type="button" class="lightbox__btn lightbox__next" aria-label="Next image">›</button>';
     document.body.appendChild(box);
@@ -1309,7 +1344,8 @@
   }
   function show(el) {
     var cap = el.getAttribute("data-caption") || "";
-    boxImg.src = el.getAttribute("data-viewer");
+    boxImg.src = $(".lightbox__full", box).href = el.getAttribute("data-viewer");
+    box.scrollTop = 0;
     boxCap.textContent = cap;
     box.classList.toggle("is-paper", el.hasAttribute("data-paper"));
     var many = group.length > 1;
@@ -1332,6 +1368,7 @@
     show(el);
     document.documentElement.classList.add("has-lightbox");
     if (typeof box.showModal === "function") box.showModal(); else box.setAttribute("open", "");
+    box.scrollTop = 0;   // only an open dialog can be scrolled
     openedAt = Date.now();
   });
 
@@ -1953,8 +1990,7 @@
   /* The sheet keeps one body and one browse bar, so focus survives Previous and Next. */
   var sheet = el("div", "room__sheet"), nav = el("nav", "pv__nav"), pos = el("span", "pv__pos");
   var prev = btn("pv__step", "prev", "Previous"), next = btn("pv__step", "next", "Next", true);
-  var mid = el("span", "pv__mid"), keys = el("span", "pv__keys", "or use the arrow keys");   // shown while the keyboard is in the list
-  keys.setAttribute("aria-hidden", "true"); mid.appendChild(pos); mid.appendChild(keys);
+  var mid = el("span", "pv__mid"); mid.appendChild(pos);
   nav.setAttribute("aria-label", "Browse papers"); nav.appendChild(prev); nav.appendChild(mid); nav.appendChild(next);
   pane.appendChild(sheet); pane.appendChild(nav);
   prev.addEventListener("click", function () { step(-1); });
@@ -2533,18 +2569,29 @@
     }
     return null;
   }
-  function hideTip() { tip.hidden = true; }
+  /* The label of a band stays where it opened, so the pointer can move onto it; it moves only when the pointer is far away.
+     Escape puts it away until another band is pointed at. */
+  var leaving = 0, shown = "", muted = "", named = null;
+  function stay() { window.clearTimeout(leaving); leaving = 0; }
+  function hideTip() { stay(); tip.hidden = true; shown = ""; }
+  function hideSoon() { if (!tip.hidden && !leaving) leaving = window.setTimeout(hideTip, 250); }
+  function nearTip(e) { var b = tip.getBoundingClientRect(); return e.clientX > b.left - 70 && e.clientX < b.right + 70 && e.clientY > b.top - 70 && e.clientY < b.bottom + 70; }
   host.addEventListener("pointermove", function (e) {
-    var o = find(e);
-    if (keyOf(o) !== keyOf(hov)) { hov = o; paint(); }
-    if (!o || o.kind !== "link" || e.pointerType === "touch") { hideTip(); return; }
-    tip.textContent = label(o) + ": " + papersN(count(o)); tip.hidden = false;
+    if (tip.contains(e.target)) { stay(); return; }
+    var o = find(e), k = keyOf(o);
+    if (k !== keyOf(hov)) { hov = o; paint(); }
+    if (k !== muted) muted = "";
+    if (!o || o.kind !== "link" || e.pointerType === "touch") { hideSoon(); return; }
+    stay();
+    if (muted || (k === shown && nearTip(e))) return;
+    shown = k; named = o; tip.textContent = label(o) + ": " + papersN(count(o)); tip.hidden = false;
     var r = host.getBoundingClientRect(), w = tip.offsetWidth, x = Math.min(Math.max(e.clientX - r.left - w / 2, 0), r.width - w);
-    tip.style.transform = "translate(" + Math.round(x) + "px," + Math.round(e.clientY - r.top - tip.offsetHeight - 16) + "px)";
+    tip.style.transform = "translate(" + Math.round(x) + "px," + Math.round(e.clientY - r.top - tip.offsetHeight - 6) + "px)";
   });
-  host.addEventListener("pointerleave", function () { hov = null; paint(); hideTip(); });
+  host.addEventListener("pointerleave", function () { hov = null; muted = ""; paint(); hideSoon(); });
+  doc.addEventListener("keydown", function (e) { if (e.key === "Escape" && !tip.hidden) { muted = shown; hideTip(); } });
   host.addEventListener("click", function (e) {
-    var o = find(e); if (!o) return;
+    var o = tip.contains(e.target) ? named : find(e); if (!o) return;
     choose(keyOf(o) === keyOf(sel) ? null : o, { scroll: true });
   });
 
@@ -2555,7 +2602,7 @@
     var left = nodes.filter(function (n) { return n._o.kind === "theme"; }), right = nodes.filter(function (n) { return n._o.kind === "scale"; });
     var kind = g._o.kind, list = kind === "field" ? top : kind === "theme" ? left : right, j = list.indexOf(g), next = null;
     if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(keyOf(g._o) === keyOf(sel) ? null : g._o, {}); return; }
-    if (e.key === "Escape") { if (sel) { e.preventDefault(); choose(null, {}); } return; }
+    if (e.key === "Escape") { if (sel && tip.hidden) { e.preventDefault(); choose(null, {}); } return; }   // the first Escape only closes an open label
     if (kind === "field") {
       if (e.key === "ArrowRight") next = list[Math.min(j + 1, list.length - 1)];
       else if (e.key === "ArrowLeft") next = list[Math.max(j - 1, 0)];
@@ -3013,7 +3060,9 @@
     var g = b.getAttribute('data-g');
     apply(b.getAttribute('aria-pressed') === 'true' && g !== 'all' ? 'all' : g);
   });
+  var note = root.querySelector('.awc__note');
   toks.forEach(function (t) {
+    if (note) t.addEventListener('pointerenter', function () { note.textContent = t.getAttribute('data-tip'); });
     t.addEventListener('click', function () {
       var li = document.getElementById(t.getAttribute('data-for'));
       if (!li) return;

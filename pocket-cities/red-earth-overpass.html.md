@@ -1,6 +1,6 @@
 # Red Earth overpass, Banff: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of the Red Earth overpass, Banff, where Dr. Arezou Shafaghat’s Wildlife Corridor Design and Conservation index was tested.
 
@@ -32,13 +32,18 @@ Banff National Park has 44 wildlife crossing structures (six overpasses and 38 u
 
 The highway and the overpass outline come from OpenStreetMap. The overpass is drawn by hand (deck height, arches, planting), and the forest, fences and elk are illustrative; the valley's mountains are not shown. [OpenStreetMap](https://www.openstreetmap.org/#map=17/51.2199/-115.8004)
 
+### Season
+
+Winter: Banff averages 183.8 cm of snowfall a year. [Wikipedia, Banff climate (1991–2020)](https://en.wikipedia.org/wiki/Banff,_Alberta)
+Summer: July in Banff averages a daily high of 22.5 °C. [Wikipedia, Banff climate (1991–2020)](https://en.wikipedia.org/wiki/Banff,_Alberta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -22° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 

@@ -1,6 +1,6 @@
 # UTM Eco-Home, Skudai, Malaysia: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of the UTM Eco-Home in Skudai, Malaysia, where Dr. Arezou Shafaghat’s drone studies photographed the east façade.
 
@@ -50,19 +50,26 @@ Lawns, the grass-banked drainage channel to the west, the UTM Equine Park sand a
 
 Measured from OpenStreetMap: footprints, roads, lawns, sand arenas, the channel line and 43 tree positions. Illustrative: tree species and sizes, the Eco-Home's heights and window layout, the launch-day canopy, the drone's position, people, cars and their colors. The Equine Park's stable buildings are not mapped and are left out. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.55604/103.64174)
 
+### Weather
+
+Fair weather: The south-west monsoon, late May to September, brings less rain than the north-east monsoon. [Wikipedia: Climate of Malaysia](https://en.wikipedia.org/wiki/Climate_of_Malaysia)
+Monsoon rain: April, November and December are Johor Bahru's wettest months, with 19-25% more rain than average. [Wikipedia: Johor Bahru (Climate)](https://en.wikipedia.org/wiki/Johor_Bahru#Climate)
+Launch, 11 Dec 2016: The UTM Eco-Home was officiated on 11 December 2016, after about a year of building. [UTM NewsHub](https://news.utm.my/?p=24324)
+Drone survey at noon: 900 drone photos of the east façade found a 30 m flying distance and noon gave the best images. [Keyvanfar, Shafaghat & Awanghamat, Int. J. Civil Engineering (abstract)](https://digitalcommons.kennesaw.edu/facpubs/6347)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 230 m square is turned 9° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
 **Optimization and Trajectory Analysis of Drone’s Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring**
 Ali Keyvanfar, Arezou Shafaghat, M. A. Awanghamat
-International Journal of Civil Engineering 20(4) (2022) 363–388 · Corresponding author · 29 citations
+International Journal of Civil Engineering 20(4) (2022) 363–388 · Corresponding author · 29 citations (Google Scholar, December 2026)
 
 Result: **30 m**, from the façade, at noon: the best distance and time for drone photos, from 900 photos of the Eco-Home’s east façade.
 
@@ -71,7 +78,7 @@ Drone photos can become 3D models that show how far a building has progressed. A
 ### What the studies found
 
 - 30 m at noon. From 900 photos taken at 20, 30 and 40 m from the east façade, 30 m and noon gave the best images, with 93% accuracy and completeness.
-- The right weather. The proper conditions for good images were 38.1° temperature, 55.5% relative humidity, 38,107 lux and a wind speed of 0.1 m/s.
+- The right weather. The proper conditions for good images were 38.1 °C temperature, 55.5% relative humidity, 38,107 lux and a wind speed of 0.1 m/s.
 - Nine programs. LiMapper came closest to the ground-truth model; Autodesk Recap made the most robust dense point clouds; DroneDeploy was accurate with fewer points. All but 3D Survey were statistically significant.
 - Nine dimensions. A review sorts drone 3D modeling into nine dimensions, from quality and risk management to worker training. Building measurement and quality management are growing fastest.
 
@@ -81,6 +88,7 @@ Drone photos can become 3D models that show how far a building has progressed. A
 - [Emerging Dimensions of Unmanned Aerial Vehicle’s (UAV) 3D Reconstruction Modeling and Photogrammetry in Architecture and Construction Management](https://arezoushafaghat.github.io/publications.html#pub-13): ACE: Architecture, City and Environment, 2022 · Corresponding author · 15 citations
 - [Dronography for nD construction reporting](https://arezoushafaghat.github.io/inventions.html#dronography): Her invention, a Malaysian patent filing, 2016
 
+_Citations from Google Scholar, December 2026._
 _The Eco-Home, roads, lawns and trees come from OpenStreetMap and a launch photograph; the drone’s position and the building’s heights are illustrative._
 
 ### On the model
@@ -88,7 +96,7 @@ _The Eco-Home, roads, lawns and trees come from OpenStreetMap and a launch photo
 Each number marks part of the drone studies on the model. Select one to fly there.
 
 1. **The east façade.** The studies photographed the Eco-Home’s east-facing façade: 900 photos from setpoints 20, 30 and 40 m from the façade, taken with a DJI Phantom 4. (Keyvanfar, Shafaghat and Awanghamat 2022)
-2. **30 m at noon.** Flying 30 m from the façade at noon gave the best images. Good conditions were 38.1°, 55.5% relative humidity, 38,107 lux and 0.1 m/s wind. The drone here is drawn at that distance. (Keyvanfar, Shafaghat and Awanghamat 2022)
+2. **30 m at noon.** Flying 30 m from the façade at noon gave the best images. Good conditions were 38.1 °C, 55.5% relative humidity, 38,107 lux and 0.1 m/s wind. The drone here is drawn at that distance. (Keyvanfar, Shafaghat and Awanghamat 2022)
 3. **Nine programs.** The same building was reconstructed in nine programs and compared with a ground-truth model. LiMapper correlated most strongly; Autodesk Recap made the most robust dense point clouds. (Keyvanfar, Shafaghat and Rosley 2022)
 4. **Fast Track Wall System.** The Eco-Home was built with interlocking blocks and a Fast Track Wall System and opened on 11 December 2016 (UTM NewsHub). A 2012 paper she co-wrote with Prof. Muhd Zaimi Abd Majid proposed a green affordable home package using a fast-track wall system. (UTM NewsHub 2016; Abd Majid, Lamit, Keyvanfar and Shafaghat 2012)
 5. **Beyond one building.** Her review maps drone 3D modeling in architecture and construction management in nine dimensions and 36 sub-dimensions. Building measurement and quality management are growing fastest. (Keyvanfar and Shafaghat 2022, ACE)

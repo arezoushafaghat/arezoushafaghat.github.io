@@ -1,6 +1,6 @@
 # Adaptive behavior in offices: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of an office floor: the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index. Research of Dr. Arezou Shafaghat.
 
@@ -28,6 +28,10 @@ People open windows, switch on fans, lower blinds and change the thermostat. The
 [Environment Adaptive Behaviors as User Satisfaction Assessment Criteria for Energy Efficient Cooling System Design](https://arezoushafaghat.github.io/publications.html#pub-85)
 [The Need for Benchmarking User’s Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication](https://arezoushafaghat.github.io/publications.html#pub-87)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The office is illustrated for this website; it is not the LEO building or one of the surveyed offices.
@@ -38,7 +42,7 @@ One of eleven building architecture and construction management projects. [All b
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 

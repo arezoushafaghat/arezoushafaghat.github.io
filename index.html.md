@@ -16,6 +16,8 @@ Trained in architecture, planning and business, I study sustainability at every
 
 [Sketchbook](https://arezoushafaghat.github.io/#sketchbook)
 
+AI-generated illustration.
+
 [In brief](https://arezoushafaghat.github.io/#brief)
 
 [**93** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
@@ -41,7 +43,7 @@ Editor’s Choice *Buildings* 16(11), 2284 · 2026
 
 #### [A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery](https://doi.org/10.3390/buildings16112284)
 
-Among 18 general contractors active in hyperscale work, process microfoundations and seizing capability were necessary conditions for both strong project delivery and competitive advantage.
+Among 18 general contractors active in hyperscale (very large) data-center work, process microfoundations and the capability to seize opportunities were necessary for both strong project delivery and competitive advantage.
 
 With D. Hu and A. Keyvanfar
 
@@ -66,7 +68,7 @@ With D. Hu and A. Keyvanfar
 
    With M. Klimenko, D. Hu and A. Keyvanfar
 
-Figures from the papers, reproduced under CC BY 4.0. Select one to enlarge it and step through all five.
+Figures from the papers, cropped or resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Select one to enlarge it and step through all five.
 
 [All publications](https://arezoushafaghat.github.io/publications.html) [Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center illustration](https://arezoushafaghat.github.io/projects/data-centers.html)
 
@@ -76,21 +78,37 @@ Platforms
 
 [All teaching tools](https://arezoushafaghat.github.io/teaching.html#tools)
 
+### Conitage
+
+See how people built across cultures and six millennia.
+
 Illustrated ID cards drawn from museum, library and archive collections. Conitage opens to members soon.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#conitage) [Preview Conitage](https://conitage.org/)
+[Project details, Conitage](https://arezoushafaghat.github.io/platforms.html#conitage) [Preview Conitage](https://conitage.org/)
+
+### A² Learning Studio
+
+Make a decision on site, then trace how it changes the project.
 
 A narrated, ten-slide tour of how the A² platforms share one data architecture. Co-developed with Dr. Ali Keyvanfar for construction-management courses.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
+[Project details, A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
+
+### Risk Hunter
+
+Inspect a virtual site, rate the risks and choose controls.
 
 Runs on Google Labs; players sign in with a Google account.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#risk-hunter) [Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
+[Project details, Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter) [Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
+
+### NanoLCA-DT
+
+An AI tool for low-carbon concrete, designed to report how sure it is and to give engineers code checks they can replay.
 
 Research prototype; no public link yet.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#nanolca)
+[Project details, NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
 Screens from the platforms and slides from the A² data-ecosystem presentation, co-developed with Dr. Ali Keyvanfar, captured December 2026. Select a screen to enlarge it.
 
@@ -101,7 +119,7 @@ My current research focuses on the operations, economics and strategy of AI-era 
 - **Research Scientist**, Department of Civil and Environmental Engineering, Kennesaw State University, Marietta, Georgia (2026–present)
 - **Sustain-X Scale Lab Fellow**, Scheller College of Business, Georgia Institute of Technology, Atlanta (2025–2026)
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
+[Download CV PDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
 
 Ph.D. in Planning · Executive MBA, Management of Technology · M.Sc. in Urban Design · Bachelor of Architecture · MicroMasters in Statistics and Data Science (MIT) · LEED AP ND and O+M · ABET Program Evaluator
 
@@ -113,11 +131,11 @@ View the figures in symbols
 
 **3,000+** citations one symbol = 100 citations
 
-**8** patents filed one symbol = 1 patent
+**8** patents filed one symbol = 1 filing
 
 **≈ $4.4M** in grants I worked on, as PI, co-PI, partner or researcher one symbol = $250,000
 
-h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV and the [publication list](https://arezoushafaghat.github.io/publications.html) name the same 93 papers. Record as of December 2026.
+h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV and the [publication list](https://arezoushafaghat.github.io/publications.html) name the same 93 papers. Citations and both indexes come from Google Scholar. Record as of December 2026.
 
 Keywords
 
@@ -148,7 +166,7 @@ Concept drawings by Arezou Shafaghat, ink on paper: fields, meanders, spirals an
 
 ## Open calls for papers
 
-As Lead Guest Editor, I welcome submissions to two open collections on data centers as infrastructure. I also led [two earlier special issues](https://arezoushafaghat.github.io/special-issues.html#completed), on urban infrastructure and on pandemic risk.
+As Lead Guest Editor, I welcome submissions to two open calls for papers on data centers as infrastructure. I also led [two earlier special issues](https://arezoushafaghat.github.io/special-issues.html#completed), on urban infrastructure and on pandemic risk.
 
 ### Data Centers as Urban Infrastructure in the AI Era: Equity-Aware Siting, Lifecycle Decarbonization, and Digital-Twin Decision-Making for Sustainable Cities
 
@@ -158,7 +176,7 @@ Submission deadline: July 31, 2027 · rolling review
 
 Lead Guest Editor
 
-[Read the call for papers](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
+[Read the call for papers, ASCE Journal of Urban Planning and Development](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
 
 ### AI-Ready Data Centers as Next-Generation Buildings: Lifecycle Performance, Grid Integration, and Decarbonization Pathways
 
@@ -168,7 +186,7 @@ Submission deadline: June 30, 2027
 
 Lead Guest Editor
 
-[Read the call for papers](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
+[Read the call for papers, Buildings](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
 
 [All special issues, editorial boards and review panels](https://arezoushafaghat.github.io/special-issues.html)
 
@@ -176,4 +194,4 @@ Lead Guest Editor
 
 For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) or [ashafagh@kennesaw.edu](mailto:ashafagh@kennesaw.edu).
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
+[Download CV PDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)

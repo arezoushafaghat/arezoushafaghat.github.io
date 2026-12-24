@@ -219,7 +219,7 @@ def citemap():
 if __name__ == "__main__":
     f = "research.html"
     world_dots()
-    t = open(f, encoding="utf-8").read()
+    t = open(f, encoding="utf-8", newline="").read()   # newline="": the line ends of the page stay as they are
     for key, make in (("fundmap", lambda: fundmap(t)), ("goals", goals), ("citemap", citemap)):
         out = make()
         t, k = re.subn(rf"(<!-- {key}:start -->).*?(<!-- {key}:end -->)", lambda q: q.group(1) + out + q.group(2), t, flags=re.S)

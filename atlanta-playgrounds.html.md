@@ -106,4 +106,4 @@ Paths, buildings, water and mapped trees come from OpenStreetMap, and so do the 
 
 The play equipment, its colors and layout, the surfacing, the park trees, building heights, people, cars and weather are illustrative: each model shows a playground of its size, not a survey of it. Noguchi’s play sculptures are not drawn.
 
-Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License](https://polyformproject.org/licenses/noncommercial/1.0.0/). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.

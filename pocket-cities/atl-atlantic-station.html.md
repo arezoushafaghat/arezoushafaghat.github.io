@@ -28,10 +28,17 @@ The playground is fully fenced and built for ages 2 to 5 and 5 to 12, on a wood-
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.790997/-84.402865)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 29° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).

@@ -1,6 +1,6 @@
 # Taman Universiti, Skudai, Malaysia: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Taman Universiti, Skudai, Malaysia, where walkability models were tested. From the research of Dr. Arezou Shafaghat.
 
@@ -33,13 +33,19 @@ The first shops in Taman Universiti were two-story shop lots. JUSCO opened its s
 
 Footprints, streets and shop names come from OpenStreetMap. Each shop-lot row is mapped as one outline, so story counts, façade and roof colors, awnings, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.5417/103.6295)
 
+### Weather
+
+Wettest months: December is the wettest month at Senai, averaging 244.5 mm of rain. [Wikipedia, Johor Bahru climate (Senai, 2006–2020)](https://en.wikipedia.org/wiki/Johor_Bahru)
+Drier months: February is the driest month at Senai, yet it still averages 139.8 mm of rain. [Wikipedia, Johor Bahru climate (Senai, 2006–2020)](https://en.wikipedia.org/wiki/Johor_Bahru)
+Ramadan evenings: Taman Universiti's Ramadan bazaar, in Skudai, is a hotspot among locals every year. [SethLui.com](https://sethlui.com/ramadan-bazaars-johor-bahru-malaysia-mar-2025/)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -44° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 

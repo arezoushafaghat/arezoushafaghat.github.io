@@ -1,6 +1,6 @@
 # Al Wakrah Corniche, Qatar: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Al Wakrah Corniche, Qatar, where a street design model adapted to COVID-19 was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -28,13 +28,19 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 The lanes, beach and coastline come from OpenStreetMap, but the souq's buildings are not mapped there: their outlines are drawn from the blocks between the mapped lanes, with story counts and colors chosen to be plain. Dhows, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/25.1710/51.6107)
 
+### Season
+
+Cool season: January in Doha averages a daily high of 22.6 °C. [Wikipedia, Doha climate (QMD 1992–2021)](https://en.wikipedia.org/wiki/Doha)
+Hot season: July in Doha averages a daily high of 42.4 °C. [Wikipedia, Doha climate (QMD 1992–2021)](https://en.wikipedia.org/wiki/Doha)
+National Day: Qatar National Day, 18 December, commemorates the country's unification in 1878. [Wikipedia, Qatar National Day](https://en.wikipedia.org/wiki/Qatar_National_Day)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned 3° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 

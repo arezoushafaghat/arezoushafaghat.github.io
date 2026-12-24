@@ -1,6 +1,6 @@
 # Dynamic façades: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from the 2022 review by Dr. Arezou Shafaghat.
 
@@ -24,6 +24,10 @@ Dynamic façades tilt, slide or tint as the day changes. Her 2022 review maps ho
 [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks](https://doi.org/10.1016/j.rser.2022.112647)
 [Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review](https://arezoushafaghat.github.io/publications.html#pub-83)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The building is illustrated for this website to show the three types side by side; it is not a building from the review.
@@ -34,7 +38,7 @@ One of eleven building architecture and construction management projects. [All b
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -66,7 +70,7 @@ Each number marks a part of the tower that stands for something the review compa
 3. **Semi-transparent fins.** Rotating fins and screens that let some light through: the semi-transparent type. (Shafaghat and Keyvanfar 2022)
 4. **Operable vents.** Openings that let fresh air in. Ventilation is one of the four outlooks across which the review compares façades. (Shafaghat and Keyvanfar 2022)
 5. **Solar louvres.** Louvres that carry solar panels. Electricity generation is the fourth outlook in the review. (Shafaghat and Keyvanfar 2022)
-6. **Zero-energy cooling panel.** The review builds on the zero-energy cooling panel that she and Dr. Ali Keyvanfar developed and filed for patent in Malaysia in 2015: method, system and material. (Patent filings MY PI2015002690, PI2015002692, PI2015002693)
+6. **Zero-energy cooling panel.** The review builds on the zero-energy cooling panel that she and Dr. Ali Keyvanfar developed and filed for patent in Malaysia in 2015: method, system and material. (Patent filings MY PI2015002690, PI2015002693, PI2015002692)
 
 ### Method
 

@@ -77,6 +77,7 @@
 .ipin:hover .ipin__b, .ipin:focus-visible .ipin__b, .ipin.is-hi .ipin__b { transform: scale(1.24); }
 .ist .ipin:focus-visible { outline: none; }
 .ipin:is(:hover, :focus-visible, .is-hi) .ipin__d { fill: var(--amber); }
+.ipin:focus-visible .ipin__d { stroke: var(--ink); stroke-width: 3; }   /* the focus: a dark edge around the amber, clear of the light parts of the picture too */
 .ipin:is(:hover, :focus-visible, .is-hi) text { fill: var(--ink); }
 
 /* the six ideas in words */
@@ -95,6 +96,7 @@
 
 .inv { scroll-margin-top: 4.4rem; }
 .inv h3 { display: flex; align-items: flex-start; gap: .7rem; margin: 0; font: 400 clamp(1.5rem, 2.1vw, 1.95rem)/1.14 var(--title); letter-spacing: -.032em; color: #fff; text-wrap: balance; }
+.ist .inv h3:focus-visible { outline: 3px solid var(--amber); outline-offset: 4px; }
 .inv h3 i { flex: none; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; margin-top: -.05rem; border-radius: 50%; background: #a8532a; color: #fff; font: 700 1rem/1 var(--f); letter-spacing: 0; }
 .inv__q { margin: .6rem 0 0; font-size: 1.05rem; line-height: 1.45; color: var(--amber); }
 .inv__s { list-style: none; margin: .9rem 0 0; padding: 0; display: grid; gap: .35rem; }
@@ -265,7 +267,7 @@
 .mdl + .mdl { margin-left: calc(var(--mw) * -.34); }
 .mdl svg, .mbig svg { display: block; width: 100%; height: auto; overflow: visible; }
 .rb-ca { --r1: #4c5f6b; --r2: #33444f; --rs: #f4e7cf; }
-.rb-kr { --r1: #bd6b3e; --r2: #96502b; --rs: #fbe3c4; }
+.rb-kr { --r1: #a95b32; --r2: #96502b; --rs: #fbe3c4; }
 .rb-my { --r1: #2c7063; --r2: #1b5145; --rs: #e6f0e4; }
 
 .mbar { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.4rem 0 0; }
@@ -399,14 +401,14 @@ li[data-r="b"] i { background: #e0a63c; }
   .ipath__axis { font-size: .86rem; }
   .ipath__t { grid-column: 1 / -1; }
 }
-/* on a phone the street stays in sight while its steps are read */
-@media (max-width: 720px) and (min-height: 600px) {
+/* on a phone the street stays in sight while its steps are read; a window that is not taller than wide has no room for both */
+@media (max-width: 720px) and (min-height: 600px) and (max-aspect-ratio: 5/6) {
   .is-on .ist__body { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
   .is-on .ist__fig { display: contents; }
   .is-on .ist__panel { margin-top: 1.2rem; }
   .is-on[data-inv] .ist__stage { position: sticky; top: calc(var(--top-h) + 3.6rem); z-index: 2; aspect-ratio: 1 / .7; box-shadow: 0 -.4rem 0 .5rem var(--deep); }
   .is-on[data-inv] figcaption { order: 3; margin-top: 1.2rem; }
-  .is-on[data-inv] .ist__panel :is(a, button) { scroll-margin-top: calc(70vw + 3.5rem); }
+  .is-on[data-inv] .ist__panel :is(.inv, a, button) { scroll-margin-top: calc(70vw + 3.5rem); }
 }
 @media (max-width: 520px) {
   .ify__y { grid-template-columns: 3.3rem minmax(0, 1fr); gap: .5rem; padding: .85rem .8rem; }
@@ -449,6 +451,7 @@ li[data-r="b"] i { background: #e0a63c; }
   .is-on .inv__s li > span, .is-on .inv__s li.is-on > span { display: inline; height: auto; margin: 0; padding: 0; opacity: 1; visibility: visible; }
   .inv .ico { fill: currentColor; }
   .inv h3 i { margin-top: 0; }
+  .ist .inv h3:focus-visible { outline: none; }
   .inv h3 i, .iteam__r i, .ipath li::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .ipath.is-wait li::before { transform: none; }
   .ist__table > summary, .mlist > summary { list-style: none; break-after: avoid; }

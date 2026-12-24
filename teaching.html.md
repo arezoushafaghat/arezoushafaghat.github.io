@@ -19,19 +19,19 @@ Practice
 
 Evidence
 
-- [Courses taught, 2017–2025 ( Courses)](https://arezoushafaghat.github.io/teaching.html#courses)
-- [Online course facilitation and development training ( Training)](https://arezoushafaghat.github.io/teaching.html#development)
-- [A² Learning Studio platforms used in CM 6600 and other courses ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-a2)
-- [ABET Program Evaluator since 2017 ( Credential)](https://arezoushafaghat.github.io/about.html#certifications)
-- [Digital-literacy standards in the college’s accreditation report ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-standards)
-- [AI formative-assessment widgets, scaled college-wide ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-widgets)
-- [Lean Six Sigma projects in the CM 3400 curriculum ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-six-sigma)
-- [Eight games and teaching tools ( Platforms)](https://arezoushafaghat.github.io/teaching.html#tools)
-- [International exchange teams ( Program)](https://arezoushafaghat.github.io/about.html#exchange)
-- [Ten AI tool sets in my courses ( Toolkit)](https://arezoushafaghat.github.io/teaching.html#ai)
-- [AI-enabled urban-assessment agent ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-agent)
-- [Postgraduate thesis supervision, 2017–2018 ( Courses)](https://arezoushafaghat.github.io/teaching.html#thesis-supervision)
-- [Undergraduate research teams on net-zero housing ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-net-zero)
+- [Courses taught, 2017–2025 (Courses) Supports: Course design.](https://arezoushafaghat.github.io/teaching.html#courses)
+- [Online course facilitation and development training (Training) Supports: Course design.](https://arezoushafaghat.github.io/teaching.html#development)
+- [A² Learning Studio platforms used in CM 6600 and other courses (Leadership) Supports: Course design, Curriculum mapping.](https://arezoushafaghat.github.io/teaching.html#lead-a2)
+- [ABET Program Evaluator since 2017 (Credential) Supports: Assessment and accreditation.](https://arezoushafaghat.github.io/about.html#certifications)
+- [Digital-literacy standards in the college’s accreditation report (Leadership) Supports: Assessment and accreditation, Curriculum mapping.](https://arezoushafaghat.github.io/teaching.html#lead-standards)
+- [AI formative-assessment widgets, scaled college-wide (Leadership) Supports: Assessment and accreditation, AI-enabled instruction.](https://arezoushafaghat.github.io/teaching.html#lead-widgets)
+- [Lean Six Sigma projects in the CM 3400 curriculum (Leadership) Supports: Case and project learning, Curriculum mapping.](https://arezoushafaghat.github.io/teaching.html#lead-six-sigma)
+- [Eight games and teaching tools (Platforms) Supports: Case and project learning.](https://arezoushafaghat.github.io/teaching.html#tools)
+- [International exchange teams (Program) Supports: Case and project learning.](https://arezoushafaghat.github.io/about.html#exchange)
+- [Ten AI tool sets in my courses (Toolkit) Supports: AI-enabled instruction.](https://arezoushafaghat.github.io/teaching.html#ai)
+- [AI-enabled urban-assessment agent (Leadership) Supports: AI-enabled instruction.](https://arezoushafaghat.github.io/teaching.html#lead-agent)
+- [Postgraduate thesis supervision, 2017–2018 (Courses) Supports: Research supervision.](https://arezoushafaghat.github.io/teaching.html#thesis-supervision)
+- [Undergraduate research teams on net-zero housing (Leadership) Supports: Research supervision.](https://arezoushafaghat.github.io/teaching.html#lead-net-zero)
 
 Select a practice to trace its evidence. Six practices, 13 pieces of evidence, 17 links.
 
@@ -236,7 +236,7 @@ Kennesaw State University  Universiti Teknologi Malaysia Each bar runs from the 
 
 ## Student evaluations
 
-**3.8 out of 4** My courses at Kennesaw State ENGR 3305, CM 3400, CM 3910 and ARCH 1000
+**3.8 out of 4** My courses at Kennesaw State ENGR 3305 (2024–2025); CM 3400, CM 3910 and ARCH 1000 (2021–2022)
 
 **3.5 out of 4** Faculty average for comparison, on the same scale
 
@@ -260,7 +260,7 @@ Plan a job site and schedule work while managing cost and safety.
 - Site planning
 - Safety
 
-[Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html) [Details](https://arezoushafaghat.github.io/platforms.html#buildsim)
+[Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html) [Details about BuildSim](https://arezoushafaghat.github.io/platforms.html#buildsim)
 
 [### NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html)
 
@@ -269,7 +269,7 @@ Take a professional role and respond to crises at a data center.
 - A² Learning Studio
 - Data centers
 
-[Launch NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#nexus)
+[Launch NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html) [Details about NEXUS-DC](https://arezoushafaghat.github.io/platforms.html#nexus)
 
 [### EVNN-DC Decision Lab](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html)
 
@@ -280,7 +280,7 @@ Lead developer, with Dr. Ali Keyvanfar and Dr. Da Hu
 - A² Learning Studio
 - Data centers
 
-[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#evnn)
+[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details about EVNN-DC Decision Lab](https://arezoushafaghat.github.io/platforms.html#evnn)
 
 [### Community Builders of Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
 
@@ -289,7 +289,7 @@ Help a made-up Georgia town decide about a data center: a free, bilingual game f
 - A² Learning Studio
 - Data centers
 
-[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/) [Details](https://arezoushafaghat.github.io/platforms.html#pecan-grove)
+[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/) [Details about Community Builders of Pecan Grove](https://arezoushafaghat.github.io/platforms.html#pecan-grove)
 
 [### Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
 
@@ -297,7 +297,7 @@ Inspect a virtual site and choose risk controls. A Google account is required.
 
 - Safety
 
-[Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
+[Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details about Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
 
 [### Project Risk Log](https://a2-learning-studio.github.io/risk-log-MOB/)
 
@@ -306,7 +306,7 @@ Build a six-part risk register for a medical office building and question an AI 
 - A² Learning Studio
 - Risk & quality
 
-[Open the demo](https://a2-learning-studio.github.io/risk-log-MOB/) [Details](https://arezoushafaghat.github.io/platforms.html#risk-log)
+[Open the demo](https://a2-learning-studio.github.io/risk-log-MOB/) [Details about Project Risk Log](https://arezoushafaghat.github.io/platforms.html#risk-log)
 
 [### Conitage](https://conitage.org/)
 
@@ -314,7 +314,7 @@ Illustrated ID cards on the history of construction across cultures. It opens to
 
 - Heritage
 
-[Preview Conitage](https://conitage.org/) [Details](https://arezoushafaghat.github.io/platforms.html#conitage)
+[Preview Conitage](https://conitage.org/) [Details about Conitage](https://arezoushafaghat.github.io/platforms.html#conitage)
 
 [### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 

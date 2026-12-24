@@ -4,7 +4,9 @@
    3. Funding timeline: select a project, or show one program.
    4. Research themes: the papers in lanes by theme or in stacks by year, a slider that plays the years, and a panel on the paper pointed at.
    5. Goals chart: select a goal on the chart or in the list.
-   6. The section bar keeps the current section in view on narrow screens.
+   6. Map of citing funders: select a funder on the map or in the list.
+   7. On narrow screens the section bar keeps in view the link that has the keyboard focus, otherwise the current section.
+   8. On narrow screens a row of cards moves to the card that gets the keyboard focus.
    Without scripting the page reads in full: the scene shows the finished site and the bars stay hidden. */
 (function () {
   "use strict";
@@ -123,26 +125,54 @@
     paperNote.hidden = true;
     paperNote.setAttribute("aria-hidden", "true");
     box.appendChild(paperNote);
+    var leaving = 0, noted = null;
     function noteFor(e) {
       if (e.pointerType === "touch") return;
       var m = e.target.closest(".mk");
       if (!m) return;
+      clearTimeout(leaving);
+      noted = m;
       var li = doc.getElementById(m.getAttribute("data-ref")), title = li && $(".rpaper__t", li);
       if (!title) return;
       paperNote.textContent = title.textContent.trim();
       paperNote.hidden = false;
-      var d = $(".mk__disc", m).getBoundingClientRect(), b = box.getBoundingClientRect();
-      var left = d.left - b.left + d.width / 2 - paperNote.offsetWidth / 2;
-      var above = d.top - b.top - paperNote.offsetHeight - 12;
-      paperNote.style.left = Math.max(0, Math.min(left, b.width - paperNote.offsetWidth)) + "px";
-      paperNote.style.top = (d.top - paperNote.offsetHeight - 12 > 130 ? above : d.bottom - b.top + 12) + "px";
+      /* Above its number if there is room, else below, in the middle. The pointer may rest on the note, so the note moves
+         sideways, to the other side or beside its number where that keeps the other numbers free. */
+      var d = $(".mk__disc", m).getBoundingClientRect(), b = box.getBoundingClientRect(), w = paperNote.offsetWidth, h = paperNote.offsetHeight;
+      var mid = d.left + d.width / 2, above = d.top - h - 12, below = d.bottom + 12, spots = [];
+      var numbers = $$('.mk[tabindex="0"] .mk__disc', scene).map(function (x) { return x.getBoundingClientRect(); }).concat(d);
+      (above > 130 ? [above, below] : [below, above]).forEach(function (y) { spots.push([mid - w / 2, y], [mid - w + 24, y], [mid - 24, y]); });
+      var beside = Math.max(134, Math.min(d.top + d.height / 2 - h / 2, innerHeight - h - 8));
+      spots.push([d.left - w - 12, beside], [d.right + 12, beside]);
+      spots.forEach(function (s) { s[0] = Math.max(b.left, Math.min(s[0], b.right - w)); });
+      var spot = spots.filter(function (s) {
+        return s[1] > 130 && s[1] + h < innerHeight && numbers.every(function (o) { return o.right < s[0] || o.left > s[0] + w || o.bottom < s[1] || o.top > s[1] + h; });
+      })[0] || spots[0];
+      paperNote.style.left = spot[0] - b.left + "px";
+      paperNote.style.top = spot[1] - b.top + "px";
     }
     box.addEventListener("pointerover", noteFor);
     box.addEventListener("focusin", noteFor);
-    ["pointerout", "focusout", "click"].forEach(function (type) {
+    ["focusout", "click"].forEach(function (type) {
       box.addEventListener(type, function (e) { if (e.target.closest(".mk")) paperNote.hidden = true; });
     });
+    /* The pointer may move from the number onto its note and rest there. The note of the number that has the focus stays, or comes back. */
+    box.addEventListener("pointerout", function (e) {
+      if (!e.target.closest(".mk, .paper-note")) return;
+      clearTimeout(leaving);
+      leaving = setTimeout(function () {
+        var on = doc.activeElement;
+        if (noted === on) return;
+        paperNote.hidden = true;
+        if (on && on.matches('.mk[tabindex="0"]')) noteFor({ target: on });
+      }, 300);
+    });
+    paperNote.addEventListener("pointerenter", function () { clearTimeout(leaving); });
     doc.addEventListener("keydown", function (e) { if (e.key === "Escape") paperNote.hidden = true; });
+
+    /* The same link opened in a new tab: go to the paper, beside the stage that shows its number. */
+    var asked = /^#marker-r(\d+)$/.exec(location.hash);
+    if (asked) location.replace("#s" + asked[1]);
 
     /* A paper's number leads back to the scene without leaving the paper. */
     $$(".rpaper__n", story).forEach(function (a) {
@@ -208,6 +238,9 @@
     tab.click();
     if (history.replaceState) history.replaceState(null, "", "#" + id);
     target.scrollIntoView({ block: "start", behavior: calm() ? "auto" : "smooth" });
+    /* The focus goes along, as it does when the browser follows a link itself: the next Tab starts from here. */
+    if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+    target.focus({ preventScroll: true });
   });
 
   /* 3. Funding timeline --------------------------------------------------- */
@@ -223,7 +256,8 @@
     var fill = function (box, m) {
       var tr = doc.getElementById(m.getAttribute("data-id")), cell = $$("td", tr).map(function (td) { return td.textContent.trim(); });
       var sum = tag("strong", cell[3]);
-      if (m.classList.contains("fm--open")) sum.appendChild(tag("small", "not funded, not counted"));
+      /* The years of a proposal under review already say so: it is not counted, but it is not refused either. */
+      if (m.classList.contains("fm--open")) sum.append(" ", tag("small", /under review/.test(cell[2]) ? "not counted" : "not funded, not counted"));
       box.replaceChildren(tag("b", cell[0]), tag("span", cell[1] + " · " + cell[2].replace(/[-–]/, "\u2060–\u2060")), sum);
       box.hidden = false;
       return box;
@@ -258,7 +292,7 @@
       });
       m.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") pickGrant(m); });
       /* The link already says all that the card shows, so the card is not read out as well. */
-      m.addEventListener("focus", function () { card.setAttribute("aria-live", "off"); pickGrant(m); drawRing(m); requestAnimationFrame(function () { clearOf(m); }); });
+      m.addEventListener("focus", function () { card.setAttribute("aria-live", "off"); pickGrant(m); drawRing(m); requestAnimationFrame(function () { if (doc.activeElement === m) clearOf(m); }); });
       m.addEventListener("blur", function () { card.removeAttribute("aria-live"); });
     });
     /* The arrow keys move between the projects that are on show. */
@@ -370,6 +404,11 @@
     var data = pics.map(function (p) {
       var col = cols.indexOf(p.closest(".tl__col"));
       return { el: p, col: col, year: years[col], theme: p.getAttribute("data-theme") };
+    });
+    /* The color and the lane give the theme of a paper; the name of its symbol says it too. */
+    pics.forEach(function (p) {
+      var t = themes.filter(function (x) { return x.id === p.getAttribute("data-theme"); })[0];
+      if (t) p.setAttribute("aria-label", p.getAttribute("aria-label") + ", " + t.name);
     });
     var view = "theme", traced = "", upto = last, timer = 0, picked = null, wanted = null, W = 0;
 
@@ -699,10 +738,24 @@
   /* 7. Section bar --------------------------------------------------------- */
   var bar = $(".secbar ol");
   if (bar && "MutationObserver" in window) {
-    new MutationObserver(function () {
-      var cur = $("a[aria-current]", bar);
+    var inSight = function () {
+      var cur = $("a:focus-visible", bar) || $("a[aria-current]", bar);
       if (!cur || bar.scrollWidth <= bar.clientWidth) return;
       bar.scrollTo({ left: cur.parentNode.offsetLeft - (bar.clientWidth - cur.offsetWidth) / 2, behavior: calm() ? "auto" : "smooth" });
-    }).observe(bar, { subtree: true, attributes: true, attributeFilter: ["aria-current"] });
+    };
+    bar.addEventListener("focusin", function (e) { if (e.target.matches(":focus-visible")) inSight(); });
+    new MutationObserver(inSight).observe(bar, { subtree: true, attributes: true, attributeFilter: ["aria-current"] });
   }
+
+  /* 8. Rows of cards -------------------------------------------------------- */
+  /* On a narrow screen these rows are wider than the window: the card with the keyboard focus comes whole into view. */
+  $$(".fbar .chips, .plates--grid, .xcards").forEach(function (row) {
+    row.addEventListener("focusin", function (e) {
+      if (row.scrollWidth <= row.clientWidth || !e.target.matches(":focus-visible")) return;
+      var item = e.target;
+      while (item.parentNode !== row) item = item.parentNode;
+      var at = item.getBoundingClientRect(), box = row.getBoundingClientRect();
+      if (at.left < box.left || at.right > box.right) row.scrollTo({ left: row.scrollLeft + at.left - box.left - parseFloat(getComputedStyle(row).paddingLeft), behavior: calm() ? "auto" : "smooth" });
+    });
+  });
 })();

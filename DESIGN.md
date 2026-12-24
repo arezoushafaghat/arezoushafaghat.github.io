@@ -12,7 +12,7 @@ A first visit should quickly explain who Dr. Shafaghat is, what she studies and 
 
 ## Interaction
 
-The site map is a navigation landmark and opens as a dialog when supported. Escape closes it. Collection tabs work with arrow keys, Home and End. With JavaScript off, collections remain ordinary linked sections. Mobile search keeps the query, total and reset in view while advanced filters are closed. The design uses native controls, visible focus and reduced-motion styles. Pocket City pages remain self-contained with their own embedded styles and scripts.
+The site map is a navigation landmark and opens as a dialog when supported. Escape closes it. Collection tabs work with arrow keys, Home and End. With JavaScript off, collections remain ordinary linked sections. Mobile search keeps the query, total and reset in view while advanced filters are closed. The design uses native controls, visible focus and reduced-motion styles. Color never carries a meaning alone, words never fade below a readable contrast, and a label under the pointer can be reached and put away (see “Access for everyone” in README.md). Each Pocket City page holds its own model, styles and scripts; what the pages share is in `pocket-cities/study.css` and `pocket-cities/study.js`.
 
 ## Study layer (case-study models)
 
@@ -22,7 +22,7 @@ A paper about a place is read on the model of that place. The study draws the pa
 
 Building architecture and Construction management hold five and six projects, each opening its own page. A project is read the way a case study is: the picture fills the stage, numbered places on poles mark what the papers found, and the study sheet sits beside it (a drawer below 1180px) with Overview, On the illustration or On the model, a results chart where the papers report numbers, and Method. Two projects are Pocket City models of places the papers studied (Souq Waqif and Msheireb in Doha; the UTM Eco-Home in Skudai). The other nine are isometric illustrations made for the site with the same kit, because their papers study building types, surveys or methods rather than one place; each page says so, and nothing in an illustration is presented as a building that was studied. The illustrations are inline SVG that pan and zoom (drag, wheel, pinch, keys) with lines that stay thin at any zoom. Summaries come from each abstract or paper and add no findings; where an abstract is not openly available, the line describes only the topic. Figures appear only when they are the authors' own and openly licensed: the 2026 data center papers (CC BY) and the Doha paper (no-derivatives, shown unaltered). The old topic addresses (projects.html#arch-…, #cm-…) open the matching project page.
 
-## Audit fixes, December 2026
+## Small labels and drawers
 
 - Small labels on drawings and models (view name, scale) sit on a `#fffcf3` chip with `#263c35` text, about 11.5:1.
 - The study drawer (below 1180 px) is one scroll container; only the close button stays fixed, in the top corner.
@@ -40,7 +40,7 @@ Building architecture and Construction management hold five and six projects, ea
 - A paper figure sits whole on a light mat (contain, never cropped), with its CC BY credit in the sources column. The monograph row is a typographic card on warm paper, so it never reads as a publisher’s cover.
 - Arrows are the site's own SVG icons: `g-ne` on links to other pages and sites, `g-down` on jumps within the page, `g-up` on Back to filters. No text arrows.
 - Page headings carry no eyebrow label; the breadcrumb sits at the top of the page.
-- Below the gallery come the notes on how the places are drawn, then the research program header with the spiral drawing.
+- Below the gallery come the notes on how the places are drawn, then the section My certifications.
 
 ## Project portfolio and Research (v67)
 
@@ -58,6 +58,10 @@ Building architecture and Construction management hold five and six projects, ea
 - Chips are the publications filter chips: a pill, deep green when pressed, with a count or an amount in lighter type and a sentence-case label above.
 - On phones, sets of similar cards scroll sideways with the next one showing at the edge. Text never does.
 - With reduced motion the stages change at once. Without scripting the drawing shows the finished site, and every paper, tab and award can be read.
-- Text on the main pages, the place models and the study panel stays at 12px or larger; a few small labels on the illustration pages are 11px, and only the tags on the small phone maps go below that.
+- Text stays at 12px or larger on every page, also on the maps and illustrations on a phone.
 - Running text uses `max-width: var(--measure)` (35em, about 75 characters a line); lists, tables and figures keep their own width. One to three lines under a heading are balanced, so no few words are left over. Rows of a long list get no `content-visibility`: tools that read the visible text would miss them.
 - Printing a main page includes every tab, method group and design studio; the footer prints in black on white.
+
+## Accessibility and privacy page
+
+- Plain text in two columns (`.acc` in `assets/site.css`): the heading on the left, the words on the right; on a phone the heading stands above. No pictures, no cards.

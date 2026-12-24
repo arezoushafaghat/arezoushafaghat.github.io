@@ -11,6 +11,7 @@ It writes:
   llms.txt         a short guide for AI assistants: who she is, key facts, and links to the Markdown copies
   llms-full.txt    every Markdown copy in one file
   sitemap.xml      every page, dated by its last change (today for pages changed but not yet committed)
+  publications.html  only its hidden JSON-LD: one record per paper, read from the visible list (see publication_records.py)
 
 When the site moves to its own domain, change BASE below (and the same address in the pages' canonical,
 og: and JSON-LD tags), then run this again.
@@ -18,23 +19,32 @@ og: and JSON-LD tags), then run this again.
 import datetime, json, os, re, subprocess, sys
 from bs4 import BeautifulSoup
 from markdownify import markdownify
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import publication_records
 
 BASE = 'https://arezoushafaghat.github.io/'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 ORDER = ['index.html', 'about.html', 'projects.html', 'research.html', 'fields.html', 'publications.html', 'special-issues.html',
-         'inventions.html', 'atlanta-playgrounds.html', 'platforms.html', 'teaching.html', 'scales.html']
+         'inventions.html', 'atlanta-playgrounds.html', 'platforms.html', 'teaching.html', 'scales.html', 'accessibility.html']
 GUIDE_HEAD = """# Arezou Shafaghat, Ph.D.
 
 > Research Scientist at Kennesaw State University in Georgia, USA. Trained as an architect and urban designer, she studies the sustainable built environment at every scale, from self-healing concrete to the AI data centers behind today's digital infrastructure.
 
-This file guides AI assistants and other automated readers through her website. Each link below points to a plain Markdown copy of a page; the page itself is at the same address without ".md". The facts on the site come from her CV (December 2026).
+This file guides AI assistants and other automated readers through her personal academic website. It is not an official Kennesaw State University website; the views are her own. Each link below points to a plain Markdown copy of a page; the page itself is at the same address without ".md". The facts come from her CV, her papers, and Google Scholar and Scopus (all December 2026); each page names the source of its numbers.
 
 ## Key facts
 
-- Current role: Research Scientist, Kennesaw State University.
-- Education: Executive MBA, Management of Technology (Georgia Institute of Technology); MicroMasters in Statistics and Data Science (MIT); Ph.D. in Planning and M.Sc. in Urban Design (University of Technology Malaysia); Bachelor of Architecture (Qazvin IAU University).
+- Current role: Research Scientist, Department of Civil and Environmental Engineering, Kennesaw State University, Marietta, Georgia (2026-present).
+- Education: Executive MBA, Management of Technology (Georgia Institute of Technology); MicroMasters in Statistics and Data Science (MIT); Ph.D. in Planning and M.Sc. in Urban Design (Universiti Teknologi Malaysia, UTM, also called University of Technology Malaysia); Bachelor of Architecture (Qazvin IAU University).
 - Research: the economics and strategy of AI-era digital infrastructure and data centers; sustainable construction and materials; urban design and planning; decision-making under uncertainty.
+- Publications: 93 journal and conference papers, 2008-2026 (December 2026). A monograph and an M.Sc. thesis are listed apart, and 8 manuscripts are under review.
+- Data center research: 13 papers since 2025, 5 published in 2026 and 8 under review. In the models of the published papers: on-site renewables with a full circular-economy strategy stayed the robust choice in 94% of weightings across 192 designs for a 30 MW data center; a three-stage waste-heat cascade for a 10 MW data center put 31-39% of the exergy supplied by the heat and the added electricity to use and paid back in 5.8-7.8 years; $9.9M funds the four best-value construction choices of a 100 MW reference plant, worth roughly $81M in standalone option value (modeled, not realized savings). Among 18 general contractors, process microfoundations and seizing capability were necessary for both strong project delivery and competitive advantage.
+- Funding: work on 23 funded projects, 2011-2025, totaling about $4.4M, as PI, co-PI, partner or researcher.
+- Teaching at Kennesaw State, 2021-2025: ENGR 3305, CM 3400, CM 3910, ARCH 1000, ARCH 1002, ARCH 2003, ARCH 2311 and ARCH 4014.
+- Honors: Editor's Choice Article, Buildings (December 2026); Winner, SDG Super Educator, Global Sustainability Awards 2026, North America Chapter.
+- Platforms, co-developed with Dr. Ali Keyvanfar: Conitage (illustrated ID cards on construction history; opens to members soon), A² Learning Studio, Risk Hunter and NanoLCA-DT (also with Dr. Da Hu).
 - Patents: 8 filings, 2 international (WIPO-PCT, 2023) and 6 in Malaysia (2015-2016).
 - Citations: more than 3,000 on Google Scholar, h-index 28, i10-index 53; Scopus lists 67 documents, 1,800 citations and an h-index of 22 (December 2026).
 - Sustainable Development Goals: Scopus maps her papers to 15 of the 17 UN goals, led by Goal 11, sustainable cities and communities (19 papers).
@@ -79,7 +89,7 @@ def space_inline(root_el):
         if nxt is None:
             continue
         following = nxt.get_text() if getattr(nxt, 'name', None) else str(nxt)
-        if following[:1].isalnum() and not el.get_text()[-1:].isspace():
+        if following[:1].isalnum() and not el.get_text()[-1:].isspace() and not el.get_text().endswith(('(', '[')):
             el.insert_after(' ')
 
 def clean(md):
@@ -92,6 +102,14 @@ def page_md(rel):
     soup = BeautifulSoup(open(os.path.join(ROOT, rel), encoding='utf-8').read(), 'lxml')
     title, desc = head_info(soup)
     main = soup.find('main') or soup.body
+    for c in main.select('.tl__col[aria-label]'):   # Research themes: each column of the year chart says its year and count
+        c.replace_with(c['aria-label'] + '. ')
+    for panel in main.select('.console__panel'):   # home page platforms: the name is in the tab button
+        tab = main.find(id=panel.get('aria-labelledby'))
+        if tab:
+            h = soup.new_tag('h3'); h.string = tab.find('strong').get_text(strip=True)
+            p = soup.new_tag('p'); p.string = tab.find('small').get_text(strip=True)
+            panel.insert(0, p); panel.insert(0, h)
     for b in main.select('button.pmap__p'):   # Teaching approach map: the practice buttons carry the practice statements
         para = soup.new_tag('p'); strong = soup.new_tag('strong')
         strong.string = b.select_one('.pmap__pt').get_text(strip=True) + '.'
@@ -106,8 +124,12 @@ def page_md(rel):
         b.replace_with(re.sub(r'\s+', ' ', f'{num.get_text(strip=True)} {text}' if num else text))
     for el in main.select('.cmap__key'):           # its key explains marks that a text copy does not have
         el.decompose()
-    for el in main.select('.scene-name'):          # the label of the home scenes, which change by themselves
-        el.decompose()
+    for el in main.select('.scene-name'):          # the label of the home scenes: keep only the note on how the picture was made
+        note = el.find('small')
+        if note: el.replace_with(note.get_text(strip=True) + '.')
+        else: el.decompose()
+    for el in main.select('a.plate__paper'):       # Research figures: the line that names the paper stands on its own, not beside the next picture
+        el.wrap(soup.new_tag('p'))
     for el in main.select('.papers__m'):           # Fields of work: the journal stands on its own line under the title
         el.insert_before(' · ')
     for el in main.select('td.cmx__m, th.cmx__mh'):   # Teaching case matrix: phone-only summary of the same dots
@@ -126,6 +148,11 @@ def page_md(rel):
         a.unwrap()
     absolutize(main, rel)
     space_inline(main)
+    for t in main.find_all('table'):   # one header row for each table; group rows and totals stay inside it
+        for tr in t.find_all('tr'):
+            if tr.find_parent('thead') is None:
+                for th in tr.find_all('th'): th.name = 'td'
+        for part in t.find_all('tfoot'): part.name = 'tbody'
     body = markdownify(str(main), heading_style='ATX', bullets='-', strip=['span'])
     return clean(f'> Markdown copy of {url_of(rel)}, from the website of Arezou Shafaghat, Ph.D. Updated {git_date(rel)}.\n\n{body}'), title, desc
 
@@ -174,6 +201,9 @@ def study_lines(soup, rel):
             w = max(len(r) for r in rows)
             rows = [r + [''] * (w - len(r)) for r in rows]
             out += ['| ' + ' | '.join(rows[0]) + ' |', '|' + '---|' * w] + ['| ' + ' | '.join(r) + ' |' for r in rows[1:]]
+            tops = [(h.contents[0].strip(), txt(h.find('span'))) for h in st.select('#st-scores .st-group > :is(h3, h4)') if h.find('span')]
+            if tops:   # the weights of the main criteria stand in the headings of the chart, not in its table
+                out += ['', 'Main criteria: ' + '; '.join(f'{name}, {weight}' for name, weight in tops) + '.']
             out += [''] + [f'_{txt(x)}_' for x in st.select('#st-scores .st-note')]
         ba = st.select_one('#st-bars')   # a results chart (drawn projects, Doha): each row says its value
         if ba:
@@ -181,7 +211,7 @@ def study_lines(soup, rel):
             for g in ba.select('.st-group'):
                 h = g.find('h4')
                 if h: out += [f'**{txt(h)}**', '']
-                out += [f"- {li.get('aria-label') or txt(li)}" for li in g.select('li.st-row')] + ['']
+                out += [f'- {txt(li)}' for li in g.select('li.st-row')] + ['']
             out += [f'_{txt(x)}_' for x in ba.select('.st-note')]
         me = st.select_one('#st-method')
         if me:
@@ -282,6 +312,7 @@ def project_md(rel):
 
 def main():
     os.chdir(ROOT)
+    papers = publication_records.update()
     models = sorted('pocket-cities/' + f for f in os.listdir('pocket-cities') if f.endswith('.html'))
     models += sorted('projects/' + f for f in os.listdir('projects') if f.endswith('.html'))
     extra = sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ORDER and f != '404.html')
@@ -303,7 +334,7 @@ def main():
     sm.append('</urlset>')
     open('sitemap.xml', 'w', encoding='utf-8', newline='\n').write('\n'.join(sm) + '\n')
     sizes = {k: os.path.getsize(k) for k in ('llms.txt', 'llms-full.txt', 'sitemap.xml')}
-    print(f'Markdown copies: {len(made)} | ' + ' | '.join(f'{k} {v // 1024} KB' for k, v in sizes.items()))
+    print(f'Publication records: {papers} | Markdown copies: {len(made)} | ' + ' | '.join(f'{k} {v // 1024} KB' for k, v in sizes.items()))
 
 if __name__ == '__main__':
     sys.exit(main())

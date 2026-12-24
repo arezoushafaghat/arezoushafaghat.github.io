@@ -23,6 +23,8 @@ Trained in architecture, planning and business, I study sustainability at every
 
 [Sketchbook](https://arezoushafaghat.github.io/#sketchbook)
 
+AI-generated illustration.
+
 [In brief](https://arezoushafaghat.github.io/#brief)
 
 [**93** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
@@ -48,7 +50,7 @@ Editor’s Choice *Buildings* 16(11), 2284 · 2026
 
 #### [A fuzzy-set qualitative comparative analysis (fsQCA) of dynamic capabilities and microfoundations for hyperscale data center project delivery](https://doi.org/10.3390/buildings16112284)
 
-Among 18 general contractors active in hyperscale work, process microfoundations and seizing capability were necessary conditions for both strong project delivery and competitive advantage.
+Among 18 general contractors active in hyperscale (very large) data-center work, process microfoundations and the capability to seize opportunities were necessary for both strong project delivery and competitive advantage.
 
 With D. Hu and A. Keyvanfar
 
@@ -73,7 +75,7 @@ With D. Hu and A. Keyvanfar
 
    With M. Klimenko, D. Hu and A. Keyvanfar
 
-Figures from the papers, reproduced under CC BY 4.0. Select one to enlarge it and step through all five.
+Figures from the papers, cropped or resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Select one to enlarge it and step through all five.
 
 [All publications](https://arezoushafaghat.github.io/publications.html) [Read the research program](https://arezoushafaghat.github.io/research.html#stream) [Explore the data center illustration](https://arezoushafaghat.github.io/projects/data-centers.html)
 
@@ -83,21 +85,37 @@ Platforms
 
 [All teaching tools](https://arezoushafaghat.github.io/teaching.html#tools)
 
+### Conitage
+
+See how people built across cultures and six millennia.
+
 Illustrated ID cards drawn from museum, library and archive collections. Conitage opens to members soon.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#conitage) [Preview Conitage](https://conitage.org/)
+[Project details, Conitage](https://arezoushafaghat.github.io/platforms.html#conitage) [Preview Conitage](https://conitage.org/)
+
+### A² Learning Studio
+
+Make a decision on site, then trace how it changes the project.
 
 A narrated, ten-slide tour of how the A² platforms share one data architecture. Co-developed with Dr. Ali Keyvanfar for construction-management courses.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
+[Project details, A² Learning Studio](https://arezoushafaghat.github.io/platforms.html#a2) [Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [Play the presentation](https://a2-learning-studio.github.io/ecosystem.html)
+
+### Risk Hunter
+
+Inspect a virtual site, rate the risks and choose controls.
 
 Runs on Google Labs; players sign in with a Google account.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#risk-hunter) [Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
+[Project details, Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter) [Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
+
+### NanoLCA-DT
+
+An AI tool for low-carbon concrete, designed to report how sure it is and to give engineers code checks they can replay.
 
 Research prototype; no public link yet.
 
-[Project details](https://arezoushafaghat.github.io/platforms.html#nanolca)
+[Project details, NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
 Screens from the platforms and slides from the A² data-ecosystem presentation, co-developed with Dr. Ali Keyvanfar, captured December 2026. Select a screen to enlarge it.
 
@@ -108,7 +126,7 @@ My current research focuses on the operations, economics and strategy of AI-era 
 - **Research Scientist**, Department of Civil and Environmental Engineering, Kennesaw State University, Marietta, Georgia (2026–present)
 - **Sustain-X Scale Lab Fellow**, Scheller College of Business, Georgia Institute of Technology, Atlanta (2025–2026)
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
+[Download CV PDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
 
 Ph.D. in Planning · Executive MBA, Management of Technology · M.Sc. in Urban Design · Bachelor of Architecture · MicroMasters in Statistics and Data Science (MIT) · LEED AP ND and O+M · ABET Program Evaluator
 
@@ -120,11 +138,11 @@ View the figures in symbols
 
 **3,000+** citations one symbol = 100 citations
 
-**8** patents filed one symbol = 1 patent
+**8** patents filed one symbol = 1 filing
 
 **≈ $4.4M** in grants I worked on, as PI, co-PI, partner or researcher one symbol = $250,000
 
-h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV and the [publication list](https://arezoushafaghat.github.io/publications.html) name the same 93 papers. Record as of December 2026.
+h-index 28 · i10-index 53 · more than 16 years of professional experience. My CV and the [publication list](https://arezoushafaghat.github.io/publications.html) name the same 93 papers. Citations and both indexes come from Google Scholar. Record as of December 2026.
 
 Keywords
 
@@ -155,7 +173,7 @@ Concept drawings by Arezou Shafaghat, ink on paper: fields, meanders, spirals an
 
 ## Open calls for papers
 
-As Lead Guest Editor, I welcome submissions to two open collections on data centers as infrastructure. I also led [two earlier special issues](https://arezoushafaghat.github.io/special-issues.html#completed), on urban infrastructure and on pandemic risk.
+As Lead Guest Editor, I welcome submissions to two open calls for papers on data centers as infrastructure. I also led [two earlier special issues](https://arezoushafaghat.github.io/special-issues.html#completed), on urban infrastructure and on pandemic risk.
 
 ### Data Centers as Urban Infrastructure in the AI Era: Equity-Aware Siting, Lifecycle Decarbonization, and Digital-Twin Decision-Making for Sustainable Cities
 
@@ -165,7 +183,7 @@ Submission deadline: July 31, 2027 · rolling review
 
 Lead Guest Editor
 
-[Read the call for papers](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
+[Read the call for papers, ASCE Journal of Urban Planning and Development](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
 
 ### AI-Ready Data Centers as Next-Generation Buildings: Lifecycle Performance, Grid Integration, and Decarbonization Pathways
 
@@ -175,7 +193,7 @@ Submission deadline: June 30, 2027
 
 Lead Guest Editor
 
-[Read the call for papers](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
+[Read the call for papers, Buildings](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
 
 [All special issues, editorial boards and review panels](https://arezoushafaghat.github.io/special-issues.html)
 
@@ -183,7 +201,7 @@ Lead Guest Editor
 
 For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) or [ashafagh@kennesaw.edu](mailto:ashafagh@kennesaw.edu).
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
+[Download CV PDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
 
 
 ---
@@ -196,7 +214,7 @@ I am a Research Scientist at Kennesaw State University. Trained as an architect 
 
 ## International footprint
 
-Select a country to open it in the timeline.
+Twelve countries, among them Tunisia, Jordan, Egypt and Iraq. Select a place to open it in the timeline.
 
 [Malaysia](https://arezoushafaghat.github.io/about.html#tl-malaysia) [Qatar](https://arezoushafaghat.github.io/about.html#tl-qatar) [Korea](https://arezoushafaghat.github.io/about.html#tl-korea) [Canada](https://arezoushafaghat.github.io/about.html#tl-canada) [Ecuador](https://arezoushafaghat.github.io/about.html#tl-ecuador) [United States](https://arezoushafaghat.github.io/about.html#tl-united-states) [Bahrain](https://arezoushafaghat.github.io/about.html#tl-bahrain) [Vietnam](https://arezoushafaghat.github.io/about.html#tl-vietnam) [Middle East & North Africa](https://arezoushafaghat.github.io/about.html#tl-mena) [Sub-Saharan Africa](https://arezoushafaghat.github.io/about.html#tl-africa)
 
@@ -206,37 +224,37 @@ Position or study  Collaboration or program  Event or award
 
 Select a place for details.
 
-1. **Architectural practice** Design work at an architecture firm
+1. **Architectural practice** Design work at an architecture firm (position or study)
 
    Architectural design work at an architecture firm (2004–2007), before graduate study and teaching in Malaysia.
-2. **Malaysia** Universiti Teknologi Malaysia (UTM): M.Sc. to tenured Senior Lecturer
+2. **Malaysia** Universiti Teknologi Malaysia (UTM): M.Sc. to tenured Senior Lecturer (position or study)
 
    Universiti Teknologi Malaysia (2007–2018): M.Sc. in Urban Design, Ph.D. in Planning, postdoctoral fellow, tenured Senior Lecturer at the Construction Research Centre and Adjunct Associate Professor; Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016).
-3. **Qatar** Research on Doha and Qatar; Qatar Green Building Council nominee
+3. **Qatar** Research on Doha and Qatar; Qatar Green Building Council nominee (collaboration or program; event or award)
 
    Co-authored research on Doha and Qatar (2015–2022), including the Qatar Sustainability Assessment System (QSAS) neighborhood-development model (2019) and a path-cyclability index for Doha (2017); Green Research nominee, Qatar Sustainability Award, Qatar Green Building Council (2016).
-4. **Korea** Seoul invention medals; Korea Invention Academy
+4. **Korea** Seoul invention medals; Korea Invention Academy (position or study; event or award)
 
    Visiting Professor and international jury, Korea Invention Academy (2016–2017); gold medals at the Seoul International Invention Fair (2015) and the Korea Cyber International Genius Inventor Fair (2016); World Scientist Award (2016).
-5. **Canada** iCAN 2017 gold medal and Best Invention
+5. **Canada** iCAN 2017 gold medal and Best Invention (event or award)
 
    International Gold Medal and Best Invention Award, iCAN 2017, for the Zero Energy Cooling panel (with UTM, UTE, IUST and Qatar University).
-6. **Ecuador** UTE: iCAN 2017 partner; REDU keynote
+6. **Ecuador** UTE: iCAN 2017 partner; REDU keynote (event or award)
 
    Universidad UTE, Quito: partner on the iCAN 2017 Zero Energy Cooling panel; keynote speaker, XIII REDU International Congress (November 2026).
-7. **United States** ABET; CIFAL Atlanta; Kennesaw State; Georgia Tech; MIT
+7. **United States** ABET; CIFAL Atlanta; Kennesaw State; Georgia Tech; MIT (position or study; event or award)
 
    ABET Program Evaluator (since 2017); CIFAL Atlanta, UNITAR (2020–2021); Kennesaw State University (since 2021); MIT MicroMasters (2022–2025); Georgia Tech Executive MBA and Sustain-X fellowship (2024–2026).
-8. **Bahrain** Kingdom University Bahrain, Co-PI
+8. **Bahrain** Kingdom University Bahrain, Co-PI (collaboration or program)
 
    Co-PI, intra-hour solar forecasting for the smart built environment, Kingdom University Bahrain (2018–2020).
-9. **Vietnam** Duy Tan University, Visiting Professor
+9. **Vietnam** Duy Tan University, Visiting Professor (position or study)
 
    Visiting Professor, Institute of Research & Development, Duy Tan University, Da Nang (2019–2020); led virtual research clusters spanning the USA, Qatar and Malaysia.
-10. **Middle East & North Africa** Virtual exchange: Tunisia, Jordan, Egypt, Kurdistan Region of Iraq
+10. **Middle East & North Africa** Virtual exchange: Tunisia, Jordan, Egypt, Kurdistan Region of Iraq (collaboration or program)
 
     Partner and leading facilitator for Kennesaw State, with Dr. Ali Keyvanfar, on two U.S. Department of State virtual-exchange awards (2023–2025): HIVER with the Institute of International Education, and IREX’s Global Solutions Sustainability Challenge, linking Kennesaw State students with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq.
-11. **Sub-Saharan Africa** Mandela Washington Fellowship reviewer
+11. **Sub-Saharan Africa** Mandela Washington Fellowship reviewer (event or award)
 
     Application reviewer for the 2027 Mandela Washington Fellowship for Young African Leaders; Certificate of Appreciation from IREX and the U.S. Department of State (2026).
 
@@ -248,7 +266,7 @@ My current research focuses on the operations, economics and strategy of AI-era 
 
 I trained as an architect and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
 
-With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a main reference for Persian-speaking architecture students that has run to five printings. My architecture books in Persian have sold more than 20,000 copies.
+With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a book that has run to five printings. My architecture books in Persian have sold more than 20,000 copies.
 
 I am a Research Scientist in the Department of Civil and Environmental Engineering at Kennesaw State University (2026–present) and was a Sustain-X Scale Lab Fellow at Georgia Tech’s Scheller College of Business (2025–2026).
 
@@ -269,12 +287,12 @@ Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) 
 
 ## Education
 
-1. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025
-2. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025
-3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** Universiti Teknologi Malaysia, Construction Research Centre 2013–2014
-4. **Ph.D. in Planning (urban transportation planning)** Universiti Teknologi Malaysia, Construction Research Centre 2009–2013
-5. **M.Sc. in Urban Design** Universiti Teknologi Malaysia, College of Built Environment 2007–2009
-6. **Bachelor of Architecture** Qazvin IAU University, School of Architecture 2000–2004
+1. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025, business and data science
+2. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025, business and data science
+3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** Universiti Teknologi Malaysia, Construction Research Centre 2013–2014, built environment
+4. **Ph.D. in Planning (urban transportation planning)** Universiti Teknologi Malaysia, Construction Research Centre 2009–2013, built environment
+5. **M.Sc. in Urban Design** Universiti Teknologi Malaysia, College of Built Environment 2007–2009, built environment
+6. **Bachelor of Architecture** Qazvin IAU University, School of Architecture 2000–2004, built environment
 
 Degrees and graduate training.  Built environment  Business and data science Each bar runs from the first to the last year of study.
 
@@ -403,7 +421,7 @@ Responsibilities
 - Lead an independent research program on the economics and strategy of AI-era digital infrastructure, from research design and modeling to publications, technical reports and sponsor deliverables
 - Authored five first-author articles in 2026 establishing the data-center research stream
 - Submitted four external proposals in 2026 totaling $2.79M to NSF, Google, GDOT and Digital Promise
-- Lead Guest Editor for two international special collections on data centers as infrastructure
+- Lead Guest Editor for a special collection and a special issue on data centers as infrastructure
 - Direct interdisciplinary teams of faculty, graduate students and external partners
 
 ### Sustain-X Scale Lab Fellow, Scheller College of Business
@@ -554,7 +572,7 @@ Ventures I founded are listed under [Games & platforms](https://arezoushafaghat.
 - Dec 2026 Editor’s Choice Article, Buildings (MDPI), for the fsQCA study of hyperscale data-center project delivery
 - 2026 Winner, SDG Super Educator, Global Sustainability Awards 2026, North America Chapter
 - Nov 2026 Keynote speaker, XIII REDU International Congress, UTE University, Ecuador: “Social impact and social ethics for sustainability in AI data center development”
-- Jul 2026 Lead Guest Editor, Special Collection on “AI-Ready Data Centers as Next-Generation Buildings,” Buildings
+- Jul 2026 Lead Guest Editor, Special Issue on “AI-Ready Data Centers as Next-Generation Buildings,” Buildings
 - Jun 2026 Lead Guest Editor, Special Collection on “Data Centers as Urban Infrastructure in the AI Era,” ASCE Journal of Urban Planning and Development
 - Mar 2025 Selected by Georgia Tech’s CREATE-X accelerator to develop the ABSiX startup
 - Jan 2025 Nominated for the MIT AI Negotiation Competition
@@ -583,10 +601,8 @@ Associate Editor
 Editorial board member
 :   - Desalination and Water Treatment
 
-National Science Foundation reviewer
-:   - Faculty Early Career Development (CAREER), since 2022
-    - Engines, since 2022
-    - Game Changer Academies, Civil Engineering panel, since 2024
+National Science Foundation
+:   - Proposal reviewer, since 2022
 
 Accreditation
 :   - ABET Program Evaluator, EAC and ETAC, since 2017
@@ -616,8 +632,6 @@ U.S. Department of State virtual-exchange awards, 2023–2025. Roles and amounts
 | --- | --- | --- | --- | --- |
 | **HIVER**: Harnessing Innovation through Virtual Exchange for Enhanced Results. Kennesaw State project: HIVER Buddy, a visual-reasoning AI chatbot. | Institute of International Education (IIE), for the U.S. Department of State | Partner; leading facilitator for Kennesaw State | 2023–2025 | $1,750,000 |
 | **Global Solutions Sustainability Challenge.** Kennesaw State project: IREX Buddy, a visual-reasoning AI chatbot. | IREX (International Research & Exchanges Board), for the U.S. Department of State | Partner; leading facilitator for Kennesaw State | 2023–2025 | $950,000 |
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | Combined | | | | $2,700,000 |
 
 ## Professional affiliations
@@ -785,7 +799,7 @@ Construction business administration  /  2026 · Waste heat · District heating
 
 Can the waste heat from liquid-cooled AI servers be sold as electricity and district heating, and pay for itself?
 
-For a 10 MW data center in three climates, a three-stage cascade put 31–39% of the heat’s exergy to use, cut operating costs 15–25% and paid back in 5.8–7.8 years. Standard net present value undervalued the investment by 18–32%.
+For a 10 MW data center in three climates, a three-stage cascade put 31–39% of the exergy supplied (the part of the heat and of the added electricity that can still do useful work) to use, cut operating costs 15–25% and paid back in 5.8–7.8 years. Standard net present value undervalued the investment by 18–32%.
 
 Publication
 
@@ -1065,7 +1079,7 @@ Construction business administration  /  2026 · Cost pass-through · Equity
 
 How do the costs of building and running AI data centers reach household prices for health care, transport, education and banking?
 
-A conceptual model traces four pass-through channels and suggests that low-income, minority, rural, older and disability-affected households may bear disproportionate net burdens. Its parameters are not yet calibrated with data.
+A conceptual model traces four pass-through channels and suggests that low-income, minority, rural and older households, and households that include people with disabilities, may bear disproportionate net burdens. Its parameters are not yet calibrated with data.
 
 Publication
 
@@ -1237,7 +1251,7 @@ Streets, building footprints, water and mapped trees come from OpenStreetMap. Bu
 
 Two of my *Sustainable Cities and Society* papers, on [comfort in open-plan offices](https://arezoushafaghat.github.io/publications.html#pub-35) (2015) and [street factors in respiratory health](https://arezoushafaghat.github.io/publications.html#pub-59) (2016), do not center on one named site, so they have no 3D model here; the office study is shown as an isometric illustration under Building architecture.
 
-Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License](https://polyformproject.org/licenses/noncommercial/1.0.0/). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
 ## My certifications
 
@@ -1270,11 +1284,11 @@ How do performance measurement and management shape investment and operating dec
 
 I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
 
-I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 93 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
+I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 93 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight patent filings and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
 
 Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review. My earlier work covers [comfort and façades in buildings](https://arezoushafaghat.github.io/fields.html#architecture), [walkable streets](https://arezoushafaghat.github.io/fields.html#urban-planning), and [concrete, construction cost and site safety](https://arezoushafaghat.github.io/fields.html#construction).
 
-I serve as Lead Guest Editor for [two international special collections](https://arezoushafaghat.github.io/special-issues.html) shaping this field. In November 2026, I delivered a keynote on the subject at the XIII REDU International Congress. I have served as an NSF panel reviewer, completed the NSF-CMMI Game Changer Academy and been an ABET Program Evaluator since 2017.
+I serve as Lead Guest Editor for [an international special collection and a special issue](https://arezoushafaghat.github.io/special-issues.html) shaping this field. In November 2026, I delivered a keynote on the subject at the XIII REDU International Congress. I have served as an NSF panel reviewer, completed the NSF-CMMI Game Changer Academy and been an ABET Program Evaluator since 2017.
 
 ## Follow one data center from site to household bill
 
@@ -1357,7 +1371,7 @@ How it runs and what it costs
 
 Can waste heat pay for itself? I use exergy-economic analysis to examine how adaptive business models can put waste heat to use. Work under review examines stochastic total cost of ownership.
 
-**31–39%** of the waste heat’s exergy is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates. It cut operating costs by 15–25% and paid back in 5.8–7.8 years. [Paper 2](https://arezoushafaghat.github.io/research.html#s2)
+**31–39%** of the exergy supplied, the part of the waste heat and of the added electricity that can still do useful work, is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates. It cut operating costs by 15–25% and paid back in 5.8–7.8 years. [Paper 2](https://arezoushafaghat.github.io/research.html#s2)
 
 [Figure 3 in paper 2](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
 
@@ -1439,7 +1453,7 @@ Two papers under review work this way. One measures how concentrated data-center
 
 How much of the heat a data center throws away could still do useful work?
 
-**31–39%** of the waste heat’s exergy is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates.
+**31–39%** of the exergy supplied by the waste heat and the added electricity is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates.
 
 - [Paper 2: cascaded waste heat](https://arezoushafaghat.github.io/research.html#s2)
 - [Figure 3 in paper 2](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
@@ -1505,7 +1519,7 @@ Three views of how my work travels: who cites it and where, the papers cited mos
 
 **53** i10-index (35 since 2021)
 
-Google Scholar, December 2026.
+Google Scholar, December 2026. An h-index of 28 means that 28 papers have each been cited at least 28 times; an i10-index of 53 means that 53 papers have each been cited at least 10 times.
 
 Scopus indexes a narrower set of peer-reviewed sources. It lists 67 of my documents, cited 1,800 times by 1,532 documents, with an h-index of 22 and 97 co-authors.
 
@@ -1541,7 +1555,7 @@ Engineering, materials science, environmental science and energy make up 70% of 
 
 National and international agencies that funded research citing my work
 
-Researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. The agencies on this map funded some of that research.
+As of December 2026, researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. The agencies on this map funded some of that research.
 
 - 30+ European Commission funded projects, including Horizon 2020 research on sustainability, smart infrastructure and urban energy systems
 - 14+ U.S. National Science Foundation studies on energy efficiency, building automation and resilience planning
@@ -1558,16 +1572,16 @@ Researchers in 49 countries on six continents cite my work, led by China, the Un
 
 These ten papers account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
 
-1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367citations](https://arezoushafaghat.github.io/publications.html#pub-71)
-2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285citations](https://arezoushafaghat.github.io/publications.html#pub-72)
-3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255citations](https://arezoushafaghat.github.io/publications.html#pub-78)
-4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158citations](https://arezoushafaghat.github.io/publications.html#pub-70)
-5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132citations](https://arezoushafaghat.github.io/publications.html#pub-36)
-6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98citations](https://arezoushafaghat.github.io/publications.html#pub-5)
-7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83citations](https://arezoushafaghat.github.io/publications.html#pub-60)
-8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81citations](https://arezoushafaghat.github.io/publications.html#pub-64)
-9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80citations](https://arezoushafaghat.github.io/publications.html#pub-74)
-10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77citations](https://arezoushafaghat.github.io/publications.html#pub-47)
+1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367 citations](https://arezoushafaghat.github.io/publications.html#pub-71)
+2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285 citations](https://arezoushafaghat.github.io/publications.html#pub-72)
+3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255 citations](https://arezoushafaghat.github.io/publications.html#pub-78)
+4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158 citations](https://arezoushafaghat.github.io/publications.html#pub-70)
+5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132 citations](https://arezoushafaghat.github.io/publications.html#pub-36)
+6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98 citations](https://arezoushafaghat.github.io/publications.html#pub-5)
+7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83 citations](https://arezoushafaghat.github.io/publications.html#pub-60)
+8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81 citations](https://arezoushafaghat.github.io/publications.html#pub-64)
+9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80 citations](https://arezoushafaghat.github.io/publications.html#pub-74)
+10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77 citations](https://arezoushafaghat.github.io/publications.html#pub-47)
 
 [See every paper ordered by citations](https://arezoushafaghat.github.io/publications.html?order=cited#filters)
 
@@ -1597,21 +1611,20 @@ One dot is one paper. A paper can count toward more than one goal, so the dots a
 
 ## Funded research
 
-My grant work spans 2011 to 2026. I have worked on 23 funded projects totaling $4,431,050: as principal investigator on 4 ($108,500), co-principal investigator on 16 ($1,472,550), partner on 2 ($2,700,000) and researcher on 1 ($150,000). The two partner projects, the U.S. Department of State awards HIVER and IREX, are the largest; on both I was also the leading facilitator for Kennesaw State. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
+From 2011 to 2025 I worked on 23 funded projects totaling $4,431,050: as principal investigator on 4 ($108,500), co-principal investigator on 16 ($1,472,550), partner on 2 ($2,700,000) and researcher on 1 ($150,000). The two partner projects, the U.S. Department of State awards HIVER and IREX, are the largest; on both I was also the leading facilitator for Kennesaw State. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
 
-The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are not funded and not counted: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
+The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are proposals that are not counted: the $950,000 NSF Engines proposal, which passed first-round approval but was not funded, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
 
-All 25 projects as a table
+All 23 projects and two proposals as a table
 
-Funded research by program cluster. Roles and amounts follow the CV. On the two U.S. Department of State awards I was a partner and leading facilitator for Kennesaw State. UTM is Universiti Teknologi Malaysia; GUP is its Research University Grant and PAS its Potential Academic Staff grant. MOHE is Malaysia’s Ministry of Higher Education and FRGS its Fundamental Research Grant Scheme. MOSTI is Malaysia’s Ministry of Science, Technology and Innovation. LLM is Lembaga Lebuhraya Malaysia, the Malaysian Highway Authority.
+Funded research by program cluster. The table also lists two proposals that are not counted in the totals. Roles and amounts follow the CV. On the two U.S. Department of State awards I was a partner and leading facilitator for Kennesaw State. UTM is Universiti Teknologi Malaysia; GUP is its Research University Grant and PAS its Potential Academic Staff grant. MOHE is Malaysia’s Ministry of Higher Education and FRGS its Fundamental Research Grant Scheme. MOSTI is Malaysia’s Ministry of Science, Technology and Innovation. LLM is Lembaga Lebuhraya Malaysia, the Malaysian Highway Authority.
 
 | Project | Sponsor / role | Years | Amount |
 | --- | --- | --- | --- |
 | A. Large-Scale Sponsored Programs & Partnerships | | | |
-| --- | --- | --- | --- |
 | HIVER: Harnessing Innovation through Virtual Exchange for Enhanced Results. Kennesaw State project: HIVER Buddy, a visual-reasoning AI chatbot. | Institute of International Education (IIE), for the U.S. Department of State / Partner and leading facilitator for Kennesaw State | 2023-2025 | $1,750,000 |
 | Global Solutions Sustainability Challenge. Kennesaw State project: IREX Buddy, a visual-reasoning AI chatbot. | IREX (International Research & Exchanges Board), for the U.S. Department of State / Partner and leading facilitator for Kennesaw State | 2023-2025 | $950,000 |
-| NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI (1st round approval) | 2022-2025 | $950,000 |
+| NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI on the proposal (1st round approval; not funded) | 2022-2025 | $950,000 |
 | Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI, in partnership | 2013-2016 | $800,000 |
 | Subtotal (excludes the $950,000 first-round approval) | | | $3,500,000 |
 | B. AI & Data-Driven Decision Support | | | |
@@ -1631,7 +1644,7 @@ Funded research by program cluster. Roles and amounts follow the CV. On the two 
 | Sustainable Energy Efficient: Energy Intensity of Users Satisfaction from Energy Behavior in Building Design | UTM PAS / Co-PI | 2014-2015 | $8,000 |
 | Subtotal | | | $124,500 |
 | D. Sustainability Assessment & Standards | | | |
-| Malaysian Green Highway Index | MOHE and LLM Malaysia / Researcher | 2011-2015 | $150,000 |
+| Malaysian Green Highway Index | MOHE and Malaysian Highway Authority (LLM), Malaysia / Researcher | 2011-2015 | $150,000 |
 | Sustainable Flood Resistant Housing Development in Malaysia: Towards Development of Building Assessment Tool | MOHE Malaysia FRGS / Co-PI | 2016-2017 | $19,500 |
 | Innovative Design and Technology for Sustainable Post-Disaster Settlement | MOHE Malaysia FRGS / Co-PI | 2016-2017 | $18,925 |
 | Assessment Model for Technological Labeling of Sustainable Affordable Housing | MOHE Malaysia / Co-PI | 2016-2017 | $12,500 |
@@ -1643,47 +1656,13 @@ Funded research by program cluster. Roles and amounts follow the CV. On the two 
 | Development of Cooling Storage Wall with Application of Nanophase Change Material (PCM) Suitable for Housing Development in Malaysia | UTM GUP Tier 1 / Co-PI | 2014-2016 | $12,500 |
 | Short Term Performance of Waterproof Concrete Admixture Using Crystalline Nanomaterial | UTM GUP Tier 1 / Co-PI | 2016-2017 | $12,500 |
 | Subtotal | | | $109,850 |
-|  |  |  |  |
-| --- | --- | --- | --- |
 | Total | | | $4,431,050 |
 
 ## Research themes
 
 Each symbol is one paper, placed in the year it appeared and colored by theme. The work runs from materials, behavior and sustainability studies to AI-era data centers; the list below the chart opens each theme’s papers.
 
-1
-
-2
-
-5
-
-6
-
-10
-
-16
-
-12
-
-6
-
-8
-
-4
-
-3
-
-3
-
-8
-
-2
-
-1
-
-1
-
-5
+2008: 1 paper. 2009: no papers. 2010: no papers. 2011: 2 papers. 2012: 5 papers. 2013: 6 papers. 2014: 10 papers. 2015: 16 papers. 2016: 12 papers. 2017: 6 papers. 2018: 8 papers. 2019: 4 papers. 2020: 3 papers. 2021: 3 papers. 2022: 8 papers. 2023: 2 papers. 2024: 1 paper. 2025: 1 paper. 2026: 5 papers.
 
 My 93 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to see its paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
 
@@ -1729,39 +1708,55 @@ Selected figures from my open-access papers in *Buildings* and *Sustainability*,
 
 [![Whole-life cost, whole-life carbon and circularity of the designs, colored by circularity strategy.](https://arezoushafaghat.github.io/images/projects/dc-whole-life-fig-sm.webp)](https://arezoushafaghat.github.io/images/projects/dc-whole-life-fig-sm.webp)
 
-Whole-life cost, whole-life carbon and circularity of the designs, colored by circularity strategy. Figure 2 in Shafaghat, Hu and Keyvanfar, “Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty,” *Buildings* 16, 2961 (2026). [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Whole-life cost, whole-life carbon and circularity of the designs, colored by circularity strategy. On-site renewables with a full circular-economy strategy stayed the robust choice in 94% of weightings, across 192 designs. Figure 2 in Shafaghat, Hu and Keyvanfar, “Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty,” *Buildings* 16, 2961 (2026). [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Paper [4] · Design & siting](https://arezoushafaghat.github.io/research.html#s4)[![Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage.](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)
+[Paper [4] · Design & siting](https://arezoushafaghat.github.io/research.html#s4)
 
-Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage. Figure 3 in Shafaghat, Hu and Keyvanfar, “Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework,” *Sustainability* 18, 7362 (2026). [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[![Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage.](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)
 
-[Paper [2] · Operation](https://arezoushafaghat.github.io/research.html#s2)[![Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI).](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
+Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage. The figure shows the site in Ashburn, Virginia. Across the three climates, the cascade puts 31–39% of the exergy supplied by the waste heat and the added electricity to use. Figure 3 in Shafaghat, Hu and Keyvanfar, “Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework,” *Sustainability* 18, 7362 (2026). [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI). Figure 4 in Shafaghat, Hu and Keyvanfar, “Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index,” *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[Paper [2] · Operation](https://arezoushafaghat.github.io/research.html#s2)
 
-[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)[![The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes.](https://arezoushafaghat.github.io/images/plates/ncpm.webp)](https://arezoushafaghat.github.io/images/plates/ncpm.webp)
+[![Design-phase decision-timing map for the 19 dimensions of the Flex-by-Design Readiness Index (FDRI) for demand response.](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
 
-The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes. Figure 1 in Shafaghat, Klimenko, Hu and Keyvanfar, “The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing,” *Buildings* 16, 2813 (2026). [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Design-phase decision-timing map for the 19 dimensions of the Flex-by-Design Readiness Index (FDRI) for demand response. Before construction starts, 18 of the 19 dimensions are already locked in. Figure 4 in Shafaghat, Hu and Keyvanfar, “Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index,” *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Paper [5] · Markets & distribution](https://arezoushafaghat.github.io/research.html#s5)[![Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency.](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)
+[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)
 
-Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency. Figure 5 in Shafaghat, Hu and Keyvanfar, “A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery,” *Buildings* 16, 2284 (2026), Editor’s Choice Article. [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[![The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes.](https://arezoushafaghat.github.io/images/plates/ncpm.webp)](https://arezoushafaghat.github.io/images/plates/ncpm.webp)
 
-[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)[![Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery.](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)
+The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes. Four channels pass data-center costs through to household prices for health care, transport, education and banking. The parameters are not yet calibrated with data. Figure 1 in Shafaghat, Klimenko, Hu and Keyvanfar, “The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing,” *Buildings* 16, 2813 (2026). [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery. Figure 6 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2284 (2026). [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[Paper [5] · Markets & distribution](https://arezoushafaghat.github.io/research.html#s5)
 
-[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)[![Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators.](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)
+[![Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency.](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)
 
-Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators. Figure 5 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency. The configuration with all four conditions present (n = 9) has the highest coverage, at a consistency of 1.00. Figure 5 in Shafaghat, Hu and Keyvanfar, “A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery,” *Buildings* 16, 2284 (2026), Editor’s Choice Article. [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)[![Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM).](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)
+[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)
 
-Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM). Figure 2 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., “Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon,” *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[![Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery.](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)
 
-[Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)[![FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon.](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)
+Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery. Among 18 general contractors, process microfoundations and seizing capability were necessary for both strong project delivery and competitive advantage. Figure 6 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2284 (2026). [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon. Figure 14 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)
+
+[![Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators.](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)
+
+Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators. In the model of a 100 MW plant, the mean net present value is $4.28M in the baseline scenario, $24.20M in the partial scenario and $79.15M in the full scenario. Figure 5 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)
+
+[![Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM).](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)
+
+Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM). Figure 2 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., “Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon,” *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)
+
+[![FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon.](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)
+
+FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon. Figure 14 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 [Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)
 
@@ -1773,7 +1768,7 @@ FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano 
 
 For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) or [ashafagh@kennesaw.edu](mailto:ashafagh@kennesaw.edu).
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
+[Download CV PDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
 
 
 ---
@@ -1810,12 +1805,12 @@ My Executive MBA and the ventures I founded turn research into decisions about m
 
 #### Research Google Scholar citations
 
-1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026 · Editor’s Choice](https://arezoushafaghat.github.io/publications.html#pub-0) 6 cit.
-2. [The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-4) 5 cit.
-3. [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework · Sustainability, 2026](https://arezoushafaghat.github.io/publications.html#pub-1) 1 cit.
-4. [Enhancing Commercialization Level of Academic Research Outputs in Research University · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-66) 37 cit.
-5. [The Status and Characteristics of University-Industry Collaboration in a Research University · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-65) 7 cit.
-6. [Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood · IIOAB Journal, 2018](https://arezoushafaghat.github.io/publications.html#pub-58) 7 cit.
+1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026 · Editor’s Choice](https://arezoushafaghat.github.io/publications.html#pub-0) 6 citations
+2. [The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-4) 5 citations
+3. [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework · Sustainability, 2026](https://arezoushafaghat.github.io/publications.html#pub-1) 1 citation
+4. [Enhancing Commercialization Level of Academic Research Outputs in Research University · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-66) 37 citations
+5. [The Status and Characteristics of University-Industry Collaboration in a Research University · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-65) 7 citations
+6. [Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood · IIOAB Journal, 2018](https://arezoushafaghat.github.io/publications.html#pub-58) 7 citations
 
 [Eight more papers on data centers and AI infrastructure are under review](https://arezoushafaghat.github.io/publications.html#under-review)
 
@@ -1845,12 +1840,12 @@ Statistics, simulation and machine learning run through my decision models, from
 
 #### Research Google Scholar citations
 
-1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-0) 6 cit.
+1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-0) 6 citations
 2. [Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-3) new
-3. [Multifunctional Retention Pond for Stormwater Management: A Decision-Support Model using Analytical Network Process (ANP) and Global Sensitivity Analysis (GSA) · Ecological Indicators, 2021](https://arezoushafaghat.github.io/publications.html#pub-18) 45 cit.
-4. [Grounded Group Decision Making (GGDM) Model · Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-29) 32 cit.
-5. [Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping · International Journal of Architectural Computing, 2022](https://arezoushafaghat.github.io/publications.html#pub-12) 19 cit.
-6. [Progressive Insights in Use of Machine Learning to Support Student Engagement Diversity: The XYZ EduOwl Chatbot · ASEE, 2024](https://arezoushafaghat.github.io/publications.html#pub-202) 1 cit.
+3. [Multifunctional Retention Pond for Stormwater Management: A Decision-Support Model using Analytical Network Process (ANP) and Global Sensitivity Analysis (GSA) · Ecological Indicators, 2021](https://arezoushafaghat.github.io/publications.html#pub-18) 45 citations
+4. [Grounded Group Decision Making (GGDM) Model · Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-29) 32 citations
+5. [Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping · International Journal of Architectural Computing, 2022](https://arezoushafaghat.github.io/publications.html#pub-12) 19 citations
+6. [Progressive Insights in Use of Machine Learning to Support Student Engagement Diversity: The XYZ EduOwl Chatbot · ASEE, 2024](https://arezoushafaghat.github.io/publications.html#pub-202) 1 citation
 
 #### Teaching & mentoring
 
@@ -1881,13 +1876,13 @@ I study how projects are delivered and why their scope and cost change, how conc
 
 #### Research Google Scholar citations
 
-1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026 · Editor’s Choice](https://arezoushafaghat.github.io/publications.html#pub-0) 6 cit.
-2. [Tests and Methods of Evaluating the Self-Healing Efficiency of Concrete: A Review · Construction and Building Materials, 2016](https://arezoushafaghat.github.io/publications.html#pub-71) 367 cit.
-3. [Waterproof Performance of Concrete: A Critical Review on Implemented Approaches · Construction and Building Materials, 2015](https://arezoushafaghat.github.io/publications.html#pub-72) 285 cit.
-4. [Causes of Variation Order in Building and Civil Engineering Projects in Nigeria · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-8) 33 cit.
-5. [Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring · International Journal of Civil Engineering, 2022](https://arezoushafaghat.github.io/publications.html#pub-11) 29 cit.
-6. [Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-7) 7 cit.
-7. [Construction Player's Perception of Training Approach using Serious Game – a Pilot Study · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-10) 6 cit.
+1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026 · Editor’s Choice](https://arezoushafaghat.github.io/publications.html#pub-0) 6 citations
+2. [Tests and Methods of Evaluating the Self-Healing Efficiency of Concrete: A Review · Construction and Building Materials, 2016](https://arezoushafaghat.github.io/publications.html#pub-71) 367 citations
+3. [Waterproof Performance of Concrete: A Critical Review on Implemented Approaches · Construction and Building Materials, 2015](https://arezoushafaghat.github.io/publications.html#pub-72) 285 citations
+4. [Causes of Variation Order in Building and Civil Engineering Projects in Nigeria · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-8) 33 citations
+5. [Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring · International Journal of Civil Engineering, 2022](https://arezoushafaghat.github.io/publications.html#pub-11) 29 citations
+6. [Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-7) 7 citations
+7. [Construction Player's Perception of Training Approach using Serious Game – a Pilot Study · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-10) 6 citations
 
 #### Teaching & mentoring
 
@@ -1918,11 +1913,11 @@ I trained as an architect. My building research measures comfort, satisfaction a
 
 #### Research Google Scholar citations
 
-1. [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting Environment · Renewable and Sustainable Energy Reviews, 2014](https://arezoushafaghat.github.io/publications.html#pub-36) 132 cit.
-2. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks · Renewable and Sustainable Energy Reviews, 2022](https://arezoushafaghat.github.io/publications.html#pub-5) 98 cit.
-3. [Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office Design · Sustainable Cities and Society, 2015](https://arezoushafaghat.github.io/publications.html#pub-35) 72 cit.
-4. [Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building Design · Renewable and Sustainable Energy Reviews, 2016](https://arezoushafaghat.github.io/publications.html#pub-34) 28 cit.
-5. [Open Plan Office Design Features Affecting Staff's Health and Well-Being Status · Jurnal Teknologi, 2014](https://arezoushafaghat.github.io/publications.html#pub-38) 60 cit.
+1. [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting Environment · Renewable and Sustainable Energy Reviews, 2014](https://arezoushafaghat.github.io/publications.html#pub-36) 132 citations
+2. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks · Renewable and Sustainable Energy Reviews, 2022](https://arezoushafaghat.github.io/publications.html#pub-5) 98 citations
+3. [Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office Design · Sustainable Cities and Society, 2015](https://arezoushafaghat.github.io/publications.html#pub-35) 72 citations
+4. [Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building Design · Renewable and Sustainable Energy Reviews, 2016](https://arezoushafaghat.github.io/publications.html#pub-34) 28 citations
+5. [Open Plan Office Design Features Affecting Staff's Health and Well-Being Status · Jurnal Teknologi, 2014](https://arezoushafaghat.github.io/publications.html#pub-38) 60 citations
 
 #### Teaching & mentoring
 
@@ -1952,12 +1947,12 @@ My Ph.D. is in planning. I build assessment models for neighborhoods, waterfront
 
 #### Research Google Scholar citations
 
-1. [Qatar Sustainability Assessment System (QSAS)-Neighborhood Development (ND) Assessment Model: Coupling Green Urban Planning and Green Building Design · Journal of Building Engineering, 2019](https://arezoushafaghat.github.io/publications.html#pub-64) 81 cit.
-2. [Driving Behaviour and Sustainable Mobility—Policies and Approaches Revisited · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-47) 77 cit.
-3. [A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27) 63 cit.
-4. [A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) Method · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44) 44 cit.
-5. [Sustainable Riverscape Preservation Strategy Framework Using Goal-Oriented Method: Case of Historical Heritage Cities in Malaysia · International Journal of Sustainable Built Environment, 2017](https://arezoushafaghat.github.io/publications.html#pub-61) 35 cit.
-6. [The Path Walkability Index (PAWDEX) Model: To Measure Built Environment Variables Influencing Residents' Walking Behavior · Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-48) 28 cit.
+1. [Qatar Sustainability Assessment System (QSAS)-Neighborhood Development (ND) Assessment Model: Coupling Green Urban Planning and Green Building Design · Journal of Building Engineering, 2019](https://arezoushafaghat.github.io/publications.html#pub-64) 81 citations
+2. [Driving Behaviour and Sustainable Mobility—Policies and Approaches Revisited · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-47) 77 citations
+3. [A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27) 63 citations
+4. [A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) Method · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44) 44 citations
+5. [Sustainable Riverscape Preservation Strategy Framework Using Goal-Oriented Method: Case of Historical Heritage Cities in Malaysia · International Journal of Sustainable Built Environment, 2017](https://arezoushafaghat.github.io/publications.html#pub-61) 35 citations
+6. [The Path Walkability Index (PAWDEX) Model: To Measure Built Environment Variables Influencing Residents' Walking Behavior · Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-48) 28 citations
 
 #### Teaching & mentoring
 
@@ -1987,12 +1982,12 @@ My M.Sc. is in urban design. I study streets, plazas and public space: microclim
 
 #### Research Google Scholar citations
 
-1. [Street Geometry Factors Influence Urban Microclimate in Tropical Coastal Cities: A Review · Environmental and Climate Technologies, 2016](https://arezoushafaghat.github.io/publications.html#pub-60) 83 cit.
-2. [Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry Cities · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-62) 76 cit.
-3. [Environmental-Conscious Factors Affecting Street Microclimate and Individuals' Respiratory Health in Tropical Coastal Cities · Sustainable Cities and Society, 2016](https://arezoushafaghat.github.io/publications.html#pub-59) 40 cit.
-4. [A Quality Assessment Directory for Evaluating Multi-Functional Public Spaces · Architecture and Urban Planning, 2021](https://arezoushafaghat.github.io/publications.html#pub-22) 24 cit.
-5. [A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning Environments · ASCE Journal of Urban Planning and Development, 2022](https://arezoushafaghat.github.io/publications.html#pub-21) 7 cit.
-6. [Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban Plaza · Architecture and Urban Planning, 2023](https://arezoushafaghat.github.io/publications.html#pub-203) 3 cit.
+1. [Street Geometry Factors Influence Urban Microclimate in Tropical Coastal Cities: A Review · Environmental and Climate Technologies, 2016](https://arezoushafaghat.github.io/publications.html#pub-60) 83 citations
+2. [Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry Cities · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-62) 76 citations
+3. [Environmental-Conscious Factors Affecting Street Microclimate and Individuals' Respiratory Health in Tropical Coastal Cities · Sustainable Cities and Society, 2016](https://arezoushafaghat.github.io/publications.html#pub-59) 40 citations
+4. [A Quality Assessment Directory for Evaluating Multi-Functional Public Spaces · Architecture and Urban Planning, 2021](https://arezoushafaghat.github.io/publications.html#pub-22) 24 citations
+5. [A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning Environments · ASCE Journal of Urban Planning and Development, 2022](https://arezoushafaghat.github.io/publications.html#pub-21) 7 citations
+6. [Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban Plaza · Architecture and Urban Planning, 2023](https://arezoushafaghat.github.io/publications.html#pub-203) 3 citations
 
 #### Teaching & mentoring
 
@@ -2020,7 +2015,7 @@ The bibliography lists the 93 journal articles and conference papers in my CV, p
 
 ## How the papers connect
 
-Select a research field, a theme, a scale or a band, and the list of papers below shows only those. Each band joins a research theme, on the left, to the scale my papers study, on the right: the wider the band, the more papers it holds. Its color deepens from material to infrastructure, and gray marks methods and other studies.
+Select a research field, a theme, a scale or a band, and the list of papers below shows only those. Each band joins a research theme, on the left, to the scale my papers study, on the right: the wider the band, the more papers it holds. Its color deepens from material to infrastructure, and gray marks methods and other studies. The same numbers are in the tables under the diagram.
 
 Show these numbers as tables
 
@@ -2056,8 +2051,6 @@ Visual publication index
 - Innovation & transfer
 - Materials & processes
 - Conference papers
-
-Each symbol links to its paper’s entry in the publication list. In the field, the arrow keys move between symbols.
 
 **17** Digital & data centers
 
@@ -2113,7 +2106,7 @@ Showing 95 of 95 publications
 9. 2019 Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit, Majid Khorami, 2019, An Urban River Park Restoration Assessment Model using Analytical Network Process (ANP), Journal of Environmental Treatment Techniques, 7(1), 107–117. First author Q4 Cited by 10 [Project · Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/projects.html#site-bishan-park)
 10. 2018 A. Keyvanfar, M. Khorami, Nelson Eduardo Avilés Díaz, A. Shafaghat, et al., 2018, Development of Loop Destructive Network Analysis, IIOAB Journal, 9(3), 14–17. Co-author Q3 Cited by 1
 11. 2018 Ali Keyvanfar, Arezou Shafaghat, Sapura Mohamad, Mu'azu Mohammed Abdullahi, Hamidah Ahmad, Nurul Hidayah Mohd Derus, Majid Khorami, 2018, A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists, Sustainability, 10(2), 215. [doi:10.3390/su10020215](https://doi.org/10.3390/su10020215) Published by MDPI. Second author Q2 Cited by 63 [Project · Tanjung Emas, Muar](https://arezoushafaghat.github.io/projects.html#site-muar)
-12. 2018 Ali Keyvanfar, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method, Scientific Journal of Silesian University of Technology. Series Transport, 100, 45–68. ISSN: 0209-3324. [doi:10.20858/sjsutst.2018.100.5](https://doi.org/10.20858/sjsutst.2018.100.5) Published by Silesian University of Technology. Corresponding author Q1 Cited by 6 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/projects.html#site-taman-universiti)
+12. 2018 Ali Keyvanfar, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method, Scientific Journal of Silesian University of Technology. Series Transport, 100, 45–68. [doi:10.20858/sjsutst.2018.100.5](https://doi.org/10.20858/sjsutst.2018.100.5) Published by Silesian University of Technology. Corresponding author Q1 Cited by 6 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/projects.html#site-taman-universiti)
 13. 2017 Elahe Anjomshoaa, Hasanuddin Bin Lamit, Arezou Shafaghat, Tareef Hayat Khan, Sharifah Salwa Bt Syed Mahdzar, 2017, Accessibility Measurement Techniques in Urban Studies: a Comprehensive Review, Journal of Biodiversity and Environmental Sciences (JBES), 10(6), 92–106. Co-author Q4 Cited by 17
 14. 2014 Ali Keyvanfar, Muhd Zaimi Abd Majid, Arezou Shafaghat, Hasanuddin Lamit, Amirreza Talaiekhozan, Mohd Warid Hussin, Chew Tin Lee, Rosli Bin Mohamad Zin, Mohamad Ali Fulazzaky, 2014, Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete, Desalination and Water Treatment, 52(19–21), 3594–3599. [doi:10.1080/19443994.2013.854107](https://doi.org/10.1080/19443994.2013.854107) Published by Taylor & Francis. Co-author Q2 Cited by 21
 15. 2013 H. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, Mohd Hamdan Bin Ahmad, and T. A. Malik, 2013, Grounded Group Decision Making (GGDM) Model, Advanced Science Letters, 19(10), 3077–3080. [doi:10.1166/asl.2013.5065](https://doi.org/10.1166/asl.2013.5065) Published by American Scientific Publishers. Corresponding author Q3 Cited by 32
@@ -2164,7 +2157,7 @@ Showing 95 of 95 publications
 ## Applied Materials and Process Innovation (R&D Portfolio)
 
 1. 2025 Muhammad, N.Z., Abd Majid, M.Z., Keyvanfar, A., Shafaghat, A., McCaffer, R., et al., 2025, Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon, Buildings, 15(13), 2227. [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227) Published by MDPI. Co-author Cited by 4
-2. 2020 Muhammad, N. Z., Keyvanfar, A., Shafaghat, A., Majid, M. Z. A., Mirza, J., McCaffer, R., & Aliyu, M. M. (2020, October). Optimization of nano silicon for integral mixing in cement mortar: A response surface methodology approach. In AIP Conference Proceedings (Vol. 2284, No. 1, p. 020009). AIP Publishing LLC. [doi:10.1063/5.0029003](https://doi.org/10.1063/5.0029003) Published by AIP Publishing. Co-author Cited by 4
+2. 2020 Muhammad, N. Z., Keyvanfar, A., Shafaghat, A., Majid, M. Z. A., Mirza, J., McCaffer, R., & Aliyu, M. M. (2020, October). Optimization of nano silicon for integral mixing in cement mortar: A response surface methodology approach. AIP Conference Proceedings, 2284(1), 020009. [doi:10.1063/5.0029003](https://doi.org/10.1063/5.0029003) Published by AIP Publishing. Co-author Cited by 4
 3. 2017 Nor Hasanah Abdul Shukor Lim, Nur Farhayu Ariffin, Abdul Rahman Mohd. Sam, Arezou Shafaghat, Ali Keyvanfar, 2017, Effect of Recycled Homogeneous Ceramic Waste Aggregates on Water Absorption of Mortar, Journal of Environmental Treatment Techniques, 5(1), 34–37. Co-author Q4 Cited by 2
 4. 2016 MM Taheri, MR Shirdar, A Keyvanfar, A Shafaghat, 2016, Evaluating Hydrothermal Synthesis of Fluorapatite Nanorods: pH and Temperature, Journal of Experimental Nanoscience, 12(1), 83–93. [doi:10.1080/17458080.2016.1263400](https://doi.org/10.1080/17458080.2016.1263400) Published by Taylor & Francis. Co-author Q3 Cited by 12
 5. 2016 Nasiru Zakari Muhammad, Arezou Shafaghat, Ali Keyvanfar, Muhd Zaimi Abd. Majid, Sib Krishna Ghoshal, Seyed Esmaeil Mohammadyan Yasouj, Abideen Ganiyu, Mostafa Samadi Kouchaksaraei, Hesam Kamyab, Mohammad Mahdi Taheri, Mostafa Rezazadeh Shirdar, Ronald McCaffer, 2016, Tests and Methods of Evaluating the Self-Healing Efficiency of Concrete: A Review, Construction and Building Materials, 112, 1123–1132. [doi:10.1016/j.conbuildmat.2016.03.017](https://doi.org/10.1016/j.conbuildmat.2016.03.017) Published by Elsevier. Second author Q1 Most downloaded, 2016 Cited by 367
@@ -2217,7 +2210,7 @@ These two items appear on my Google Scholar profile. They are not counted with t
 1. 2025 How Can MBAs Shape the Future of Sustainable Architecture? Short monograph, Ray C. Anderson Center for Sustainable Business, Scheller College of Business, Georgia Institute of Technology, January 17, 2025. Written after a tour of the Kendeda Building for Innovative Sustainable Design. [scheller.gatech.edu](https://www.scheller.gatech.edu/news/ray-c-anderson-center-for-sustainable-business/how-can-mbas-shape-the-future-of-sustainable-architecture.html) [Featured · Construction business administration](https://arezoushafaghat.github.io/projects.html#site-mba-monograph)
 2. 2005 Principles and Fundamentals of Perspective (اصول و مبانی پرسپکتیو). Persian translation of John Montague’s *Basic Perspective Drawing*, with Kourosh Mahmoudi. Shahrab; third edition 2005–06, fifth printing 2018; 252 pages; ISBN 978-964-314-218-6. Also published as *Principles and Fundamentals of Perspective and Rendering in Architecture*.
 
-Publisher logos are trademarks of their owners and show where each paper was published.
+Publisher logos are trademarks of their owners and show where each paper was published. Q1 to Q4 mark the journal’s quartile in its field (Q1 is the top quarter); quartiles change from year to year and between databases.
 
 For current citation data, see [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-6439-936X)
 
@@ -2232,7 +2225,7 @@ As Lead Guest Editor I run two open calls on data centers as urban infrastructur
 
 ## Open calls for papers
 
-As Lead Guest Editor, I welcome submissions to two open collections on data centers. One looks at the data center from the city around it, the other from inside the building.
+As Lead Guest Editor, I welcome submissions to a special collection and a special issue on data centers. One looks at the data center from the city around it, the other from inside the building.
 
 An illustration, not a real site.
 
@@ -2262,7 +2255,7 @@ Submission deadline: July 31, 2027 · rolling review
 
   My related paper: [Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping](https://arezoushafaghat.github.io/publications.html#pub-12) (2022)
 
-[Read the call for papers](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
+[Read the call for papers, ASCE Journal of Urban Planning and Development](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
 
 [My ASCE collection announcement on LinkedIn](https://www.linkedin.com/posts/activity-7475929711232241665-ytIt)
 
@@ -2292,13 +2285,13 @@ Submission deadline: June 30, 2027
 
   My paper on this: [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework](https://arezoushafaghat.github.io/publications.html#pub-1) (2026)
 
-[Read the call for papers](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
+[Read the call for papers, Buildings](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
 
 ## Completed special issues
 
 My two completed special issues explore urban infrastructure and pandemic risk management.
 
-My own papers on this subject
+My own papers on urban infrastructure
 
 - [Multifunctional Retention Pond for Stormwater Management](https://arezoushafaghat.github.io/publications.html#pub-18) *Ecological Indicators*, 2021
 - [A Decision Support Tool for Evaluating the Wildlife Corridor Design and Conservation Performance](https://arezoushafaghat.github.io/publications.html#pub-20) *Journal for Nature Conservation*, 2022
@@ -2319,7 +2312,7 @@ Lead Guest Editor
 
 [View the issue at MDPI](https://www.mdpi.com/journal/sustainability/special_issues/3570JQ3380)
 
-My own papers on this subject
+My own papers on street climate and the pandemic
 
 - [COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model](https://arezoushafaghat.github.io/publications.html#pub-19) *Sustainability*, 2022
 - [Environmental-Conscious Factors Affecting Street Microclimate and Individuals’ Respiratory Health in Tropical Coastal Cities](https://arezoushafaghat.github.io/publications.html#pub-59) *Sustainable Cities and Society*, 2016
@@ -2409,9 +2402,7 @@ Publisher logos are trademarks of their owners and show who publishes each journ
 I read proposals, programs, theses and inventions for agencies and universities.
 
 - **2027 Mandela Washington Fellowship for Young African Leaders**, application reviewer (U.S. Department of State, with IREX); Certificate of Appreciation, November 2026
-- **National Science Foundation, Game Changer Academies**, Civil Engineering panel of reviewers (2024–present)
-- **National Science Foundation, Faculty Early Career Development (CAREER) Program** reviewer (2022–present)
-- **National Science Foundation, Engines Program** reviewer (2022–present)
+- **National Science Foundation**, proposal reviewer (2022–present)
 - **ABET (Accreditation Board for Engineering and Technology)**, Program Evaluator, EAC and ETAC (2017–present)
 - **Ph.D. examination panels** at universities internationally (2016–present)
 - **Korea Invention Academy**, international jury for innovation exhibitions (2016–2017)
@@ -2438,7 +2429,7 @@ From the Zero Energy Cooling Panel to sustainable concrete, the walkability inde
 
 Each filing was developed by a cross-functional team pairing technical inventors with commercialization and business-management specialists. I put the ideas on one street. Select a number to walk up to it.
 
-An isometric illustration made for this site. It shows the idea behind each filing, not the patented design.
+An isometric illustration made for this site. It shows the idea behind each filing, not the design in the filing.
 
 ### Zero Energy Cooling Panel
 
@@ -2448,7 +2439,7 @@ How can a wall keep a room cool without using energy?
 2. **System** How single panels join into a whole wall.
 3. **Material** What one panel is made of, shown here in layers.
 
-We developed the ZEC panel and its cooling-wall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic façades extends this work to the building envelope.
+We developed the ZEC panel and its cooling-wall method, system and material with partners at Universiti Teknologi Malaysia (UTM), Universidad UTE in Quito, IUST and Qatar University. My research on dynamic façades extends this work to the building envelope.
 
 Cooling-wall method
 :   Malaysia, MY PI2015002690, 2015
@@ -2547,7 +2538,7 @@ A fluid injector unmanned aerial vehicle
 
 All eight filings in a table
 
-All eight patent filings, 2015–2023. Each was developed by a cross-functional team pairing technical inventors with commercialization and business-management specialists.
+All eight patent filings, 2015–2023, with their filing numbers. A filing is an application for a patent. Each was developed by a cross-functional team pairing technical inventors with commercialization and business-management specialists.
 
 | Invention | Filing | Year |
 | --- | --- | --- |
@@ -2713,7 +2704,7 @@ Paths, buildings, water and mapped trees come from OpenStreetMap, and so do the 
 
 The play equipment, its colors and layout, the surfacing, the park trees, building heights, people, cars and weather are illustrative: each model shows a playground of its size, not a survey of it. Noguchi’s play sculptures are not drawn.
 
-Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License](https://polyformproject.org/licenses/noncommercial/1.0.0/). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
 
 ---
@@ -2775,7 +2766,7 @@ Each card explains how people built, what the work meant and what construction m
 
 Dr. Ali Keyvanfar and I design games and simulations in which construction students make decisions and see the consequences before they meet them on a real site. In a spring 2026 survey of 50 students in three course sections taught by Dr. Ali Keyvanfar, 94% said they would recommend the platforms. Pecan Grove carries the same approach into public education, for kids 8 to 14 and the grown-ups who play with them.
 
-3D game · Google Labs
+3D game · runs on Google Labs
 
 ### [Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
 
@@ -2889,7 +2880,7 @@ Students build a construction risk register for the Midtown Medical Office Build
 
 Public-education game · English and Spanish · in play-testing
 
-A free, bilingual game for kids 8 to 14, played with a grown-up at public libraries. Players live in a made-up Georgia town that is deciding about a data center, and practice 15 civic skills, among them asking good questions, checking facts, speaking up kindly and planning together. The game never takes a side.
+A free, bilingual game for kids 8 to 14, played with a grown-up at public libraries. Players live in a made-up Georgia town that is deciding about a data center, and practice 15 civic skills, among them asking good questions, checking facts, speaking up kindly and planning together. The game never takes a side. It opens on its own website; please open it together with your child.
 
 [Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
 
@@ -2947,19 +2938,19 @@ Practice
 
 Evidence
 
-- [Courses taught, 2017–2025 ( Courses)](https://arezoushafaghat.github.io/teaching.html#courses)
-- [Online course facilitation and development training ( Training)](https://arezoushafaghat.github.io/teaching.html#development)
-- [A² Learning Studio platforms used in CM 6600 and other courses ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-a2)
-- [ABET Program Evaluator since 2017 ( Credential)](https://arezoushafaghat.github.io/about.html#certifications)
-- [Digital-literacy standards in the college’s accreditation report ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-standards)
-- [AI formative-assessment widgets, scaled college-wide ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-widgets)
-- [Lean Six Sigma projects in the CM 3400 curriculum ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-six-sigma)
-- [Eight games and teaching tools ( Platforms)](https://arezoushafaghat.github.io/teaching.html#tools)
-- [International exchange teams ( Program)](https://arezoushafaghat.github.io/about.html#exchange)
-- [Ten AI tool sets in my courses ( Toolkit)](https://arezoushafaghat.github.io/teaching.html#ai)
-- [AI-enabled urban-assessment agent ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-agent)
-- [Postgraduate thesis supervision, 2017–2018 ( Courses)](https://arezoushafaghat.github.io/teaching.html#thesis-supervision)
-- [Undergraduate research teams on net-zero housing ( Leadership)](https://arezoushafaghat.github.io/teaching.html#lead-net-zero)
+- [Courses taught, 2017–2025 (Courses) Supports: Course design.](https://arezoushafaghat.github.io/teaching.html#courses)
+- [Online course facilitation and development training (Training) Supports: Course design.](https://arezoushafaghat.github.io/teaching.html#development)
+- [A² Learning Studio platforms used in CM 6600 and other courses (Leadership) Supports: Course design, Curriculum mapping.](https://arezoushafaghat.github.io/teaching.html#lead-a2)
+- [ABET Program Evaluator since 2017 (Credential) Supports: Assessment and accreditation.](https://arezoushafaghat.github.io/about.html#certifications)
+- [Digital-literacy standards in the college’s accreditation report (Leadership) Supports: Assessment and accreditation, Curriculum mapping.](https://arezoushafaghat.github.io/teaching.html#lead-standards)
+- [AI formative-assessment widgets, scaled college-wide (Leadership) Supports: Assessment and accreditation, AI-enabled instruction.](https://arezoushafaghat.github.io/teaching.html#lead-widgets)
+- [Lean Six Sigma projects in the CM 3400 curriculum (Leadership) Supports: Case and project learning, Curriculum mapping.](https://arezoushafaghat.github.io/teaching.html#lead-six-sigma)
+- [Eight games and teaching tools (Platforms) Supports: Case and project learning.](https://arezoushafaghat.github.io/teaching.html#tools)
+- [International exchange teams (Program) Supports: Case and project learning.](https://arezoushafaghat.github.io/about.html#exchange)
+- [Ten AI tool sets in my courses (Toolkit) Supports: AI-enabled instruction.](https://arezoushafaghat.github.io/teaching.html#ai)
+- [AI-enabled urban-assessment agent (Leadership) Supports: AI-enabled instruction.](https://arezoushafaghat.github.io/teaching.html#lead-agent)
+- [Postgraduate thesis supervision, 2017–2018 (Courses) Supports: Research supervision.](https://arezoushafaghat.github.io/teaching.html#thesis-supervision)
+- [Undergraduate research teams on net-zero housing (Leadership) Supports: Research supervision.](https://arezoushafaghat.github.io/teaching.html#lead-net-zero)
 
 Select a practice to trace its evidence. Six practices, 13 pieces of evidence, 17 links.
 
@@ -3164,7 +3155,7 @@ Kennesaw State University  Universiti Teknologi Malaysia Each bar runs from the 
 
 ## Student evaluations
 
-**3.8 out of 4** My courses at Kennesaw State ENGR 3305, CM 3400, CM 3910 and ARCH 1000
+**3.8 out of 4** My courses at Kennesaw State ENGR 3305 (2024–2025); CM 3400, CM 3910 and ARCH 1000 (2021–2022)
 
 **3.5 out of 4** Faculty average for comparison, on the same scale
 
@@ -3188,7 +3179,7 @@ Plan a job site and schedule work while managing cost and safety.
 - Site planning
 - Safety
 
-[Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html) [Details](https://arezoushafaghat.github.io/platforms.html#buildsim)
+[Launch BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html) [Details about BuildSim](https://arezoushafaghat.github.io/platforms.html#buildsim)
 
 [### NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html)
 
@@ -3197,7 +3188,7 @@ Take a professional role and respond to crises at a data center.
 - A² Learning Studio
 - Data centers
 
-[Launch NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#nexus)
+[Launch NEXUS-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/nexus-dc.html) [Details about NEXUS-DC](https://arezoushafaghat.github.io/platforms.html#nexus)
 
 [### EVNN-DC Decision Lab](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html)
 
@@ -3208,7 +3199,7 @@ Lead developer, with Dr. Ali Keyvanfar and Dr. Da Hu
 - A² Learning Studio
 - Data centers
 
-[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details](https://arezoushafaghat.github.io/platforms.html#evnn)
+[Launch EVNN-DC](https://alikeyvanfar-source.github.io/a2-learning-studio/evnn-dc.html) [Details about EVNN-DC Decision Lab](https://arezoushafaghat.github.io/platforms.html#evnn)
 
 [### Community Builders of Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
 
@@ -3217,7 +3208,7 @@ Help a made-up Georgia town decide about a data center: a free, bilingual game f
 - A² Learning Studio
 - Data centers
 
-[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/) [Details](https://arezoushafaghat.github.io/platforms.html#pecan-grove)
+[Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/) [Details about Community Builders of Pecan Grove](https://arezoushafaghat.github.io/platforms.html#pecan-grove)
 
 [### Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80)
 
@@ -3225,7 +3216,7 @@ Inspect a virtual site and choose risk controls. A Google account is required.
 
 - Safety
 
-[Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
+[Play Risk Hunter](https://labs.google.com/pillowfort/title/5cde6fa6-7eff-477b-b54f-86fc34619e80) [Details about Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
 
 [### Project Risk Log](https://a2-learning-studio.github.io/risk-log-MOB/)
 
@@ -3234,7 +3225,7 @@ Build a six-part risk register for a medical office building and question an AI 
 - A² Learning Studio
 - Risk & quality
 
-[Open the demo](https://a2-learning-studio.github.io/risk-log-MOB/) [Details](https://arezoushafaghat.github.io/platforms.html#risk-log)
+[Open the demo](https://a2-learning-studio.github.io/risk-log-MOB/) [Details about Project Risk Log](https://arezoushafaghat.github.io/platforms.html#risk-log)
 
 [### Conitage](https://conitage.org/)
 
@@ -3242,7 +3233,7 @@ Illustrated ID cards on the history of construction across cultures. It opens to
 
 - Heritage
 
-[Preview Conitage](https://conitage.org/) [Details](https://arezoushafaghat.github.io/platforms.html#conitage)
+[Preview Conitage](https://conitage.org/) [Details about Conitage](https://arezoushafaghat.github.io/platforms.html#conitage)
 
 [### NanoLCA-DT](https://arezoushafaghat.github.io/platforms.html#nanolca)
 
@@ -3319,15 +3310,17 @@ Kennesaw State University  Universiti Teknologi Malaysia  Georgia Tech Each dot 
 
 [Full research program](https://arezoushafaghat.github.io/research.html)
 
+Select a scale
+
 ## Material
 
 The concrete in this test cylinder seals its own cracks.
 
 How long will a concrete mix last? I study bacteria that seal cracks in concrete, mortar that keeps water out and aggregates recycled from ceramic waste.
 
-11 papers at this scale one symbol = one paper
+11 papers at this scale one symbol = one paper, all in Materials & processes
 
-Color indicates the research theme.
+Color indicates the research theme. Each row also names its themes.
 
 - Digital & data centers
 - Decision analysis
@@ -3337,7 +3330,7 @@ Color indicates the research theme.
 - Materials & processes
 - Conference papers
 
-Patent
+Patent filing
 :   Sustainable Concrete (SUSCRETE), Malaysia, MY PI2015002689 (2015)
 
 AI tool
@@ -3345,13 +3338,13 @@ AI tool
 
 [![Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM).](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)
 
-Nano-silicon particles under the electron microscope, from our 2025 study of waterproof cement mortar. Figure 2 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., “Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon,” *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Nano-silicon particles under the electron microscope, from our 2025 study of waterproof cement mortar. Figure 2 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., “Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon,” *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Component
 
 The Zero Energy Cooling panel: three patent filings and three honors at iCAN 2017.
 
-We developed the ZEC panel and its cooling-wall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic facades extends this work to the building envelope.
+We developed the ZEC panel and its cooling-wall method, system and material with partners at Universiti Teknologi Malaysia (UTM), Universidad UTE in Quito, IUST and Qatar University. My research on dynamic facades extends this work to the building envelope.
 
 Projects at this scale [Zero Energy Cooling panel](https://arezoushafaghat.github.io/inventions.html#zec) [Dynamic façades](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
 
@@ -3359,7 +3352,7 @@ Projects at this scale [Zero Energy Cooling panel](https://arezoushafaghat.githu
 
 3 honors at iCAN 2017, Canada: International Gold Medal, Best Invention, Special Award one symbol = one honor
 
-2 papers on dynamic facades one symbol = one paper
+2 papers on dynamic facades one symbol = one paper: 1 in Digital & data centers, 1 in Conference papers
 
 ## Building
 
@@ -3369,7 +3362,7 @@ I study how comfortable and satisfied people are in energy-efficient offices, ho
 
 Projects at this scale [Open-plan offices](https://arezoushafaghat.github.io/projects/open-plan-offices.html) [Adaptive behavior in offices](https://arezoushafaghat.github.io/projects/adaptive-behavior.html) [Building form and energy](https://arezoushafaghat.github.io/projects/building-form-energy.html) [Drones at the UTM Eco-Home](https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html)
 
-20 papers at this scale one symbol = one paper
+20 papers at this scale one symbol = one paper: 7 in Digital & data centers, 7 in Behavior & adoption, 3 in Sustainability & ESG, 3 in Conference papers
 
 Credentials
 :   LEED AP Operations + Maintenance (2026) and LEED Green Associate (2024), U.S. Green Building Council; Sustainability Excellence Associate (2025), Green Business Certification Inc. (GBCI)
@@ -3384,11 +3377,11 @@ Venture
 
 What makes a street walkable?
 
-My Ph.D. is in urban transportation planning. The Path Walkability Index (PAWDEX), published in 2013 and filed as a Malaysian patent in 2015 (MY PI2015002691), measures the built-environment variables that influence residents’ walking. My subsequent research covers cycling paths and street heat in Doha, waterfronts and river parks, children’s outdoor learning, and the QSAS neighborhood-development model for Qatar.
+My Ph.D. is in urban transportation planning. The Path Walkability Index (PAWDEX), published in 2013 and filed for a patent in Malaysia in 2015 (MY PI2015002691), measures the built-environment variables that influence residents’ walking. My subsequent research covers cycling paths and street heat in Doha, waterfronts and river parks, children’s outdoor learning, and the QSAS neighborhood-development model for Qatar.
 
 Projects at this scale [VivoCity plaza](https://arezoushafaghat.github.io/pocket-cities/vivocity.html) [Ten Atlanta playgrounds](https://arezoushafaghat.github.io/atlanta-playgrounds.html) [Taman Universiti walkability](https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html) [Al Wakrah Corniche](https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html)
 
-35 papers at this scale one symbol = one paper
+35 papers at this scale one symbol = one paper: 1 in Digital & data centers, 13 in Decision analysis, 11 in Behavior & adoption, 7 in Sustainability & ESG, 3 in Conference papers
 
 Credentials
 :   LEED AP Neighborhood Development (2025); M.Sc. in Urban Design, Universiti Teknologi Malaysia (2007–2009)
@@ -3413,16 +3406,16 @@ I use robust multi-objective optimization, stochastic modeling, exergy-economic 
 
 Projects at this scale [AI data centers](https://arezoushafaghat.github.io/projects/data-centers.html) [Data-center waste heat](https://arezoushafaghat.github.io/projects.html#site-waste-heat) [The household cost of AI infrastructure](https://arezoushafaghat.github.io/projects.html#site-household-costs)
 
-13 papers in the stream: 5 published in 2026, 8 under review one symbol = one paper; an outlined symbol is under review
+13 papers in the stream: 5 published in 2026, 8 under review one symbol = one paper; an outlined symbol is under review; the five published papers are all in Digital & data centers
 
-7 earlier papers on roads, green highways, transit and regional energy one symbol = one paper
+7 earlier papers on roads, green highways, transit and regional energy one symbol = one paper: 2 in Digital & data centers, 3 in Sustainability & ESG, 2 in Conference papers
 
 Decision lab
 :   EVNN-DC, for data-center investment under uncertainty. [About the lab](https://arezoushafaghat.github.io/platforms.html#evnn)
 
-[![Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI).](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
+[![Design-phase decision-timing map for the 19 dimensions of the Flex-by-Design Readiness Index (FDRI) for demand response.](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
 
-When each design decision locks in a data center’s later demand-response readiness: the decision-timing map from our 2026 paper. Figure 4 in Shafaghat, Hu and Keyvanfar, “Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index,” *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+When each design decision locks in a data center’s later demand-response readiness: the decision-timing map from our 2026 paper. Figure 4 in Shafaghat, Hu and Keyvanfar, “Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index,” *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Planet
 
@@ -3493,14 +3486,79 @@ One symbol = one place with a 3D model.
 
 My positions, partnerships and awards by country are on my [international footprint](https://arezoushafaghat.github.io/about.html#footprint). See also my [virtual-exchange programs](https://arezoushafaghat.github.io/about.html#exchange), [recent news](https://arezoushafaghat.github.io/about.html#recent) and the [platforms](https://arezoushafaghat.github.io/platforms.html) I built with colleagues.
 
-Select a scale
+
+---
+
+> Markdown copy of https://arezoushafaghat.github.io/accessibility.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+
+# Accessibility and privacy
+
+This site is meant for everyone. This page says how the site is built for that, what its limits are, what happens with your data, and how to tell me about a problem.
+
+## About this site
+
+This is my personal academic website, and I am responsible for what it says. It is not an official website of Kennesaw State University or of any other organization named here. The views are my own.
+
+It is for information only. It sells nothing and carries no advertising.
+
+Names, logos and badges belong to their owners. They show where I have studied, worked or published, what I have earned or which tool I mean. They do not mean that the owner supports this site.
+
+The models and examples explain research. They are not design, engineering, financial or safety advice for a real project.
+
+## Access for everyone
+
+I want everyone to be able to use this site, whatever their ability, age, background or device. It aims to meet the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/), level AA.
+
+- **Keyboard.** Links, buttons and models work without a mouse. The first link on each page skips to the content.
+- **Screen readers.** Pages have clear headings and regions, and pictures that carry information are described in words.
+- **Reading.** Text has strong contrast, and stays on the screen when you enlarge the page to 400%. Some wide charts and tables then scroll inside their own frame.
+- **Motion.** Moving scenes can be paused. If your device is set to show less motion, they do not move until you start them.
+- **Plain text.** Every page also exists as plain text: add `.md` after `.html` in its address. For the Home page it is [index.html.md](https://arezoushafaghat.github.io/index.html.md). [A list of the plain-text copies](https://arezoushafaghat.github.io/llms.txt) is here too.
+
+### Known limits
+
+- The 3D models, the maps and some charts are visual by nature. Their main facts are also written as text, beside them or on a linked page.
+- The curriculum vitae is a PDF. Most of it is also on the [About](https://arezoushafaghat.github.io/about.html) and [Publications](https://arezoushafaghat.github.io/publications.html) pages. If you need it in another form, write to me.
+- Papers, games and other websites that I link to have their own rules, and I cannot change how most of them work.
+
+In December 2026 every page was checked in the Chrome browser: with an automated tool, with the keyboard, at 400% zoom, and at computer and phone size. These checks cannot find every problem. They did not include other browsers, or tests by people who use a screen reader.
+
+## Tell me about a problem
+
+If something here is hard to read or use, please write to [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com?subject=Your%20website). Tell me the page and what went wrong. If you can, add the name of your browser and of any tool that helps you read or use websites, such as a screen reader. I will do my best to fix the page, or to send you the information in a form that works for you.
+
+## Privacy
+
+- **No tracking.** This site has no cookies, no ads, no visitor statistics, no accounts and no contact form.
+- **Nothing from other companies.** The fonts, pictures and scripts of these pages all come from this site.
+- **Saved papers.** On the [Publications](https://arezoushafaghat.github.io/publications.html) page you can save papers to a list. The list stays in your own browser and is not sent to me. To take a paper off the list, select its bookmark again. To delete the whole list, clear the data of this site in your browser.
+- **Hosting.** The site runs on GitHub Pages. [GitHub records the IP address of every visitor](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) for security.
+- **Other websites.** When you follow a link to another website, its rules apply. The game Risk Hunter and the waiting list of Conitage ask you to sign in with a Google account.
+- **Students.** Survey and course-evaluation results are shown only as totals and averages.
+- **Email.** If you write to me, I use your address only to answer you.
+
+## Pictures, names and copyright
+
+- **Text and ink drawings** are © 2026 Arezou Shafaghat, unless a credit says otherwise.
+- **Figures from papers** name their source and keep the license named beside each one. Most are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); a few, on the [Boneyard Creek](https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html) and [Souq Waqif](https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html) pages, have stricter terms.
+- **Large scenes.** The scenes on the Home page and behind some page headings were made with AI tools. They do not show real buildings.
+- **Models and project illustrations** are drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License](https://polyformproject.org/licenses/noncommercial/1.0.0/) ([all tool licenses](https://arezoushafaghat.github.io/licenses.txt)). They are illustrations, not surveys of the real places.
+- **Maps.** Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. The world maps use land shapes from Natural Earth, which are in the public domain.
+
+If something of yours is shown here, or you are named here, and it should be corrected or removed, write to [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com?subject=Your%20website). I will look at it as soon as I can.
+
+## AI assistants and search engines
+
+Search engines and AI assistants are welcome to read, summarize and quote this site. Please link to the page you used. Figures from papers keep their own licenses. [llms.txt](https://arezoushafaghat.github.io/llms.txt) is a short guide to this site, and [llms-full.txt](https://arezoushafaghat.github.io/llms-full.txt) holds every page in one file.
+
+AI answers can contain mistakes. When a fact matters, check it here or in my [curriculum vitae](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf).
 
 
 ---
 
 # Al Wakrah Corniche, Qatar: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Al Wakrah Corniche, Qatar, where a street design model adapted to COVID-19 was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -3528,13 +3586,19 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 The lanes, beach and coastline come from OpenStreetMap, but the souq's buildings are not mapped there: their outlines are drawn from the blocks between the mapped lanes, with story counts and colors chosen to be plain. Dhows, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/25.1710/51.6107)
 
+### Season
+
+Cool season: January in Doha averages a daily high of 22.6 °C. [Wikipedia, Doha climate (QMD 1992–2021)](https://en.wikipedia.org/wiki/Doha)
+Hot season: July in Doha averages a daily high of 42.4 °C. [Wikipedia, Doha climate (QMD 1992–2021)](https://en.wikipedia.org/wiki/Doha)
+National Day: Qatar National Day, 18 December, commemorates the country's unification in 1878. [Wikipedia, Qatar National Day](https://en.wikipedia.org/wiki/Qatar_National_Day)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned 3° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -3640,13 +3704,20 @@ Built for universal access in Centennial Olympic Park, the playground has low-re
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.761994/-84.393048)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -3681,13 +3752,20 @@ The playground is fully fenced and built for ages 2 to 5 and 5 to 12, on a wood-
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.790997/-84.402865)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 29° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -3722,13 +3800,20 @@ The Chastain Park Conservancy expanded the playground in 2016 from 10,000 to 40,
 
 The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model lays out three play pads over about 40,000 square feet at its published location, West Wieuca Road at Dudley Lane. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.87734/-84.38943) · [Rough Draft Atlanta, January 2016](https://roughdraftatlanta.com/2016/01/26/61728/)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 39° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -3765,13 +3850,20 @@ The park’s southern section opened in June 2011 with a playground and a splash
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.766895/-84.365273)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 6° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -3807,13 +3899,20 @@ This Boundless playground in Piedmont Park has sensory-rich features so that chi
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.785338/-84.374396)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -16° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -3849,13 +3948,20 @@ The playground opened in January 2017, replacing one damaged by flooding the yea
 
 The paths, buildings, water and mapped trees come from OpenStreetMap. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. OpenStreetMap does not outline this playground, so the model places a play area of illustrative size beside the drinking fountain mapped there as “Playground Fountain”. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.81915/-84.4094) · [OpenStreetMap](https://www.openstreetmap.org/node/4485482401)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 40° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -3890,13 +3996,20 @@ This playground replaced the Hope-Hill Martin Luther King Jr. park playground, o
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.757097/-84.373595)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -1° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -3932,13 +4045,20 @@ Playscapes was designed by the artist and landscape architect Isamu Noguchi and 
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. Noguchi’s play sculptures are not drawn: generic equipment stands in for them. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.784796/-84.377633)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -20° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -3973,13 +4093,20 @@ A neighborhood playground with a large play area and several swings. [Family Act
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.770697/-84.358588)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned 2° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
@@ -4014,20 +4141,27 @@ The City of Atlanta lists a playground at West End Park, 1111 Oak Street SW. [Ci
 
 The paths, buildings, water and mapped trees come from OpenStreetMap, and so does the outline of the play area. The play equipment, its colors and layout, the surfacing color, the park trees, building heights, people, cars and weather are illustrative: they show a playground of this size, not a survey of this one. [OpenStreetMap](https://www.openstreetmap.org/#map=19/33.741186/-84.424315)
 
+### Season
+
+Spring: Atlanta’s trees flower through March and April, the season of the Atlanta Dogwood Festival. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Summer: July in Atlanta averages a daily high of 90.1 °F (32.3 °C). [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Autumn: Atlanta’s leaves change color from late October to mid-November. [Wikipedia, Climate of Atlanta](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+Winter: January averages a daily high of 54.0 °F (12.2 °C); snowfall averages 2.2 inches a year. [Wikipedia, Climate of Atlanta (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Atlanta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 160 m square is turned -1° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 
 ---
 
 # Bishan–Ang Mo Kio Park, Singapore: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 3D model of Bishan–Ang Mo Kio Park, Singapore, where the Urban River Park Restoration model was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -4059,13 +4193,18 @@ Under the ABC Waters Programme a 2.7 km straight concrete drainage channel was r
 
 River, paths, mapped trees and block footprints come from OpenStreetMap. Story counts of the housing blocks, colors, the trees filling the lawns, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.3628/103.8440)
 
+### Weather
+
+Northeast monsoon: December is Singapore's wettest month, averaging 331.9 mm of rain. [Wikipedia, Climate of Singapore (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Singapore)
+Southwest monsoon: From June to September, early-morning Sumatra squalls are common. [Wikipedia, Climate of Singapore (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Singapore)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -5° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -4138,6 +4277,8 @@ Each bar is one of the 30 sub-criteria. Its full length is the weight from the e
 | Boardwalks C4.6 | 0.0236 | 0.809 | 0.0191 |
 | Picnic areas and overlooks C4.7 | 0.0252 | 0.846 | 0.0213 |
 
+Main criteria: Stream buffer, 0.110 of 0.145; River slope stabilization techniques, 0.207 of 0.279; River park environmental design, 0.135 of 0.173; River park landscape architectural design, 0.130 of 0.173.
+
 _Weights from Table 2 and final ratings from Table 3 of the paper. The number after each bar is the rating, from 0 to 1. The full weights add up to about 0.77; the paper’s grade scale ends at 0.750._
 
 ### Method
@@ -4170,7 +4311,7 @@ Shafaghat, A., Kiu, S. J., Keyvanfar, A., Jamshidnezhad, A., Lamit, H., & Khoram
 
 # Boneyard Creek, Champaign: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Boneyard Creek, Champaign, where the Urban Retention Pond Index was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -4202,13 +4343,18 @@ Downtown Champaign drains into Boneyard Creek, which feeds the Saline Branch of 
 
 The basin, streets, footprints and street trees (with species) come from OpenStreetMap. Story counts where unmapped, wall colors, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/40.1138/-88.2375)
 
+### Season
+
+Winter: Champaign averages 20.8 inches of snow a year. [Wikipedia, Champaign 3S (1991–2020)](https://en.wikipedia.org/wiki/Champaign,_Illinois)
+Summer: July in Champaign averages a daily high of 85.2 °F. [Wikipedia, Champaign 3S (1991–2020)](https://en.wikipedia.org/wiki/Champaign,_Illinois)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -4271,6 +4417,8 @@ Each bar is one of the 20 sub-criteria. Its full length is the weight from the e
 | Vegetation C3.6 · flagged | 0.004 | 0.571 | 0.002 |
 | Landscape habitat retention C3.7 | 0.005 | 0.806 | 0.004 |
 
+Main criteria: Geotechnical functions, weight 0.577; Water quality and treatment, weight 0.360; Structural and physical landscaping functions, weight 0.063.
+
 _Weights from Table 3 and scores (Final WSM) from Table 4 of the paper. The number after each bar is the score, from 0 to 1. The 20 earned parts shown here add up to 0.839; the paper reports 0.809 for the index._
 
 ### Method
@@ -4313,7 +4461,7 @@ Keyvanfar, A., Shafaghat, A., Ismail, N., Mohamad, S., & Ahmad, H. (2021). Multi
 
 # Souq Waqif and Msheireb, Doha: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Souq Waqif and Msheireb in Doha, two of four districts in Dr. Arezou Shafaghat’s study of architecture and identity in Qatar.
 
@@ -4359,19 +4507,27 @@ Four 20th-century houses, Bin Jelmood House, Company House, Mohammed Bin Jassim 
 
 Building outlines, mapped heights, streets, tram tracks and trees come from OpenStreetMap. Illustrative: the heights of unmapped souq buildings (two or three stories), façade details and colors (read from photographs), the Souq Waqif Mosque's elevations and minaret, where the wind tower stands on its building, the heritage houses' and courtyard buildings' elevations, parapets and heights read from photos, people, vehicles and their trips, cafe tables, crowd sizes, the flags and bunting on National Day and the dusk light of the iftar scene. [OpenStreetMap](https://www.openstreetmap.org/copyright)
 
+### Weather
+
+Cool season: In winter, November to February, temperatures are between 15 °C and 20 °C; January is usually the coolest month. [Visit Qatar, Climate](https://visitqatar.com/intl-en/about-qatar/climate)
+Winter shower: Rainfall is limited and typically falls in the winter months. [Visit Qatar, Climate](https://visitqatar.com/intl-en/about-qatar/climate)
+Hot season: Summer runs from June to September, with occasional humidity, especially near the coast. [Visit Qatar, Climate](https://visitqatar.com/intl-en/about-qatar/climate)
+National Day: As National Day nears, historic sites such as Souq Waqif are adorned with Qatari flags. [The Peninsula, 13 Dec 2020](https://thepeninsulaqatar.com/article/13/12/2020/Celebration-mode-in-Qatar-as-National-Day-nears)
+Ramadan iftar: In Ramadan the iftar cannon is fired in Souq Waqif's central courtyard as the sunset prayer approaches, watched by crowds. [The National, 24 Mar 2023](https://www.thenationalnews.com/gulf-news/2023/03/24/ramadan-2023-watching-the-iftar-cannon-at-a-traditional-market-in-qatar)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
 **Emerging Factors Shaping Identity of Indigenous Urbanism Concurrently Adopting Modernity in Qatar: The Application of Diffusion Theory**
 M. Salim Ferwati, Rana Salman Wadi, Omar Ferwati, Ali Keyvanfar, Arezou Shafaghat
-ACE: Architecture, City and Environment 14(42) (2020) 8362 · Corresponding author · 8 citations · open access
+ACE: Architecture, City and Environment 14(42) (2020) 8362 · Corresponding author · 8 citations (Google Scholar, December 2026) · open access
 
 Result: **94%**, of respondents ranked Souq Waqif first of the four Doha districts for representing local identity; 89% ranked Msheireb second.
 
@@ -4439,7 +4595,7 @@ Ferwati, M. S., Salman Wadi, R., Ferwati, O., Keyvanfar, A., & Shafaghat, A. (20
 
 # Tanjung Emas, Muar, Malaysia: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 3D model of Tanjung Emas, Muar, Malaysia, where the Sustainable Waterfront Revitalization index was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -4471,13 +4627,19 @@ Tanjung Emas is a recreational park along the Muar River, popular with morning j
 
 The river, park, paths and footprints come from OpenStreetMap. Park trees, boats, roof forms, colors, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/2.0484/102.5540)
 
+### Weather
+
+Wettest month: October is Muar's wettest month, with about 238 mm of rain. [Wikipedia, Muar (Climate-Data.org)](https://en.wikipedia.org/wiki/Muar_(town))
+Driest month: February is Muar's driest month, with about 112 mm of rain. [Wikipedia, Muar (Climate-Data.org)](https://en.wikipedia.org/wiki/Muar_(town))
+Evening by the river: Tanjung Emas park is lit up at night for families and offers river cruises. [Wikipedia, Muar (Climate-Data.org)](https://en.wikipedia.org/wiki/Muar_(town))
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 300 m square is turned -21° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -4538,6 +4700,8 @@ Each bar is one of the 15 sub-criteria. Its full length is the weight the expert
 | Diversification C3.2 | 0.0652 | 0.92 |
 | Employment opportunity C3.3 · flagged | 0.0770 | 0.72 |
 
+Main criteria: Social and cultural revitalization, weight 0.409; Physical and environmental revitalization, weight 0.387; Economic and functional revitalization, weight 0.205.
+
 _Weights from Table 4 and consensus from Table 6 of the paper. The index adds each weight times its consensus to the historic waterfront’s own weight on that sub-criterion (Table 5), so the bars alone do not add up to 4.678._
 
 ### Method
@@ -4580,7 +4744,7 @@ Keyvanfar, A., Shafaghat, A., Mohamad, S., Abdullahi, M. M., Ahmad, H., Mohd Der
 
 # 21 Balançoires, Montréal: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 3D model of 21 Balançoires, Montréal, where the Children-Oriented Urban Plaza toolkit was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -4612,13 +4776,20 @@ Created in 2011 by the studio Daily tous les jours for the Quartier des spectacl
 
 Footprints, streets and trees come from OpenStreetMap. The swings' frames and seat colors, their exact spacing along the promenade, building colors and heights where unmapped, people and cars are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/45.5085/-73.5671)
 
+### Season
+
+Winter: Montreal averages 216.6 cm of snowfall a year. [Wikipedia, Climate of Montreal](https://en.wikipedia.org/wiki/Climate_of_Montreal)
+Summer: July is Montreal's warmest month, with an average daily high of 26.7 °C. [Wikipedia, Climate of Montreal](https://en.wikipedia.org/wiki/Climate_of_Montreal)
+21 Balançoires (spring): Each spring 21 musical swings return to the Promenade des Artistes; each one triggers notes. [Daily tous les jours · WestmountMag](https://www.westmountmag.ca/?p=74611)
+The swings after dark: The 21 Balançoires installation lights up after dark. [WestmountMag](https://www.westmountmag.ca/?p=74611)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 240 m square is turned -33° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -4664,7 +4835,7 @@ Keyvanfar, A., Shafaghat, A., & Rosli, N. A. L. (2022). A decision support toolk
 
 # Putrajaya Wetland Park, Malaysia: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Putrajaya Wetland Park, Malaysia, where the Urban Wetland Park index was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -4692,13 +4863,18 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 The wetland cells are mapped as marsh in OpenStreetMap; here they are drawn as shallow water with clumps of marsh plants. Trees, plant clumps and visitors are illustrative, and the Nature Interpretive Centre is not mapped as a building, so it is not drawn. [OpenStreetMap](https://www.openstreetmap.org/#map=17/2.9602/101.6946)
 
+### Weather
+
+Wettest month: November is Putrajaya's wettest month, with 268 mm of rain on average. [Wikipedia, Putrajaya climate](https://en.wikipedia.org/wiki/Putrajaya)
+Driest month: June is the driest month in Putrajaya, yet it still averages 118 mm of rain. [Wikipedia, Putrajaya climate](https://en.wikipedia.org/wiki/Putrajaya)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 340 m square is turned -1° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -4757,6 +4933,8 @@ Each bar is one of the 15 sub-criteria. Its full length is the coefficient the e
 | Route accessibility C3.3 | 18.03 | 0.772 | 13.92 |
 | Site furniture C3.4 | 19.99 | 0.772 | 15.43 |
 
+Main criteria: Wetland park physical design, weight 157.35; Wetland park ecological approaches, weight 138.98; Landscape elements that support the park, weight 80.60.
+
 _Coefficients from Table 5 and final scores from Table 6 of the paper. The number after each bar is the score, from 0 to 1._
 
 ### Method
@@ -4791,7 +4969,7 @@ Shafaghat, A., Ooi, J. Y., Keyvanfar, A., Jamshidnezhad, A., Ferwati, M. S., Ahm
 
 # Red Earth overpass, Banff: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of the Red Earth overpass, Banff, where Dr. Arezou Shafaghat’s Wildlife Corridor Design and Conservation index was tested.
 
@@ -4823,13 +5001,18 @@ Banff National Park has 44 wildlife crossing structures (six overpasses and 38 u
 
 The highway and the overpass outline come from OpenStreetMap. The overpass is drawn by hand (deck height, arches, planting), and the forest, fences and elk are illustrative; the valley's mountains are not shown. [OpenStreetMap](https://www.openstreetmap.org/#map=17/51.2199/-115.8004)
 
+### Season
+
+Winter: Banff averages 183.8 cm of snowfall a year. [Wikipedia, Banff climate (1991–2020)](https://en.wikipedia.org/wiki/Banff,_Alberta)
+Summer: July in Banff averages a daily high of 22.5 °C. [Wikipedia, Banff climate (1991–2020)](https://en.wikipedia.org/wiki/Banff,_Alberta)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -22° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -4877,7 +5060,7 @@ Shafaghat, A., Keyvanfar, A., & Ket, C. W. (2022). A decision support tool for e
 
 # Taman Universiti, Skudai, Malaysia: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/taman-universiti.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Taman Universiti, Skudai, Malaysia, where walkability models were tested. From the research of Dr. Arezou Shafaghat.
 
@@ -4910,13 +5093,19 @@ The first shops in Taman Universiti were two-story shop lots. JUSCO opened its s
 
 Footprints, streets and shop names come from OpenStreetMap. Each shop-lot row is mapped as one outline, so story counts, façade and roof colors, awnings, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.5417/103.6295)
 
+### Weather
+
+Wettest months: December is the wettest month at Senai, averaging 244.5 mm of rain. [Wikipedia, Johor Bahru climate (Senai, 2006–2020)](https://en.wikipedia.org/wiki/Johor_Bahru)
+Drier months: February is the driest month at Senai, yet it still averages 139.8 mm of rain. [Wikipedia, Johor Bahru climate (Senai, 2006–2020)](https://en.wikipedia.org/wiki/Johor_Bahru)
+Ramadan evenings: Taman Universiti's Ramadan bazaar, in Skudai, is a hotspot among locals every year. [SethLui.com](https://sethlui.com/ramadan-bazaars-johor-bahru-malaysia-mar-2025/)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -44° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -4993,7 +5182,7 @@ Keyvanfar, A., Ferwati, M. S., Shafaghat, A., & Lamit, H. (2018). A path walkabi
 
 # UTM Eco-Home, Skudai, Malaysia: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/utm-eco-home.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of the UTM Eco-Home in Skudai, Malaysia, where Dr. Arezou Shafaghat’s drone studies photographed the east façade.
 
@@ -5043,19 +5232,26 @@ Lawns, the grass-banked drainage channel to the west, the UTM Equine Park sand a
 
 Measured from OpenStreetMap: footprints, roads, lawns, sand arenas, the channel line and 43 tree positions. Illustrative: tree species and sizes, the Eco-Home's heights and window layout, the launch-day canopy, the drone's position, people, cars and their colors. The Equine Park's stable buildings are not mapped and are left out. [OpenStreetMap](https://www.openstreetmap.org/#map=18/1.55604/103.64174)
 
+### Weather
+
+Fair weather: The south-west monsoon, late May to September, brings less rain than the north-east monsoon. [Wikipedia: Climate of Malaysia](https://en.wikipedia.org/wiki/Climate_of_Malaysia)
+Monsoon rain: April, November and December are Johor Bahru's wettest months, with 19-25% more rain than average. [Wikipedia: Johor Bahru (Climate)](https://en.wikipedia.org/wiki/Johor_Bahru#Climate)
+Launch, 11 Dec 2016: The UTM Eco-Home was officiated on 11 December 2016, after about a year of building. [UTM NewsHub](https://news.utm.my/?p=24324)
+Drone survey at noon: 900 drone photos of the east façade found a 30 m flying distance and noon gave the best images. [Keyvanfar, Shafaghat & Awanghamat, Int. J. Civil Engineering (abstract)](https://digitalcommons.kennesaw.edu/facpubs/6347)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. The 230 m square is turned 9° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
 **Optimization and Trajectory Analysis of Drone’s Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring**
 Ali Keyvanfar, Arezou Shafaghat, M. A. Awanghamat
-International Journal of Civil Engineering 20(4) (2022) 363–388 · Corresponding author · 29 citations
+International Journal of Civil Engineering 20(4) (2022) 363–388 · Corresponding author · 29 citations (Google Scholar, December 2026)
 
 Result: **30 m**, from the façade, at noon: the best distance and time for drone photos, from 900 photos of the Eco-Home’s east façade.
 
@@ -5064,7 +5260,7 @@ Drone photos can become 3D models that show how far a building has progressed. A
 ### What the studies found
 
 - 30 m at noon. From 900 photos taken at 20, 30 and 40 m from the east façade, 30 m and noon gave the best images, with 93% accuracy and completeness.
-- The right weather. The proper conditions for good images were 38.1° temperature, 55.5% relative humidity, 38,107 lux and a wind speed of 0.1 m/s.
+- The right weather. The proper conditions for good images were 38.1 °C temperature, 55.5% relative humidity, 38,107 lux and a wind speed of 0.1 m/s.
 - Nine programs. LiMapper came closest to the ground-truth model; Autodesk Recap made the most robust dense point clouds; DroneDeploy was accurate with fewer points. All but 3D Survey were statistically significant.
 - Nine dimensions. A review sorts drone 3D modeling into nine dimensions, from quality and risk management to worker training. Building measurement and quality management are growing fastest.
 
@@ -5074,6 +5270,7 @@ Drone photos can become 3D models that show how far a building has progressed. A
 - [Emerging Dimensions of Unmanned Aerial Vehicle’s (UAV) 3D Reconstruction Modeling and Photogrammetry in Architecture and Construction Management](https://arezoushafaghat.github.io/publications.html#pub-13): ACE: Architecture, City and Environment, 2022 · Corresponding author · 15 citations
 - [Dronography for nD construction reporting](https://arezoushafaghat.github.io/inventions.html#dronography): Her invention, a Malaysian patent filing, 2016
 
+_Citations from Google Scholar, December 2026._
 _The Eco-Home, roads, lawns and trees come from OpenStreetMap and a launch photograph; the drone’s position and the building’s heights are illustrative._
 
 ### On the model
@@ -5081,7 +5278,7 @@ _The Eco-Home, roads, lawns and trees come from OpenStreetMap and a launch photo
 Each number marks part of the drone studies on the model. Select one to fly there.
 
 1. **The east façade.** The studies photographed the Eco-Home’s east-facing façade: 900 photos from setpoints 20, 30 and 40 m from the façade, taken with a DJI Phantom 4. (Keyvanfar, Shafaghat and Awanghamat 2022)
-2. **30 m at noon.** Flying 30 m from the façade at noon gave the best images. Good conditions were 38.1°, 55.5% relative humidity, 38,107 lux and 0.1 m/s wind. The drone here is drawn at that distance. (Keyvanfar, Shafaghat and Awanghamat 2022)
+2. **30 m at noon.** Flying 30 m from the façade at noon gave the best images. Good conditions were 38.1 °C, 55.5% relative humidity, 38,107 lux and 0.1 m/s wind. The drone here is drawn at that distance. (Keyvanfar, Shafaghat and Awanghamat 2022)
 3. **Nine programs.** The same building was reconstructed in nine programs and compared with a ground-truth model. LiMapper correlated most strongly; Autodesk Recap made the most robust dense point clouds. (Keyvanfar, Shafaghat and Rosley 2022)
 4. **Fast Track Wall System.** The Eco-Home was built with interlocking blocks and a Fast Track Wall System and opened on 11 December 2016 (UTM NewsHub). A 2012 paper she co-wrote with Prof. Muhd Zaimi Abd Majid proposed a green affordable home package using a fast-track wall system. (UTM NewsHub 2016; Abd Majid, Lamit, Keyvanfar and Shafaghat 2012)
 5. **Beyond one building.** Her review maps drone 3D modeling in architecture and construction management in nine dimensions and 36 sub-dimensions. Building measurement and quality management are growing fastest. (Keyvanfar and Shafaghat 2022, ACE)
@@ -5111,7 +5308,7 @@ Keyvanfar, A., Shafaghat, A., & Awanghamat, M. A. (2022). Optimization and traje
 
 # VivoCity plaza, Singapore: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of VivoCity plaza, Singapore, where the Inclusive Urban Plaza Design toolkit was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -5140,13 +5337,18 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 Footprints, story counts, shops and the waterfront come from OpenStreetMap. The mall and HarbourFront Centre are drawn as plain volumes from their mapped parts, not hand-built from plans; colors, boats, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.2645/103.8215)
 
+### Weather
+
+Northeast monsoon: December is Singapore's wettest month, averaging 331.9 mm of rain. [Wikipedia, Climate of Singapore (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Singapore)
+Southwest monsoon: From June to September, early-morning Sumatra squalls are common. [Wikipedia, Climate of Singapore (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Singapore)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 360 m square is turned 3° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -5209,6 +5411,8 @@ Each bar is one of the 15 criteria. Its full length is the weight the experts ga
 | Time and program schedule C2.7 · flagged | 0.018 | 0.65 | 0.012 |
 | IUPD index | 1.000 |  | 0.825 |
 
+Main criteria: Public-art dimensions for children’s development, 0.480 of 0.615; Public-art features, 0.345 of 0.385.
+
 _Weights from Table I and scores from Table II of the paper. The number after each bar is the score, from 0 to 1._
 
 ### Method
@@ -5246,7 +5450,7 @@ Shafaghat, A., Keyvanfar, A., & Rosli, N. A. L. (2023). Urban plaza as a school 
 
 # Adaptive behavior in offices: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of an office floor: the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index. Research of Dr. Arezou Shafaghat.
 
@@ -5274,6 +5478,10 @@ People open windows, switch on fans, lower blinds and change the thermostat. The
 [Environment Adaptive Behaviors as User Satisfaction Assessment Criteria for Energy Efficient Cooling System Design](https://arezoushafaghat.github.io/publications.html#pub-85)
 [The Need for Benchmarking User’s Satisfaction from Adaptive Behavior in Energy Efficient Cooling Environment of High-Rise Building: A Short Communication](https://arezoushafaghat.github.io/publications.html#pub-87)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The office is illustrated for this website; it is not the LEO building or one of the surveyed offices.
@@ -5284,7 +5492,7 @@ One of eleven building architecture and construction management projects. [All b
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -5348,7 +5556,7 @@ Keyvanfar, A., Shafaghat, A., & Abd Majid, M. Z. (2022). Adaptive Behavior Satis
 
 # Building form and energy: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of H-shaped and rectangular buildings in three climates, from a simulation study co-authored by Dr. Arezou Shafaghat.
 
@@ -5372,6 +5580,10 @@ Much of a building’s energy use is decided early, by its form and its systems.
 [Parametric Analysis of Building Elements on Building Energy Use](https://doi.org/10.11113/jt.v74.4613)
 [Conceptual Intelligent Building (IB) Design Framework to Improve the Level of User Comfort towards Sustainable Energy Efficient Strategies: Proposal Validation](https://arezoushafaghat.github.io/publications.html#pub-39)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The buildings are illustrated for this website at the same floor area.
@@ -5382,7 +5594,7 @@ One of eleven building architecture and construction management projects. [All b
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -5438,7 +5650,7 @@ Mohammadpour, A., Mottahedi, M., Shams Amiri, S., Asadi, S., Riley, D., & Shafag
 
 # Cost and change orders: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
 
@@ -5463,6 +5675,10 @@ Estimates made early in a project often miss. With colleagues in Nigeria she ask
 [Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach](https://arezoushafaghat.github.io/publications.html#pub-7)
 [Multifunctional Concrete Material: Construction Management Point of View](https://arezoushafaghat.github.io/publications.html#pub-80)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site is illustrated for this website; it is not a project from the studies.
@@ -5473,7 +5689,7 @@ One of eleven building architecture and construction management projects. [All c
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -5548,7 +5764,7 @@ Muhammad, N. Z., Keyvanfar, A., Abd Majid, M. Z., Shafaghat, A., Magana, A. M., 
 
 # AI data centers: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of a data center campus: construction choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
 
@@ -5572,13 +5788,17 @@ AI is driving a wave of data center construction: electricity demand is heading 
 [Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index](https://doi.org/10.3390/buildings16142884)
 [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery](https://arezoushafaghat.github.io/publications.html#pub-0)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The campus is illustrated for this website; it is not a project from the papers.
 
 ### Figures
 
-Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, open access under CC BY.
+Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884) (FDRI figures) and [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284) (fsQCA figures), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ### On her website
 
@@ -5586,7 +5806,7 @@ One of eleven building architecture and construction management projects. [All c
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -5601,7 +5821,7 @@ AI is driving a wave of data center construction: electricity demand is heading 
 ### What the papers found
 
 - 19 choices. A Flex-by-Design Readiness Index (FDRI) prices construction-phase flexibility as real options, across 19 dimensions in architectural, MEP and site layers.
-- Locked early. By the end of construction documents, 18 of the 19 dimensions are locked in; all six site dimensions are fixed at pre-design.
+- Locked early. Before construction starts, 18 of the 19 dimensions are locked in; all six site dimensions are fixed at pre-design.
 - Where the money is. Architectural and site decisions carry the most financial leverage (Sobol total-order index about 0.56 each, against 0.15 for MEP), although experts weighted MEP highest.
 - The contractors. Across 18 hyperscale-active general contractors, process microfoundations and the capability to seize opportunities were necessary for strong project delivery and competitive advantage.
 
@@ -5622,7 +5842,7 @@ Each number marks a construction choice the readiness index prices, or the contr
 4. **Two feeders.** Dual-feeder access and a reserved substation corridor (S3), fixed at pre-design, return about 4.5 times their cost. (Shafaghat, Hu and Keyvanfar 2026, Tables 3 and 12)
 5. **Modular halls.** Subdividing the white space into independent modules (A4) returns about 4.3 times its cost, and experts ranked it second in the architectural layer. (Shafaghat, Hu and Keyvanfar 2026, Tables 4 and 12)
 6. **Batteries and generators.** Experts weighted battery-system oversizing (M3) highest of all 19 dimensions (0.09), yet its modeled value is only about 1.1 times its cost. (Shafaghat, Hu and Keyvanfar 2026, Tables 4 and 9)
-7. **Locked before it is built.** In this model, 18 of the 19 flexibility decisions are fixed by the end of construction documents, so most flexibility has to be designed in early. (Shafaghat, Hu and Keyvanfar 2026, Figure 4)
+7. **Locked before it is built.** In this model, 18 of the 19 flexibility decisions are fixed before construction starts, so most flexibility has to be designed in early. (Shafaghat, Hu and Keyvanfar 2026, Figure 4)
 8. **The contractor.** Across 18 hyperscale-active general contractors, process microfoundations and seizing capability were necessary for project delivery performance and competitive advantage (consistency 0.97 or higher). (Shafaghat, Hu and Keyvanfar 2026, fsQCA paper)
 
 ### Value
@@ -5654,13 +5874,13 @@ _From Table 12 of the paper. The ranks assume a site that can export waste heat.
 
 ### Figures
 
-- Figure 4. Design-phase decision-timing map for the 19 dimensions. By the end of construction documents, 18 are locked in. Image: https://arezoushafaghat.github.io/images/papers/data-centers/fdri-fig4.webp
+- Figure 4. Design-phase decision-timing map for the 19 dimensions. Before construction starts, 18 are locked in. Image: https://arezoushafaghat.github.io/images/papers/data-centers/fdri-fig4.webp
 - Figure 7. Sobol global sensitivity indices for the readiness index’s net present value. Image: https://arezoushafaghat.github.io/images/papers/data-centers/fdri-fig7.webp
 - Figure 3. FAHP-derived dimension weights with 95% bootstrap confidence intervals. Image: https://arezoushafaghat.github.io/images/papers/data-centers/fdri-fig3.webp
 - Capability profile of high- and low-performing contractors (fsQCA paper, Figure 3). Image: https://arezoushafaghat.github.io/images/papers/data-centers/fsqca-fig3.webp
 - Conceptual model: microfoundations to dynamic capabilities to outcomes (fsQCA paper, Figure 1). Image: https://arezoushafaghat.github.io/images/papers/data-centers/fsqca-fig1.webp
 
-Figures from Shafaghat, Hu and Keyvanfar (2026), Buildings, open access under CC BY.
+Figures from Shafaghat, Hu and Keyvanfar (2026), Buildings, doi:10.3390/buildings16142884 (FDRI figures) and doi:10.3390/buildings16112284 (fsQCA figures), licensed CC BY 4.0.
 
 _The papers report the full model, its limits and the substitution correction behind these values._
 
@@ -5678,7 +5898,7 @@ Shafaghat, A., Hu, D., & Keyvanfar, A. (2026). Designing data centers for demand
 
 # Dynamic façades: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from the 2022 review by Dr. Arezou Shafaghat.
 
@@ -5702,6 +5922,10 @@ Dynamic façades tilt, slide or tint as the day changes. Her 2022 review maps ho
 [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks](https://doi.org/10.1016/j.rser.2022.112647)
 [Emerging Dimensions of Dynamic Facades’ Typologies and Technologies for Energy-Efficient Building Design and User Comfort: A State-of-the-Art Review](https://arezoushafaghat.github.io/publications.html#pub-83)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The building is illustrated for this website to show the three types side by side; it is not a building from the review.
@@ -5712,7 +5936,7 @@ One of eleven building architecture and construction management projects. [All b
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -5744,7 +5968,7 @@ Each number marks a part of the tower that stands for something the review compa
 3. **Semi-transparent fins.** Rotating fins and screens that let some light through: the semi-transparent type. (Shafaghat and Keyvanfar 2022)
 4. **Operable vents.** Openings that let fresh air in. Ventilation is one of the four outlooks across which the review compares façades. (Shafaghat and Keyvanfar 2022)
 5. **Solar louvres.** Louvres that carry solar panels. Electricity generation is the fourth outlook in the review. (Shafaghat and Keyvanfar 2022)
-6. **Zero-energy cooling panel.** The review builds on the zero-energy cooling panel that she and Dr. Ali Keyvanfar developed and filed for patent in Malaysia in 2015: method, system and material. (Patent filings MY PI2015002690, PI2015002692, PI2015002693)
+6. **Zero-energy cooling panel.** The review builds on the zero-energy cooling panel that she and Dr. Ali Keyvanfar developed and filed for patent in Malaysia in 2015: method, system and material. (Patent filings MY PI2015002690, PI2015002693, PI2015002692)
 
 ### Method
 
@@ -5770,7 +5994,7 @@ Shafaghat, A., & Keyvanfar, A. (2022). Dynamic façades design typologies, techn
 
 # Open-plan offices: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of an open-plan office floor showing the design features that help or harm staff, from Dr. Arezou Shafaghat’s research.
 
@@ -5794,6 +6018,10 @@ Open-plan offices save space and money, but they can distract people and wear on
 [Enhancing Staff’s Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office Design](https://doi.org/10.1016/j.scs.2015.08.001)
 [Open Plan Office Design Features Affecting Staff’s Health and Well-Being Status](https://arezoushafaghat.github.io/publications.html#pub-38)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The floor is illustrated for this website; it is not an office from the studies.
@@ -5804,7 +6032,7 @@ One of eleven building architecture and construction management projects. [All b
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -5859,7 +6087,7 @@ Shafaghat, A., Keyvanfar, A., Ferwati, M. S., & Alizadeh, T. (2015). Enhancing s
 
 # Post-flood settlements: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of a post-flood settlement and a building site beside its neighbors, from Dr. Arezou Shafaghat’s construction research.
 
@@ -5883,6 +6111,10 @@ Construction management also answers to people beyond the fence: families rebuil
 [Sustainable Post-Disaster Settlement (SPS) Assessment Model for Evaluating Performance of Construction Management in Post-Flood Risk-Reduction and Recovery](https://doi.org/10.46754/jssm.2021.07.013)
 [Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood](https://arezoushafaghat.github.io/publications.html#pub-58)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The settlement and site are illustrated for this website; they are not places from the studies.
@@ -5893,7 +6125,7 @@ One of eleven building architecture and construction management projects. [All c
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -5952,7 +6184,7 @@ Keyvanfar, A., Shafaghat, A., Ya’acob, N., & Roslan, A. (2021). Sustainable po
 
 # Progress monitoring for executives: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of a building site and its head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring progress.
 
@@ -5977,6 +6209,10 @@ Executives monitoring construction need clear, timely information from the site.
 [Executive Information Site Management System for Monitoring Project Performance: System Requirement Study](https://arezoushafaghat.github.io/publications.html#pub-86)
 [Information Technology (IT) Impacts to Contemporary Urban Construction and Development](https://arezoushafaghat.github.io/publications.html#pub-84)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The site and offices are illustrated for this website; they are not a project from the studies.
@@ -5987,7 +6223,7 @@ One of eleven building architecture and construction management projects. [All c
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -6042,7 +6278,7 @@ Abd Majid, M. Z., Zakaria, W. Z., Lamit, H., Keyvanfar, A., Shafaghat, A., & Bak
 
 # Safety training games: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of a construction safety course beside a building site, from a study of serious games co-authored by Dr. Arezou Shafaghat.
 
@@ -6065,6 +6301,10 @@ Many site hazards cannot be practiced for real, so safety training stays theory-
 
 [Construction Player’s Perception of Training Approach using Serious Game – a Pilot Study](https://doi.org/10.11113/jt.v77.6410)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The classroom and site are illustrated for this website; they are not the course in the study.
@@ -6075,7 +6315,7 @@ One of eleven building architecture and construction management projects. [All c
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 

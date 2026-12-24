@@ -1,6 +1,6 @@
 # Tanjung Emas, Muar, Malaysia: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/muar.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 3D model of Tanjung Emas, Muar, Malaysia, where the Sustainable Waterfront Revitalization index was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -32,13 +32,19 @@ Tanjung Emas is a recreational park along the Muar River, popular with morning j
 
 The river, park, paths and footprints come from OpenStreetMap. Park trees, boats, roof forms, colors, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/2.0484/102.5540)
 
+### Weather
+
+Wettest month: October is Muar's wettest month, with about 238 mm of rain. [Wikipedia, Muar (Climate-Data.org)](https://en.wikipedia.org/wiki/Muar_(town))
+Driest month: February is Muar's driest month, with about 112 mm of rain. [Wikipedia, Muar (Climate-Data.org)](https://en.wikipedia.org/wiki/Muar_(town))
+Evening by the river: Tanjung Emas park is lit up at night for families and offers river cruises. [Wikipedia, Muar (Climate-Data.org)](https://en.wikipedia.org/wiki/Muar_(town))
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 300 m square is turned -21° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -98,6 +104,8 @@ Each bar is one of the 15 sub-criteria. Its full length is the weight the expert
 | Mixed-use development C3.1 | 0.0625 | 0.88 |
 | Diversification C3.2 | 0.0652 | 0.92 |
 | Employment opportunity C3.3 · flagged | 0.0770 | 0.72 |
+
+Main criteria: Social and cultural revitalization, weight 0.409; Physical and environmental revitalization, weight 0.387; Economic and functional revitalization, weight 0.205.
 
 _Weights from Table 4 and consensus from Table 6 of the paper. The index adds each weight times its consensus to the historic waterfront’s own weight on that sub-criterion (Table 5), so the bars alone do not add up to 4.678._
 

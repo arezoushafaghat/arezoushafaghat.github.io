@@ -2,13 +2,19 @@
 
 > Research Scientist at Kennesaw State University in Georgia, USA. Trained as an architect and urban designer, she studies the sustainable built environment at every scale, from self-healing concrete to the AI data centers behind today's digital infrastructure.
 
-This file guides AI assistants and other automated readers through her website. Each link below points to a plain Markdown copy of a page; the page itself is at the same address without ".md". The facts on the site come from her CV (December 2026).
+This file guides AI assistants and other automated readers through her personal academic website. It is not an official Kennesaw State University website; the views are her own. Each link below points to a plain Markdown copy of a page; the page itself is at the same address without ".md". The facts come from her CV, her papers, and Google Scholar and Scopus (all December 2026); each page names the source of its numbers.
 
 ## Key facts
 
-- Current role: Research Scientist, Kennesaw State University.
-- Education: Executive MBA, Management of Technology (Georgia Institute of Technology); MicroMasters in Statistics and Data Science (MIT); Ph.D. in Planning and M.Sc. in Urban Design (University of Technology Malaysia); Bachelor of Architecture (Qazvin IAU University).
+- Current role: Research Scientist, Department of Civil and Environmental Engineering, Kennesaw State University, Marietta, Georgia (2026-present).
+- Education: Executive MBA, Management of Technology (Georgia Institute of Technology); MicroMasters in Statistics and Data Science (MIT); Ph.D. in Planning and M.Sc. in Urban Design (Universiti Teknologi Malaysia, UTM, also called University of Technology Malaysia); Bachelor of Architecture (Qazvin IAU University).
 - Research: the economics and strategy of AI-era digital infrastructure and data centers; sustainable construction and materials; urban design and planning; decision-making under uncertainty.
+- Publications: 93 journal and conference papers, 2008-2026 (December 2026). A monograph and an M.Sc. thesis are listed apart, and 8 manuscripts are under review.
+- Data center research: 13 papers since 2025, 5 published in 2026 and 8 under review. In the models of the published papers: on-site renewables with a full circular-economy strategy stayed the robust choice in 94% of weightings across 192 designs for a 30 MW data center; a three-stage waste-heat cascade for a 10 MW data center put 31-39% of the exergy supplied by the heat and the added electricity to use and paid back in 5.8-7.8 years; $9.9M funds the four best-value construction choices of a 100 MW reference plant, worth roughly $81M in standalone option value (modeled, not realized savings). Among 18 general contractors, process microfoundations and seizing capability were necessary for both strong project delivery and competitive advantage.
+- Funding: work on 23 funded projects, 2011-2025, totaling about $4.4M, as PI, co-PI, partner or researcher.
+- Teaching at Kennesaw State, 2021-2025: ENGR 3305, CM 3400, CM 3910, ARCH 1000, ARCH 1002, ARCH 2003, ARCH 2311 and ARCH 4014.
+- Honors: Editor's Choice Article, Buildings (December 2026); Winner, SDG Super Educator, Global Sustainability Awards 2026, North America Chapter.
+- Platforms, co-developed with Dr. Ali Keyvanfar: Conitage (illustrated ID cards on construction history; opens to members soon), A² Learning Studio, Risk Hunter and NanoLCA-DT (also with Dr. Da Hu).
 - Patents: 8 filings, 2 international (WIPO-PCT, 2023) and 6 in Malaysia (2015-2016).
 - Citations: more than 3,000 on Google Scholar, h-index 28, i10-index 53; Scopus lists 67 documents, 1,800 citations and an h-index of 22 (December 2026).
 - Sustainable Development Goals: Scopus maps her papers to 15 of the 17 UN goals, led by Goal 11, sustainable cities and communities (19 papers).
@@ -19,17 +25,18 @@ This file guides AI assistants and other automated readers through her website. 
 ## Pages
 
 - [Arezou Shafaghat, Ph.D.: sustainable built environment research](https://arezoushafaghat.github.io/index.html.md): Arezou Shafaghat, Ph.D., Research Scientist at Kennesaw State University, studies the sustainable built environment from concrete to AI data centers.
-- [About: Arezou Shafaghat](https://arezoushafaghat.github.io/about.html.md): Profile, education, certifications, professional development, positions, honors and service of Arezou Shafaghat, Ph.D.
-- [Project portfolio: Arezou Shafaghat](https://arezoushafaghat.github.io/projects.html.md): Arezou Shafaghat’s research projects in architecture, urban design, construction and accessibility, shown through isometric illustrations, 3D models and paper figures.
+- [About Arezou Shafaghat, Ph.D., Research Scientist](https://arezoushafaghat.github.io/about.html.md): Profile, education, certifications, professional development, positions, honors and service of Arezou Shafaghat, Ph.D.
+- [Project portfolio: Arezou Shafaghat](https://arezoushafaghat.github.io/projects.html.md): Arezou Shafaghat’s research projects in architecture, urban design, construction and accessibility, shown as illustrations, 3D models and paper figures.
 - [Research: Arezou Shafaghat](https://arezoushafaghat.github.io/research.html.md): Arezou Shafaghat’s research program: follow one AI data center from site to household bill, then see her methods, citations, funding and papers by theme.
 - [Fields of work: Arezou Shafaghat](https://arezoushafaghat.github.io/fields.html.md): Arezou Shafaghat’s six fields: business, data science, construction, architecture, urban planning and urban design, with credentials and work in each.
 - [Publications: Arezou Shafaghat](https://arezoushafaghat.github.io/publications.html.md): Publication list of Arezou Shafaghat with Google Scholar citation counts, searchable and sortable by citations or year, from AI data centers to materials.
 - [Special issues: Arezou Shafaghat](https://arezoushafaghat.github.io/special-issues.html.md): Open calls for papers and completed special issues guest-edited by Arezou Shafaghat, with her editorial boards and review panels.
-- [Inventions: Arezou Shafaghat](https://arezoushafaghat.github.io/inventions.html.md): Patent filings, invention medals and product teams of Arezou Shafaghat: cooling walls, sustainable concrete, walkability index and drones.
+- [Inventions and patent filings: Arezou Shafaghat](https://arezoushafaghat.github.io/inventions.html.md): Patent filings, invention medals and product teams of Arezou Shafaghat: cooling walls, sustainable concrete, walkability index and drones.
 - [Ten Atlanta playgrounds: Arezou Shafaghat](https://arezoushafaghat.github.io/atlanta-playgrounds.html.md): Ten Atlanta playgrounds from a study by Arezou Shafaghat and Ali Keyvanfar of play for children on the autism spectrum, each an interactive Pocket City model.
 - [Games & platforms: Arezou Shafaghat](https://arezoushafaghat.github.io/platforms.html.md): Games and platforms by Arezou Shafaghat and Dr. Ali Keyvanfar: Risk Hunter, BuildSim, NEXUS-DC, the A² Learning Studio, Conitage and NanoLCA-DT.
 - [Teaching: Arezou Shafaghat](https://arezoushafaghat.github.io/teaching.html.md): Teaching by Arezou Shafaghat: courses in data analysis, risk and quality management, sustainability and architecture; AI-enabled instruction; evaluations.
 - [From material to planet: Arezou Shafaghat](https://arezoushafaghat.github.io/scales.html.md): A zoom through Arezou Shafaghat’s research at six scales: material, component, building, neighborhood, infrastructure and planet.
+- [Accessibility and privacy: Arezou Shafaghat](https://arezoushafaghat.github.io/accessibility.html.md): How this website works for everyone, its known limits, how to report a problem, and what happens with your data: no cookies, no ads and no tracking.
 
 ## Optional
 

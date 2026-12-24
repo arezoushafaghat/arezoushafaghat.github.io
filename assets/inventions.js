@@ -63,6 +63,12 @@
       if (rows.length > 1) rows.forEach(function (r, i) { r.classList.toggle("is-on", i === n - 1); });
       camera(still);
     }
+    // on narrow screens the row of names is wider than the window: this one comes to its middle
+    function middle(a) {
+      var ol = a.closest("ol"), li = a.parentNode;
+      ol.scrollTo({ left: li.offsetLeft - ol.clientWidth / 2 + li.offsetWidth / 2, behavior: reduce.matches ? "auto" : "smooth" });
+    }
+    rail.addEventListener("focusin", function (e) { if (e.target.matches("a:focus-visible")) middle(e.target); });
     function pick(i, n, still) {
       now = i;
       intro.hidden = i >= 0;
@@ -74,8 +80,8 @@
         var on = a.getAttribute("data-inv") === ids[i];
         if (on) {
           a.setAttribute("aria-current", "true");
-          var ol = a.closest("ol"), li = a.parentNode;
-          ol.scrollTo({ left: li.offsetLeft - ol.clientWidth / 2 + li.offsetWidth / 2, behavior: reduce.matches ? "auto" : "smooth" });
+          var at = $("a:focus-visible", rail);
+          if (!at || at === a) middle(a);
         } else a.removeAttribute("aria-current");
       });
       face();
@@ -98,7 +104,7 @@
         if (!seen || doc.hidden) { wait(); return; }
         if (step < VIEW[ids[now]].length) { show(step + 1); wait(); }
         else if (mode === 2 && now < ids.length - 1) { pick(now + 1); wait(); }
-        else if (mode === 2) { stop(); pick(-1); }
+        else if (mode === 2) { var on = doc.activeElement === back; stop(); pick(-1); if (on) play.focus({ preventScroll: true }); }
         else stop();
       }, HOLD);
     }
@@ -113,6 +119,17 @@
     }
     play.addEventListener("click", function () { if (mode) stop(true); else run(2); });
     back.addEventListener("click", function () { stop(); pick(-1); play.focus({ preventScroll: true }); });
+    // whoever moves the focus into the text of an invention by keyboard keeps it: the tour stops there. A press of the mouse
+    // or a finger stops it with the click, not before: the bar goes away then, and what stands below it would slip from under the pointer
+    arts.forEach(function (a) {
+      a.addEventListener("focusin", function (e) { if (mode && e.target.tagName !== "H3" && e.target.matches(":focus-visible")) stop(true); });
+      a.addEventListener("click", function (e) { if (mode && e.target.closest("a")) stop(true); });
+    });
+    // the name of the open invention takes the focus, so that reading and Tab go on from there
+    function toName() { var h = $("h3", arts[now]); h.tabIndex = -1; h.focus({ preventScroll: true }); return h; }
+
+    // a name chosen above the street keeps the focus, so a line for screen readers says what has opened below it
+    var said = el("p", "visually-hidden"), saidT = 0; said.setAttribute("role", "status"); ist.appendChild(said);
 
     // any link on the page to an invention opens it on the street
     doc.addEventListener("click", function (e) {
@@ -123,14 +140,23 @@
       e.preventDefault();
       open(id, +a.getAttribute("data-step") > 1 ? +a.getAttribute("data-step") : 0);
       history.replaceState(null, "", "#" + id);
-      var r = stage.getBoundingClientRect();
-      if (r.top < 150 || r.bottom > innerHeight + 30) rail.scrollIntoView({ behavior: reduce.matches ? "auto" : "smooth" });
+      // the six names above the street stay and keep the focus; a pin or a sheet is gone once chosen, and any other link stands elsewhere on the page
+      var stays = a.closest(".ist__rail"), h = stays ? null : toName(), n = h && h.matches(":focus-visible") ? h.getBoundingClientRect() : null;
+      if (stays) said.textContent = $("h3", arts[now]).textContent.replace(/^\s*\d+\s*/, "") + ", " + (now + 1) + " of " + ids.length + ", shown below";
+      clearTimeout(saidT); saidT = setTimeout(function () { said.textContent = ""; }, 5000);   // heard once; nobody should read it later as part of the page
+      var r = stage.getBoundingClientRect(), way = reduce.matches ? "auto" : "smooth";
+      // by keyboard the name has to be in sight, also in a window too low for the picture and the name together
+      if (n && n.bottom - rail.getBoundingClientRect().top > innerHeight - 150) h.scrollIntoView({ block: "center", behavior: way });
+      else if (r.top < 150 || r.bottom > innerHeight + 30 || n && n.bottom > innerHeight) rail.scrollIntoView({ behavior: way });
     });
     function fromHash() {
       var id = location.hash.slice(1);
       if (ids.indexOf(id) < 0) return;
       open(id);
-      requestAnimationFrame(function () { rail.scrollIntoView(); });
+      requestAnimationFrame(function () {
+        rail.scrollIntoView();
+        if (now >= 0 && doc.activeElement === doc.body) toName().blur();   // Tab goes on inside the invention; no frame is drawn
+      });
     }
     // a sheet, a name and a pin of the same invention answer each other
     ["pointerover", "pointerout", "focusin", "focusout"].forEach(function (t) {
@@ -219,19 +245,19 @@
     });
 
     // medals swing like medals: a damped pendulum each, pushed by the pointer
-    var raf = 0, rects = false;
+    var raf = 0, rects = false, pushed = 0;
     function measure() { hung.forEach(function (p) { var r = p.el.getBoundingClientRect(); p.x = r.left + r.width / 2 + scrollX; p.y = r.top + scrollY; p.h = p.el.offsetHeight; }); rects = true; }
-    function swing() {
-      var live = false;
+    function swing(now) {
+      var live = false, left = 1 - (now - pushed) / 4000;   // at rest 4 seconds after the last push, also on a slow computer; the last second fades
       hung.forEach(function (p) {
         if (!p.v && !p.a) return;
         p.v = (p.v - p.k * p.a) * .968; p.a += p.v;
-        if (Math.abs(p.v) < .02 && Math.abs(p.a) < .06) { p.v = p.a = 0; } else live = true;
-        p.el.style.setProperty("--r", p.a.toFixed(2) + "deg");
+        if (left <= 0 || Math.abs(p.v) < .02 && Math.abs(p.a) < .06) { p.v = p.a = 0; } else live = true;
+        p.el.style.setProperty("--r", (p.a * Math.min(1, left * 4)).toFixed(2) + "deg");
       });
       raf = live ? requestAnimationFrame(swing) : 0;
     }
-    function go() { if (!raf && !reduce.matches) raf = requestAnimationFrame(swing); }
+    function go() { pushed = performance.now(); if (!raf && !reduce.matches) raf = requestAnimationFrame(swing); }
     function push(b, v) { hung.forEach(function (p, i) { if (b.contains(p.el)) p.v += v * (i % 2 ? .28 : -.24); }); go(); }
     var last = null;
     wall.addEventListener("pointerenter", function () { measure(); last = null; });
@@ -323,12 +349,17 @@
     new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { $(".mmap").classList.add("is-in"); o.disconnect(); } }, { threshold: .4 }).observe($(".mmap"));
   })();
 
-  // the section bar keeps its current name in sight on narrow screens
+  // on narrow screens the section bar keeps in sight the name that has the keyboard focus, otherwise the current one;
+  // a press leaves the bar where it is, so that the name does not slip from under the finger
   var ibar = $(".ibar ol");
-  if (ibar && window.MutationObserver) new MutationObserver(function () {
-    var a = $('a[aria-current="true"]', ibar);
+  function keep() {
+    var a = $("a:focus-visible", ibar) || $('a[aria-current="true"]', ibar);
     if (a && ibar.scrollWidth > ibar.clientWidth + 2) ibar.scrollTo({ left: a.offsetLeft - ibar.offsetLeft - 24, behavior: reduce.matches ? "auto" : "smooth" });
-  }).observe(ibar, { attributes: true, subtree: true, attributeFilter: ["aria-current"] });
+  }
+  if (ibar && window.MutationObserver) {
+    ibar.addEventListener("focusin", function (e) { if (e.target.matches(":focus-visible")) keep(); });
+    new MutationObserver(keep).observe(ibar, { attributes: true, subtree: true, attributeFilter: ["aria-current"] });
+  }
 
   /* 3. the team and the path --------------------------------------------- */
   var team = $(".iteam");

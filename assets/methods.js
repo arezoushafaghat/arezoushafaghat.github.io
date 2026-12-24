@@ -224,9 +224,10 @@
     function paint() {
       Object.keys(cells).forEach(function (k) {
         var a = +k[0], b = +k[1], p = pay(a, b), c = cells[k], still = gain(a, b, 0) <= 0 && gain(a, b, 1) <= 0, here = a === at[0] && b === at[1];
-        c.innerHTML = '<span class="gp">A <b>$' + p[0] + 'K</b></span><span class="gp gp--b">B <b>$' + p[1] + "K</b></span>" + (still ? '<span class="gs">Stable</span>' : "");
+        c.innerHTML = '<span class="gp">A <b>$' + p[0] + 'K</b></span> <span class="gp gp--b">B <b>$' + p[1] + "K</b></span>" + (still ? ' <span class="gs">Stable</span>' : "");
         c.className = "gc" + (still ? " gc--still" : "") + (here ? " is-here" : "");
-        c.setAttribute("aria-label", "A " + NAMES[a] + ", B " + NAMES[b] + ": A gets $" + p[0] + "K, B gets $" + p[1] + "K." + (still ? " Stable." : "") + (here ? " Current choice." : " Start here."));
+        /* the name starts with the words seen on the cell, so it can be called by them */
+        c.setAttribute("aria-label", "A $" + p[0] + "K B $" + p[1] + "K" + (still ? " Stable" : "") + ". A " + NAMES[a] + ", B " + NAMES[b] + "." + (here ? " Current choice." : " Start here."));
       });
       /* an arrow points at the better reply for the player who can move along it */
       arrows.A0.textContent = gain(0, 0, 1) > 0 ? "→" : "←"; arrows.A1.textContent = gain(1, 0, 1) > 0 ? "→" : "←";
@@ -295,9 +296,12 @@
       return b;
     });
     row.setAttribute("role", "group"); row.setAttribute("aria-label", "Conditions in the combination");
-    ui.ctl.appendChild(el("p", "lab__sl", "Build a combination of conditions")); ui.ctl.appendChild(row);
+    ui.ctl.appendChild(el("p", "lab__sl", "Build a combination of one or more conditions")); ui.ctl.appendChild(row);
     function mark() { chips.forEach(function (b, k) { b.setAttribute("aria-pressed", String(on[k])); }); }
-    function flip(k) { if (on[k] && on.filter(Boolean).length === 1) return; on[k] = !on[k]; mark(); move(); }
+    function flip(k) {
+      if (on[k] && on.filter(Boolean).length === 1) { ui.say.textContent = "A combination needs at least one condition. Add another one first."; return; }
+      on[k] = !on[k]; mark(); move();
+    }
     mark();
     ui.keys([["case", "Case that supports it"], ["caseoff", "Case that contradicts it"]]);
     return { draw: draw, intro: function () { setTimeout(function () { if (!ui.touched && !on[1]) flip(1); }, calm() ? 0 : 1300); } };
@@ -311,7 +315,8 @@
     rows = OPT.map(function (o) {
       var d = el("div", "lab__opt"), bar = el("span", "lab__stack"), seg = CRIT.map(function (c, k) { var i = el("i", "w" + k); bar.appendChild(i); return i; }), n = el("b");
       d.appendChild(el("span", "lab__on", o[0])); d.appendChild(bar); d.appendChild(n); list.appendChild(d);
-      return { d: d, seg: seg, n: n };
+      bar.setAttribute("role", "img");   /* its name says what each criterion adds, see paint() */
+      return { d: d, bar: bar, seg: seg, n: n };
     });
     function ratio(x) { return x >= 0 ? x + 1 : 1 / (1 - x); }
     function paint() {
@@ -325,6 +330,7 @@
       rows.forEach(function (r, k) {
         r.seg.forEach(function (s, j) { s.style.width = OPT[k][1][j] * w[j] / .6 * 100 + "%"; });
         r.n.textContent = score[k].toFixed(2);
+        r.bar.setAttribute("aria-label", CRIT.map(function (c, j) { return c + " adds " + (OPT[k][1][j] * w[j]).toFixed(2); }).join(", "));
         r.d.style.transform = "translateY(" + order.indexOf(k) * 100 + "%)";
         r.d.classList.toggle("is-first", order[0] === k);
       });
@@ -470,17 +476,19 @@
   lab.appendChild(voice);
   lab.classList.add("is-live");
   rail.hidden = false;
-  function fromHash(scroll) {
+  function fromHash(scroll, focus) {
     var id = location.hash.slice(1), i = panels.findIndex(function (p) { return p.id === id || p.parentNode.id === id; });
     if (i < 0) return;
     select(i);
     if (scroll) lab.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
+    /* after a link the focus goes along, so the next Tab starts in the method that was asked for */
+    if (focus) { panels[i].tabIndex = -1; panels[i].focus({ preventScroll: true }); }
   }
   select(0);
   fromHash(true);
-  addEventListener("hashchange", function () { fromHash(true); });
+  addEventListener("hashchange", function () { fromHash(true, true); });
   /* a link to the method already named in the address does not fire hashchange */
-  doc.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest('a[href^="#m-"]'); if (a && a.getAttribute("href") === location.hash) { e.preventDefault(); fromHash(true); } });
+  doc.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest('a[href^="#m-"]'); if (a && a.getAttribute("href") === location.hash) { e.preventDefault(); fromHash(true, true); } });
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); seenIt = true; start(live[panels[open].id]); } }, { threshold: .15 });
     io.observe(lab.querySelector(".lab__stage"));

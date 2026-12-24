@@ -19,7 +19,12 @@
   var zoomOut = d.getElementById("zoom");
   /* a finger neither scrolls to zoom nor double-clicks: the hint names what works there, as on the Pocket City pages */
   var hint = d.getElementById("hint");
-  if (hint && matchMedia("(hover: none) and (pointer: coarse)").matches) hint.textContent = "Drag to move · Pinch to zoom";
+  var finger = matchMedia("(hover: none) and (pointer: coarse)").matches;
+  if (hint && finger) hint.textContent = "Drag to move · Pinch to zoom";
+  /* in a narrow, low window (a page zoomed to 300 or 400%) the page itself scrolls: the wheel is left to it */
+  var pageScrolls = matchMedia("(max-width:599.98px) and (max-height:480px)"), hint0 = hint && hint.textContent;
+  function wheelHint() { if (hint && !finger) hint.textContent = pageScrolls.matches ? hint0.replace("Scroll or +", "+") : hint0; }
+  wheelHint(); addEventListener("resize", wheelHint);
 
   var ppu = function (c) { return Math.min(W / 302, H / 202) * c.zoom; };
   var uv = function (x, y, z) { return [K * (x * R[0] + y * R[1] + z * R[2]), K * (x * D[0] + y * D[1] + z * D[2])]; };
@@ -82,7 +87,7 @@
   });
   var up = function (ev) { ptrs.delete(ev.pointerId); if (ptrs.size < 2) pinch0 = 0; if (!ptrs.size) svg.classList.remove("is-drag"); };
   svg.addEventListener("pointerup", up); svg.addEventListener("pointercancel", up);
-  svg.addEventListener("wheel", function (ev) { ev.preventDefault(); var r = stage.getBoundingClientRect(); zoomAt(Math.exp(-ev.deltaY * .0015), ev.clientX - r.left, ev.clientY - r.top); }, { passive: false });
+  svg.addEventListener("wheel", function (ev) { if (pageScrolls.matches && !ev.ctrlKey) return; ev.preventDefault(); var r = stage.getBoundingClientRect(); zoomAt(Math.exp(-ev.deltaY * .0015), ev.clientX - r.left, ev.clientY - r.top); }, { passive: false });
   svg.addEventListener("dblclick", function () { fly(home, 420); name(); });
   svg.addEventListener("keydown", function (ev) {
     var k = ev.key, s = 60;

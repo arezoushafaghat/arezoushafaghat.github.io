@@ -1,6 +1,6 @@
 # AI data centers: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of a data center campus: construction choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
 
@@ -24,13 +24,17 @@ AI is driving a wave of data center construction: electricity demand is heading 
 [Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index](https://doi.org/10.3390/buildings16142884)
 [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery](https://arezoushafaghat.github.io/publications.html#pub-0)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The campus is illustrated for this website; it is not a project from the papers.
 
 ### Figures
 
-Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, open access under CC BY.
+Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884) (FDRI figures) and [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284) (fsQCA figures), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ### On her website
 
@@ -38,7 +42,7 @@ One of eleven building architecture and construction management projects. [All c
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -53,7 +57,7 @@ AI is driving a wave of data center construction: electricity demand is heading 
 ### What the papers found
 
 - 19 choices. A Flex-by-Design Readiness Index (FDRI) prices construction-phase flexibility as real options, across 19 dimensions in architectural, MEP and site layers.
-- Locked early. By the end of construction documents, 18 of the 19 dimensions are locked in; all six site dimensions are fixed at pre-design.
+- Locked early. Before construction starts, 18 of the 19 dimensions are locked in; all six site dimensions are fixed at pre-design.
 - Where the money is. Architectural and site decisions carry the most financial leverage (Sobol total-order index about 0.56 each, against 0.15 for MEP), although experts weighted MEP highest.
 - The contractors. Across 18 hyperscale-active general contractors, process microfoundations and the capability to seize opportunities were necessary for strong project delivery and competitive advantage.
 
@@ -74,7 +78,7 @@ Each number marks a construction choice the readiness index prices, or the contr
 4. **Two feeders.** Dual-feeder access and a reserved substation corridor (S3), fixed at pre-design, return about 4.5 times their cost. (Shafaghat, Hu and Keyvanfar 2026, Tables 3 and 12)
 5. **Modular halls.** Subdividing the white space into independent modules (A4) returns about 4.3 times its cost, and experts ranked it second in the architectural layer. (Shafaghat, Hu and Keyvanfar 2026, Tables 4 and 12)
 6. **Batteries and generators.** Experts weighted battery-system oversizing (M3) highest of all 19 dimensions (0.09), yet its modeled value is only about 1.1 times its cost. (Shafaghat, Hu and Keyvanfar 2026, Tables 4 and 9)
-7. **Locked before it is built.** In this model, 18 of the 19 flexibility decisions are fixed by the end of construction documents, so most flexibility has to be designed in early. (Shafaghat, Hu and Keyvanfar 2026, Figure 4)
+7. **Locked before it is built.** In this model, 18 of the 19 flexibility decisions are fixed before construction starts, so most flexibility has to be designed in early. (Shafaghat, Hu and Keyvanfar 2026, Figure 4)
 8. **The contractor.** Across 18 hyperscale-active general contractors, process microfoundations and seizing capability were necessary for project delivery performance and competitive advantage (consistency 0.97 or higher). (Shafaghat, Hu and Keyvanfar 2026, fsQCA paper)
 
 ### Value
@@ -106,13 +110,13 @@ _From Table 12 of the paper. The ranks assume a site that can export waste heat.
 
 ### Figures
 
-- Figure 4. Design-phase decision-timing map for the 19 dimensions. By the end of construction documents, 18 are locked in. Image: https://arezoushafaghat.github.io/images/papers/data-centers/fdri-fig4.webp
+- Figure 4. Design-phase decision-timing map for the 19 dimensions. Before construction starts, 18 are locked in. Image: https://arezoushafaghat.github.io/images/papers/data-centers/fdri-fig4.webp
 - Figure 7. Sobol global sensitivity indices for the readiness index’s net present value. Image: https://arezoushafaghat.github.io/images/papers/data-centers/fdri-fig7.webp
 - Figure 3. FAHP-derived dimension weights with 95% bootstrap confidence intervals. Image: https://arezoushafaghat.github.io/images/papers/data-centers/fdri-fig3.webp
 - Capability profile of high- and low-performing contractors (fsQCA paper, Figure 3). Image: https://arezoushafaghat.github.io/images/papers/data-centers/fsqca-fig3.webp
 - Conceptual model: microfoundations to dynamic capabilities to outcomes (fsQCA paper, Figure 1). Image: https://arezoushafaghat.github.io/images/papers/data-centers/fsqca-fig1.webp
 
-Figures from Shafaghat, Hu and Keyvanfar (2026), Buildings, open access under CC BY.
+Figures from Shafaghat, Hu and Keyvanfar (2026), Buildings, doi:10.3390/buildings16142884 (FDRI figures) and doi:10.3390/buildings16112284 (fsQCA figures), licensed CC BY 4.0.
 
 _The papers report the full model, its limits and the substitution correction behind these values._
 

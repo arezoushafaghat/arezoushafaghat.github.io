@@ -26,7 +26,7 @@
 .sl-band{fill:#ac49312b;stroke:#ac4931;stroke-width:1.4;stroke-dasharray:7 4;stroke-linejoin:round}
 .sl-pin{position:absolute;left:0;top:0;width:0;height:0}
 .sl-pin.is-off{visibility:hidden}
-.sl-pin.is-far{opacity:.6}
+.sl-pin.is-far :is(.sl-stem,.sl-dot){opacity:.45}   /* behind the building from this side: the pole says so, the label stays readable */
 .sl-dot{position:absolute;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px #fffcf3}
 .sl-stem{position:absolute;left:-.75px;bottom:0;width:1.5px;height:var(--lift,30px);background:var(--ink)}
 .sl-flag{position:absolute;left:-13px;bottom:var(--lift,30px);display:flex;align-items:center;gap:7px;margin:0;padding:3px 11px 3px 3px;border:1px solid #b7bdac;border-radius:999px;background:#fffcf3;color:var(--ink);font:600 12px/1.2 var(--sans);white-space:nowrap;pointer-events:auto;cursor:pointer;box-shadow:0 2px 0 #55644312,0 6px 16px #263c3526}
@@ -107,12 +107,13 @@
 .st-tabs [aria-selected=true]:after{content:"";position:absolute;left:8px;right:8px;bottom:-1px;height:2px;border-radius:2px 2px 0 0;background:var(--rust)}
 .st-body{position:relative;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:2px 18px 20px;scrollbar-width:thin;scrollbar-color:#b7bdac transparent}
 .st-body [role=tabpanel][hidden]{display:none}
+.st-body [role=tabpanel]:focus-visible{outline:3px solid var(--st-focus);outline-offset:4px;border-radius:3px}
 .st-body h3{margin:20px 0 8px;color:var(--muted);font:600 12px/1.4 var(--mono);letter-spacing:.095em;text-transform:uppercase}
 .st-lede{margin:14px 0 0;font:15px/1.55 var(--serif)}
 .st-places,.st-found,.st-recs{margin:0;padding:0;list-style:none}
 .st-places button{display:flex;align-items:flex-start;gap:10px;width:calc(100% + 16px);margin:0 -8px;padding:8px;border:0;border-radius:8px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .st-places button:hover{background:#f1efe4}
-.st-places button[aria-pressed=true]{background:#ece7d6}
+.st-places button[aria-pressed=true]{background:#ece7d6;box-shadow:inset 3px 0 0 var(--rust)}
 .st-pl-n{margin-top:1px}
 .st-pl-t{display:block;font-weight:650}
 .st-pl-x{display:block}
@@ -125,6 +126,9 @@
 .st-recs li{position:relative;padding:5px 0 5px 16px}
 .st-recs li:before{content:"";position:absolute;left:2px;top:13px;width:5px;height:5px;border-radius:50%;background:var(--muted)}
 .st-note{margin:18px 0 0;color:var(--muted);font-size:12px}
+/* the links of the credit line are as tall as a finger needs, and on a phone its lines do not overlap */
+.foot a,.foot .foot-home{display:inline-block;margin:-6px -5px;padding:6px 5px}
+@media(max-width:760px){.foot>div:last-child{line-height:24px}.foot>div a,.foot>div .foot-home{margin:0 -5px;padding:0 5px}}
 .st-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .st-lede-sm{font:13px/1.55 var(--sans)}
 .st-more{margin:16px 0 0}
@@ -157,6 +161,7 @@
 .st-bar b{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--st-fill);box-shadow:2px 0 0 var(--panel)}
 .st-row.is-flag .st-bar i{background:var(--st-flag-track)}
 .st-row.is-flag .st-bar b{background:var(--rust)}
+.st-name,.st-val{position:relative}   /* the hidden words stay in their row */
 .st-val{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 /* papers that give weights but no score for the site: the bar is the weight itself */
 .st-row.is-weight .st-bar i{background:var(--st-fill)}
@@ -167,7 +172,7 @@
 .st-related li:first-child{border-top:0;padding-top:2px}
 .st-related a{color:var(--ink);font-weight:600;text-underline-offset:3px}
 .st-related span{display:block;margin-top:2px;color:var(--muted);font-size:12px}
-.st-tip{position:absolute;left:0;top:0;z-index:4;max-width:250px;padding:7px 10px 8px;border-radius:7px;background:var(--ink);color:#fffcf3;box-shadow:0 6px 18px #263c3540;pointer-events:none}
+.st-tip{position:absolute;left:0;top:0;z-index:4;max-width:250px;padding:7px 10px 8px;border-radius:7px;background:var(--ink);color:#fffcf3;box-shadow:0 6px 18px #263c3540}
 .st-tip[hidden]{display:none}
 .st-tip strong{display:block;font:650 13px/1.3 var(--sans)}
 .st-tip span{display:block;margin-top:2px;color:#d9dfd2;font-size:12px;line-height:1.35}
@@ -236,7 +241,19 @@
   .sl-flag,.st-places button,.st-fig-btn,.st-row{transition:background-color .15s,border-color .15s,box-shadow .15s,color .15s}
 }
 @media(prefers-reduced-motion:reduce){.st-grab svg{transition:none}}
-@media(forced-colors:active){.st-bar b,.st-band.is-got::before,.sl-n,.st-pl-n,.sl-card-n{forced-color-adjust:none}}
+/* a narrow picture beside the docked study: the scale bar stands above the line with the hint */
+@media(min-width:1180px) and (max-width:1339.98px){body.study-docked .scale{bottom:26px}}
+@media(forced-colors:active){
+  .st-bar b,.st-band.is-got::before,.sl-n,.st-pl-n,.sl-card-n,.st-key i:not(.is-track),.st-found .st-tag:before{forced-color-adjust:none}
+  .st-row.is-weight .st-bar i{background:CanvasText;forced-color-adjust:none}
+  .st-tabs [aria-selected=true]:after{background:Highlight}
+  .st-places button[aria-pressed=true],.sl-pin.is-on .sl-flag{outline:2px solid Highlight;outline-offset:-2px}
+  .st-places button[aria-pressed=true]:focus-visible,.sl-pin.is-on .sl-flag:focus-visible{outline:6px double Highlight;outline-offset:-2px}   /* chosen and focused at once: two lines */
+  .st-row:focus-visible{outline:2px solid CanvasText;outline-offset:-2px}
+  .st-tip{outline:1px solid CanvasText}
+  .st-bar i,.st-key i,.st-band::before{border:1px solid CanvasText}
+  .st-mark,.sl-pin .sl-stem,.sl-pin .sl-dot,.sl-pin.is-on .sl-stem,.sl-pin.is-on .sl-dot{background:CanvasText}
+}
 /* a place's photo from the paper, in its note on the model */
 .sl-card-ph{position:relative;display:block;width:100%;margin:10px 0 0;padding:0;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff;cursor:zoom-in}
 .sl-card-ph[hidden]{display:none}
@@ -259,9 +276,15 @@
   .st-tabs{position:sticky;top:0;z-index:3;background:var(--panel)}
   .st-body{overflow:visible;min-height:0}
   .st-body [id]{scroll-margin-top:52px}
+  /* what takes the focus stays clear of the pinned tabs and, below, of the pinned paper links */
+  .st-body :is(a,button,summary,[tabindex]:not([role=tabpanel])){scroll-margin-top:52px}
   .st-foot{margin-top:auto}
 }
-@media(min-width:1180px) and (min-height:800.02px) and (max-height:1000px){.st-foot{position:sticky;bottom:0;z-index:3}}
+@media(min-width:1180px) and (min-height:800.02px) and (max-height:1000px){
+  .st-foot{position:sticky;bottom:0;z-index:3}
+  .st-body :is(a,button,summary,[tabindex]:not([role=tabpanel])){scroll-margin-bottom:130px}
+  .study:has(.st-cite[open]) .st-body :is(a,button,summary,[tabindex]:not([role=tabpanel])){scroll-margin-bottom:268px}
+}
 
 /* ---------- audit fixes, December 2026 ---------- */
 /* the open drawer scrolls as one piece, so on a short or narrow screen the title, result and tabs no longer squeeze the
@@ -281,6 +304,27 @@
   .workspace:has(>.study[data-state=open]){z-index:6}
 }
 @media(max-width:760px) and (max-height:30em){.study[data-state=open]{left:0}}
+/* a low window: the hint is not shown there, so the picture reaches down to the views; up to 760 px the study bar lies under the
+   title card too, which then ends above it and scrolls */
+@media(min-width:600px) and (max-width:1179.98px) and (max-height:480px){body.study-drawer .stage{bottom:calc(var(--st-peek,0px) + 58px);margin:0}}
+@media(min-width:600px) and (max-width:760px) and (max-height:480px){body.study-drawer .rail{max-height:calc(100% - var(--st-peek,0px) - 14px)}}
+/* a window both narrow and low, where the page scrolls: the study bar stands at its end, and a place's note stays inside the picture */
+@media(max-width:599.98px) and (max-height:480px){
+  body.study-drawer .stage{margin-bottom:0}
+  .study[data-state=peek]{position:relative;inset:auto;max-height:none;margin:0 6px 10px}
+  .sl-card.is-low{position:absolute;inset:auto 10px 10px;max-height:calc(100% - 20px)}
+}
+/* a figure takes the whole low window and scrolls; its close button stays in the corner */
+@media(max-height:480px){
+  .workspace:has(.sl.is-fig){z-index:6}
+  .sl.is-fig{z-index:31}
+  .sl-fig{position:fixed;inset:6px;overflow:auto;overscroll-behavior:contain}
+  .sl-fig-bar{display:contents}
+  .sl-fig-close{position:sticky;top:0;z-index:1;order:-1;align-self:flex-end;flex:none;margin:-4px -6px -45px 0;border:1px solid var(--rule);background:#fffcf3}
+  .sl-fig-cap{flex:none;padding-right:44px}
+  .sl-fig-img{flex:none}
+  .sl-fig-img img{max-height:none}
+}
 /* a place with no room for even its number leaves the picture; it stays in the numbered list */
 .sl-pin.is-crowded{visibility:hidden}
 /* the tap alternative to dragging: the arrow keys' steps as buttons */
@@ -291,6 +335,11 @@
 .move-pad button:focus-visible{outline:3px solid #974310;outline-offset:1px}
 .move-pad button svg{width:18px;height:18px}
 .move-pad .mp-up{grid-area:1/2}.move-pad .mp-left{grid-area:2/1}.move-pad .mp-right{grid-area:2/3}.move-pad .mp-down{grid-area:3/2}
+/* the open pad covers neither the compass, which shows how the model turns and steps aside, nor, in a low window, the views: there it is one row */
+@media(min-width:761px) and (min-height:480.02px){.stage:has(.move-pad:not([hidden])) .compass{right:170px}}
+@media(min-width:600px) and (max-height:350px){.move-pad{top:calc(100% + 2px)}.stage:has(.move-pad:not([hidden])) .compass{right:200px}}
+@media(max-width:760px) and (min-height:480.02px) and (max-height:620px){.stage:has(.move-pad:not([hidden])) .compass{right:195px}.stage:has(.move-pad:not([hidden])) .scale{top:58px;bottom:auto}}
+@media(max-height:480px),(max-width:760px) and (max-height:700px){.move-pad{grid-template-columns:repeat(4,40px);grid-template-rows:40px}.stage .move-pad button{grid-area:auto}}
 #movePadBtn[aria-expanded=true]{background:#e9e4d4;color:#263c35}
 
 /* pins wait, unseen, until the model has drawn and each one has its place */

@@ -55,7 +55,7 @@ Each card explains how people built, what the work meant and what construction m
 
 Dr. Ali Keyvanfar and I design games and simulations in which construction students make decisions and see the consequences before they meet them on a real site. In a spring 2026 survey of 50 students in three course sections taught by Dr. Ali Keyvanfar, 94% said they would recommend the platforms. Pecan Grove carries the same approach into public education, for kids 8 to 14 and the grown-ups who play with them.
 
-3D game · Google Labs
+3D game · runs on Google Labs
 
 ### [Risk Hunter](https://arezoushafaghat.github.io/platforms.html#risk-hunter)
 
@@ -169,7 +169,7 @@ Students build a construction risk register for the Midtown Medical Office Build
 
 Public-education game · English and Spanish · in play-testing
 
-A free, bilingual game for kids 8 to 14, played with a grown-up at public libraries. Players live in a made-up Georgia town that is deciding about a data center, and practice 15 civic skills, among them asking good questions, checking facts, speaking up kindly and planning together. The game never takes a side.
+A free, bilingual game for kids 8 to 14, played with a grown-up at public libraries. Players live in a made-up Georgia town that is deciding about a data center, and practice 15 civic skills, among them asking good questions, checking facts, speaking up kindly and planning together. The game never takes a side. It opens on its own website; please open it together with your child.
 
 [Play-test Pecan Grove](https://a2-learning-studio.github.io/pecan-grove-playtest/)
 

@@ -1,6 +1,6 @@
 # VivoCity plaza, Singapore: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/vivocity.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of VivoCity plaza, Singapore, where the Inclusive Urban Plaza Design toolkit was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -29,13 +29,18 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 Footprints, story counts, shops and the waterfront come from OpenStreetMap. The mall and HarbourFront Centre are drawn as plain volumes from their mapped parts, not hand-built from plans; colors, boats, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.2645/103.8215)
 
+### Weather
+
+Northeast monsoon: December is Singapore's wettest month, averaging 331.9 mm of rain. [Wikipedia, Climate of Singapore (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Singapore)
+Southwest monsoon: From June to September, early-morning Sumatra squalls are common. [Wikipedia, Climate of Singapore (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Singapore)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 360 m square is turned 3° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -97,6 +102,8 @@ Each bar is one of the 15 criteria. Its full length is the weight the experts ga
 | Adults’ care C2.6 | 0.019 | 0.74 | 0.014 |
 | Time and program schedule C2.7 · flagged | 0.018 | 0.65 | 0.012 |
 | IUPD index | 1.000 |  | 0.825 |
+
+Main criteria: Public-art dimensions for children’s development, 0.480 of 0.615; Public-art features, 0.345 of 0.385.
 
 _Weights from Table I and scores from Table II of the paper. The number after each bar is the score, from 0 to 1._
 

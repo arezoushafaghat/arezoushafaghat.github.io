@@ -1,6 +1,6 @@
 """Draws the inventions scene for inventions.html: one street, six inventions.
 
-An isometric illustration of the idea behind each filing, not of a patented design.
+An isometric illustration of the idea behind each filing, not of the design in the filing.
 World: x runs to the lower right, y to the lower left, z up; one unit is 25 px.
     python tools/inventions-scene/street.py .        replaces the drawing in inventions.html
 Uses the helpers of tools/research_scene.py (copied here as iso.py).

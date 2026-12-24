@@ -137,7 +137,7 @@ Construction business administration  /  2026 · Waste heat · District heating
 
 Can the waste heat from liquid-cooled AI servers be sold as electricity and district heating, and pay for itself?
 
-For a 10 MW data center in three climates, a three-stage cascade put 31–39% of the heat’s exergy to use, cut operating costs 15–25% and paid back in 5.8–7.8 years. Standard net present value undervalued the investment by 18–32%.
+For a 10 MW data center in three climates, a three-stage cascade put 31–39% of the exergy supplied (the part of the heat and of the added electricity that can still do useful work) to use, cut operating costs 15–25% and paid back in 5.8–7.8 years. Standard net present value undervalued the investment by 18–32%.
 
 Publication
 
@@ -417,7 +417,7 @@ Construction business administration  /  2026 · Cost pass-through · Equity
 
 How do the costs of building and running AI data centers reach household prices for health care, transport, education and banking?
 
-A conceptual model traces four pass-through channels and suggests that low-income, minority, rural, older and disability-affected households may bear disproportionate net burdens. Its parameters are not yet calibrated with data.
+A conceptual model traces four pass-through channels and suggests that low-income, minority, rural and older households, and households that include people with disabilities, may bear disproportionate net burdens. Its parameters are not yet calibrated with data.
 
 Publication
 
@@ -589,7 +589,7 @@ Streets, building footprints, water and mapped trees come from OpenStreetMap. Bu
 
 Two of my *Sustainable Cities and Society* papers, on [comfort in open-plan offices](https://arezoushafaghat.github.io/publications.html#pub-35) (2015) and [street factors in respiratory health](https://arezoushafaghat.github.io/publications.html#pub-59) (2016), do not center on one named site, so they have no 3D model here; the office study is shown as an isometric illustration under Building architecture.
 
-Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, free for non-commercial use. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License](https://polyformproject.org/licenses/noncommercial/1.0.0/). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
 ## My certifications
 

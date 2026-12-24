@@ -30,12 +30,12 @@ My Executive MBA and the ventures I founded turn research into decisions about m
 
 #### Research Google Scholar citations
 
-1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026 · Editor’s Choice](https://arezoushafaghat.github.io/publications.html#pub-0) 6 cit.
-2. [The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-4) 5 cit.
-3. [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework · Sustainability, 2026](https://arezoushafaghat.github.io/publications.html#pub-1) 1 cit.
-4. [Enhancing Commercialization Level of Academic Research Outputs in Research University · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-66) 37 cit.
-5. [The Status and Characteristics of University-Industry Collaboration in a Research University · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-65) 7 cit.
-6. [Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood · IIOAB Journal, 2018](https://arezoushafaghat.github.io/publications.html#pub-58) 7 cit.
+1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026 · Editor’s Choice](https://arezoushafaghat.github.io/publications.html#pub-0) 6 citations
+2. [The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-4) 5 citations
+3. [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework · Sustainability, 2026](https://arezoushafaghat.github.io/publications.html#pub-1) 1 citation
+4. [Enhancing Commercialization Level of Academic Research Outputs in Research University · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-66) 37 citations
+5. [The Status and Characteristics of University-Industry Collaboration in a Research University · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-65) 7 citations
+6. [Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood · IIOAB Journal, 2018](https://arezoushafaghat.github.io/publications.html#pub-58) 7 citations
 
 [Eight more papers on data centers and AI infrastructure are under review](https://arezoushafaghat.github.io/publications.html#under-review)
 
@@ -65,12 +65,12 @@ Statistics, simulation and machine learning run through my decision models, from
 
 #### Research Google Scholar citations
 
-1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-0) 6 cit.
+1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-0) 6 citations
 2. [Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty · Buildings, 2026](https://arezoushafaghat.github.io/publications.html#pub-3) new
-3. [Multifunctional Retention Pond for Stormwater Management: A Decision-Support Model using Analytical Network Process (ANP) and Global Sensitivity Analysis (GSA) · Ecological Indicators, 2021](https://arezoushafaghat.github.io/publications.html#pub-18) 45 cit.
-4. [Grounded Group Decision Making (GGDM) Model · Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-29) 32 cit.
-5. [Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping · International Journal of Architectural Computing, 2022](https://arezoushafaghat.github.io/publications.html#pub-12) 19 cit.
-6. [Progressive Insights in Use of Machine Learning to Support Student Engagement Diversity: The XYZ EduOwl Chatbot · ASEE, 2024](https://arezoushafaghat.github.io/publications.html#pub-202) 1 cit.
+3. [Multifunctional Retention Pond for Stormwater Management: A Decision-Support Model using Analytical Network Process (ANP) and Global Sensitivity Analysis (GSA) · Ecological Indicators, 2021](https://arezoushafaghat.github.io/publications.html#pub-18) 45 citations
+4. [Grounded Group Decision Making (GGDM) Model · Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-29) 32 citations
+5. [Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping · International Journal of Architectural Computing, 2022](https://arezoushafaghat.github.io/publications.html#pub-12) 19 citations
+6. [Progressive Insights in Use of Machine Learning to Support Student Engagement Diversity: The XYZ EduOwl Chatbot · ASEE, 2024](https://arezoushafaghat.github.io/publications.html#pub-202) 1 citation
 
 #### Teaching & mentoring
 
@@ -101,13 +101,13 @@ I study how projects are delivered and why their scope and cost change, how conc
 
 #### Research Google Scholar citations
 
-1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026 · Editor’s Choice](https://arezoushafaghat.github.io/publications.html#pub-0) 6 cit.
-2. [Tests and Methods of Evaluating the Self-Healing Efficiency of Concrete: A Review · Construction and Building Materials, 2016](https://arezoushafaghat.github.io/publications.html#pub-71) 367 cit.
-3. [Waterproof Performance of Concrete: A Critical Review on Implemented Approaches · Construction and Building Materials, 2015](https://arezoushafaghat.github.io/publications.html#pub-72) 285 cit.
-4. [Causes of Variation Order in Building and Civil Engineering Projects in Nigeria · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-8) 33 cit.
-5. [Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring · International Journal of Civil Engineering, 2022](https://arezoushafaghat.github.io/publications.html#pub-11) 29 cit.
-6. [Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-7) 7 cit.
-7. [Construction Player's Perception of Training Approach using Serious Game – a Pilot Study · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-10) 6 cit.
+1. [A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery · Buildings, 2026 · Editor’s Choice](https://arezoushafaghat.github.io/publications.html#pub-0) 6 citations
+2. [Tests and Methods of Evaluating the Self-Healing Efficiency of Concrete: A Review · Construction and Building Materials, 2016](https://arezoushafaghat.github.io/publications.html#pub-71) 367 citations
+3. [Waterproof Performance of Concrete: A Critical Review on Implemented Approaches · Construction and Building Materials, 2015](https://arezoushafaghat.github.io/publications.html#pub-72) 285 citations
+4. [Causes of Variation Order in Building and Civil Engineering Projects in Nigeria · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-8) 33 citations
+5. [Optimization and Trajectory Analysis of Drone's Flying and Environmental Variables for 3D Modelling the Construction Progress Monitoring · International Journal of Civil Engineering, 2022](https://arezoushafaghat.github.io/publications.html#pub-11) 29 citations
+6. [Assessment of Cost Escalation Factors for Building and Civil Engineering Projects in Nigerian Construction Industry: A Multiple Regression Approach · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-7) 7 citations
+7. [Construction Player's Perception of Training Approach using Serious Game – a Pilot Study · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-10) 6 citations
 
 #### Teaching & mentoring
 
@@ -138,11 +138,11 @@ I trained as an architect. My building research measures comfort, satisfaction a
 
 #### Research Google Scholar citations
 
-1. [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting Environment · Renewable and Sustainable Energy Reviews, 2014](https://arezoushafaghat.github.io/publications.html#pub-36) 132 cit.
-2. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks · Renewable and Sustainable Energy Reviews, 2022](https://arezoushafaghat.github.io/publications.html#pub-5) 98 cit.
-3. [Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office Design · Sustainable Cities and Society, 2015](https://arezoushafaghat.github.io/publications.html#pub-35) 72 cit.
-4. [Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building Design · Renewable and Sustainable Energy Reviews, 2016](https://arezoushafaghat.github.io/publications.html#pub-34) 28 cit.
-5. [Open Plan Office Design Features Affecting Staff's Health and Well-Being Status · Jurnal Teknologi, 2014](https://arezoushafaghat.github.io/publications.html#pub-38) 60 cit.
+1. [User Satisfaction Adaptive Behaviors for Assessing Energy Efficient Building Indoor Cooling and Lighting Environment · Renewable and Sustainable Energy Reviews, 2014](https://arezoushafaghat.github.io/publications.html#pub-36) 132 citations
+2. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks · Renewable and Sustainable Energy Reviews, 2022](https://arezoushafaghat.github.io/publications.html#pub-5) 98 citations
+3. [Enhancing Staff's Satisfaction with Comfort toward Productivity by Sustainable Open Plan Office Design · Sustainable Cities and Society, 2015](https://arezoushafaghat.github.io/publications.html#pub-35) 72 citations
+4. [Methods for Adaptive Behaviors Satisfaction Assessment with Energy Efficient Building Design · Renewable and Sustainable Energy Reviews, 2016](https://arezoushafaghat.github.io/publications.html#pub-34) 28 citations
+5. [Open Plan Office Design Features Affecting Staff's Health and Well-Being Status · Jurnal Teknologi, 2014](https://arezoushafaghat.github.io/publications.html#pub-38) 60 citations
 
 #### Teaching & mentoring
 
@@ -172,12 +172,12 @@ My Ph.D. is in planning. I build assessment models for neighborhoods, waterfront
 
 #### Research Google Scholar citations
 
-1. [Qatar Sustainability Assessment System (QSAS)-Neighborhood Development (ND) Assessment Model: Coupling Green Urban Planning and Green Building Design · Journal of Building Engineering, 2019](https://arezoushafaghat.github.io/publications.html#pub-64) 81 cit.
-2. [Driving Behaviour and Sustainable Mobility—Policies and Approaches Revisited · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-47) 77 cit.
-3. [A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27) 63 cit.
-4. [A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) Method · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44) 44 cit.
-5. [Sustainable Riverscape Preservation Strategy Framework Using Goal-Oriented Method: Case of Historical Heritage Cities in Malaysia · International Journal of Sustainable Built Environment, 2017](https://arezoushafaghat.github.io/publications.html#pub-61) 35 cit.
-6. [The Path Walkability Index (PAWDEX) Model: To Measure Built Environment Variables Influencing Residents' Walking Behavior · Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-48) 28 cit.
+1. [Qatar Sustainability Assessment System (QSAS)-Neighborhood Development (ND) Assessment Model: Coupling Green Urban Planning and Green Building Design · Journal of Building Engineering, 2019](https://arezoushafaghat.github.io/publications.html#pub-64) 81 citations
+2. [Driving Behaviour and Sustainable Mobility—Policies and Approaches Revisited · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-47) 77 citations
+3. [A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-27) 63 citations
+4. [A Path Walkability Assessment Index Model for Evaluating and Facilitating Retail Walking using Decision-Tree-Making (DTM) Method · Sustainability, 2018](https://arezoushafaghat.github.io/publications.html#pub-44) 44 citations
+5. [Sustainable Riverscape Preservation Strategy Framework Using Goal-Oriented Method: Case of Historical Heritage Cities in Malaysia · International Journal of Sustainable Built Environment, 2017](https://arezoushafaghat.github.io/publications.html#pub-61) 35 citations
+6. [The Path Walkability Index (PAWDEX) Model: To Measure Built Environment Variables Influencing Residents' Walking Behavior · Advanced Science Letters, 2013](https://arezoushafaghat.github.io/publications.html#pub-48) 28 citations
 
 #### Teaching & mentoring
 
@@ -207,12 +207,12 @@ My M.Sc. is in urban design. I study streets, plazas and public space: microclim
 
 #### Research Google Scholar citations
 
-1. [Street Geometry Factors Influence Urban Microclimate in Tropical Coastal Cities: A Review · Environmental and Climate Technologies, 2016](https://arezoushafaghat.github.io/publications.html#pub-60) 83 cit.
-2. [Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry Cities · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-62) 76 cit.
-3. [Environmental-Conscious Factors Affecting Street Microclimate and Individuals' Respiratory Health in Tropical Coastal Cities · Sustainable Cities and Society, 2016](https://arezoushafaghat.github.io/publications.html#pub-59) 40 cit.
-4. [A Quality Assessment Directory for Evaluating Multi-Functional Public Spaces · Architecture and Urban Planning, 2021](https://arezoushafaghat.github.io/publications.html#pub-22) 24 cit.
-5. [A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning Environments · ASCE Journal of Urban Planning and Development, 2022](https://arezoushafaghat.github.io/publications.html#pub-21) 7 cit.
-6. [Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban Plaza · Architecture and Urban Planning, 2023](https://arezoushafaghat.github.io/publications.html#pub-203) 3 cit.
+1. [Street Geometry Factors Influence Urban Microclimate in Tropical Coastal Cities: A Review · Environmental and Climate Technologies, 2016](https://arezoushafaghat.github.io/publications.html#pub-60) 83 citations
+2. [Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry Cities · Jurnal Teknologi, 2015](https://arezoushafaghat.github.io/publications.html#pub-62) 76 citations
+3. [Environmental-Conscious Factors Affecting Street Microclimate and Individuals' Respiratory Health in Tropical Coastal Cities · Sustainable Cities and Society, 2016](https://arezoushafaghat.github.io/publications.html#pub-59) 40 citations
+4. [A Quality Assessment Directory for Evaluating Multi-Functional Public Spaces · Architecture and Urban Planning, 2021](https://arezoushafaghat.github.io/publications.html#pub-22) 24 citations
+5. [A Decision Support Toolkit for the Design of Children-Oriented Urban Outdoor Learning Environments · ASCE Journal of Urban Planning and Development, 2022](https://arezoushafaghat.github.io/publications.html#pub-21) 7 citations
+6. [Urban Plaza as a School for Children: A Decision Support Tool for the Design of Children Inclusive Urban Plaza · Architecture and Urban Planning, 2023](https://arezoushafaghat.github.io/publications.html#pub-203) 3 citations
 
 #### Teaching & mentoring
 

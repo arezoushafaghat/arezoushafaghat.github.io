@@ -1,6 +1,6 @@
 # Boneyard Creek, Champaign: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/boneyard-creek.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Boneyard Creek, Champaign, where the Urban Retention Pond Index was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -32,13 +32,18 @@ Downtown Champaign drains into Boneyard Creek, which feeds the Saline Branch of 
 
 The basin, streets, footprints and street trees (with species) come from OpenStreetMap. Story counts where unmapped, wall colors, people, cars and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/40.1138/-88.2375)
 
+### Season
+
+Winter: Champaign averages 20.8 inches of snow a year. [Wikipedia, Champaign 3S (1991–2020)](https://en.wikipedia.org/wiki/Champaign,_Illinois)
+Summer: July in Champaign averages a daily high of 85.2 °F. [Wikipedia, Champaign 3S (1991–2020)](https://en.wikipedia.org/wiki/Champaign,_Illinois)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -100,6 +105,8 @@ Each bar is one of the 20 sub-criteria. Its full length is the weight from the e
 | Facilities for pollutant and flow-rate control C3.5 · flagged | 0.004 | 0.638 | 0.003 |
 | Vegetation C3.6 · flagged | 0.004 | 0.571 | 0.002 |
 | Landscape habitat retention C3.7 | 0.005 | 0.806 | 0.004 |
+
+Main criteria: Geotechnical functions, weight 0.577; Water quality and treatment, weight 0.360; Structural and physical landscaping functions, weight 0.063.
 
 _Weights from Table 3 and scores (Final WSM) from Table 4 of the paper. The number after each bar is the score, from 0 to 1. The 20 earned parts shown here add up to 0.839; the paper reports 0.809 for the index._
 

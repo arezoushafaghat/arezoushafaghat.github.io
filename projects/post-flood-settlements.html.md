@@ -1,6 +1,6 @@
 # Post-flood settlements: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive illustration of a post-flood settlement and a building site beside its neighbors, from Dr. Arezou Shafaghat’s construction research.
 
@@ -24,6 +24,10 @@ Construction management also answers to people beyond the fence: families rebuil
 [Sustainable Post-Disaster Settlement (SPS) Assessment Model for Evaluating Performance of Construction Management in Post-Flood Risk-Reduction and Recovery](https://doi.org/10.46754/jssm.2021.07.013)
 [Rethinking Construction Corporate Social Responsibility Practices: Construction Neighborhood](https://arezoushafaghat.github.io/publications.html#pub-58)
 
+### Citations
+
+Citations from Google Scholar, December 2026, totaled across the papers shown.
+
 ### What is illustrative
 
 Drawn for this site with the Pocket City kit. It is illustrative: the buildings, people and objects stand for ideas in the papers and are not a site that was studied. The settlement and site are illustrated for this website; they are not places from the studies.
@@ -34,7 +38,7 @@ One of eleven building architecture and construction management projects. [All c
 
 ### Drawing
 
-Drawn with the Pocket City kit by April Zhu (PolyForm Noncommercial 1.0.0). Colorfigures builds on Tolga Cohce’s iso-figure.
+Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 

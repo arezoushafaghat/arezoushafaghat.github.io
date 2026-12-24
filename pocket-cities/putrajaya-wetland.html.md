@@ -1,6 +1,6 @@
 # Putrajaya Wetland Park, Malaysia: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/putrajaya-wetland.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Putrajaya Wetland Park, Malaysia, where the Urban Wetland Park index was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -28,13 +28,18 @@ This is one of nine places where Dr. Arezou Shafaghat and her co-authors tested 
 
 The wetland cells are mapped as marsh in OpenStreetMap; here they are drawn as shallow water with clumps of marsh plants. Trees, plant clumps and visitors are illustrative, and the Nature Interpretive Centre is not mapped as a building, so it is not drawn. [OpenStreetMap](https://www.openstreetmap.org/#map=17/2.9602/101.6946)
 
+### Weather
+
+Wettest month: November is Putrajaya's wettest month, with 268 mm of rain on average. [Wikipedia, Putrajaya climate](https://en.wikipedia.org/wiki/Putrajaya)
+Driest month: June is the driest month in Putrajaya, yet it still averages 118 mm of rain. [Wikipedia, Putrajaya climate](https://en.wikipedia.org/wiki/Putrajaya)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 340 m square is turned -1° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -92,6 +97,8 @@ Each bar is one of the 15 sub-criteria. Its full length is the coefficient the e
 | Vegetation and greening C3.2 | 21.85 | 0.883 | 19.30 |
 | Route accessibility C3.3 | 18.03 | 0.772 | 13.92 |
 | Site furniture C3.4 | 19.99 | 0.772 | 15.43 |
+
+Main criteria: Wetland park physical design, weight 157.35; Wetland park ecological approaches, weight 138.98; Landscape elements that support the park, weight 80.60.
 
 _Coefficients from Table 5 and final scores from Table 6 of the paper. The number after each bar is the score, from 0 to 1._
 

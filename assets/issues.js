@@ -31,7 +31,7 @@
       var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Arezou Shafaghat//Special issues//EN", "BEGIN:VEVENT", "UID:" + call.id + "-" + ymd(d) + "@arezoushafaghat.github.io",
         "DTSTAMP:" + ymd(today) + "T000000Z", "DTSTART;VALUE=DATE:" + ymd(d), "DTEND;VALUE=DATE:" + ymd(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1)),
         "SUMMARY:" + esc("Paper deadline: " + call.dataset.name), "DESCRIPTION:" + esc($("h3", call).textContent) + "\\n" + url, "URL:" + url, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
-      var a = el("a", "icall__cal", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16v14H4zM4 10.500h16M8 3v5M16 3v5M12 13v4.500M9.750 15.250h4.500"/></svg>Add the deadline to your calendar');
+      var a = el("a", "icall__cal", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16v14H4zM4 10.500h16M8 3v5M16 3v5M12 13v4.500M9.750 15.250h4.500"/></svg>Add the deadline to your calendar<span class="visually-hidden">, ' + call.dataset.name + "</span>");
       a.href = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
       a.download = call.id + "-deadline.ics";
       return a;
@@ -88,6 +88,7 @@
           li.classList.toggle("is-on", on);
           $(".topics__more", li).hidden = !on;
           $(".topics__b", li).setAttribute("aria-expanded", String(on));
+          $(".topics__b", li).setAttribute("aria-disabled", String(on)); // one topic is always open: pressing its button again does nothing
         });
       });
       site.dataset.view = view;
@@ -155,12 +156,18 @@
       b.setAttribute("aria-expanded", String(open));
       b.lastChild.textContent = open ? "Close my papers" : "My related papers";
     }
-    b.addEventListener("click", function () {
+    function turn() {
       set(!issue.classList.contains("is-open"));
+      if (!issue.classList.contains("is-open")) return;
+      // the papers stand before the button on the page: the focus goes to their heading, and Tab goes on to the first paper
+      var h = $(".book__h", inside);
+      h.tabIndex = -1;
+      h.focus({ preventScroll: true });
       // on a phone the button sits under the book: bring the book back into view
-      if (issue.classList.contains("is-open") && issue.firstElementChild.getBoundingClientRect().top < 110) issue.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-    });
-    cover.addEventListener("click", function () { set(!issue.classList.contains("is-open")); });
+      if (issue.firstElementChild.getBoundingClientRect().top < 110) issue.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }
+    b.addEventListener("click", turn);
+    cover.addEventListener("click", turn);
     ($(".issue__go", issue) || $(".issue__txt", issue)).appendChild(b);
     issue.classList.add("is-live");
     set(false);
@@ -195,15 +202,26 @@
       else body.appendChild(el("p", "", has(j, "review") ? "I review manuscripts for this journal." : "I serve on this journal’s editorial board."));
       record.replaceChildren(left, body);
     }
+    // brings a journal to the start of its shelf
+    function shelf(u, j) { u.scrollTo({ left: j.offsetLeft - 24, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
+    // the button lies over the cover and is named by all of its words; outside the chosen group it says so
+    function label(j, b) { b.setAttribute("aria-label", $(".jr__cover", j).textContent.replace(/\s+/g, " ").trim() + (j.classList.contains("is-off") ? ", not in this selection" : "")); }
     all.forEach(function (j) {
       var b = button("jr__b"), more = $(".jr__more", j);
-      b.setAttribute("aria-label", $(".jr__name", j).textContent);
+      label(j, b);
+      $(".jr__cover", j).setAttribute("aria-hidden", "true"); // its words are in the name of the button
       b.setAttribute("aria-controls", record.id);
       b.addEventListener("click", function () { show(j); reveal(record.firstChild); });
+      // on a narrow screen a shelf is wider than the window: the journal with the keyboard focus comes whole into view
+      b.addEventListener("focus", function () {
+        var u = j.parentNode, l = j.offsetLeft - u.scrollLeft;
+        if (b.matches(":focus-visible") && (l < 0 || l + j.offsetWidth > u.clientWidth)) shelf(u, j);
+      });
       j.insertBefore(b, j.firstChild);
       if (more) more.hidden = true;
     });
-    var bar = el("div", "rack__f");
+    var bar = el("div", "rack__f"), say = el("p", "visually-hidden");
+    say.setAttribute("role", "status");
     bar.setAttribute("role", "group");
     bar.setAttribute("aria-label", "Show journals by what I do there");
     [["", "All"], ["edit", "Board member"], ["guest", "Guest editor"], ["publish", "Author"], ["review", "Reviewer"]].forEach(function (k) {
@@ -212,16 +230,18 @@
       b.setAttribute("aria-pressed", String(!k[0]));
       b.addEventListener("click", function () {
         $$("button", bar).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-        all.forEach(function (j) { j.classList.toggle("is-off", fit.indexOf(j) < 0); });
+        all.forEach(function (j) { j.classList.toggle("is-off", fit.indexOf(j) < 0); label(j, $(".jr__b", j)); });
+        say.textContent = k[0] ? fit.length + " of " + all.length + " journals: " + k[1].toLowerCase() : "All " + all.length + " journals";
         if (fit.indexOf(chosen) < 0) show(fit[0]);
         $$(".ledge > ul", rack).forEach(function (u) {
           var f = $(".jr:not(.is-off)", u);
-          if (f && u.scrollWidth > u.clientWidth) u.scrollTo({ left: f.offsetLeft - 24, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+          if (f && u.scrollWidth > u.clientWidth) shelf(u, f);
         });
       });
       bar.appendChild(b);
     });
     rack.insertBefore(bar, rack.firstChild);
+    rack.insertBefore(say, bar.nextSibling);
     $(".ledge--edit", rack).insertAdjacentElement("afterend", record);
     rack.classList.add("is-live");
     function fromHash() { var j = all.filter(function (x) { return x.id && "#" + x.id === location.hash; })[0]; if (j) show(j); return j; }
@@ -273,13 +293,16 @@
     set(TO);
   })();
 
-  /* 5. Section bar: on a phone, keep the current section's link in view ----- */
+  /* 5. Section bar: on a phone, keep in view the link that has the keyboard focus, otherwise the current section's link.
+        A press leaves the bar where it is, so that the link does not slip from under the finger. */
   var bar = $(".secbar ol");
   if (bar && "MutationObserver" in window) {
-    new MutationObserver(function () {
-      var cur = $("a[aria-current]", bar);
+    var keep = function () {
+      var cur = $("a:focus-visible", bar) || $("a[aria-current]", bar);
       if (!cur || bar.scrollWidth <= bar.clientWidth) return;
       bar.scrollTo({ left: cur.parentNode.offsetLeft - (bar.clientWidth - cur.offsetWidth) / 2, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-    }).observe(bar, { subtree: true, attributes: true, attributeFilter: ["aria-current"] });
+    };
+    bar.addEventListener("focusin", function (e) { if (e.target.matches(":focus-visible")) keep(); });
+    new MutationObserver(keep).observe(bar, { subtree: true, attributes: true, attributeFilter: ["aria-current"] });
   }
 })();

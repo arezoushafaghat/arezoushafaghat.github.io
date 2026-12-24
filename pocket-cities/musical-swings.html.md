@@ -1,6 +1,6 @@
 # 21 Balançoires, Montréal: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/musical-swings.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 3D model of 21 Balançoires, Montréal, where the Children-Oriented Urban Plaza toolkit was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -32,13 +32,20 @@ Created in 2011 by the studio Daily tous les jours for the Quartier des spectacl
 
 Footprints, streets and trees come from OpenStreetMap. The swings' frames and seat colors, their exact spacing along the promenade, building colors and heights where unmapped, people and cars are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=18/45.5085/-73.5671)
 
+### Season
+
+Winter: Montreal averages 216.6 cm of snowfall a year. [Wikipedia, Climate of Montreal](https://en.wikipedia.org/wiki/Climate_of_Montreal)
+Summer: July is Montreal's warmest month, with an average daily high of 26.7 °C. [Wikipedia, Climate of Montreal](https://en.wikipedia.org/wiki/Climate_of_Montreal)
+21 Balançoires (spring): Each spring 21 musical swings return to the Promenade des Artistes; each one triggers notes. [Daily tous les jours · WestmountMag](https://www.westmountmag.ca/?p=74611)
+The swings after dark: The 21 Balançoires installation lights up after dark. [WestmountMag](https://www.westmountmag.ca/?p=74611)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 240 m square is turned -33° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 

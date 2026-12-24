@@ -6,7 +6,7 @@ As Lead Guest Editor I run two open calls on data centers as urban infrastructur
 
 ## Open calls for papers
 
-As Lead Guest Editor, I welcome submissions to two open collections on data centers. One looks at the data center from the city around it, the other from inside the building.
+As Lead Guest Editor, I welcome submissions to a special collection and a special issue on data centers. One looks at the data center from the city around it, the other from inside the building.
 
 An illustration, not a real site.
 
@@ -36,7 +36,7 @@ Submission deadline: July 31, 2027 · rolling review
 
   My related paper: [Performance Comparison Analysis of 3D Reconstruction Modeling Software in Construction Site Visualization and Mapping](https://arezoushafaghat.github.io/publications.html#pub-12) (2022)
 
-[Read the call for papers](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
+[Read the call for papers, ASCE Journal of Urban Planning and Development](https://ascelibrary.org/jupddm/cfp-data-centers-urban-infrastructure)
 
 [My ASCE collection announcement on LinkedIn](https://www.linkedin.com/posts/activity-7475929711232241665-ytIt)
 
@@ -66,13 +66,13 @@ Submission deadline: June 30, 2027
 
   My paper on this: [Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework](https://arezoushafaghat.github.io/publications.html#pub-1) (2026)
 
-[Read the call for papers](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
+[Read the call for papers, Buildings](https://www.mdpi.com/journal/buildings/special_issues/L2PDDL8560)
 
 ## Completed special issues
 
 My two completed special issues explore urban infrastructure and pandemic risk management.
 
-My own papers on this subject
+My own papers on urban infrastructure
 
 - [Multifunctional Retention Pond for Stormwater Management](https://arezoushafaghat.github.io/publications.html#pub-18) *Ecological Indicators*, 2021
 - [A Decision Support Tool for Evaluating the Wildlife Corridor Design and Conservation Performance](https://arezoushafaghat.github.io/publications.html#pub-20) *Journal for Nature Conservation*, 2022
@@ -93,7 +93,7 @@ Lead Guest Editor
 
 [View the issue at MDPI](https://www.mdpi.com/journal/sustainability/special_issues/3570JQ3380)
 
-My own papers on this subject
+My own papers on street climate and the pandemic
 
 - [COVID-19-Adapted Multi-Functional Corniche Street Design Assessment Model](https://arezoushafaghat.github.io/publications.html#pub-19) *Sustainability*, 2022
 - [Environmental-Conscious Factors Affecting Street Microclimate and Individuals’ Respiratory Health in Tropical Coastal Cities](https://arezoushafaghat.github.io/publications.html#pub-59) *Sustainable Cities and Society*, 2016
@@ -183,9 +183,7 @@ Publisher logos are trademarks of their owners and show who publishes each journ
 I read proposals, programs, theses and inventions for agencies and universities.
 
 - **2027 Mandela Washington Fellowship for Young African Leaders**, application reviewer (U.S. Department of State, with IREX); Certificate of Appreciation, November 2026
-- **National Science Foundation, Game Changer Academies**, Civil Engineering panel of reviewers (2024–present)
-- **National Science Foundation, Faculty Early Career Development (CAREER) Program** reviewer (2022–present)
-- **National Science Foundation, Engines Program** reviewer (2022–present)
+- **National Science Foundation**, proposal reviewer (2022–present)
 - **ABET (Accreditation Board for Engineering and Technology)**, Program Evaluator, EAC and ETAC (2017–present)
 - **Ph.D. examination panels** at universities internationally (2016–present)
 - **Korea Invention Academy**, international jury for innovation exhibitions (2016–2017)

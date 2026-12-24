@@ -81,7 +81,7 @@
        other places' anchor points and the foot of their poles */
     tools = [];
     var sr = stage.getBoundingClientRect();
-    $$(".stage .tools,.stage .compass,.stage .map-code,.field-key").forEach(function (t) {
+    $$(".stage .tools,.stage .move-pad,.stage .compass,.stage .map-code,.field-key").forEach(function (t) {
       var q = t.getBoundingClientRect();
       if (q.width && q.right > sr.left && q.top < sr.bottom) tools.push({ l: q.left - sr.left, t: q.top - sr.top, r: q.right - sr.left, b: q.bottom - sr.top });
     });
@@ -187,6 +187,13 @@
 
   /* ---------- places: a pin on the model and its line in the sheet are one thing ---------- */
   function placeData(id) { return places.filter(function (li) { return li.getAttribute("data-pin") === id; })[0]; }
+  /* in a narrow, low window the page itself scrolls: the picture and an open note come into view when a place is chosen */
+  var pageScrolls = matchMedia("(max-width:599.98px) and (max-height:480px)");
+  function reveal() {
+    if (!pageScrolls.matches) return;
+    stage.scrollIntoView({ block: "nearest" });
+    if (card && !card.hidden) card.scrollIntoView({ block: "nearest" });
+  }
   function select(id, fly) {
     current = id;
     var li = placeData(id), a = anchors.filter(function (o) { return o.id === id; })[0];
@@ -208,7 +215,8 @@
           ph.setAttribute("aria-label", "Photo in the paper, open larger: " + im.alt);
         }
       }
-      card.hidden = false; card.scrollTop = 0; layer.classList.add("is-note"); placeCard();
+      if (a) a.el.after(card);   /* in the code too the note follows its place, so Tab and a screen reader meet it next */
+      card.hidden = false; card.scrollTop = 0; layer.classList.add("is-note"); placeCard(); reveal();
     }
     if (fly && a && a.el.getAttribute("data-cam")) {
       try { fire("pocketcity:fly", { camera: aside(JSON.parse(a.el.getAttribute("data-cam")), a), label: li ? li.querySelector(".st-pl-t").textContent : "" }); } catch (err) {}
@@ -236,7 +244,7 @@
   anchors.forEach(function (a) {
     if (!a.flag) return;
     a.flag.addEventListener("click", function () {
-      if (a.el.hasAttribute("data-tab")) { openSheet(); selectTab(a.el.getAttribute("data-tab")); return; }
+      if (a.el.hasAttribute("data-tab")) { openSheet(); selectTab(a.el.getAttribute("data-tab"), true); return; }
       if (current === a.id) { closeCard(); return; }
       select(a.id, true);
     });
@@ -245,9 +253,11 @@
     var b = li.querySelector("button");
     if (b) b.addEventListener("click", function () {
       var id = li.getAttribute("data-pin");
-      if (current === id) { closeCard(); return; }
+      var covered = closeFig(true);   /* an open figure would lie over the place and its note */
+      if (current === id && !covered) { closeCard(); return; }
       select(id, true);
-      if (!docked()) { setDrawer("peek"); if (grab) grab.focus({ preventScroll: true }); }   /* the keyboard keeps its place */
+      /* the keyboard keeps its place; where the page scrolls that place is out of view, so the focus goes to the note */
+      if (!docked()) { setDrawer("peek"); var to = pageScrolls.matches && card ? card.querySelector(".sl-card-close") : grab; if (to) to.focus({ preventScroll: true }); }
     });
   });
   if (card) card.querySelector(".sl-card-close").addEventListener("click", function () {
@@ -264,6 +274,7 @@
 
   /* ---------- the sheet: tabs ---------- */
   var tabs = $$("[role=tab]", sheet), panels = tabs.map(function (t) { return d.getElementById(t.getAttribute("aria-controls")); });
+  panels.forEach(function (p) { if (p) p.tabIndex = 0; });   /* a panel may hold only text: the keyboard can reach and scroll it */
   function selectTab(name, focus) {
     var i = Math.max(0, tabs.map(function (t) { return t.getAttribute("data-tab"); }).indexOf(name));
     tabs.forEach(function (t, k) { var o = k === i; t.setAttribute("aria-selected", String(o)); t.tabIndex = o ? 0 : -1; panels[k].hidden = !o; });
@@ -290,22 +301,29 @@
     a.addEventListener("click", function (e) { e.preventDefault(); selectTab(a.getAttribute("data-goto"), true); });
   });
 
-  /* ---------- the score rows: one tab stop, arrows move, hover and focus show the numbers ---------- */
-  var rows = $$(".st-row", sheet), tip = sheet.querySelector(".st-tip");
+  /* ---------- the score rows: one tab stop, arrows move, hover and focus show the numbers.
+     The box stays while the pointer is on its row or on the box itself, and Escape closes it ---------- */
+  var rows = $$(".st-row", sheet), tip = sheet.querySelector(".st-tip"), tipT = 0, tipOff = -1e3;
   function showTip(r) {
     if (!tip) return;
+    clearTimeout(tipT);
     tip.querySelector("strong").textContent = r.getAttribute("data-tip");
     tip.querySelector("span").textContent = r.getAttribute("data-sub");
     tip.hidden = false;   /* shown first: a hidden element has no offset parent to measure from */
     var host = tip.offsetParent || sheet, hr = host.getBoundingClientRect(), bar = (r.querySelector(".st-bar") || r).getBoundingClientRect();
     var x = Math.min(hr.width - tip.offsetWidth - 8, Math.max(8, bar.left - hr.left));
-    tip.style.transform = "translate3d(" + x.toFixed(0) + "px," + (bar.top - hr.top + host.scrollTop - tip.offsetHeight - 8).toFixed(0) + "px,0)";
+    tip.style.transform = "translate3d(" + x.toFixed(0) + "px," + (bar.top - hr.top + host.scrollTop - tip.offsetHeight - 2).toFixed(0) + "px,0)";
   }
-  function hideTip() { if (tip) tip.hidden = true; }
+  function hideTip() { clearTimeout(tipT); if (tip) tip.hidden = true; }
+  function leaveTip() {   /* a row that holds the keyboard focus gets its box back */
+    clearTimeout(tipT);
+    tipT = setTimeout(function () { var r = d.activeElement; if (rows.indexOf(r) > -1 && r.matches(":focus-visible")) showTip(r); else hideTip(); }, 200);
+  }
   rows.forEach(function (r, i) {
     r.tabIndex = i === 0 ? 0 : -1;
-    r.addEventListener("pointerenter", function () { showTip(r); });
-    r.addEventListener("pointerleave", hideTip);
+    r.setAttribute("aria-label", r.textContent.replace(/\s+/g, " ").trim());   /* a row that takes the focus needs a name; the same words stand in it as text */
+    r.addEventListener("pointerenter", function (e) { if (e.timeStamp - tipOff > 300) showTip(r); });   /* not for the row that Escape has just uncovered */
+    r.addEventListener("pointerleave", leaveTip);
     r.addEventListener("focus", function () { showTip(r); });
     r.addEventListener("blur", hideTip);
     r.addEventListener("keydown", function (e) {
@@ -314,27 +332,53 @@
       r.tabIndex = -1; rows[j].tabIndex = 0; rows[j].focus();
     });
   });
+  if (tip) {
+    tip.addEventListener("pointerenter", function () { clearTimeout(tipT); });
+    tip.addEventListener("pointerleave", leaveTip);
+  }
 
-  /* ---------- the citation ---------- */
+  /* ---------- the citation: the button, and a status line for screen readers, say how the copying went ---------- */
+  var said = d.createElement("p"), saidT = 0;
+  said.className = "st-sr"; said.setAttribute("role", "status"); sheet.appendChild(said);
   $$("[data-copy]", sheet).forEach(function (b) {
+    var name = b.textContent, back = 0;
+    var tell = function (label, words, ms) {
+      clearTimeout(back); clearTimeout(saidT);
+      b.textContent = label; said.textContent = words;
+      back = setTimeout(function () { b.textContent = name; }, ms);
+      saidT = setTimeout(function () { said.textContent = ""; }, ms + 1200);
+    };
+    var done = function () { tell("Copied", "Citation copied", 1800); };
+    var failed = function () { tell("Not copied: select the text", "Copying did not work. Select the citation text and copy it.", 5000); };
     b.addEventListener("click", function () {
       var src = d.getElementById(b.getAttribute("data-copy")), text = src ? src.textContent.replace(/\s+/g, " ").trim() : "";
-      var done = function () { var o = b.textContent; b.textContent = "Copied"; setTimeout(function () { b.textContent = o; }, 1800); };
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () {});
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, failed); else failed();
     });
   });
 
   /* ---------- the paper's figures, shown over the model ---------- */
   var figOpener = null;
+  /* what an open figure covers cannot be reached until the figure closes: the picture (an svg does not know "inert"), its tools
+     and places, on a phone the legend and, where the figure takes the whole of a low window, the rest of the page */
+  function behind(v) {
+    var pic = d.getElementById("fig"), f = figView.getBoundingClientRect(), all = f.width > innerWidth - 30 && f.height > innerHeight - 30;
+    pic.setAttribute("tabindex", v ? "-1" : "0");
+    if (v) pic.setAttribute("aria-hidden", "true"); else pic.removeAttribute("aria-hidden");
+    $$("#stage > .tools").concat([].slice.call(layer.children)).forEach(function (el) { if (el !== figView) el.inert = v; });
+    $$(".st-skip,.top,.rail,.field-key,.control-area,#study,.foot").forEach(function (el) {
+      var r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+      el.inert = v && (all || x > f.left && x < f.right && y > f.top && y < f.bottom);
+    });
+  }
   function openFig(src, alt, cap, opener) {
     if (!figView) return;
     figOpener = opener || null;
     var img = figView.querySelector("img"); img.src = src; img.alt = alt || "";
     figView.querySelector(".sl-fig-cap").replaceChildren(cap.cloneNode(true));
     figView.querySelector(".sl-fig-full").href = src;
-    figView.hidden = false; layer.classList.add("is-fig"); figView.querySelector(".sl-fig-close").focus();
+    figView.hidden = false; layer.classList.add("is-fig"); behind(true); figView.querySelector(".sl-fig-close").focus();
   }
-  function closeFig() { if (!figView || figView.hidden) return; figView.hidden = true; layer.classList.remove("is-fig"); if (figOpener) { if (!docked() && sheet.contains(figOpener)) setDrawer("open"); figOpener.focus(); } }
+  function closeFig(quiet) { if (!figView || figView.hidden) return false; figView.hidden = true; behind(false); layer.classList.remove("is-fig"); if (figOpener && quiet !== true) { if (!docked() && sheet.contains(figOpener)) setDrawer("open"); figOpener.focus(); } return true; }
   $$("[data-fig]", sheet).forEach(function (b) {
     b.addEventListener("click", function () {
       var fig = b.closest("figure"), im = fig && fig.querySelector("img");
@@ -382,8 +426,12 @@
   }
   (dockQuery.addEventListener ? dockQuery.addEventListener("change", sizes) : dockQuery.addListener(sizes));
   addEventListener("resize", sizes);
+  addEventListener("resize", function () { if (figView && !figView.hidden) behind(true); });   /* after a turn of the phone the figure covers other things */
   /* once everything has loaded, measure and lay the labels out again, so every load ends in the same layout */
   addEventListener("load", sizes);
+  /* a reader who sets wider letter spacing changes the width of the labels: lay them out again */
+  var firstFlag = anchors.filter(function (a) { return a.flag; })[0];
+  if (firstFlag && window.ResizeObserver) new ResizeObserver(sizes).observe(firstFlag.flag);
 
   /* ---------- on and off, for this page only: the next page opens with its study again ---------- */
   function setOn(v) {
@@ -423,18 +471,44 @@
   d.body.insertBefore(skip, d.body.firstChild);
 
   d.addEventListener("keydown", function (e) {
-    if (e.key !== "Escape" || !on) return;
+    if (e.key !== "Escape" || d.querySelector("dialog[open]")) return;   /* an open dialog takes the key itself */
+    if (tip && !tip.hidden) { e.preventDefault(); hideTip(); tipOff = e.timeStamp; return; }
+    if (!on) return;
     if (figView && !figView.hidden) { e.preventDefault(); closeFig(); return; }
     if (card && !card.hidden) { e.preventDefault(); var id = current; closeCard(); var a = anchors.filter(function (o) { return o.id === id; })[0]; if (a && a.flag) a.flag.focus(); return; }
     if (!docked() && sheet.getAttribute("data-state") === "open") { e.preventDefault(); setDrawer("peek"); if (grab) grab.focus(); }
   });
 
+  /* what takes the focus is never left unseen: the drawer, a note, or the open map legend, that covers all of it folds away (each
+     opens again from its button). Looked at one frame later, when the browser has scrolled the new place into view, and once more
+     when the first cover is gone */
+  var key = d.querySelector(".field-key"), keyBtn = d.getElementById("keyToggle");
+  function uncover(t, again) {
+    if (d.activeElement !== t) return;
+    var r = t.getBoundingClientRect(), over = [[.5, .5], [.1, .2], [.9, .2], [.1, .8], [.9, .8]].map(function (p) {
+      return d.elementFromPoint(r.left + r.width * p[0], r.top + r.height * p[1]);
+    }).filter(Boolean), under = function (el) { return over.length && over.every(function (o) { return el.contains(o); }); };
+    if (card && !card.hidden && under(card)) closeCard();
+    else if (!docked() && sheet.getAttribute("data-state") === "open" && under(sheet)) setDrawer("peek");
+    else if (key && keyBtn && !key.contains(t) && keyBtn.getAttribute("aria-expanded") === "true" && under(key)) keyBtn.click();
+    else return;
+    t.scrollIntoView({ block: "nearest", inline: "nearest" });
+    if (!again) setTimeout(uncover, 350, t, true);
+  }
+  d.addEventListener("focusin", function (e) {
+    var t = e.target;
+    if (on && !sheet.contains(t) && !(card && card.contains(t)) && t.matches(":focus-visible")) requestAnimationFrame(function () { uncover(t); });
+  });
+
   /* ---------- start ---------- */
-  var h = location.hash, wanted = /^#(study|paper|figures|scores|method)$/.test(h);
+  /* a link to the panel of a tab, such as #st-scores, opened in a new tab or window, shows that panel */
+  var h = location.hash.replace("#st-", "#"), wanted = /^#(study|paper|figures|scores|bars|method)$/.test(h);
   btn.removeAttribute("aria-pressed"); sheet.tabIndex = -1;
   setDrawer(wanted && !docked() ? "open" : "peek");
   setOn(true);
-  if (h === "#figures" || h === "#method") selectTab("method"); else if (h === "#scores") selectTab("scores");
+  if (h === "#figures" || h === "#method") selectTab("method"); else if (h === "#scores" || h === "#bars") selectTab(h.slice(1));
+  /* the browser itself has gone to the panel's first line, which lies under the close button on a phone: back to its tab */
+  if (wanted && h !== location.hash) addEventListener("load", function () { setTimeout(selectTab, 60, h.slice(1), true); });
   if (h === "#figures") { var fg = d.getElementById("st-figure"); if (fg) fg.scrollIntoView({ block: "start" }); }
   if (reduce) layer.classList.add("is-still");
 })();
@@ -468,9 +542,14 @@
     b.addEventListener("click", function () { target.dispatchEvent(new KeyboardEvent("keydown", { key: m[0], bubbles: true, cancelable: true })); });
     pad.appendChild(b);
   });
-  var open = function (v) { pad.hidden = !v; btn.setAttribute("aria-expanded", String(v)); };
+  var pageScrolls = matchMedia("(max-width:599.98px) and (max-height:480px)");
+  var open = function (v) {
+    pad.hidden = !v; btn.setAttribute("aria-expanded", String(v));
+    if (v && pageScrolls.matches) pad.scrollIntoView({ block: "nearest" });   /* in a narrow, low window the page scrolls: the buttons come into view */
+    dispatchEvent(new CustomEvent("pocketcity:redraw"));   /* a fresh frame: the place labels make room */
+  };
   btn.addEventListener("click", function () { open(pad.hidden); });
-  pad.addEventListener("keydown", function (e) { if (e.key === "Escape") { open(false); btn.focus(); } });
+  pad.addEventListener("keydown", function (e) { if (e.key === "Escape") { e.stopPropagation(); open(false); btn.focus(); } });   /* closes the pad alone, not an open note too */
   tools.appendChild(btn); tools.appendChild(pad);
   /* a drawing's zoom number runs through every value while the view moves. A screen reader hears only the one it ends on,
      and only once the reader has done something (a model page's own script does the same for its number) */
@@ -487,6 +566,11 @@
     }, 500);
   }).observe(zoom, { childList: true });
 })();
+
+/* the rows of seasons and views scroll sideways on a small screen: the button that takes the focus is shown whole, not only its edge */
+document.addEventListener("focusin", function (e) {
+  if (e.target.closest(".season-scroll,.views") && e.target.matches(":focus-visible")) e.target.scrollIntoView({ block: "nearest", inline: "nearest" });
+});
 
 /* in very low windows the title card scrolls: then the keyboard can reach it too */
 (function () {

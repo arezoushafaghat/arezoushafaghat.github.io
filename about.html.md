@@ -6,7 +6,7 @@ I am a Research Scientist at Kennesaw State University. Trained as an architect 
 
 ## International footprint
 
-Select a country to open it in the timeline.
+Twelve countries, among them Tunisia, Jordan, Egypt and Iraq. Select a place to open it in the timeline.
 
 [Malaysia](https://arezoushafaghat.github.io/about.html#tl-malaysia) [Qatar](https://arezoushafaghat.github.io/about.html#tl-qatar) [Korea](https://arezoushafaghat.github.io/about.html#tl-korea) [Canada](https://arezoushafaghat.github.io/about.html#tl-canada) [Ecuador](https://arezoushafaghat.github.io/about.html#tl-ecuador) [United States](https://arezoushafaghat.github.io/about.html#tl-united-states) [Bahrain](https://arezoushafaghat.github.io/about.html#tl-bahrain) [Vietnam](https://arezoushafaghat.github.io/about.html#tl-vietnam) [Middle East & North Africa](https://arezoushafaghat.github.io/about.html#tl-mena) [Sub-Saharan Africa](https://arezoushafaghat.github.io/about.html#tl-africa)
 
@@ -16,37 +16,37 @@ Position or study  Collaboration or program  Event or award
 
 Select a place for details.
 
-1. **Architectural practice** Design work at an architecture firm
+1. **Architectural practice** Design work at an architecture firm (position or study)
 
    Architectural design work at an architecture firm (2004–2007), before graduate study and teaching in Malaysia.
-2. **Malaysia** Universiti Teknologi Malaysia (UTM): M.Sc. to tenured Senior Lecturer
+2. **Malaysia** Universiti Teknologi Malaysia (UTM): M.Sc. to tenured Senior Lecturer (position or study)
 
    Universiti Teknologi Malaysia (2007–2018): M.Sc. in Urban Design, Ph.D. in Planning, postdoctoral fellow, tenured Senior Lecturer at the Construction Research Centre and Adjunct Associate Professor; Managing Editor of the MIT–UTM Sustainable Cities Program (2015–2016).
-3. **Qatar** Research on Doha and Qatar; Qatar Green Building Council nominee
+3. **Qatar** Research on Doha and Qatar; Qatar Green Building Council nominee (collaboration or program; event or award)
 
    Co-authored research on Doha and Qatar (2015–2022), including the Qatar Sustainability Assessment System (QSAS) neighborhood-development model (2019) and a path-cyclability index for Doha (2017); Green Research nominee, Qatar Sustainability Award, Qatar Green Building Council (2016).
-4. **Korea** Seoul invention medals; Korea Invention Academy
+4. **Korea** Seoul invention medals; Korea Invention Academy (position or study; event or award)
 
    Visiting Professor and international jury, Korea Invention Academy (2016–2017); gold medals at the Seoul International Invention Fair (2015) and the Korea Cyber International Genius Inventor Fair (2016); World Scientist Award (2016).
-5. **Canada** iCAN 2017 gold medal and Best Invention
+5. **Canada** iCAN 2017 gold medal and Best Invention (event or award)
 
    International Gold Medal and Best Invention Award, iCAN 2017, for the Zero Energy Cooling panel (with UTM, UTE, IUST and Qatar University).
-6. **Ecuador** UTE: iCAN 2017 partner; REDU keynote
+6. **Ecuador** UTE: iCAN 2017 partner; REDU keynote (event or award)
 
    Universidad UTE, Quito: partner on the iCAN 2017 Zero Energy Cooling panel; keynote speaker, XIII REDU International Congress (November 2026).
-7. **United States** ABET; CIFAL Atlanta; Kennesaw State; Georgia Tech; MIT
+7. **United States** ABET; CIFAL Atlanta; Kennesaw State; Georgia Tech; MIT (position or study; event or award)
 
    ABET Program Evaluator (since 2017); CIFAL Atlanta, UNITAR (2020–2021); Kennesaw State University (since 2021); MIT MicroMasters (2022–2025); Georgia Tech Executive MBA and Sustain-X fellowship (2024–2026).
-8. **Bahrain** Kingdom University Bahrain, Co-PI
+8. **Bahrain** Kingdom University Bahrain, Co-PI (collaboration or program)
 
    Co-PI, intra-hour solar forecasting for the smart built environment, Kingdom University Bahrain (2018–2020).
-9. **Vietnam** Duy Tan University, Visiting Professor
+9. **Vietnam** Duy Tan University, Visiting Professor (position or study)
 
    Visiting Professor, Institute of Research & Development, Duy Tan University, Da Nang (2019–2020); led virtual research clusters spanning the USA, Qatar and Malaysia.
-10. **Middle East & North Africa** Virtual exchange: Tunisia, Jordan, Egypt, Kurdistan Region of Iraq
+10. **Middle East & North Africa** Virtual exchange: Tunisia, Jordan, Egypt, Kurdistan Region of Iraq (collaboration or program)
 
     Partner and leading facilitator for Kennesaw State, with Dr. Ali Keyvanfar, on two U.S. Department of State virtual-exchange awards (2023–2025): HIVER with the Institute of International Education, and IREX’s Global Solutions Sustainability Challenge, linking Kennesaw State students with peers in Tunisia, Jordan, Egypt and the Kurdistan Region of Iraq.
-11. **Sub-Saharan Africa** Mandela Washington Fellowship reviewer
+11. **Sub-Saharan Africa** Mandela Washington Fellowship reviewer (event or award)
 
     Application reviewer for the 2027 Mandela Washington Fellowship for Young African Leaders; Certificate of Appreciation from IREX and the U.S. Department of State (2026).
 
@@ -58,7 +58,7 @@ My current research focuses on the operations, economics and strategy of AI-era 
 
 I trained as an architect and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
 
-With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a main reference for Persian-speaking architecture students that has run to five printings. My architecture books in Persian have sold more than 20,000 copies.
+With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a book that has run to five printings. My architecture books in Persian have sold more than 20,000 copies.
 
 I am a Research Scientist in the Department of Civil and Environmental Engineering at Kennesaw State University (2026–present) and was a Sustain-X Scale Lab Fellow at Georgia Tech’s Scheller College of Business (2025–2026).
 
@@ -79,12 +79,12 @@ Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) 
 
 ## Education
 
-1. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025
-2. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025
-3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** Universiti Teknologi Malaysia, Construction Research Centre 2013–2014
-4. **Ph.D. in Planning (urban transportation planning)** Universiti Teknologi Malaysia, Construction Research Centre 2009–2013
-5. **M.Sc. in Urban Design** Universiti Teknologi Malaysia, College of Built Environment 2007–2009
-6. **Bachelor of Architecture** Qazvin IAU University, School of Architecture 2000–2004
+1. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025, business and data science
+2. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025, business and data science
+3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** Universiti Teknologi Malaysia, Construction Research Centre 2013–2014, built environment
+4. **Ph.D. in Planning (urban transportation planning)** Universiti Teknologi Malaysia, Construction Research Centre 2009–2013, built environment
+5. **M.Sc. in Urban Design** Universiti Teknologi Malaysia, College of Built Environment 2007–2009, built environment
+6. **Bachelor of Architecture** Qazvin IAU University, School of Architecture 2000–2004, built environment
 
 Degrees and graduate training.  Built environment  Business and data science Each bar runs from the first to the last year of study.
 
@@ -213,7 +213,7 @@ Responsibilities
 - Lead an independent research program on the economics and strategy of AI-era digital infrastructure, from research design and modeling to publications, technical reports and sponsor deliverables
 - Authored five first-author articles in 2026 establishing the data-center research stream
 - Submitted four external proposals in 2026 totaling $2.79M to NSF, Google, GDOT and Digital Promise
-- Lead Guest Editor for two international special collections on data centers as infrastructure
+- Lead Guest Editor for a special collection and a special issue on data centers as infrastructure
 - Direct interdisciplinary teams of faculty, graduate students and external partners
 
 ### Sustain-X Scale Lab Fellow, Scheller College of Business
@@ -364,7 +364,7 @@ Ventures I founded are listed under [Games & platforms](https://arezoushafaghat.
 - Dec 2026 Editor’s Choice Article, Buildings (MDPI), for the fsQCA study of hyperscale data-center project delivery
 - 2026 Winner, SDG Super Educator, Global Sustainability Awards 2026, North America Chapter
 - Nov 2026 Keynote speaker, XIII REDU International Congress, UTE University, Ecuador: “Social impact and social ethics for sustainability in AI data center development”
-- Jul 2026 Lead Guest Editor, Special Collection on “AI-Ready Data Centers as Next-Generation Buildings,” Buildings
+- Jul 2026 Lead Guest Editor, Special Issue on “AI-Ready Data Centers as Next-Generation Buildings,” Buildings
 - Jun 2026 Lead Guest Editor, Special Collection on “Data Centers as Urban Infrastructure in the AI Era,” ASCE Journal of Urban Planning and Development
 - Mar 2025 Selected by Georgia Tech’s CREATE-X accelerator to develop the ABSiX startup
 - Jan 2025 Nominated for the MIT AI Negotiation Competition
@@ -393,10 +393,8 @@ Associate Editor
 Editorial board member
 :   - Desalination and Water Treatment
 
-National Science Foundation reviewer
-:   - Faculty Early Career Development (CAREER), since 2022
-    - Engines, since 2022
-    - Game Changer Academies, Civil Engineering panel, since 2024
+National Science Foundation
+:   - Proposal reviewer, since 2022
 
 Accreditation
 :   - ABET Program Evaluator, EAC and ETAC, since 2017
@@ -426,8 +424,6 @@ U.S. Department of State virtual-exchange awards, 2023–2025. Roles and amounts
 | --- | --- | --- | --- | --- |
 | **HIVER**: Harnessing Innovation through Virtual Exchange for Enhanced Results. Kennesaw State project: HIVER Buddy, a visual-reasoning AI chatbot. | Institute of International Education (IIE), for the U.S. Department of State | Partner; leading facilitator for Kennesaw State | 2023–2025 | $1,750,000 |
 | **Global Solutions Sustainability Challenge.** Kennesaw State project: IREX Buddy, a visual-reasoning AI chatbot. | IREX (International Research & Exchanges Board), for the U.S. Department of State | Partner; leading facilitator for Kennesaw State | 2023–2025 | $950,000 |
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | Combined | | | | $2,700,000 |
 
 ## Professional affiliations

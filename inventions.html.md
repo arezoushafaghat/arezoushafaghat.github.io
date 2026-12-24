@@ -13,7 +13,7 @@ From the Zero Energy Cooling Panel to sustainable concrete, the walkability inde
 
 Each filing was developed by a cross-functional team pairing technical inventors with commercialization and business-management specialists. I put the ideas on one street. Select a number to walk up to it.
 
-An isometric illustration made for this site. It shows the idea behind each filing, not the patented design.
+An isometric illustration made for this site. It shows the idea behind each filing, not the design in the filing.
 
 ### Zero Energy Cooling Panel
 
@@ -23,7 +23,7 @@ How can a wall keep a room cool without using energy?
 2. **System** How single panels join into a whole wall.
 3. **Material** What one panel is made of, shown here in layers.
 
-We developed the ZEC panel and its cooling-wall method, system and material with partners at UTM, UTE, IUST and Qatar University. My research on dynamic façades extends this work to the building envelope.
+We developed the ZEC panel and its cooling-wall method, system and material with partners at Universiti Teknologi Malaysia (UTM), Universidad UTE in Quito, IUST and Qatar University. My research on dynamic façades extends this work to the building envelope.
 
 Cooling-wall method
 :   Malaysia, MY PI2015002690, 2015
@@ -122,7 +122,7 @@ A fluid injector unmanned aerial vehicle
 
 All eight filings in a table
 
-All eight patent filings, 2015–2023. Each was developed by a cross-functional team pairing technical inventors with commercialization and business-management specialists.
+All eight patent filings, 2015–2023, with their filing numbers. A filing is an application for a patent. Each was developed by a cross-functional team pairing technical inventors with commercialization and business-management specialists.
 
 | Invention | Filing | Year |
 | --- | --- | --- |

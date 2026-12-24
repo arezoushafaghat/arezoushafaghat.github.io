@@ -14,11 +14,11 @@ How do performance measurement and management shape investment and operating dec
 
 I argue that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation.
 
-I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 93 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight filed patents and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
+I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 93 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight patent filings and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
 
 Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review. My earlier work covers [comfort and façades in buildings](https://arezoushafaghat.github.io/fields.html#architecture), [walkable streets](https://arezoushafaghat.github.io/fields.html#urban-planning), and [concrete, construction cost and site safety](https://arezoushafaghat.github.io/fields.html#construction).
 
-I serve as Lead Guest Editor for [two international special collections](https://arezoushafaghat.github.io/special-issues.html) shaping this field. In November 2026, I delivered a keynote on the subject at the XIII REDU International Congress. I have served as an NSF panel reviewer, completed the NSF-CMMI Game Changer Academy and been an ABET Program Evaluator since 2017.
+I serve as Lead Guest Editor for [an international special collection and a special issue](https://arezoushafaghat.github.io/special-issues.html) shaping this field. In November 2026, I delivered a keynote on the subject at the XIII REDU International Congress. I have served as an NSF panel reviewer, completed the NSF-CMMI Game Changer Academy and been an ABET Program Evaluator since 2017.
 
 ## Follow one data center from site to household bill
 
@@ -101,7 +101,7 @@ How it runs and what it costs
 
 Can waste heat pay for itself? I use exergy-economic analysis to examine how adaptive business models can put waste heat to use. Work under review examines stochastic total cost of ownership.
 
-**31–39%** of the waste heat’s exergy is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates. It cut operating costs by 15–25% and paid back in 5.8–7.8 years. [Paper 2](https://arezoushafaghat.github.io/research.html#s2)
+**31–39%** of the exergy supplied, the part of the waste heat and of the added electricity that can still do useful work, is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates. It cut operating costs by 15–25% and paid back in 5.8–7.8 years. [Paper 2](https://arezoushafaghat.github.io/research.html#s2)
 
 [Figure 3 in paper 2](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
 
@@ -183,7 +183,7 @@ Two papers under review work this way. One measures how concentrated data-center
 
 How much of the heat a data center throws away could still do useful work?
 
-**31–39%** of the waste heat’s exergy is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates.
+**31–39%** of the exergy supplied by the waste heat and the added electricity is put to use by a three-stage cascade, modeled for a 10 MW data center in three climates.
 
 - [Paper 2: cascaded waste heat](https://arezoushafaghat.github.io/research.html#s2)
 - [Figure 3 in paper 2](https://arezoushafaghat.github.io/research.html#plate-waste-heat)
@@ -249,7 +249,7 @@ Three views of how my work travels: who cites it and where, the papers cited mos
 
 **53** i10-index (35 since 2021)
 
-Google Scholar, December 2026.
+Google Scholar, December 2026. An h-index of 28 means that 28 papers have each been cited at least 28 times; an i10-index of 53 means that 53 papers have each been cited at least 10 times.
 
 Scopus indexes a narrower set of peer-reviewed sources. It lists 67 of my documents, cited 1,800 times by 1,532 documents, with an h-index of 22 and 97 co-authors.
 
@@ -285,7 +285,7 @@ Engineering, materials science, environmental science and energy make up 70% of 
 
 National and international agencies that funded research citing my work
 
-Researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. The agencies on this map funded some of that research.
+As of December 2026, researchers in 49 countries on six continents cite my work, led by China, the United States, India and Australia. The agencies on this map funded some of that research.
 
 - 30+ European Commission funded projects, including Horizon 2020 research on sustainability, smart infrastructure and urban energy systems
 - 14+ U.S. National Science Foundation studies on energy efficiency, building automation and resilience planning
@@ -302,16 +302,16 @@ Researchers in 49 countries on six continents cite my work, led by China, the Un
 
 These ten papers account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
 
-1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367citations](https://arezoushafaghat.github.io/publications.html#pub-71)
-2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285citations](https://arezoushafaghat.github.io/publications.html#pub-72)
-3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255citations](https://arezoushafaghat.github.io/publications.html#pub-78)
-4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158citations](https://arezoushafaghat.github.io/publications.html#pub-70)
-5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132citations](https://arezoushafaghat.github.io/publications.html#pub-36)
-6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98citations](https://arezoushafaghat.github.io/publications.html#pub-5)
-7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83citations](https://arezoushafaghat.github.io/publications.html#pub-60)
-8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81citations](https://arezoushafaghat.github.io/publications.html#pub-64)
-9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80citations](https://arezoushafaghat.github.io/publications.html#pub-74)
-10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77citations](https://arezoushafaghat.github.io/publications.html#pub-47)
+1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367 citations](https://arezoushafaghat.github.io/publications.html#pub-71)
+2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285 citations](https://arezoushafaghat.github.io/publications.html#pub-72)
+3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255 citations](https://arezoushafaghat.github.io/publications.html#pub-78)
+4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158 citations](https://arezoushafaghat.github.io/publications.html#pub-70)
+5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132 citations](https://arezoushafaghat.github.io/publications.html#pub-36)
+6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98 citations](https://arezoushafaghat.github.io/publications.html#pub-5)
+7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83 citations](https://arezoushafaghat.github.io/publications.html#pub-60)
+8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81 citations](https://arezoushafaghat.github.io/publications.html#pub-64)
+9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80 citations](https://arezoushafaghat.github.io/publications.html#pub-74)
+10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77 citations](https://arezoushafaghat.github.io/publications.html#pub-47)
 
 [See every paper ordered by citations](https://arezoushafaghat.github.io/publications.html?order=cited#filters)
 
@@ -341,21 +341,20 @@ One dot is one paper. A paper can count toward more than one goal, so the dots a
 
 ## Funded research
 
-My grant work spans 2011 to 2026. I have worked on 23 funded projects totaling $4,431,050: as principal investigator on 4 ($108,500), co-principal investigator on 16 ($1,472,550), partner on 2 ($2,700,000) and researcher on 1 ($150,000). The two partner projects, the U.S. Department of State awards HIVER and IREX, are the largest; on both I was also the leading facilitator for Kennesaw State. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
+From 2011 to 2025 I worked on 23 funded projects totaling $4,431,050: as principal investigator on 4 ($108,500), co-principal investigator on 16 ($1,472,550), partner on 2 ($2,700,000) and researcher on 1 ($150,000). The two partner projects, the U.S. Department of State awards HIVER and IREX, are the largest; on both I was also the leading facilitator for Kennesaw State. In 2026, I submitted four new external proposals totaling $2.79M to the National Science Foundation, Google, the Georgia Department of Transportation and Digital Promise.
 
-The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are not funded and not counted: the $950,000 NSF Engines proposal, which passed first-round approval, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
+The area of each circle is in proportion to the amount; its line runs for the length of the project. Dashed circles are proposals that are not counted: the $950,000 NSF Engines proposal, which passed first-round approval but was not funded, and a $150,000 proposal under review. Amounts, roles and status as recorded in the CV.
 
-All 25 projects as a table
+All 23 projects and two proposals as a table
 
-Funded research by program cluster. Roles and amounts follow the CV. On the two U.S. Department of State awards I was a partner and leading facilitator for Kennesaw State. UTM is Universiti Teknologi Malaysia; GUP is its Research University Grant and PAS its Potential Academic Staff grant. MOHE is Malaysia’s Ministry of Higher Education and FRGS its Fundamental Research Grant Scheme. MOSTI is Malaysia’s Ministry of Science, Technology and Innovation. LLM is Lembaga Lebuhraya Malaysia, the Malaysian Highway Authority.
+Funded research by program cluster. The table also lists two proposals that are not counted in the totals. Roles and amounts follow the CV. On the two U.S. Department of State awards I was a partner and leading facilitator for Kennesaw State. UTM is Universiti Teknologi Malaysia; GUP is its Research University Grant and PAS its Potential Academic Staff grant. MOHE is Malaysia’s Ministry of Higher Education and FRGS its Fundamental Research Grant Scheme. MOSTI is Malaysia’s Ministry of Science, Technology and Innovation. LLM is Lembaga Lebuhraya Malaysia, the Malaysian Highway Authority.
 
 | Project | Sponsor / role | Years | Amount |
 | --- | --- | --- | --- |
 | A. Large-Scale Sponsored Programs & Partnerships | | | |
-| --- | --- | --- | --- |
 | HIVER: Harnessing Innovation through Virtual Exchange for Enhanced Results. Kennesaw State project: HIVER Buddy, a visual-reasoning AI chatbot. | Institute of International Education (IIE), for the U.S. Department of State / Partner and leading facilitator for Kennesaw State | 2023-2025 | $1,750,000 |
 | Global Solutions Sustainability Challenge. Kennesaw State project: IREX Buddy, a visual-reasoning AI chatbot. | IREX (International Research & Exchanges Board), for the U.S. Department of State / Partner and leading facilitator for Kennesaw State | 2023-2025 | $950,000 |
-| NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI (1st round approval) | 2022-2025 | $950,000 |
+| NSF ENGINE: Sustainable Building Incubator Lab: Skill, Product, Material, and Method | National Science Foundation / PI on the proposal (1st round approval; not funded) | 2022-2025 | $950,000 |
 | Sustainable Dam Value Index | Luna Prestij Sdn. Bhd. / Co-PI, in partnership | 2013-2016 | $800,000 |
 | Subtotal (excludes the $950,000 first-round approval) | | | $3,500,000 |
 | B. AI & Data-Driven Decision Support | | | |
@@ -375,7 +374,7 @@ Funded research by program cluster. Roles and amounts follow the CV. On the two 
 | Sustainable Energy Efficient: Energy Intensity of Users Satisfaction from Energy Behavior in Building Design | UTM PAS / Co-PI | 2014-2015 | $8,000 |
 | Subtotal | | | $124,500 |
 | D. Sustainability Assessment & Standards | | | |
-| Malaysian Green Highway Index | MOHE and LLM Malaysia / Researcher | 2011-2015 | $150,000 |
+| Malaysian Green Highway Index | MOHE and Malaysian Highway Authority (LLM), Malaysia / Researcher | 2011-2015 | $150,000 |
 | Sustainable Flood Resistant Housing Development in Malaysia: Towards Development of Building Assessment Tool | MOHE Malaysia FRGS / Co-PI | 2016-2017 | $19,500 |
 | Innovative Design and Technology for Sustainable Post-Disaster Settlement | MOHE Malaysia FRGS / Co-PI | 2016-2017 | $18,925 |
 | Assessment Model for Technological Labeling of Sustainable Affordable Housing | MOHE Malaysia / Co-PI | 2016-2017 | $12,500 |
@@ -387,47 +386,13 @@ Funded research by program cluster. Roles and amounts follow the CV. On the two 
 | Development of Cooling Storage Wall with Application of Nanophase Change Material (PCM) Suitable for Housing Development in Malaysia | UTM GUP Tier 1 / Co-PI | 2014-2016 | $12,500 |
 | Short Term Performance of Waterproof Concrete Admixture Using Crystalline Nanomaterial | UTM GUP Tier 1 / Co-PI | 2016-2017 | $12,500 |
 | Subtotal | | | $109,850 |
-|  |  |  |  |
-| --- | --- | --- | --- |
 | Total | | | $4,431,050 |
 
 ## Research themes
 
 Each symbol is one paper, placed in the year it appeared and colored by theme. The work runs from materials, behavior and sustainability studies to AI-era data centers; the list below the chart opens each theme’s papers.
 
-1
-
-2
-
-5
-
-6
-
-10
-
-16
-
-12
-
-6
-
-8
-
-4
-
-3
-
-3
-
-8
-
-2
-
-1
-
-1
-
-5
+2008: 1 paper. 2009: no papers. 2010: no papers. 2011: 2 papers. 2012: 5 papers. 2013: 6 papers. 2014: 10 papers. 2015: 16 papers. 2016: 12 papers. 2017: 6 papers. 2018: 8 papers. 2019: 4 papers. 2020: 3 papers. 2021: 3 papers. 2022: 8 papers. 2023: 2 papers. 2024: 1 paper. 2025: 1 paper. 2026: 5 papers.
 
 My 93 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbers count the papers of each year; select a symbol to see its paper. [See the full list](https://arezoushafaghat.github.io/publications.html).
 
@@ -473,39 +438,55 @@ Selected figures from my open-access papers in *Buildings* and *Sustainability*,
 
 [![Whole-life cost, whole-life carbon and circularity of the designs, colored by circularity strategy.](https://arezoushafaghat.github.io/images/projects/dc-whole-life-fig-sm.webp)](https://arezoushafaghat.github.io/images/projects/dc-whole-life-fig-sm.webp)
 
-Whole-life cost, whole-life carbon and circularity of the designs, colored by circularity strategy. Figure 2 in Shafaghat, Hu and Keyvanfar, “Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty,” *Buildings* 16, 2961 (2026). [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Whole-life cost, whole-life carbon and circularity of the designs, colored by circularity strategy. On-site renewables with a full circular-economy strategy stayed the robust choice in 94% of weightings, across 192 designs. Figure 2 in Shafaghat, Hu and Keyvanfar, “Whole-Life Carbon–Cost–Circularity Optimization for AI-Era Data Centers: A Robust Multi-Objective Framework under Carbon Pricing Uncertainty,” *Buildings* 16, 2961 (2026). [doi:10.3390/buildings16152961](https://doi.org/10.3390/buildings16152961). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Paper [4] · Design & siting](https://arezoushafaghat.github.io/research.html#s4)[![Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage.](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)
+[Paper [4] · Design & siting](https://arezoushafaghat.github.io/research.html#s4)
 
-Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage. Figure 3 in Shafaghat, Hu and Keyvanfar, “Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework,” *Sustainability* 18, 7362 (2026). [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[![Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage.](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)](https://arezoushafaghat.github.io/images/projects/dc-waste-heat-fig-sm.webp)
 
-[Paper [2] · Operation](https://arezoushafaghat.github.io/research.html#s2)[![Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI).](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
+Exergy flow through the three-stage cascade: organic Rankine cycle, heat pump and thermochemical storage. The figure shows the site in Ashburn, Virginia. Across the three climates, the cascade puts 31–39% of the exergy supplied by the waste heat and the added electricity to use. Figure 3 in Shafaghat, Hu and Keyvanfar, “Cascaded Waste-Heat Valorization in Data Centers Through an Exergy-Economic Framework,” *Sustainability* 18, 7362 (2026). [doi:10.3390/su18147362](https://doi.org/10.3390/su18147362). Resized for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Design-phase decision-timing map for the 19 dimensions of the construction-phase demand-response readiness index (FDRI). Figure 4 in Shafaghat, Hu and Keyvanfar, “Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index,” *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[Paper [2] · Operation](https://arezoushafaghat.github.io/research.html#s2)
 
-[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)[![The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes.](https://arezoushafaghat.github.io/images/plates/ncpm.webp)](https://arezoushafaghat.github.io/images/plates/ncpm.webp)
+[![Design-phase decision-timing map for the 19 dimensions of the Flex-by-Design Readiness Index (FDRI) for demand response.](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)](https://arezoushafaghat.github.io/images/plates/fdri-timing.webp)
 
-The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes. Figure 1 in Shafaghat, Klimenko, Hu and Keyvanfar, “The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing,” *Buildings* 16, 2813 (2026). [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Design-phase decision-timing map for the 19 dimensions of the Flex-by-Design Readiness Index (FDRI) for demand response. Before construction starts, 18 of the 19 dimensions are already locked in. Figure 4 in Shafaghat, Hu and Keyvanfar, “Designing Data Centers for Demand Response Through a Construction-Phase Readiness Index,” *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Paper [5] · Markets & distribution](https://arezoushafaghat.github.io/research.html#s5)[![Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency.](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)
+[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)
 
-Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency. Figure 5 in Shafaghat, Hu and Keyvanfar, “A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery,” *Buildings* 16, 2284 (2026), Editor’s Choice Article. [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[![The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes.](https://arezoushafaghat.github.io/images/plates/ncpm.webp)](https://arezoushafaghat.github.io/images/plates/ncpm.webp)
 
-[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)[![Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery.](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)
+The AI Infrastructure Net Cost Pass-Through Model (AI-NCPM): a four-layer cascade from data-center cost generation to household outcomes. Four channels pass data-center costs through to household prices for health care, transport, education and banking. The parameters are not yet calibrated with data. Figure 1 in Shafaghat, Klimenko, Hu and Keyvanfar, “The Hidden Net Cost of Data Center Construction and Operation for Household Service Pricing,” *Buildings* 16, 2813 (2026). [doi:10.3390/buildings16142813](https://doi.org/10.3390/buildings16142813). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery. Figure 6 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2284 (2026). [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[Paper [5] · Markets & distribution](https://arezoushafaghat.github.io/research.html#s5)
 
-[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)[![Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators.](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)
+[![Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency.](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-map.webp)
 
-Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators. Figure 5 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Configurational sufficiency map: the six attainable truth-table configurations plotted by coverage and consistency. The configuration with all four conditions present (n = 9) has the highest coverage, at a consistency of 1.00. Figure 5 in Shafaghat, Hu and Keyvanfar, “A Fuzzy-Set Qualitative Comparative Analysis (fsQCA) of Dynamic Capabilities and Microfoundations for Hyperscale Data Center Project Delivery,” *Buildings* 16, 2284 (2026), Editor’s Choice Article. [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)[![Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM).](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)
+[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)
 
-Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM). Figure 2 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., “Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon,” *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[![Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery.](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)](https://arezoushafaghat.github.io/images/plates/fsqca-flow.webp)
 
-[Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)[![FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon.](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)
+Flow from microfoundations to dynamic capabilities to outcomes in hyperscale project delivery. Among 18 general contractors, process microfoundations and seizing capability were necessary for both strong project delivery and competitive advantage. Figure 6 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2284 (2026). [doi:10.3390/buildings16112284](https://doi.org/10.3390/buildings16112284). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon. Figure 14 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[Paper [1] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s1)
+
+[![Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators.](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)](https://arezoushafaghat.github.io/images/plates/fdri-npv.webp)
+
+Risk-adjusted net present value across FDRI scenarios: probability density, cumulative distribution and risk indicators. In the model of a 100 MW plant, the mean net present value is $4.28M in the baseline scenario, $24.20M in the partial scenario and $79.15M in the full scenario. Figure 5 in Shafaghat, Hu and Keyvanfar, *Buildings* 16, 2884 (2026). [doi:10.3390/buildings16142884](https://doi.org/10.3390/buildings16142884). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Paper [3] · Construction & delivery](https://arezoushafaghat.github.io/research.html#s3)
+
+[![Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM).](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)](https://arezoushafaghat.github.io/images/plates/nanosilicon.webp)
+
+Nano-silicon particles seen through a field-emission scanning electron microscope (FESEM). Figure 2 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., “Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon,” *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)
+
+[![FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon.](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)](https://arezoushafaghat.github.io/images/plates/mortar-7day.webp)
+
+FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano silicon. Figure 14 in Muhammad, Abd Majid, Keyvanfar, Shafaghat et al., *Buildings* 15, 2227 (2025). [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227). Cropped for this page and reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 [Materials & processes](https://arezoushafaghat.github.io/publications.html#theme-F)
 
@@ -517,4 +498,4 @@ FESEM images of mortar after seven days: (a) plain mortar, (b) mortar with nano 
 
 For research collaborations, editorial inquiries or speaking invitations, email me at [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com). You can also reach me at [ashafaghat3@gatech.edu](mailto:ashafaghat3@gatech.edu) or [ashafagh@kennesaw.edu](mailto:ashafagh@kennesaw.edu).
 
-[Download CVPDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
+[Download CV PDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)

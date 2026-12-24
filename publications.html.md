@@ -6,7 +6,7 @@ The bibliography lists the 93 journal articles and conference papers in my CV, p
 
 ## How the papers connect
 
-Select a research field, a theme, a scale or a band, and the list of papers below shows only those. Each band joins a research theme, on the left, to the scale my papers study, on the right: the wider the band, the more papers it holds. Its color deepens from material to infrastructure, and gray marks methods and other studies.
+Select a research field, a theme, a scale or a band, and the list of papers below shows only those. Each band joins a research theme, on the left, to the scale my papers study, on the right: the wider the band, the more papers it holds. Its color deepens from material to infrastructure, and gray marks methods and other studies. The same numbers are in the tables under the diagram.
 
 Show these numbers as tables
 
@@ -42,8 +42,6 @@ Visual publication index
 - Innovation & transfer
 - Materials & processes
 - Conference papers
-
-Each symbol links to its paper’s entry in the publication list. In the field, the arrow keys move between symbols.
 
 **17** Digital & data centers
 
@@ -99,7 +97,7 @@ Showing 95 of 95 publications
 9. 2019 Arezou Shafaghat, Kiu Sue Jing, Ali Keyvanfar, Amir Jamshidnezhad, Hasanuddin Lamit, Majid Khorami, 2019, An Urban River Park Restoration Assessment Model using Analytical Network Process (ANP), Journal of Environmental Treatment Techniques, 7(1), 107–117. First author Q4 Cited by 10 [Project · Bishan–Ang Mo Kio Park](https://arezoushafaghat.github.io/projects.html#site-bishan-park)
 10. 2018 A. Keyvanfar, M. Khorami, Nelson Eduardo Avilés Díaz, A. Shafaghat, et al., 2018, Development of Loop Destructive Network Analysis, IIOAB Journal, 9(3), 14–17. Co-author Q3 Cited by 1
 11. 2018 Ali Keyvanfar, Arezou Shafaghat, Sapura Mohamad, Mu'azu Mohammed Abdullahi, Hamidah Ahmad, Nurul Hidayah Mohd Derus, Majid Khorami, 2018, A Sustainable Historic Waterfront Revitalization Decision Support Tool for Attracting Tourists, Sustainability, 10(2), 215. [doi:10.3390/su10020215](https://doi.org/10.3390/su10020215) Published by MDPI. Second author Q2 Cited by 63 [Project · Tanjung Emas, Muar](https://arezoushafaghat.github.io/projects.html#site-muar)
-12. 2018 Ali Keyvanfar, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method, Scientific Journal of Silesian University of Technology. Series Transport, 100, 45–68. ISSN: 0209-3324. [doi:10.20858/sjsutst.2018.100.5](https://doi.org/10.20858/sjsutst.2018.100.5) Published by Silesian University of Technology. Corresponding author Q1 Cited by 6 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/projects.html#site-taman-universiti)
+12. 2018 Ali Keyvanfar, Arezou Shafaghat, Hasanuddin Lamit, 2018, A Decision Support Tool for a Walkable Integrated Neighbourhood Design using a Multicriteria Decision-Making Method, Scientific Journal of Silesian University of Technology. Series Transport, 100, 45–68. [doi:10.20858/sjsutst.2018.100.5](https://doi.org/10.20858/sjsutst.2018.100.5) Published by Silesian University of Technology. Corresponding author Q1 Cited by 6 [Project · Taman Universiti, Skudai](https://arezoushafaghat.github.io/projects.html#site-taman-universiti)
 13. 2017 Elahe Anjomshoaa, Hasanuddin Bin Lamit, Arezou Shafaghat, Tareef Hayat Khan, Sharifah Salwa Bt Syed Mahdzar, 2017, Accessibility Measurement Techniques in Urban Studies: a Comprehensive Review, Journal of Biodiversity and Environmental Sciences (JBES), 10(6), 92–106. Co-author Q4 Cited by 17
 14. 2014 Ali Keyvanfar, Muhd Zaimi Abd Majid, Arezou Shafaghat, Hasanuddin Lamit, Amirreza Talaiekhozan, Mohd Warid Hussin, Chew Tin Lee, Rosli Bin Mohamad Zin, Mohamad Ali Fulazzaky, 2014, Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete, Desalination and Water Treatment, 52(19–21), 3594–3599. [doi:10.1080/19443994.2013.854107](https://doi.org/10.1080/19443994.2013.854107) Published by Taylor & Francis. Co-author Q2 Cited by 21
 15. 2013 H. Lamit, A. Shafaghat, M. Z. Abd. Majid, A. Keyvanfar, Mohd Hamdan Bin Ahmad, and T. A. Malik, 2013, Grounded Group Decision Making (GGDM) Model, Advanced Science Letters, 19(10), 3077–3080. [doi:10.1166/asl.2013.5065](https://doi.org/10.1166/asl.2013.5065) Published by American Scientific Publishers. Corresponding author Q3 Cited by 32
@@ -150,7 +148,7 @@ Showing 95 of 95 publications
 ## Applied Materials and Process Innovation (R&D Portfolio)
 
 1. 2025 Muhammad, N.Z., Abd Majid, M.Z., Keyvanfar, A., Shafaghat, A., McCaffer, R., et al., 2025, Experimental Investigation into Waterproofing Performance of Cement Mortar Incorporating Nano Silicon, Buildings, 15(13), 2227. [doi:10.3390/buildings15132227](https://doi.org/10.3390/buildings15132227) Published by MDPI. Co-author Cited by 4
-2. 2020 Muhammad, N. Z., Keyvanfar, A., Shafaghat, A., Majid, M. Z. A., Mirza, J., McCaffer, R., & Aliyu, M. M. (2020, October). Optimization of nano silicon for integral mixing in cement mortar: A response surface methodology approach. In AIP Conference Proceedings (Vol. 2284, No. 1, p. 020009). AIP Publishing LLC. [doi:10.1063/5.0029003](https://doi.org/10.1063/5.0029003) Published by AIP Publishing. Co-author Cited by 4
+2. 2020 Muhammad, N. Z., Keyvanfar, A., Shafaghat, A., Majid, M. Z. A., Mirza, J., McCaffer, R., & Aliyu, M. M. (2020, October). Optimization of nano silicon for integral mixing in cement mortar: A response surface methodology approach. AIP Conference Proceedings, 2284(1), 020009. [doi:10.1063/5.0029003](https://doi.org/10.1063/5.0029003) Published by AIP Publishing. Co-author Cited by 4
 3. 2017 Nor Hasanah Abdul Shukor Lim, Nur Farhayu Ariffin, Abdul Rahman Mohd. Sam, Arezou Shafaghat, Ali Keyvanfar, 2017, Effect of Recycled Homogeneous Ceramic Waste Aggregates on Water Absorption of Mortar, Journal of Environmental Treatment Techniques, 5(1), 34–37. Co-author Q4 Cited by 2
 4. 2016 MM Taheri, MR Shirdar, A Keyvanfar, A Shafaghat, 2016, Evaluating Hydrothermal Synthesis of Fluorapatite Nanorods: pH and Temperature, Journal of Experimental Nanoscience, 12(1), 83–93. [doi:10.1080/17458080.2016.1263400](https://doi.org/10.1080/17458080.2016.1263400) Published by Taylor & Francis. Co-author Q3 Cited by 12
 5. 2016 Nasiru Zakari Muhammad, Arezou Shafaghat, Ali Keyvanfar, Muhd Zaimi Abd. Majid, Sib Krishna Ghoshal, Seyed Esmaeil Mohammadyan Yasouj, Abideen Ganiyu, Mostafa Samadi Kouchaksaraei, Hesam Kamyab, Mohammad Mahdi Taheri, Mostafa Rezazadeh Shirdar, Ronald McCaffer, 2016, Tests and Methods of Evaluating the Self-Healing Efficiency of Concrete: A Review, Construction and Building Materials, 112, 1123–1132. [doi:10.1016/j.conbuildmat.2016.03.017](https://doi.org/10.1016/j.conbuildmat.2016.03.017) Published by Elsevier. Second author Q1 Most downloaded, 2016 Cited by 367
@@ -203,6 +201,6 @@ These two items appear on my Google Scholar profile. They are not counted with t
 1. 2025 How Can MBAs Shape the Future of Sustainable Architecture? Short monograph, Ray C. Anderson Center for Sustainable Business, Scheller College of Business, Georgia Institute of Technology, January 17, 2025. Written after a tour of the Kendeda Building for Innovative Sustainable Design. [scheller.gatech.edu](https://www.scheller.gatech.edu/news/ray-c-anderson-center-for-sustainable-business/how-can-mbas-shape-the-future-of-sustainable-architecture.html) [Featured · Construction business administration](https://arezoushafaghat.github.io/projects.html#site-mba-monograph)
 2. 2005 Principles and Fundamentals of Perspective (اصول و مبانی پرسپکتیو). Persian translation of John Montague’s *Basic Perspective Drawing*, with Kourosh Mahmoudi. Shahrab; third edition 2005–06, fifth printing 2018; 252 pages; ISBN 978-964-314-218-6. Also published as *Principles and Fundamentals of Perspective and Rendering in Architecture*.
 
-Publisher logos are trademarks of their owners and show where each paper was published.
+Publisher logos are trademarks of their owners and show where each paper was published. Q1 to Q4 mark the journal’s quartile in its field (Q1 is the top quarter); quartiles change from year to year and between databases.
 
 For current citation data, see [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-6439-936X)

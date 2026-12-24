@@ -1,6 +1,6 @@
 # Souq Waqif and Msheireb, Doha: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 Interactive 3D model of Souq Waqif and Msheireb in Doha, two of four districts in Dr. Arezou Shafaghat’s study of architecture and identity in Qatar.
 
@@ -46,19 +46,27 @@ Four 20th-century houses, Bin Jelmood House, Company House, Mohammed Bin Jassim 
 
 Building outlines, mapped heights, streets, tram tracks and trees come from OpenStreetMap. Illustrative: the heights of unmapped souq buildings (two or three stories), façade details and colors (read from photographs), the Souq Waqif Mosque's elevations and minaret, where the wind tower stands on its building, the heritage houses' and courtyard buildings' elevations, parapets and heights read from photos, people, vehicles and their trips, cafe tables, crowd sizes, the flags and bunting on National Day and the dusk light of the iftar scene. [OpenStreetMap](https://www.openstreetmap.org/copyright)
 
+### Weather
+
+Cool season: In winter, November to February, temperatures are between 15 °C and 20 °C; January is usually the coolest month. [Visit Qatar, Climate](https://visitqatar.com/intl-en/about-qatar/climate)
+Winter shower: Rainfall is limited and typically falls in the winter months. [Visit Qatar, Climate](https://visitqatar.com/intl-en/about-qatar/climate)
+Hot season: Summer runs from June to September, with occasional humidity, especially near the coast. [Visit Qatar, Climate](https://visitqatar.com/intl-en/about-qatar/climate)
+National Day: As National Day nears, historic sites such as Souq Waqif are adorned with Qatari flags. [The Peninsula, 13 Dec 2020](https://thepeninsulaqatar.com/article/13/12/2020/Celebration-mode-in-Qatar-as-National-Day-nears)
+Ramadan iftar: In Ramadan the iftar cannon is fired in Souq Waqif's central courtyard as the sunset prayer approaches, watched by crowds. [The National, 24 Mar 2023](https://www.thenationalnews.com/gulf-news/2023/03/24/ramadan-2023-watching-the-iftar-cannon-at-a-traditional-market-in-qatar)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-17 OpenStreetMap extract. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
 **Emerging Factors Shaping Identity of Indigenous Urbanism Concurrently Adopting Modernity in Qatar: The Application of Diffusion Theory**
 M. Salim Ferwati, Rana Salman Wadi, Omar Ferwati, Ali Keyvanfar, Arezou Shafaghat
-ACE: Architecture, City and Environment 14(42) (2020) 8362 · Corresponding author · 8 citations · open access
+ACE: Architecture, City and Environment 14(42) (2020) 8362 · Corresponding author · 8 citations (Google Scholar, December 2026) · open access
 
 Result: **94%**, of respondents ranked Souq Waqif first of the four Doha districts for representing local identity; 89% ranked Msheireb second.
 

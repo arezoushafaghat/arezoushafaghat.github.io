@@ -1,6 +1,6 @@
 # Bishan–Ang Mo Kio Park, Singapore: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-22.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/bishan-park.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
 
 3D model of Bishan–Ang Mo Kio Park, Singapore, where the Urban River Park Restoration model was tested. From the research of Dr. Arezou Shafaghat.
 
@@ -32,13 +32,18 @@ Under the ABC Waters Programme a 2.7 km straight concrete drainage channel was r
 
 River, paths, mapped trees and block footprints come from OpenStreetMap. Story counts of the housing blocks, colors, the trees filling the lawns, people and the weather scenes are illustrative. [OpenStreetMap](https://www.openstreetmap.org/#map=17/1.3628/103.8440)
 
+### Weather
+
+Northeast monsoon: December is Singapore's wettest month, averaging 331.9 mm of rain. [Wikipedia, Climate of Singapore (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Singapore)
+Southwest monsoon: From June to September, early-morning Sumatra squalls are common. [Wikipedia, Climate of Singapore (1991–2020)](https://en.wikipedia.org/wiki/Climate_of_Singapore)
+
 ### Map data
 
 Footprints, heights where mapped, streets, trees and shop names come from the 2026-12-16 OpenStreetMap extract. The 320 m square is turned -5° to follow the streets. Unmapped heights, façades, colors, street furniture, trips and weather are illustrative. [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ODbL
 
 ### Rendering
 
-Pocket City by April Zhu. Colorfigures builds on Tolga Cohce’s iso-figure.
+[Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 
 ## The paper
 
@@ -110,6 +115,8 @@ Each bar is one of the 30 sub-criteria. Its full length is the weight from the e
 | Bridges C4.5 | 0.0236 | 0.604 | 0.0143 |
 | Boardwalks C4.6 | 0.0236 | 0.809 | 0.0191 |
 | Picnic areas and overlooks C4.7 | 0.0252 | 0.846 | 0.0213 |
+
+Main criteria: Stream buffer, 0.110 of 0.145; River slope stabilization techniques, 0.207 of 0.279; River park environmental design, 0.135 of 0.173; River park landscape architectural design, 0.130 of 0.173.
 
 _Weights from Table 2 and final ratings from Table 3 of the paper. The number after each bar is the rating, from 0 to 1. The full weights add up to about 0.77; the paper’s grade scale ends at 0.750._
 
