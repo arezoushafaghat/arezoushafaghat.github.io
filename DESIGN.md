@@ -86,4 +86,12 @@ Building architecture and Construction management hold five and six projects, ea
 - Each record appears once on a page, in the section of its kind, with a “Part of” link to its contribution when it has one; papers sit under their contribution’s heading instead. Its small label names what it is (Honor, Licensing, Training), not the section it sits in.
 - The evidence map counts the marks in each cell. Highlight tints its row and says how many records it marked; on narrow screens a contribution lists only the kinds of record it has.
 - On a field page the bar under the header reads “Reading my record through …”, with the other two fields and All fields: nothing on the page is filtered.
-- The scope under the field’s name is a line of text, not a row of buttons; chips would look like filters.
+- The scope is a line of text at the top of the Statement, not a row of buttons; chips would look like filters.
+
+## Field pages, Visual view (v86)
+
+- A field page opens on pictures and interaction: five contribution cards, then one timeline of every record. The full record is one click away under List and is never cut.
+- Each card repeats the lens in small: an isometric illustration of her own project in the ring, or an icon where no illustration fits; never a dark platform screenshot.
+- On the timeline the row is the contribution, the column the year and the icon the kind of record; a mark carries its count. Kind buttons dim, never hide.
+- One panel under the timeline shows what was selected: a card's summary, role and records, or a mark's records, with a link to each record in the List.
+- The lens opening stays the page's only motion; the Visual view adds only color changes on hover and selection.

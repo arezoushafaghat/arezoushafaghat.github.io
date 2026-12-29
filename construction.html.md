@@ -2,23 +2,20 @@
 
 # Construction
 
-- Project delivery and change
-- Cost, risk and quality
-- Durable, lower-carbon concrete
-- Drone-based progress monitoring
-- Roads, dams and data-center infrastructure
-- Construction education and safety
-
 Why do projects change once work has started?
 
+With colleagues I examined why scope and cost move once work starts: the [causes of variation orders](https://arezoushafaghat.github.io/publications.html#pub-8) and [cost escalation](https://arezoushafaghat.github.io/publications.html#pub-7) in Nigerian building and civil engineering projects.
+
+## Statement
+
 With colleagues I examined why scope and cost move once work starts: the [causes of variation orders](https://arezoushafaghat.github.io/publications.html#pub-8) and [cost escalation](https://arezoushafaghat.github.io/publications.html#pub-7) in Nigerian building and civil engineering projects. My first-author data-center research argues that the economic and distributional consequences of hyperscale computing are [determined at design and construction](https://arezoushafaghat.github.io/research.html#statement), not at operation, and develops a [construction-phase readiness index](https://arezoushafaghat.github.io/publications.html#pub-2).
+
+**In this field:** Project delivery and change · Cost, risk and quality · Durable, lower-carbon concrete · Drone-based progress monitoring · Roads, dams and data-center infrastructure · Construction education and safety
 
 - Ph.D., postdoctoral fellowship and tenured Senior Lecturer post, Construction Research Centre, Universiti Teknologi Malaysia, 2009–2017
 - ABET Program Evaluator, 2017–present
 - Part-Time, then Limited-Term Assistant Professor, Kennesaw State University, 2021–2024
 - Research Scientist, Department of Civil and Environmental Engineering, Kennesaw State University, 2026–present
-
-## Statement
 
 I study how construction projects are delivered, why their scope and cost change, and how to monitor, manage and teach that work. For my Ph.D. in Planning, hosted by the Construction Research Centre at Universiti Teknologi Malaysia, I developed and validated decision models under uncertainty through survey design, statistical estimation and scenario analysis. During a postdoctoral fellowship in Smart Infrastructure Management (2013–2014) and a tenured Senior Lecturer post there (2014–2017), I worked on concrete, roads, dams and site technology: I was Co-PI on concrete grants, co-authored reviews of self-healing and waterproof concrete, and made six Malaysian patent filings (2015–2016), among them SUSCRETE and Dronography. At Kennesaw State I taught CM 3400 Risk & Quality Management with built-in Lean Six Sigma projects, and with Dr. Ali Keyvanfar I built simulations and games for construction education. Since 2017 I have evaluated construction and civil engineering programs as an ABET Program Evaluator. My first-author research on AI-era data centers, begun in 2025, includes an fsQCA study of hyperscale project delivery and a construction-phase readiness index.
 

@@ -136,7 +136,7 @@ def page_md(rel):
         el.decompose()
     for el in main.find_all(['script', 'style', 'svg', 'noscript', 'template', 'button', 'select', 'input', 'textarea', 'form', 'dialog', 'canvas', 'nav']):
         el.decompose()
-    for el in main.select('[hidden], [aria-hidden="true"], .visually-hidden-decoration'):
+    for el in main.select('[hidden], [aria-hidden="true"], [data-ai-skip], .visually-hidden-decoration'):
         el.decompose()
     for img in main.find_all('img'):
         if not (img.get('alt') or '').strip(): img.decompose()

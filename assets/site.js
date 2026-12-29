@@ -3603,3 +3603,156 @@
   });
   doc.addEventListener("keydown", function (e) { if (e.key === "Escape" && marked) mark(null); });
 })();
+/* v86 Field pages: two ways to read one record. Visual (the default) shows the contributions as cards and every record on
+   one timeline; List shows the full record. Without scripting both show, and every card and mark links to its record in the list. */
+(function () {
+  var doc = document, main = doc.querySelector("main[data-views]");
+  if (!main) return;
+  var vis = doc.getElementById("v-visual"), list = doc.getElementById("v-list");
+  if (!vis || !list) return;
+  function each(l, fn) { Array.prototype.forEach.call(l, fn); }
+  function txt(n) { return n ? n.textContent.replace(/\s+/g, " ").trim() : ""; }
+  function el(tag, cls, text) { var e = doc.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  function plain(e) { return e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey; }
+  var btns = main.querySelectorAll(".lviews [data-view]"), view = "", scroller = vis.querySelector(".ftl__scroll");
+  function fits() { var t = scroller && scroller.closest ? scroller.closest(".ftl") : null; if (t) t.classList.toggle("is-scroll", scroller.scrollWidth > scroller.clientWidth + 2); }
+  function toEnd() { fits(); if (scroller && scroller.scrollWidth > scroller.clientWidth) scroller.scrollLeft = scroller.scrollWidth; }
+  var rsz = 0;
+  window.addEventListener("resize", function () { clearTimeout(rsz); rsz = setTimeout(fits, 150); });
+  function setView(v) {
+    if (v === view) return;
+    view = v;
+    vis.hidden = v !== "visual"; list.hidden = v !== "list";
+    each(btns, function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-view") === v)); });
+    if (v === "visual") requestAnimationFrame(toEnd);
+  }
+  /* Each history entry remembers its view, so Back returns to the view the visitor came from. */
+  function remember() {
+    try { var st = {}, o = history.state, key; if (o && typeof o === "object") for (key in o) if (Object.prototype.hasOwnProperty.call(o, key)) st[key] = o[key];
+      st.view = view; history.replaceState(st, ""); } catch (err) {}
+  }
+  function byId(id) { try { return id ? doc.getElementById(decodeURIComponent(id)) : null; } catch (err) { return null; } }
+  function follow(id) {
+    var t = byId(id);
+    if (!t) return false;
+    if (list.contains(t)) setView("list"); else if (vis.contains(t)) setView("visual"); else return false;
+    requestAnimationFrame(function () { t.scrollIntoView({ block: "start" }); });
+    return true;
+  }
+  each(btns, function (b) {
+    b.addEventListener("click", function () {
+      setView(b.getAttribute("data-view")); remember();
+      var bar = doc.querySelector(".lviewbar");
+      if (bar && bar.getBoundingClientRect().top < 0) bar.scrollIntoView({ block: "start" });
+    });
+  });
+  /* A link into the other view opens that view first: a "Part of" link, a record in the open card, a bar link. */
+  doc.addEventListener("click", function (e) {
+    if (e.defaultPrevented || plain(e)) return;
+    var a = e.target.closest ? e.target.closest("a[href^='#']") : null;
+    if (!a) return;
+    var id = a.getAttribute("href").slice(1), t = byId(id);
+    if (!t || !((list.contains(t) && list.hidden) || (vis.contains(t) && vis.hidden))) return;
+    e.preventDefault();
+    remember();
+    follow(id);
+    try { history.pushState({ view: view }, "", "#" + id); } catch (err) {}
+  });
+  window.addEventListener("popstate", function (e) { if (e.state && (e.state.view === "list" || e.state.view === "visual")) setView(e.state.view); });
+  window.addEventListener("hashchange", function () { var h = location.hash.slice(1); if (h === "list" || h === "visual") setView(h); else follow(h); });
+  var h0 = location.hash.slice(1), st0 = history.state;
+  if (h0 === "list") setView("list"); else if (!(h0 && follow(h0))) setView(st0 && st0.view === "list" ? "list" : "visual");
+  remember();
+
+  var tl = vis.querySelector("[data-tl]"), panel = vis.querySelector("[data-vpanel]");
+  if (!tl || !panel) return;
+  var body = panel.querySelector(".vpanel__body"), kick = panel.querySelector(".vpanel__k"), cap = tl.querySelector(".ftl__cap");
+  var idle = cap ? cap.textContent : "", cards = vis.querySelectorAll(".vcard__a"), rows = tl.querySelectorAll(".ftl__row[data-lane]");
+  var marks = tl.querySelectorAll(".ftl__m"), kinds = vis.querySelectorAll(".ftl__k"), lane = null, kind = "", open = null;
+  function paint() {
+    each(rows, function (r) { r.classList.toggle("is-dim", !!lane && r.getAttribute("data-lane") !== lane); });
+    each(marks, function (m) { m.classList.toggle("is-dim", !!kind && m.getAttribute("data-g") !== kind); });
+    each(cards, function (c) {
+      var on = c.getAttribute("data-key") === lane;
+      c.classList.toggle("is-on", on);
+      if (on) c.setAttribute("aria-current", "true"); else c.removeAttribute("aria-current");
+    });
+    each(kinds, function (b) { b.setAttribute("aria-pressed", String((b.getAttribute("data-g") || "") === kind)); });
+  }
+  function show(title, nodes) {
+    kick.textContent = title;
+    while (body.firstChild) body.removeChild(body.firstChild);
+    nodes.forEach(function (n) { body.appendChild(n); });
+    panel.hidden = false;
+    try { panel.focus({ preventScroll: true }); } catch (err) { panel.focus(); }
+    var r = panel.getBoundingClientRect();
+    if (r.top > innerHeight - 96 || r.bottom < 0) panel.scrollIntoView({ block: "nearest" });
+  }
+  function shut() {
+    panel.hidden = true;
+    if (open) { open.classList.remove("is-open"); open.removeAttribute("aria-expanded"); open = null; }
+  }
+  /* One record, read from its element in the list: a list item, a funding row or a post on the positions timeline. */
+  function record(t) {
+    var out = el("article", "vrec"), h = el("h4"), title = null, tag = null, read = null, meta = "";
+    function q(s) { try { return t.querySelector(s); } catch (err) { return null; } }
+    if (t.classList.contains("ctl__row")) { title = q(".ctl__label h3"); meta = txt(q(".ctl__label .meta")); read = q(".ctl__label .ctl__read"); }
+    else if (t.tagName === "TR") {
+      var tds = t.querySelectorAll("td");
+      title = tds[0] && tds[0].querySelector("a"); tag = tds[0] && tds[0].querySelector(".tag"); read = tds[0] && tds[0].querySelector(".dlist__r");
+      meta = [1, 2, 3].map(function (i) { return tds[i] ? txt(tds[i]) : ""; }).filter(function (x) { return x && x !== "–"; }).join(" · ");
+    } else { title = q(":scope > .dlist__t"); tag = q(":scope > .tag"); meta = txt(q(":scope > .dlist__m")); read = q(":scope > .dlist__r"); }
+    var link = title && (title.tagName === "A" ? title : title.querySelector("a"));
+    if (link) { var a = el("a", null, txt(title)); a.href = link.getAttribute("href"); h.appendChild(a); } else h.textContent = txt(title);
+    out.appendChild(h);
+    if (tag) out.appendChild(el("span", "tag", txt(tag)));
+    if (meta) out.appendChild(el("p", "vrec__m", meta));
+    if (read) out.appendChild(el("p", null, txt(read)));
+    var go = el("a", "vrec__go", "In the list"); go.href = "#" + t.id; out.appendChild(go);
+    return out;
+  }
+  each(cards, function (c) {
+    c.addEventListener("click", function (e) {
+      if (plain(e)) return;
+      e.preventDefault();
+      var k = c.getAttribute("data-key");
+      if (lane === k) { lane = null; paint(); shut(); return; }
+      lane = k; paint();
+      if (open) { open.classList.remove("is-open"); open.removeAttribute("aria-expanded"); open = null; }
+      var src = doc.getElementById("c-" + k), nodes = [];
+      if (src) {
+        var box = el("div", "vcon");
+        box.appendChild(el("h3", null, txt(src.querySelector("h3"))));
+        each(src.querySelectorAll(":scope > div > p"), function (p) { var n = p.cloneNode(true); n.removeAttribute("id"); box.appendChild(n); });
+        var go = el("a", "vrec__go", "Read it in the list"); go.href = "#c-" + k; box.appendChild(go);
+        nodes.push(box);
+        var ev = src.querySelector(".contrib__ev");
+        if (ev) { var cl = ev.cloneNode(true); cl.className = "contrib__ev vcon__ev"; cl.setAttribute("aria-label", "Records behind it"); nodes.push(cl); }
+      }
+      show(txt(c.querySelector(".vcard__t")), nodes);
+    });
+  });
+  each(marks, function (m) {
+    m.setAttribute("aria-controls", "v-panel");
+    m.addEventListener("click", function (e) {
+      if (plain(e)) return;
+      e.preventDefault();
+      if (open === m) { shut(); return; }
+      if (open) { open.classList.remove("is-open"); open.removeAttribute("aria-expanded"); }
+      open = m; m.classList.add("is-open"); m.setAttribute("aria-expanded", "true");
+      var nodes = m.getAttribute("data-ids").split(" ").map(function (id) { return doc.getElementById(id); }).filter(Boolean).map(record);
+      show(m.getAttribute("data-k") || m.getAttribute("data-cap"), nodes);
+    });
+  });
+  each(kinds, function (b) { b.addEventListener("click", function () { kind = b.getAttribute("data-g") || ""; paint(); }); });
+  function say(m) { if (cap) cap.textContent = m ? m.getAttribute("data-cap") : idle; }
+  tl.addEventListener("mouseover", function (e) { var m = e.target.closest ? e.target.closest(".ftl__m") : null; if (m) say(m); });
+  tl.addEventListener("focusin", function (e) { var m = e.target.closest ? e.target.closest(".ftl__m") : null; if (m) say(m); });
+  tl.addEventListener("mouseleave", function () { say(null); });
+  panel.querySelector(".vpanel__x").addEventListener("click", function () { var o = open; shut(); if (o) o.focus(); });
+  doc.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (!panel.hidden) { var o = open; shut(); if (o) o.focus(); }
+    else if (lane || kind) { lane = null; kind = ""; paint(); }
+  });
+})();

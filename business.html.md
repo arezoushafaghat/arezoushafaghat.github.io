@@ -2,22 +2,20 @@
 
 # Business
 
-- Construction business administration: management of technology and strategy
-- Economics of AI-era data centers
-- Innovation commercialization and technology transfer
-- Ventures and venture mentoring
-- Operations, ESG and decision analysis
-
 How does university research reach the market?
 
+In my work, research reaches the market when market assessment, IP strategy and route-to-market are [built into the invention process](https://arezoushafaghat.github.io/inventions.html#patents).
+
+## Statement
+
 In my work, research reaches the market when market assessment, IP strategy and route-to-market are [built into the invention process](https://arezoushafaghat.github.io/inventions.html#patents). Each invention behind my patent filings came from a team pairing inventors with commercialization and business-management specialists. At Universiti Teknologi Malaysia I [licensed technologies to industry partners](https://arezoushafaghat.github.io/inventions.html#teams); at Georgia Tech I [founded ABSiX](https://arezoushafaghat.github.io/platforms.html#ventures), selected by CREATE-X, and [mentor venture teams](https://arezoushafaghat.github.io/about.html#sustain-x).
+
+**In this field:** Construction business administration: management of technology and strategy · Economics of AI-era data centers · Innovation commercialization and technology transfer · Ventures and venture mentoring · Operations, ESG and decision analysis
 
 - Research Scientist, Kennesaw State University, 2026–present
 - Executive MBA (2024–2025) and Sustain-X Scale Lab Fellow (2025–2026), Georgia Tech Scheller College of Business
 - Industry posts in Atlanta, 2023–2025; ventures at Georgia Tech, 2025–2026
 - Technology licensing and product teams, Construction Research Centre, Universiti Teknologi Malaysia, 2014–2017
-
-## Statement
 
 I research the operations, economics and strategy of technology-intensive infrastructure: how performance measurement and management shape investment and operating decisions under uncertainty. Since 2025 I have built a first-author research stream that treats AI-era data centers as operational and infrastructural systems and argues that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation. The stream combines robust multi-objective optimization, stochastic modeling, exergy-economic analysis, fsQCA and game-theoretic formulation, grounded in doctoral training in multi-criteria decision modeling under uncertainty, postdoctoral work in smart infrastructure management and an MIT MicroMasters in Statistics and Data Science. My Georgia Tech Executive MBA in Management of Technology added coursework in strategy, finance and entrepreneurship. I also work where research meets the market: I licensed technologies to industry partners at Universiti Teknologi Malaysia, founded ABSiX, co-founded Pathora Partners as a Sustain-X Fellow and, for Atlanta firms, led investors' ROI analysis and an energy efficiency market expansion. Since 2026 I have carried this work forward as an independent research program at Kennesaw State.
 

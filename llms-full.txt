@@ -1814,23 +1814,20 @@ Data science is a method in all three fields rather than a field of its own. I u
 
 # Architecture
 
-- Dynamic façades and occupant comfort
-- Urban design and street microclimate
-- Walkability and transportation planning
-- Inclusive public space for children
-- Riverscapes and urban heritage
-- Design education
-
 Can a changing façade save energy and keep people comfortable?
 
+Yes. My reviews treat [dynamic façades](https://arezoushafaghat.github.io/publications.html#pub-5) as technologies for both [energy-efficient building design and user comfort](https://arezoushafaghat.github.io/publications.html#pub-83), covering their thermal, optical, ventilation and electricity-generation performance, and in 2015 I filed Malaysian patent applications for the cooling-wall method, system and material of our [Zero Energy Cooling (ZEC) panel](https://arezoushafaghat.github.io/inventions.html#zec).
+
+## Statement
+
 Yes. My reviews treat [dynamic façades](https://arezoushafaghat.github.io/publications.html#pub-5) as technologies for both [energy-efficient building design and user comfort](https://arezoushafaghat.github.io/publications.html#pub-83), covering their thermal, optical, ventilation and electricity-generation performance, and in 2015 I filed Malaysian patent applications for the cooling-wall method, system and material of our [Zero Energy Cooling (ZEC) panel](https://arezoushafaghat.github.io/inventions.html#zec). I assess energy-efficient building design through [occupants' adaptive behavior and satisfaction](https://arezoushafaghat.github.io/publications.html#pub-34).
+
+**In this field:** Dynamic façades and occupant comfort · Urban design and street microclimate · Walkability and transportation planning · Inclusive public space for children · Riverscapes and urban heritage · Design education
 
 - M.Sc. in Urban Design and Ph.D. in Planning, Universiti Teknologi Malaysia, 2007–2013
 - PI and Co-PI on building and urban grants in Malaysia, 2013–2017
 - College of Architecture & Construction Management, Kennesaw State, 2022–2024
 - Led special issues on urban physics and urban infrastructure, 2021–2026
-
-## Statement
 
 I study how buildings, streets and public spaces work for the people in them: comfort and energy indoors, microclimate and walking outdoors, and the inclusion of children in public space. I earned an M.Sc. in Urban Design and a Ph.D. in Planning, focused on urban transportation planning, at Universiti Teknologi Malaysia, where I developed decision models under uncertainty through survey design and statistical estimation. From 2013 to 2017 I was PI or Co-PI on Malaysian grants on office cooling behavior, street microclimate, sidewalk design and drivers' green travel behavior, and in 2015 I filed Malaysian patent applications for our Zero Energy Cooling panel and the Path Walkability Index. At Kennesaw State's College of Architecture & Construction Management (2022–2024) I taught environmental technology, design studios and the urban lab. Across this work I turn design questions into assessment and decision tools, from the Kano-based Adaptive Behavior Satisfaction Index to tools for walkable neighborhoods and children-inclusive plazas, and I assess building design by how occupants adapt and how satisfied they are.
 
@@ -2376,22 +2373,20 @@ Funded projects in architecture
 
 # Business
 
-- Construction business administration: management of technology and strategy
-- Economics of AI-era data centers
-- Innovation commercialization and technology transfer
-- Ventures and venture mentoring
-- Operations, ESG and decision analysis
-
 How does university research reach the market?
 
+In my work, research reaches the market when market assessment, IP strategy and route-to-market are [built into the invention process](https://arezoushafaghat.github.io/inventions.html#patents).
+
+## Statement
+
 In my work, research reaches the market when market assessment, IP strategy and route-to-market are [built into the invention process](https://arezoushafaghat.github.io/inventions.html#patents). Each invention behind my patent filings came from a team pairing inventors with commercialization and business-management specialists. At Universiti Teknologi Malaysia I [licensed technologies to industry partners](https://arezoushafaghat.github.io/inventions.html#teams); at Georgia Tech I [founded ABSiX](https://arezoushafaghat.github.io/platforms.html#ventures), selected by CREATE-X, and [mentor venture teams](https://arezoushafaghat.github.io/about.html#sustain-x).
+
+**In this field:** Construction business administration: management of technology and strategy · Economics of AI-era data centers · Innovation commercialization and technology transfer · Ventures and venture mentoring · Operations, ESG and decision analysis
 
 - Research Scientist, Kennesaw State University, 2026–present
 - Executive MBA (2024–2025) and Sustain-X Scale Lab Fellow (2025–2026), Georgia Tech Scheller College of Business
 - Industry posts in Atlanta, 2023–2025; ventures at Georgia Tech, 2025–2026
 - Technology licensing and product teams, Construction Research Centre, Universiti Teknologi Malaysia, 2014–2017
-
-## Statement
 
 I research the operations, economics and strategy of technology-intensive infrastructure: how performance measurement and management shape investment and operating decisions under uncertainty. Since 2025 I have built a first-author research stream that treats AI-era data centers as operational and infrastructural systems and argues that the economic and distributional consequences of hyperscale computing are determined at design and construction, not at operation. The stream combines robust multi-objective optimization, stochastic modeling, exergy-economic analysis, fsQCA and game-theoretic formulation, grounded in doctoral training in multi-criteria decision modeling under uncertainty, postdoctoral work in smart infrastructure management and an MIT MicroMasters in Statistics and Data Science. My Georgia Tech Executive MBA in Management of Technology added coursework in strategy, finance and entrepreneurship. I also work where research meets the market: I licensed technologies to industry partners at Universiti Teknologi Malaysia, founded ABSiX, co-founded Pathora Partners as a Sustain-X Fellow and, for Atlanta firms, led investors' ROI analysis and an energy efficiency market expansion. Since 2026 I have carried this work forward as an independent research program at Kennesaw State.
 
@@ -2931,23 +2926,20 @@ All eight of my patent filings are listed on [my inventions page](https://arezou
 
 # Construction
 
-- Project delivery and change
-- Cost, risk and quality
-- Durable, lower-carbon concrete
-- Drone-based progress monitoring
-- Roads, dams and data-center infrastructure
-- Construction education and safety
-
 Why do projects change once work has started?
 
+With colleagues I examined why scope and cost move once work starts: the [causes of variation orders](https://arezoushafaghat.github.io/publications.html#pub-8) and [cost escalation](https://arezoushafaghat.github.io/publications.html#pub-7) in Nigerian building and civil engineering projects.
+
+## Statement
+
 With colleagues I examined why scope and cost move once work starts: the [causes of variation orders](https://arezoushafaghat.github.io/publications.html#pub-8) and [cost escalation](https://arezoushafaghat.github.io/publications.html#pub-7) in Nigerian building and civil engineering projects. My first-author data-center research argues that the economic and distributional consequences of hyperscale computing are [determined at design and construction](https://arezoushafaghat.github.io/research.html#statement), not at operation, and develops a [construction-phase readiness index](https://arezoushafaghat.github.io/publications.html#pub-2).
+
+**In this field:** Project delivery and change · Cost, risk and quality · Durable, lower-carbon concrete · Drone-based progress monitoring · Roads, dams and data-center infrastructure · Construction education and safety
 
 - Ph.D., postdoctoral fellowship and tenured Senior Lecturer post, Construction Research Centre, Universiti Teknologi Malaysia, 2009–2017
 - ABET Program Evaluator, 2017–present
 - Part-Time, then Limited-Term Assistant Professor, Kennesaw State University, 2021–2024
 - Research Scientist, Department of Civil and Environmental Engineering, Kennesaw State University, 2026–present
-
-## Statement
 
 I study how construction projects are delivered, why their scope and cost change, and how to monitor, manage and teach that work. For my Ph.D. in Planning, hosted by the Construction Research Centre at Universiti Teknologi Malaysia, I developed and validated decision models under uncertainty through survey design, statistical estimation and scenario analysis. During a postdoctoral fellowship in Smart Infrastructure Management (2013–2014) and a tenured Senior Lecturer post there (2014–2017), I worked on concrete, roads, dams and site technology: I was Co-PI on concrete grants, co-authored reviews of self-healing and waterproof concrete, and made six Malaysian patent filings (2015–2016), among them SUSCRETE and Dronography. At Kennesaw State I taught CM 3400 Risk & Quality Management with built-in Lean Six Sigma projects, and with Dr. Ali Keyvanfar I built simulations and games for construction education. Since 2017 I have evaluated construction and civil engineering programs as an ABET Program Evaluator. My first-author research on AI-era data centers, begun in 2025, includes an fsQCA study of hyperscale project delivery and a construction-phase readiness index.
 

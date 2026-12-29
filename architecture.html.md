@@ -2,23 +2,20 @@
 
 # Architecture
 
-- Dynamic façades and occupant comfort
-- Urban design and street microclimate
-- Walkability and transportation planning
-- Inclusive public space for children
-- Riverscapes and urban heritage
-- Design education
-
 Can a changing façade save energy and keep people comfortable?
 
+Yes. My reviews treat [dynamic façades](https://arezoushafaghat.github.io/publications.html#pub-5) as technologies for both [energy-efficient building design and user comfort](https://arezoushafaghat.github.io/publications.html#pub-83), covering their thermal, optical, ventilation and electricity-generation performance, and in 2015 I filed Malaysian patent applications for the cooling-wall method, system and material of our [Zero Energy Cooling (ZEC) panel](https://arezoushafaghat.github.io/inventions.html#zec).
+
+## Statement
+
 Yes. My reviews treat [dynamic façades](https://arezoushafaghat.github.io/publications.html#pub-5) as technologies for both [energy-efficient building design and user comfort](https://arezoushafaghat.github.io/publications.html#pub-83), covering their thermal, optical, ventilation and electricity-generation performance, and in 2015 I filed Malaysian patent applications for the cooling-wall method, system and material of our [Zero Energy Cooling (ZEC) panel](https://arezoushafaghat.github.io/inventions.html#zec). I assess energy-efficient building design through [occupants' adaptive behavior and satisfaction](https://arezoushafaghat.github.io/publications.html#pub-34).
+
+**In this field:** Dynamic façades and occupant comfort · Urban design and street microclimate · Walkability and transportation planning · Inclusive public space for children · Riverscapes and urban heritage · Design education
 
 - M.Sc. in Urban Design and Ph.D. in Planning, Universiti Teknologi Malaysia, 2007–2013
 - PI and Co-PI on building and urban grants in Malaysia, 2013–2017
 - College of Architecture & Construction Management, Kennesaw State, 2022–2024
 - Led special issues on urban physics and urban infrastructure, 2021–2026
-
-## Statement
 
 I study how buildings, streets and public spaces work for the people in them: comfort and energy indoors, microclimate and walking outdoors, and the inclusion of children in public space. I earned an M.Sc. in Urban Design and a Ph.D. in Planning, focused on urban transportation planning, at Universiti Teknologi Malaysia, where I developed decision models under uncertainty through survey design and statistical estimation. From 2013 to 2017 I was PI or Co-PI on Malaysian grants on office cooling behavior, street microclimate, sidewalk design and drivers' green travel behavior, and in 2015 I filed Malaysian patent applications for our Zero Energy Cooling panel and the Path Walkability Index. At Kennesaw State's College of Architecture & Construction Management (2022–2024) I taught environmental technology, design studios and the urban lab. Across this work I turn design questions into assessment and decision tools, from the Kano-based Adaptive Behavior Satisfaction Index to tools for walkable neighborhoods and children-inclusive plazas, and I assess building design by how occupants adapt and how satisfied they are.
 
