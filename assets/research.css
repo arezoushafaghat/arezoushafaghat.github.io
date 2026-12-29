@@ -834,3 +834,13 @@ a.rtag:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
   #fundtable :is(thead, .group) { break-after: avoid; }
 }
 @media (forced-colors: active) { .xcard--ink img { mix-blend-mode: normal; } }
+
+/* v88: with enlarged text on a phone (from about 1.25x) the funders' names no longer fit around the
+   circles: they ran past the screen edge, and moved anywhere else they would cover each other. Then
+   the map keeps its circles and numbers, and the list under it names every funder; selecting one
+   still lights its circle. The Play button then takes its own line instead of a squeezed corner. */
+@media (max-width: 19.9em) { .cm i { display: none; } .tl-run { min-width: max-content; } }
+/* v88: the large numbers in the findings boxes shrink just enough to fit their box, never below 1.2rem.
+   They kept their size and ran out of the box at 1024px, and with enlarged text on phones. */
+.chap__find p { container-type: inline-size; }
+.chap__find p > b { font-size: max(1.2rem, min(clamp(2.3rem, 3.7vw, 3.2rem), 100cqi / 4.5)); }

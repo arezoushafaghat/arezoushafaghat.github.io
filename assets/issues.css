@@ -391,3 +391,8 @@
   .p-special-issues :is(.icall, .left, .ihead, .issue__txt, .book, .jr, .seat) { break-inside: avoid; }
   .p-special-issues :is(h2, h3, .ihead, .ledge__h) { break-after: avoid; }
 }
+
+/* v88: with text at about 1.9x and up on a phone the month names are wider than their columns, and
+   the last one ran past the screen edge. Then every other month keeps its name and the last keeps
+   only its tick. At normal text size nothing changes. */
+@media (max-width: 12.5em) { .left__months span:nth-child(even), .left__months span:last-child { font-size: 0; } }
