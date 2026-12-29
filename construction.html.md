@@ -169,12 +169,12 @@ Worked as a Visiting Researcher and International Doctoral Fellow at UTM's Const
 
 ## Education and credentials
 
-- [Executive MBA in Management of Technology](https://arezoushafaghat.github.io/about.html#mba) Georgia Institute of Technology (Georgia Tech), Scheller College of Business · 2024–2025
-
-  Took graduate courses in operations and corporate finance in my Georgia Tech Executive MBA in Management of Technology (2024–2025).
 - [MicroMasters in Statistics and Data Science](https://arezoushafaghat.github.io/about.html#micromasters) Massachusetts Institute of Technology (MIT) · 2022–2025
 
   Bring graduate-level training in statistics and machine learning from MIT to quantitative courses and student analyses.
+- [Executive MBA in Management of Technology](https://arezoushafaghat.github.io/about.html#mba) Georgia Institute of Technology (Georgia Tech), Scheller College of Business · 2024–2025
+
+  Took graduate courses in operations and corporate finance in my Georgia Tech Executive MBA in Management of Technology (2024–2025).
 - [Post-Doctoral Fellowship Certificate Program on Smart Infrastructure Management](https://arezoushafaghat.github.io/about.html#postdoc) Construction Research Centre, Universiti Teknologi Malaysia (UTM) · 2013–2014
 
   Applied data analytics, simulation and digital systems to asset-performance problems in my Smart Infrastructure Management postdoctoral fellowship at UTM's Construction Research Centre.

@@ -2,7 +2,7 @@
 
 # About
 
-I am a Research Scientist at Kennesaw State University. Trained in architecture and urban design, I hold a Ph.D. in planning and an Executive MBA in Management of Technology.
+I am a Research Scientist at Kennesaw State University. Trained in architecture and urban design, I hold a Ph.D. in planning, a MicroMasters in Statistics and Data Science from MIT and an Executive MBA in Management of Technology.
 
 ## International footprint
 
@@ -56,7 +56,7 @@ Position or study  Collaboration or program  Event or award
 
 My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure.
 
-I trained in architecture and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
+I trained in architecture and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later earned a MicroMasters in Statistics and Data Science from the [Massachusetts Institute of Technology](https://www.mit.edu/) (MIT, 2022–2025) and completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
 
 With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a book that has run to five printings.
 
@@ -79,8 +79,8 @@ Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) 
 
 ## Education
 
-1. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025, business and data science
-2. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025, business and data science
+1. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025, business and data science
+2. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025, business and data science
 3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** Universiti Teknologi Malaysia, Construction Research Centre 2013–2014, built environment
 4. **Ph.D. in Planning (urban transportation planning)** Universiti Teknologi Malaysia, Construction Research Centre 2009–2013, built environment
 5. **M.Sc. in Urban Design** Universiti Teknologi Malaysia, College of Built Environment 2007–2009, built environment

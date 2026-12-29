@@ -4444,8 +4444,18 @@ h3 + .fchip, .fchip + h3, .fchip + h4 { margin-top: 0; }
 
 /* v89: on About a tab whose panel holds items of the chosen field carries the field's mark; on Teaching, Business
    marks its items as the pages that mark do. */
-.ftab { display:inline-flex; margin-left:.35em; vertical-align:-.12em; color:var(--blue-deep) }
+/* position:relative keeps the mark's hidden label inside the scrolling tab row; without it the label sat at the
+   tab's place off screen and made the page wider than a phone (fixed in v90). */
+.ftab { position:relative; display:inline-flex; margin-left:.35em; vertical-align:-.12em; color:var(--blue-deep) }
 .ftab[data-door="business"] { color:var(--ochre-text) }
 .ftab[data-door="construction"] { color:var(--red-text) }
 .ftab .focusbar__lens { width:.8rem; height:.8rem; color:currentColor }
 @media (forced-colors: active) { .ftab { color:CanvasText } }
+
+/* v90: with enlarged text on a phone, a credential card on About keeps to its column; its 13rem minimum
+   would otherwise push the page wider than the screen. At normal text size the column is wider than 13rem. */
+@media (max-width:62.4375em) {
+  [data-badges] .badges__stack { grid-template-columns:repeat(auto-fill, minmax(min(13rem, 100%), 1fr)) }
+}
+/* v90: the same for the six course links under the Google certificate (15rem minimum). */
+.page__main .cert-verify .mpath { grid-template-columns:repeat(auto-fill, minmax(min(15rem, 100%), 1fr)) }

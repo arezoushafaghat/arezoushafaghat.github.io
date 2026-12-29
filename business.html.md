@@ -13,6 +13,7 @@ In my work, research reaches the market when market assessment, IP strategy and 
 **In this field:** Construction business administration: management of technology and strategy · Economics of AI-era data centers · Innovation commercialization and technology transfer · Ventures and venture mentoring · Operations, ESG and decision analysis
 
 - Research Scientist, Kennesaw State University, 2026–present
+- MicroMasters in Statistics and Data Science (2022–2025), Massachusetts Institute of Technology (MIT)
 - Executive MBA (2024–2025) and Sustain-X Scale Lab Fellow (2025–2026), Georgia Tech Scheller College of Business
 - Industry posts in Atlanta, 2023–2025; ventures at Georgia Tech, 2025–2026
 - Technology licensing and product teams, Construction Research Centre, Universiti Teknologi Malaysia, 2014–2017
@@ -254,16 +255,16 @@ Worked as a postdoctoral researcher at UTM on technology management, analytics a
 
 ## Education and credentials
 
-- [Executive MBA in Management of Technology](https://arezoushafaghat.github.io/about.html#mba) Georgia Institute of Technology (Georgia Tech), Scheller College of Business · 2024–2025
-
-  Completed Georgia Tech's Executive MBA in Management of Technology (2024–2025): competitive strategy, corporate finance, entrepreneurship and AI-driven innovation.
-
-  [Part of: Technology management and market strategy](https://arezoushafaghat.github.io/business.html#c-market-strategy)
 - [MicroMasters in Statistics and Data Science](https://arezoushafaghat.github.io/about.html#micromasters) Massachusetts Institute of Technology (MIT) · 2022–2025
 
   Completed an MIT MicroMasters in Statistics and Data Science (2022–2025); it sets the empirical standard I hold venture projects to.
 
   [Part of: Ventures and venture mentoring](https://arezoushafaghat.github.io/business.html#c-ventures)
+- [Executive MBA in Management of Technology](https://arezoushafaghat.github.io/about.html#mba) Georgia Institute of Technology (Georgia Tech), Scheller College of Business · 2024–2025
+
+  Completed Georgia Tech's Executive MBA in Management of Technology (2024–2025): competitive strategy, corporate finance, entrepreneurship and AI-driven innovation.
+
+  [Part of: Technology management and market strategy](https://arezoushafaghat.github.io/business.html#c-market-strategy)
 - [Ph.D. in Planning (with focus on urban transportation planning)](https://arezoushafaghat.github.io/about.html#planning-phd) Construction Research Centre, Universiti Teknologi Malaysia (UTM) · 2009–2013
 
   Developed and validated multi-criteria performance and decision models under uncertainty in my Ph.D. in Planning at UTM's Construction Research Centre (2009–2013).

@@ -123,7 +123,7 @@ My current research focuses on the operations, economics and strategy of AI-era 
 
 [Download CV PDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
 
-Ph.D. in Planning · Executive MBA, Management of Technology · M.Sc. in Urban Design · Bachelor of Architecture · MicroMasters in Statistics and Data Science (MIT) · LEED AP ND and O+M · ABET Program Evaluator
+Ph.D. in Planning · MicroMasters in Statistics and Data Science (MIT) · Executive MBA, Management of Technology · M.Sc. in Urban Design · Bachelor of Architecture · LEED AP ND and O+M · ABET Program Evaluator
 
 ![Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
 

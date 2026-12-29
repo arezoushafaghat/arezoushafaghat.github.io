@@ -130,7 +130,7 @@ My current research focuses on the operations, economics and strategy of AI-era 
 
 [Download CV PDF](https://arezoushafaghat.github.io/files/Shafaghat_CV_December_2026.pdf) [Google Scholar](https://scholar.google.com/citations?user=esdfX94AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-6439-936X) [LinkedIn](https://www.linkedin.com/in/dr-shafaghat/) [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55326539000) [Email](mailto:arezou.shafaghat@gmail.com)
 
-Ph.D. in Planning · Executive MBA, Management of Technology · M.Sc. in Urban Design · Bachelor of Architecture · MicroMasters in Statistics and Data Science (MIT) · LEED AP ND and O+M · ABET Program Evaluator
+Ph.D. in Planning · MicroMasters in Statistics and Data Science (MIT) · Executive MBA, Management of Technology · M.Sc. in Urban Design · Bachelor of Architecture · LEED AP ND and O+M · ABET Program Evaluator
 
 ![Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
 
@@ -212,7 +212,7 @@ For research collaborations, editorial inquiries or speaking invitations, email 
 
 # About
 
-I am a Research Scientist at Kennesaw State University. Trained in architecture and urban design, I hold a Ph.D. in planning and an Executive MBA in Management of Technology.
+I am a Research Scientist at Kennesaw State University. Trained in architecture and urban design, I hold a Ph.D. in planning, a MicroMasters in Statistics and Data Science from MIT and an Executive MBA in Management of Technology.
 
 ## International footprint
 
@@ -266,7 +266,7 @@ Position or study  Collaboration or program  Event or award
 
 My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure.
 
-I trained in architecture and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
+I trained in architecture and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later earned a MicroMasters in Statistics and Data Science from the [Massachusetts Institute of Technology](https://www.mit.edu/) (MIT, 2022–2025) and completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
 
 With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a book that has run to five printings.
 
@@ -289,8 +289,8 @@ Correspondence: [arezou.shafaghat@gmail.com](mailto:arezou.shafaghat@gmail.com) 
 
 ## Education
 
-1. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025, business and data science
-2. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025, business and data science
+1. **MicroMasters, Statistics and Data Science** Massachusetts Institute of Technology 2022–2025, business and data science
+2. **Executive MBA, Management of Technology** Georgia Institute of Technology, Scheller College of Business 2024–2025, business and data science
 3. **Postdoctoral Fellowship Certificate, Smart Infrastructure Management** Universiti Teknologi Malaysia, Construction Research Centre 2013–2014, built environment
 4. **Ph.D. in Planning (urban transportation planning)** Universiti Teknologi Malaysia, Construction Research Centre 2009–2013, built environment
 5. **M.Sc. in Urban Design** Universiti Teknologi Malaysia, College of Built Environment 2007–2009, built environment
@@ -2384,6 +2384,7 @@ In my work, research reaches the market when market assessment, IP strategy and 
 **In this field:** Construction business administration: management of technology and strategy · Economics of AI-era data centers · Innovation commercialization and technology transfer · Ventures and venture mentoring · Operations, ESG and decision analysis
 
 - Research Scientist, Kennesaw State University, 2026–present
+- MicroMasters in Statistics and Data Science (2022–2025), Massachusetts Institute of Technology (MIT)
 - Executive MBA (2024–2025) and Sustain-X Scale Lab Fellow (2025–2026), Georgia Tech Scheller College of Business
 - Industry posts in Atlanta, 2023–2025; ventures at Georgia Tech, 2025–2026
 - Technology licensing and product teams, Construction Research Centre, Universiti Teknologi Malaysia, 2014–2017
@@ -2625,16 +2626,16 @@ Worked as a postdoctoral researcher at UTM on technology management, analytics a
 
 ## Education and credentials
 
-- [Executive MBA in Management of Technology](https://arezoushafaghat.github.io/about.html#mba) Georgia Institute of Technology (Georgia Tech), Scheller College of Business · 2024–2025
-
-  Completed Georgia Tech's Executive MBA in Management of Technology (2024–2025): competitive strategy, corporate finance, entrepreneurship and AI-driven innovation.
-
-  [Part of: Technology management and market strategy](https://arezoushafaghat.github.io/business.html#c-market-strategy)
 - [MicroMasters in Statistics and Data Science](https://arezoushafaghat.github.io/about.html#micromasters) Massachusetts Institute of Technology (MIT) · 2022–2025
 
   Completed an MIT MicroMasters in Statistics and Data Science (2022–2025); it sets the empirical standard I hold venture projects to.
 
   [Part of: Ventures and venture mentoring](https://arezoushafaghat.github.io/business.html#c-ventures)
+- [Executive MBA in Management of Technology](https://arezoushafaghat.github.io/about.html#mba) Georgia Institute of Technology (Georgia Tech), Scheller College of Business · 2024–2025
+
+  Completed Georgia Tech's Executive MBA in Management of Technology (2024–2025): competitive strategy, corporate finance, entrepreneurship and AI-driven innovation.
+
+  [Part of: Technology management and market strategy](https://arezoushafaghat.github.io/business.html#c-market-strategy)
 - [Ph.D. in Planning (with focus on urban transportation planning)](https://arezoushafaghat.github.io/about.html#planning-phd) Construction Research Centre, Universiti Teknologi Malaysia (UTM) · 2009–2013
 
   Developed and validated multi-criteria performance and decision models under uncertainty in my Ph.D. in Planning at UTM's Construction Research Centre (2009–2013).
@@ -3093,12 +3094,12 @@ Worked as a Visiting Researcher and International Doctoral Fellow at UTM's Const
 
 ## Education and credentials
 
-- [Executive MBA in Management of Technology](https://arezoushafaghat.github.io/about.html#mba) Georgia Institute of Technology (Georgia Tech), Scheller College of Business · 2024–2025
-
-  Took graduate courses in operations and corporate finance in my Georgia Tech Executive MBA in Management of Technology (2024–2025).
 - [MicroMasters in Statistics and Data Science](https://arezoushafaghat.github.io/about.html#micromasters) Massachusetts Institute of Technology (MIT) · 2022–2025
 
   Bring graduate-level training in statistics and machine learning from MIT to quantitative courses and student analyses.
+- [Executive MBA in Management of Technology](https://arezoushafaghat.github.io/about.html#mba) Georgia Institute of Technology (Georgia Tech), Scheller College of Business · 2024–2025
+
+  Took graduate courses in operations and corporate finance in my Georgia Tech Executive MBA in Management of Technology (2024–2025).
 - [Post-Doctoral Fellowship Certificate Program on Smart Infrastructure Management](https://arezoushafaghat.github.io/about.html#postdoc) Construction Research Centre, Universiti Teknologi Malaysia (UTM) · 2013–2014
 
   Applied data analytics, simulation and digital systems to asset-performance problems in my Smart Infrastructure Management postdoctoral fellowship at UTM's Construction Research Centre.
