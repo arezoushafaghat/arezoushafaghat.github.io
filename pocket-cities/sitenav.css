@@ -1,0 +1,47 @@
+/* v87 Release 2: the site menu in the header of every project page, and Connected work at the foot of its side card.
+   Loaded last in the head of all 30 project pages (the isometric illustrations in projects/ and the 3D models here).
+   Every color has a fallback, because the ten Atlanta pages carry their own styles and do not load study.css. */
+.sitemenu{position:relative}
+.sitemenu>summary{list-style:none;cursor:pointer;user-select:none}
+.sitemenu>summary::-webkit-details-marker{display:none}
+.sitemenu>summary:focus-visible{outline:2px solid var(--st-focus,#974310);outline-offset:2px}
+.sitemenu[open]>summary{background:#ececdf}
+.sitemenu__panel{position:absolute;right:0;top:calc(100% + 8px);z-index:60;display:grid;min-width:228px;max-width:calc(100vw - 16px);padding:8px;border:1px solid #c8cbba;border-radius:10px;background:var(--panel,#fffcf3);box-shadow:0 3px 0 #5564430a,0 10px 28px #414d3529}
+.sitemenu__panel a{display:block;padding:8px 10px;border-radius:6px;color:var(--ink,#263c35);font-size:14px;font-weight:600;line-height:1.3;text-decoration:none}
+.sitemenu__panel a:hover{background:#ececdf}
+.sitemenu__panel a:focus-visible{outline:2px solid var(--st-focus,#974310);outline-offset:-2px}
+.sitemenu__sub{display:grid;margin:-3px 0 4px 14px;padding-left:6px;border-left:1px solid var(--rule,#cfcfc0)}
+.sitemenu__sub a{padding:6px 10px;font-size:13px;font-weight:500}
+.sitemenu__rule{height:1px;margin:6px 4px;background:var(--rule,#cfcfc0)}
+.sitemenu__field{margin:6px 4px 2px;padding-top:8px;border-top:1px solid var(--rule,#cfcfc0);color:var(--muted,#626c60);font-size:13px;line-height:1.45}
+.sitemenu__field b{color:var(--ink,#263c35)}
+.sitemenu__all{padding:0;border:0;background:none;color:var(--rust,#ac4931);font:inherit;font-weight:650;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.sitemenu__all:focus-visible{outline:2px solid var(--st-focus,#974310);outline-offset:2px}
+@media(max-width:950px){.sitemenu>summary{min-width:40px;min-height:40px;justify-content:center;border:0;background:none}.sitemenu>summary span{display:none}}
+.city-nav .cn-short{display:none}
+@media(max-width:430px){.city-nav .cn-label{display:none}.city-nav .cn-short{display:inline}}
+
+.cwork{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule,#cfcfc0)}
+.cwork__h{margin:0 0 6px;color:var(--muted,#626c60)}
+.cwork__list{display:grid;gap:1px;margin:0;padding:0;list-style:none}
+.cw-a{display:flex;align-items:flex-start;gap:9px;margin:0 -6px;padding:6px;border-radius:6px;color:var(--ink,#263c35);font-size:13px;font-weight:500;line-height:1.35;text-decoration:none}
+.cw-a:hover{background:#ececdf}
+.cw-a:hover span{text-decoration:underline;text-underline-offset:2px}
+.cw-a:focus-visible{outline:2px solid var(--st-focus,#974310);outline-offset:0}
+.cw-ico{flex:none;width:16px;height:16px;margin-top:1px;color:var(--green,#36594b)}
+.cw-a--field span{font-weight:650}
+.cw-a[data-door="architecture"] .cw-ico{color:#256a5c}
+.cw-a[data-door="business"] .cw-ico{color:#9a6512}
+.cw-a[data-door="construction"] .cw-ico{color:var(--rust,#ac4931)}
+.cw-a--more span,.cw-a--projects span{color:var(--muted,#626c60)}
+@media(max-width:760px){
+  .cwork{margin-top:10px;padding-top:9px}
+  .cwork__h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .cwork__list{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:0 -2px;padding:1px 2px 3px}
+  .cwork__list::-webkit-scrollbar{display:none}
+  .cwork__list li{flex:none}
+  .cw-a{align-items:center;margin:0;padding:6px 11px 6px 9px;border:1px solid #c7cbbd;border-radius:999px;background:var(--panel,#fffcf3);font-size:12px;white-space:nowrap}
+  .cw-ico{width:14px;height:14px;margin:0}
+  .cw-a span{max-width:16rem;overflow:hidden;text-overflow:ellipsis}
+}
+@media(forced-colors:active){.cw-a,.sitemenu__panel{border:1px solid CanvasText}}

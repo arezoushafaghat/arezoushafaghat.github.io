@@ -583,3 +583,45 @@ document.addEventListener("focusin", function (e) {
   };
   fit(); addEventListener("load", fit); addEventListener("resize", fit);
 })();
+/* v87 Release 2: the site menu in the header, and Previous/Next within the visitor's chosen field.
+   The field is the one chosen on the other pages of the site (sessionStorage "shafaghat-focus");
+   FIELD_SEQ lists each field's projects in the order of the projects gallery. Without a field, or on a
+   page outside it, Previous and Next keep their usual places. */
+(function () {
+  "use strict";
+  /* v87:seq */var FIELD_SEQ = {"architecture": [["atlanta-playgrounds.html", "Ten Atlanta playgrounds"], ["projects/open-plan-offices.html", "Open-plan offices"], ["pocket-cities/doha-souq-waqif.html", "Souq Waqif and Msheireb, Doha"], ["pocket-cities/vivocity.html", "VivoCity plaza, Singapore"], ["projects/dynamic-facades.html", "Dynamic façades"], ["pocket-cities/red-earth-overpass.html", "Red Earth overpass, Banff"], ["pocket-cities/al-wakrah.html", "Al Wakrah Corniche"], ["projects/adaptive-behavior.html", "Adaptive behavior in offices"], ["pocket-cities/musical-swings.html", "21 Balançoires, Montréal"], ["pocket-cities/boneyard-creek.html", "Boneyard Creek, Champaign"], ["projects/building-form-energy.html", "Building form and energy"], ["pocket-cities/bishan-park.html", "Bishan–Ang Mo Kio Park"], ["pocket-cities/putrajaya-wetland.html", "Putrajaya Wetland Park"], ["pocket-cities/taman-universiti.html", "Taman Universiti, Skudai"], ["pocket-cities/muar.html", "Tanjung Emas, Muar"]], "business": [["projects/data-centers.html", "AI data centers"]], "construction": [["projects/data-centers.html", "AI data centers"], ["pocket-cities/utm-eco-home.html", "Drones at the UTM Eco-Home"], ["projects/progress-monitoring.html", "Progress monitoring for executives"], ["projects/cost-and-change-orders.html", "Cost and change orders"], ["projects/safety-training-games.html", "Safety training games"], ["projects/post-flood-settlements.html", "Post-flood settlements"]]};/* /v87:seq */
+  var KEY = "shafaghat-focus", CAP = { architecture: "Architecture", business: "Business", construction: "Construction" };
+  var doc = document, m = location.pathname.match(/((?:projects|pocket-cities)\/[\w-]+\.html)$/), here = m ? m[1] : "";
+  var flips = Array.prototype.slice.call(doc.querySelectorAll(".city-nav .flip-place"));
+  var orig = flips.map(function (a) { return { href: a.getAttribute("href"), label: a.getAttribute("aria-label"), title: a.getAttribute("title") }; });
+  var menu = doc.querySelector("details.sitemenu"), line = menu ? menu.querySelector(".sitemenu__field") : null;
+  function field() { var f = null; try { f = sessionStorage.getItem(KEY); } catch (e) {} return CAP[f] ? f : null; }
+  function apply() {
+    var f = field(), seq = f ? FIELD_SEQ[f] || [] : [], i = -1, k;
+    for (k = 0; k < seq.length; k++) if (seq[k][0] === here) i = k;
+    var use = !!f && i > -1 && seq.length > 1 && flips.length === 2;
+    flips.forEach(function (a, n) {
+      if (!use) { a.setAttribute("href", orig[n].href); a.setAttribute("aria-label", orig[n].label); a.setAttribute("title", orig[n].title); return; }
+      var t = seq[n === 0 ? (i - 1 + seq.length) % seq.length : (i + 1) % seq.length];
+      a.setAttribute("href", "../" + t[0]);
+      a.setAttribute("title", t[1]);
+      a.setAttribute("aria-label", (n === 0 ? "Previous " : "Next ") + f + " project, " + t[1]);
+    });
+    if (line) { line.hidden = !use; var b = line.querySelector("b"); if (b && use) b.textContent = CAP[f]; }
+  }
+  apply();
+  if (!menu) return;
+  doc.addEventListener("click", function (e) {
+    if (!(e.target.closest && e.target.closest(".sitemenu__all"))) return;
+    try { sessionStorage.removeItem(KEY); } catch (x) {}
+    apply();
+    var s = menu.querySelector("summary"); menu.open = false; if (s) s.focus();
+  });
+  /* A press anywhere outside closes the menu, in the capture phase so the 3D scene's own handlers cannot swallow it;
+     so does moving the keyboard focus out of it. */
+  doc.addEventListener("pointerdown", function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; }, true);
+  doc.addEventListener("focusin", function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  doc.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && menu.open) { menu.open = false; var s = menu.querySelector("summary"); if (s) s.focus(); }
+  });
+})();

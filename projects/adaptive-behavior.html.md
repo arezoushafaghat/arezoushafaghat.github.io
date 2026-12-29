@@ -1,12 +1,12 @@
 # Adaptive behavior in offices: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/adaptive-behavior.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of an office floor: the adaptive behaviors measured by the Adaptive Behavior Satisfaction Index. Research of Dr. Arezou Shafaghat.
 
 - Field: Building architecture
 - Project: Adaptive behavior in offices
-- Drawing: An office floor where staff adjust the room to stay comfortable
+- Illustration: An office floor where staff adjust the room to stay comfortable
 - Papers: 6
 - Years: 2013–2022
 - Citations: 197
@@ -38,9 +38,9 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 4 of 5 in building architecture. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-adaptive-behavior) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

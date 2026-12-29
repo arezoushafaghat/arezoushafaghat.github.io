@@ -1,12 +1,12 @@
 # AI data centers: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/data-centers.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of a data center campus: construction choices that decide grid flexibility, from Dr. Arezou Shafaghat’s 2026 papers in Buildings.
 
 - Field: Construction management
 - Project: AI data centers
-- Drawing: A hyperscale campus: one hall running, one going up
+- Illustration: A hyperscale campus: one hall running, one going up
 - Papers: 2
 - Years: 2026
 - Citations: 6
@@ -38,9 +38,9 @@ Figures from Shafaghat, Hu and Keyvanfar (2026), *Buildings*, [doi:10.3390/build
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 1 of 6 in construction management. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-data-centers) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

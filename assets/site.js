@@ -3449,7 +3449,9 @@
      Publications, Teaching (a field with a course design of its own) and Fields. */
   var COURSE = { architecture: "ARCH 2311", construction: "CM 3400" };
   var PAGE = doc.body ? doc.body.getAttribute("data-lens") : null;
-  var kind = $(".rp-list") ? "projects" : doc.getElementById("order") ? "papers" : $("[data-cdz]") ? "course" : PAGE ? "profile" : "";
+  var kind = $(".rp-list") ? "projects" : doc.getElementById("order") ? "papers" : $("[data-cdz]") ? "course" : PAGE ? "profile"
+    : $("[data-field-item]") ? "order" : $("[data-fields]") ? "mark" : "";   /* v87: Inventions, Games & platforms; About, Research, Special issues */
+  function owns(f) { return !!f && !!$('[data-fields~="' + f + '"]'); }
   var SVG = "http://www.w3.org/2000/svg";
   function lensMark() {
     var s = doc.createElementNS(SVG, "svg");
@@ -3470,12 +3472,14 @@
     var bar = null, note = el("p", "visually-hidden");
     note.setAttribute("role", "status");
     main.appendChild(note);
-    function applies(f) { return !!f && (kind !== "course" || !!COURSE[f]) && (kind !== "profile" || f === PAGE); }
+    function applies(f) { return !!f && (kind !== "course" || !!COURSE[f]) && (kind !== "profile" || f === PAGE) && ((kind !== "order" && kind !== "mark") || owns(f)); }
     /* The sentence, as [before, field, after]. */
     function says(f) {
       return kind === "projects" ? ["Showing ", f, " projects first"]
         : kind === "papers" ? ["Showing ", f, " papers first"]
         : kind === "course" ? ["Showing my ", f, " course, " + COURSE[f] + ", first"]
+        : kind === "order" ? ["Showing my ", f, " work first"]
+        : kind === "mark" ? ["Marking my ", f, " work"]
         : ["Reading my record through ", f, ""];
     }
     function link(f) {
@@ -3520,6 +3524,53 @@
       setTimeout(function () { note.textContent = applies(f) ? says(f).join("") : "Showing everything in its usual order"; }, 40);
       if (had) { var now = bar && $(".focusbar__now", bar); try { (now || main).focus({ preventScroll: true }); } catch (x) { (now || main).focus(); } }
     });
+  })();
+
+  /* 7e. Release 2 (v87). On Inventions and Games & platforms the chosen field's items move first
+     within their group (data-field-item), in place, keeping the rest in their order; on About,
+     Research and Special issues, which are timelines and ranked or grouped lists, its items keep
+     their place and carry a small label with the field's name. Nothing is hidden. */
+  if (kind === "order" || kind === "mark") (function () {
+    function has(n, f) { return !!f && (" " + (n.getAttribute("data-fields") || "") + " ").indexOf(" " + f + " ") > -1; }
+    var groups = [];
+    if (kind === "order") {
+      var seen = {};
+      $$("[data-field-item]").forEach(function (n) {
+        var k = n.getAttribute("data-field-item");
+        if (!seen[k]) { seen[k] = { items: [] }; groups.push(seen[k]); }
+        seen[k].items.push(n);
+      });
+      groups.forEach(function (g) {
+        var last = g.items[g.items.length - 1];
+        g.anchor = doc.createComment(" end of the field-ordered items ");
+        last.parentNode.insertBefore(g.anchor, last.nextSibling);
+      });
+    }
+    function arrange(f) {
+      groups.forEach(function (g) {
+        var lead = [], rest = [], frag = doc.createDocumentFragment();
+        g.items.forEach(function (n) { (owns(f) && has(n, f) ? lead : rest).push(n); });
+        lead.concat(rest).forEach(function (n) { frag.appendChild(n); });
+        g.anchor.parentNode.insertBefore(frag, g.anchor);
+      });
+    }
+    function label(f) {
+      $$(".fchip").forEach(function (c) { c.parentNode.removeChild(c); });
+      if (kind !== "mark" || !owns(f)) return;
+      $$("[data-fields]").forEach(function (n) {
+        if (!has(n, f)) return;
+        var c = el("span", "fchip");
+        c.setAttribute("data-door", f);
+        c.appendChild(lensMark());
+        c.appendChild(doc.createTextNode(CAP[f]));
+        var t = n.tagName === "TR" ? $("td", n) : ($(".dated__what, .ctl__label, .cited__t, .rpaper__t", n) || (n.tagName === "FIGURE" ? $("figcaption", n) : null));
+        if (t) { t.insertBefore(c, t.firstChild); return; }
+        var h = $("h3, h4", n);
+        if (h) h.parentNode.insertBefore(c, h); else n.insertBefore(c, n.firstChild);
+      });
+    }
+    arrange(F.get()); label(F.get());
+    doc.addEventListener("sitefocus", function (e) { arrange(e.detail.field); label(e.detail.field); });
   })();
 
   /* 7d. Links that choose a field or clear it. In the bar they act in place; "See all my work"

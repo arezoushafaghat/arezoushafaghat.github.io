@@ -1,12 +1,12 @@
 # Building form and energy: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/building-form-energy.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of H-shaped and rectangular buildings in three climates, from a simulation study co-authored by Dr. Arezou Shafaghat.
 
 - Field: Building architecture
 - Project: Building form and energy
-- Drawing: H-shaped and rectangular buildings in three climates
+- Illustration: H-shaped and rectangular buildings in three climates
 - Papers: 2
 - Years: 2012–2015
 - Citations: 27
@@ -34,9 +34,9 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 5 of 5 in building architecture. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-building-form-energy) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

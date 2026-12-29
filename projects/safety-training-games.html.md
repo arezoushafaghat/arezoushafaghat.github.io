@@ -1,12 +1,12 @@
 # Safety training games: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/safety-training-games.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of a construction safety course beside a building site, from a study of serious games co-authored by Dr. Arezou Shafaghat.
 
 - Field: Construction management
 - Project: Safety training games
-- Drawing: A safety course next to a building site with real hazards
+- Illustration: A safety course next to a building site with real hazards
 - Papers: 1
 - Years: 2015
 - Citations: 6
@@ -33,9 +33,9 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-safety-training-games) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 5 of 6 in construction management. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-safety-training-games) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

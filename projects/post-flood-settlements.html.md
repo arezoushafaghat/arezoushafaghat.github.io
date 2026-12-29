@@ -1,12 +1,12 @@
 # Post-flood settlements: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/post-flood-settlements.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of a post-flood settlement and a building site beside its neighbors, from Dr. Arezou Shafaghat’s construction research.
 
 - Field: Construction management
 - Project: Post-flood settlements
-- Drawing: Flooded riverside homes, a new settlement on raised ground, and a site beside its neighbors
+- Illustration: Flooded riverside homes, a new settlement on raised ground, and a site beside its neighbors
 - Papers: 2
 - Years: 2018–2021
 - Citations: 12
@@ -34,9 +34,9 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 6 of 6 in construction management. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-post-flood-settlements) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

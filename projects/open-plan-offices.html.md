@@ -1,12 +1,12 @@
 # Open-plan offices: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/open-plan-offices.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of an open-plan office floor showing the design features that help or harm staff, from Dr. Arezou Shafaghat’s research.
 
 - Field: Building architecture
 - Project: Open-plan offices
-- Drawing: An open-plan floor with benches, a team table and a busy aisle
+- Illustration: An open-plan floor with benches, a team table and a busy aisle
 - Papers: 2
 - Years: 2014–2015
 - Citations: 132
@@ -34,9 +34,9 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 1 of 5 in building architecture. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-open-plan-offices) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

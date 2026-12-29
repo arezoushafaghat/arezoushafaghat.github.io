@@ -1,6 +1,6 @@
 # Souq Waqif and Msheireb, Doha: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/doha-souq-waqif.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive 3D model of Souq Waqif and Msheireb in Doha, two of four districts in Dr. Arezou Shafaghat’s study of architecture and identity in Qatar.
 

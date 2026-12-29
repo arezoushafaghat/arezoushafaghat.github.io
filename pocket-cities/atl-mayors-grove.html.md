@@ -1,6 +1,6 @@
 # Mayor’s Grove Playground, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mayors-grove.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-mayors-grove.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive 3D model of Mayor’s Grove Playground in Atlanta, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 

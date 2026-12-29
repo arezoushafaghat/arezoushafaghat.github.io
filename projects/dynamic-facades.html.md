@@ -1,12 +1,12 @@
 # Dynamic façades: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/dynamic-facades.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of a tower with opaque, transparent and semi-transparent dynamic façades, from the 2022 review by Dr. Arezou Shafaghat.
 
 - Field: Building architecture
 - Project: Dynamic façades
-- Drawing: An office tower dressed in the three kinds of moving façade
+- Illustration: An office tower dressed in the three kinds of moving façade
 - Papers: 2
 - Years: 2022–2023
 - Citations: 98
@@ -34,9 +34,9 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 3 of 5 in building architecture. [All building architecture projects](https://arezoushafaghat.github.io/projects.html#site-dynamic-facades) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

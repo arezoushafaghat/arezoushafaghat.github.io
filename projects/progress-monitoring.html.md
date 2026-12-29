@@ -1,12 +1,12 @@
 # Progress monitoring for executives: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/progress-monitoring.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of a building site and its head office, from Dr. Arezou Shafaghat’s research on information systems for monitoring progress.
 
 - Field: Construction management
 - Project: Progress monitoring for executives
-- Drawing: A frame going up, the site office and the head office
+- Illustration: A frame going up, the site office and the head office
 - Papers: 3
 - Years: 2012–2016
 - Citations: 44
@@ -35,9 +35,9 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 3 of 6 in construction management. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-progress-monitoring) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

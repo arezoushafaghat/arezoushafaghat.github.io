@@ -1,12 +1,12 @@
 # Cost and change orders: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects/cost-and-change-orders.html, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive illustration of the causes of variation orders and cost escalation in Nigerian projects, from Dr. Arezou Shafaghat’s co-authored research.
 
 - Field: Construction management
 - Project: Cost and change orders
-- Drawing: A building site where plans, prices and ground conditions change
+- Illustration: A building site where plans, prices and ground conditions change
 - Papers: 3
 - Years: 2015–2016
 - Citations: 41
@@ -35,9 +35,9 @@ Drawn for this site with the Pocket City kit. It is illustrative: the buildings,
 
 ### On her website
 
-One of eleven building architecture and construction management projects. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
+Project 4 of 6 in construction management. [All construction management projects](https://arezoushafaghat.github.io/projects.html#site-cost-and-change-orders) · [Publications](https://arezoushafaghat.github.io/publications.html)
 
-### Drawing
+### Illustration
 
 Drawn with the [Pocket City](https://april-zhu.com/pocketcity/) kit by April Zhu, used under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). It builds on Colorfigures, Tolga Cohce’s iso-figure and Ryan’s Anatomy ([MIT licenses](https://arezoushafaghat.github.io/licenses.txt)).
 

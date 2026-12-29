@@ -1,6 +1,6 @@
 # Historic Fourth Ward Park, Atlanta: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/atl-fourth-ward.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive 3D model of Historic Fourth Ward Park Playground, one of ten in Dr. Arezou Shafaghat’s study of play for children on the autism spectrum.
 

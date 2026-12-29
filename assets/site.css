@@ -4395,3 +4395,15 @@ html:not(.js) :is(.ftl__kinds, .ftl__cap, .vsec--badges) { display: none; }
 @media (prefers-reduced-motion: reduce) { .vcard__a, .ftl__m, .ftl__row { transition: none; } }
 @media (forced-colors: active) { .ftl__m, .vcard__a { border: 1px solid CanvasText; } .ftl__m.is-open, .vcard__a.is-on { outline: 2px solid Highlight; } }
 @media print { .lviewbar, .lvisual { display: none !important; } #v-list[hidden] { display: block !important; } }
+
+/* v87 Release 2: the chosen field's label on About, Research and Special issues (section 7e of
+   site.js). Field colors as on the doors; the text keeps the page's inks at 12px or more. */
+.fchip { --c: var(--blue); --ct: var(--blue-deep); --cs: #e6f0ea; display: inline-flex; align-items: center; gap: .3em; margin: 0 .5em .25em 0; padding: .1em .6em .1em .4em;
+  border-radius: 999px; background: var(--cs); color: var(--ct); font: 650 .75rem/1.3 var(--f); letter-spacing: 0; text-transform: none; white-space: nowrap; vertical-align: .08em; }
+.fchip[data-door="business"] { --c: #c4892e; --ct: var(--ochre-text); --cs: #f6eddc; }
+.fchip[data-door="construction"] { --c: var(--red); --ct: var(--red-text); --cs: #f6e8e1; }
+.fchip .focusbar__lens { width: .85rem; height: .85rem; color: var(--c); }
+h3 + .fchip, .fchip + h3, .fchip + h4 { margin-top: 0; }
+:is(.ctl__label, .dated__what, .cited__t, .rpaper__t, td, figcaption) > .fchip { display: inline-flex; width: auto; max-width: max-content; align-self: flex-start; }
+.fchip > .focusbar__lens { display: inline-block; flex: none; }
+@media (forced-colors: active) { .fchip { border: 1px solid CanvasText; } }

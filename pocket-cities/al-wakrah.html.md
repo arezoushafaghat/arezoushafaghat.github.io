@@ -1,6 +1,6 @@
 # Al Wakrah Corniche, Qatar: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/al-wakrah.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive 3D model of Al Wakrah Corniche, Qatar, where a street design model adapted to COVID-19 was tested. From the research of Dr. Arezou Shafaghat.
 

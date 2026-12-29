@@ -1,6 +1,6 @@
 # Red Earth overpass, Banff: Arezou Shafaghat
 
-> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/pocket-cities/red-earth-overpass.html, an interactive model on the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 Interactive 3D model of the Red Earth overpass, Banff, where Dr. Arezou Shafaghat’s Wildlife Corridor Design and Conservation index was tested.
 

@@ -95,3 +95,8 @@ Building architecture and Construction management hold five and six projects, ea
 - On the timeline the row is the contribution, the column the year and the icon the kind of record; a mark carries its count. Kind buttons dim, never hide.
 - One panel under the timeline shows what was selected: a card's summary, role and records, or a mark's records, with a link to each record in the List.
 - The lens opening stays the page's only motion; the Visual view adds only color changes on hover and selection.
+## Field first across the site (v87)
+
+- Choosing a field reorders and labels; it never hides. A page that changes says so in the bar under the header, with Show everything.
+- The field label is a small pill in the field's color with the lens mark, before the item's title. Its text keeps the page's inks at 12px or more.
+- On a project page the site menu is a plain dropdown at the right end of the header, in the side card's style. Connected work is a quiet list at the foot of the side card on laptops and one row of chips on phones; it never covers the illustration or the model.

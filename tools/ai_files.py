@@ -296,14 +296,14 @@ def project_md(rel):
     absolutize(soup, rel)
     txt = lambda el: ' '.join(el.get_text(' ', strip=True).split()) if el else ''
     rail = soup.select_one('aside.rail')
-    out = [f'# {title}', '', f'> Markdown copy of {url_of(rel)}, an illustrative drawing on the website of Arezou Shafaghat, Ph.D. Updated {git_date(rel)}.', '', desc, '']
-    out += [f"- Field: {txt(rail.select_one('.stamp-line'))}", f"- Project: {txt(rail.find('h1'))}", f"- Drawing: {txt(rail.select_one('.location'))}"]
+    out = [f'# {title}', '', f'> Markdown copy of {url_of(rel)}, an isometric illustration on the website of Arezou Shafaghat, Ph.D. Updated {git_date(rel)}.', '', desc, '']
+    out += [f"- Field: {txt(rail.select_one('.stamp-line'))}", f"- Project: {txt(rail.find('h1'))}", f"- Illustration: {txt(rail.select_one('.location'))}"]
     out += [f"- {txt(dt)}: {txt(dt.find_next_sibling('dd'))}" for dt in rail.select('.facts dt')]
     dn = rail.select_one('.drawn-note')
     if dn: out += ['', f'_{txt(dn)}_']
     dl = soup.select_one('#notes .dialog-body dl')
     if dl:
-        out += ['', f"## {txt(soup.select_one('#notes h2')) or 'About this drawing'}", '']
+        out += ['', f"## {txt(soup.select_one('#notes h2')) or 'About this illustration'}", '']
         for dt in dl.find_all('dt'):
             dd = dt.find_next_sibling('dd')
             out += [f'### {txt(dt)}', '', markdownify(dd.decode_contents(), strip=['span']).strip() if dd else '', '']
