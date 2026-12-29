@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
+> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 # Research program
 
@@ -16,7 +16,7 @@ I argue that the economic and distributional consequences of hyperscale computin
 
 I study the operations, economics and strategy of technology-intensive infrastructure. My record includes 93 journal and conference papers and more than 3,000 citations, with an h-index of 28 and an i10-index of 53. It also includes eight patent filings and work on 23 funded projects totaling approximately $4.4M, as PI, co-PI, partner or researcher.
 
-Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review. My earlier work covers [comfort and façades in buildings](https://arezoushafaghat.github.io/fields.html#architecture), [walkable streets](https://arezoushafaghat.github.io/fields.html#urban-planning), and [concrete, construction cost and site safety](https://arezoushafaghat.github.io/fields.html#construction).
+Since 2025, my first-author research has examined AI-era data centers as operational and infrastructure systems. This work includes five published articles and further manuscripts under review. My earlier work covers [comfort and façades in buildings](https://arezoushafaghat.github.io/architecture.html), [walkable streets](https://arezoushafaghat.github.io/architecture.html#urban), and [concrete, construction cost and site safety](https://arezoushafaghat.github.io/construction.html).
 
 I serve as Lead Guest Editor for [an international special collection and a special issue](https://arezoushafaghat.github.io/special-issues.html) shaping this field. In November 2026, I delivered a keynote on the subject at the XIII REDU International Congress. I have served as an NSF panel reviewer, completed the NSF-CMMI Game Changer Academy and been an ABET Program Evaluator since 2017.
 
@@ -298,20 +298,20 @@ As of December 2026, researchers in 49 countries on six continents cite my work,
   - Malaysia MOSTI, MOHE
   - Saudi Arabia
 
-### Most-cited papers
+### Most cited in my fields
 
-These ten papers account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
+These ten papers in my fields account for more than half of the 3,040 citations Google Scholar counts for my work (December 2026). Three are reviews of self-healing and waterproof concrete; others measure comfort in buildings, street microclimate and neighborhood assessment.
 
 1. [Tests and methods of evaluating the self-healing efficiency of concrete: A review Construction and Building Materials · 2016 · Second author 367 citations](https://arezoushafaghat.github.io/publications.html#pub-71)
 2. [Waterproof performance of concrete: A critical review on implemented approaches Construction and Building Materials · 2015 · Co-author 285 citations](https://arezoushafaghat.github.io/publications.html#pub-72)
 3. [A review of self-healing concrete research development Journal of Environmental Treatment Techniques · 2014 · Co-author 255 citations](https://arezoushafaghat.github.io/publications.html#pub-78)
-4. [Efficiency of microalgae Chlamydomonas on the removal of pollutants from palm oil mill effluent (POME) Energy Procedia · 2015 · Co-author 158 citations](https://arezoushafaghat.github.io/publications.html#pub-70)
-5. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132 citations](https://arezoushafaghat.github.io/publications.html#pub-36)
-6. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98 citations](https://arezoushafaghat.github.io/publications.html#pub-5)
-7. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83 citations](https://arezoushafaghat.github.io/publications.html#pub-60)
-8. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81 citations](https://arezoushafaghat.github.io/publications.html#pub-64)
-9. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80 citations](https://arezoushafaghat.github.io/publications.html#pub-74)
-10. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77 citations](https://arezoushafaghat.github.io/publications.html#pub-47)
+4. [User satisfaction adaptive behaviors for assessing energy efficient building indoor cooling and lighting environment Renewable and Sustainable Energy Reviews · 2014 · Corresponding author 132 citations](https://arezoushafaghat.github.io/publications.html#pub-36)
+5. [Dynamic Façades Design Typologies, Technologies, Measurement Techniques, and Physical Performances across Thermal, Optical, Ventilation, and Electricity Generation Outlooks Renewable and Sustainable Energy Reviews · 2022 · First author 98 citations](https://arezoushafaghat.github.io/publications.html#pub-5)
+6. [Street geometry factors influence urban microclimate in tropical coastal cities: A review Environmental and Climate Technologies · 2016 · First author 83 citations](https://arezoushafaghat.github.io/publications.html#pub-60)
+7. [Qatar sustainability assessment system (QSAS)-neighborhood development (ND) assessment model: Coupling green urban planning and green building design Journal of Building Engineering · 2019 · Corresponding author 81 citations](https://arezoushafaghat.github.io/publications.html#pub-64)
+8. [Application of Proteus mirabilis and Proteus vulgaris mixture to design self-healing concrete Desalination and Water Treatment · 2014 · Co-author 80 citations](https://arezoushafaghat.github.io/publications.html#pub-74)
+9. [Driving behaviour and sustainable mobility—policies and approaches revisited Sustainability · 2018 · Second author 77 citations](https://arezoushafaghat.github.io/publications.html#pub-47)
+10. [Urban Design Guidelines to Mitigate Urban Heat Island (UHI) Effects in Hot-Dry Cities Jurnal Teknologi · 2015 · Corresponding author 76 citations](https://arezoushafaghat.github.io/publications.html#pub-62)
 
 [See every paper ordered by citations](https://arezoushafaghat.github.io/publications.html?order=cited#filters)
 
@@ -425,7 +425,7 @@ My 93 papers by year, 2008 to 2026, one symbol each, colored by theme. The numbe
 
   **17**
 
-  Applied materials and process innovation: self-healing concrete, nanomaterials, microalgae.
+  Applied materials and process innovation: self-healing concrete and nanomaterials.
 - ### [Conference Papers](https://arezoushafaghat.github.io/publications.html#theme-G)
 
   **10**

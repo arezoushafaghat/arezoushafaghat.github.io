@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
+> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 # Inventions
 
@@ -34,7 +34,7 @@ Cooling-wall system
 Cooling-wall material
 :   Malaysia, MY PI2015002692, 2015
 
-Three honors at iCAN 2017, Canada: International Gold Medal, Best Invention Award and Special Award. [See the medals](https://arezoushafaghat.github.io/inventions.html#medals)
+Special Award at iCAN 2017, Canada. At the same fair, with the same partners, I also won an International Gold Medal and the Best Invention Award. [See the medals](https://arezoushafaghat.github.io/inventions.html#medals)
 
 - [Dynamic façades, illustrated](https://arezoushafaghat.github.io/projects/dynamic-facades.html)
 - [My 2022 review of dynamic façades](https://arezoushafaghat.github.io/publications.html#pub-5)

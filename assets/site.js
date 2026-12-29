@@ -19,8 +19,10 @@
   function keep(f) { try { if (f) sessionStorage.setItem(KEY, f); else sessionStorage.removeItem(KEY); } catch (e) {} }
   function mark() { if (current) root.setAttribute("data-focus", current); else root.removeAttribute("data-focus"); }
   try { asked = new URLSearchParams(location.search).get("focus"); } catch (e) {}
+  var page = document.body ? ok(document.body.getAttribute("data-lens")) : null;   /* v85: a field page */
   if (asked === "all") keep(null);
   else if (ok(asked)) { current = asked; keep(asked); }
+  else if (page) { current = page; keep(page); }
   else { try { current = ok(sessionStorage.getItem(KEY)); } catch (e) {} }
   mark();
   window.siteFocus = {
@@ -42,6 +44,16 @@
       document.dispatchEvent(ev);
     }
   };
+})();
+
+/* 0b. The old Fields page held six profiles behind tabs. Its old addresses (fields.html#construction
+   and the like) now open the field page; urban planning and urban design are part of Architecture. */
+(function () {
+  if (!document.body || !document.body.classList.contains("p-fields")) return;
+  var MOVED = { architecture: "architecture.html", business: "business.html", construction: "construction.html",
+    "urban-planning": "architecture.html#urban", "urban-design": "architecture.html#urban" };
+  var to = MOVED[location.hash.slice(1)];
+  if (to) location.replace(to);
 })();
 
 (function () {
@@ -3436,7 +3448,8 @@
   /* 7c. The bar under the header of the pages that put the field first: Research projects,
      Publications, Teaching (a field with a course design of its own) and Fields. */
   var COURSE = { architecture: "ARCH 2311", construction: "CM 3400" };
-  var kind = $(".rp-list") ? "projects" : doc.getElementById("order") ? "papers" : $("[data-cdz]") ? "course" : $("#fields .dossier") ? "profile" : "";
+  var PAGE = doc.body ? doc.body.getAttribute("data-lens") : null;
+  var kind = $(".rp-list") ? "projects" : doc.getElementById("order") ? "papers" : $("[data-cdz]") ? "course" : PAGE ? "profile" : "";
   var SVG = "http://www.w3.org/2000/svg";
   function lensMark() {
     var s = doc.createElementNS(SVG, "svg");
@@ -3457,15 +3470,16 @@
     var bar = null, note = el("p", "visually-hidden");
     note.setAttribute("role", "status");
     main.appendChild(note);
-    function applies(f) { return !!f && (kind !== "course" || !!COURSE[f]); }
+    function applies(f) { return !!f && (kind !== "course" || !!COURSE[f]) && (kind !== "profile" || f === PAGE); }
     /* The sentence, as [before, field, after]. */
     function says(f) {
       return kind === "projects" ? ["Showing ", f, " projects first"]
         : kind === "papers" ? ["Showing ", f, " papers first"]
         : kind === "course" ? ["Showing my ", f, " course, " + COURSE[f] + ", first"]
-        : ["Showing my ", f, " profile"];
+        : ["Reading my record through ", f, ""];
     }
     function link(f) {
+      if (kind === "profile") return f ? f + ".html" : "fields.html?focus=all";
       var u = new URL(location.href);
       u.searchParams.set("focus", f || "all");
       if (kind === "profile" && f) u.hash = f;
@@ -3475,6 +3489,7 @@
       var a = el("a", cls, text);
       a.href = link(f);
       a.setAttribute("data-focus-set", f || "all");
+      if (kind === "profile") a.setAttribute("data-focus-go", "");   /* goes to that page, which sets the field itself */
       return a;
     }
     function render(f) {
@@ -3489,10 +3504,10 @@
       now.tabIndex = -1;
       line.appendChild(doc.createTextNode(s[0])); line.appendChild(el("b", null, s[1])); line.appendChild(doc.createTextNode(s[2]));
       now.appendChild(lensMark()); now.appendChild(line);
-      var others = F.fields.filter(function (o) { return o !== f && applies(o); });
-      if (others.length) links.appendChild(el("span", null, "Switch to"));
+      var others = F.fields.filter(function (o) { return o !== f && (kind === "profile" || applies(o)); });
+      if (others.length) links.appendChild(el("span", null, kind === "profile" ? "Also through" : "Switch to"));
       others.forEach(function (o) { links.appendChild(choice(o, CAP[o])); });
-      links.appendChild(choice(null, "Show everything", "focusbar__all"));
+      links.appendChild(choice(null, kind === "profile" ? "All fields" : "Show everything", "focusbar__all"));
       inner.appendChild(now); inner.appendChild(links);
       while (bar.firstChild) bar.removeChild(bar.firstChild);
       bar.appendChild(inner);
@@ -3512,8 +3527,79 @@
   doc.addEventListener("click", function (e) {
     var a = e.target.closest ? e.target.closest("a[data-focus-set]") : null;
     if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (a.hasAttribute("data-focus-go")) return;
     var f = a.getAttribute("data-focus-set");
     if (a.closest(".focusbar")) e.preventDefault();
     F.set(f === "all" ? null : f);
   });
+})();
+
+/* 8. Field pages (architecture.html, business.html, construction.html). The lens opens on
+   arrival; the section bar marks the section being read; in the evidence map, pointing at a mark
+   names its record, and a row's Mark button highlights that contribution's records on the page.
+   Marking only highlights: every record stays in place and in view. */
+(function () {
+  "use strict";
+  var doc = document, body = doc.body;
+  if (!body || !body.hasAttribute("data-lens")) return;
+  function $(s, c) { return (c || doc).querySelector(s); }
+  function $$(s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); }
+
+  var fig = $(".lfig");
+  if (fig) requestAnimationFrame(function () { requestAnimationFrame(function () { fig.classList.add("is-open"); }); });
+
+  var bar = $(".lbar");
+  if (bar) (function () {
+    var links = $$("a", bar), heads = links.map(function (a) { return doc.getElementById(decodeURIComponent(a.getAttribute("href").slice(1))); });
+    var tick = false;
+    function spy() {
+      var cur = -1, lim = Math.max(window.innerHeight * 0.3, 160);
+      heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < lim) cur = i; });
+      links.forEach(function (a, i) { if (i === cur) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+    }
+    window.addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(function () { tick = false; spy(); }); } }, { passive: true });
+    requestAnimationFrame(spy);
+  })();
+
+  var map = $("[data-emap]");
+  if (!map) return;
+  var cap = $(".emap__cap", map), main = doc.getElementById("main") || doc;
+  var records = $$("[data-contribution]", main), contribs = $$(".contrib[data-key]", main), btns = $$(".emap__mark", map);
+  var idle = cap ? cap.textContent : "", status = doc.createElement("p");
+  status.className = "visually-hidden"; status.setAttribute("role", "status");
+  map.appendChild(status);
+  function say(a) { if (cap) cap.textContent = a ? a.getAttribute("data-cap") : (marked ? markedText : idle); }
+  var marked = null, markedText = "";
+  map.addEventListener("mouseover", function (e) { var a = e.target.closest ? e.target.closest(".emap__m") : null; if (a) say(a); });
+  map.addEventListener("focusin", function (e) { var a = e.target.closest ? e.target.closest(".emap__m") : null; if (a) say(a); });
+  map.addEventListener("mouseleave", function () { say(null); });
+  map.addEventListener("focusout", function (e) { if (!map.contains(e.relatedTarget)) say(null); });
+  function mark(key) {
+    marked = key;
+    var name = "";
+    btns.forEach(function (b) {
+      var on = b.getAttribute("data-key") === key;
+      b.setAttribute("aria-pressed", String(on));
+      if (on) name = b.getAttribute("data-name");
+    });
+    records.forEach(function (r) { r.classList.toggle("is-marked", !!key && r.getAttribute("data-contribution") === key); });
+    contribs.forEach(function (c) { c.classList.toggle("is-marked", !!key && c.getAttribute("data-key") === key); });
+    var n = key ? records.filter(function (r) { return r.getAttribute("data-contribution") === key; }).length : 0;
+    btns.forEach(function (b) {
+      var on = b.getAttribute("data-key") === key, th = b.parentNode, tr = th && th.parentNode, note = th && th.querySelector(".emap__note");
+      if (tr && tr.classList) tr.classList.toggle("is-on", on);
+      if (on) {
+        if (!note) { note = doc.createElement("span"); note.className = "emap__note"; note.setAttribute("aria-hidden", "true"); th.appendChild(note); }
+        note.textContent = n + " records marked on this page";
+      } else if (note) th.removeChild(note);
+    });
+    markedText = key ? "Highlighted on this page: the " + n + " records behind " + name + ". Press Highlight again to clear." : "";
+    say(null);
+    status.textContent = "";
+    setTimeout(function () { status.textContent = key ? markedText : "Highlights cleared"; }, 40);
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () { mark(b.getAttribute("aria-pressed") === "true" ? null : b.getAttribute("data-key")); });
+  });
+  doc.addEventListener("keydown", function (e) { if (e.key === "Escape" && marked) mark(null); });
 })();

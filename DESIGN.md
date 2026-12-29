@@ -8,7 +8,7 @@ A first visit should quickly explain who Dr. Shafaghat is, what she studies and 
 - A student can move from Teaching to the simulation gallery and on to A² Learning Studio, Conitage or a game.
 - Someone arriving at the Atlanta models can pick a playground, move to another model or return to the collection. The notes distinguish approximate geometry from study results.
 - A prospective collaborator can open the site map and reach credentials, international exchange, calls for papers, funded research or contact information.
-- Each discipline tile leads to a profile with the relevant academic records.
+- Each home door and each Fields entry leads to a field page with her contributions, her role and the records behind them.
 
 ## Interaction
 
@@ -69,8 +69,21 @@ Building architecture and Construction management hold five and six projects, ea
 ## Entrance and field focus (v83)
 
 - The home page opens with the lens: one beam of light, her work, enters a lens and splits into three rays, one for each door. Three columns on wide screens (name, lens, doors); on narrower screens the doors stand in three columns under the lens, and below 22em they stack one under the other without rays.
-- The doors are Architecture, Business and Construction, in that order, in teal, ochre and copper. Each asks its Fields question and ends with the same line, Credentials, papers and teaching. Never put counts on the doors: they would suggest she works mostly in one field.
+- The doors are Architecture, Business and Construction, in that order, in teal, ochre and copper. Each asks its field's question and ends with what the field holds, three short phrases. Never put counts on the doors: they would suggest she works mostly in one field.
 - Pointing at a door, or tabbing to it, turns the focus ring to its name, sharpens its picture and lights its ray; the other rays dim, the doors never do. The chosen field stays lit when the visitor comes back.
 - The ring's words are 12px or larger at every size of the lens. Motion is the turn of the ring and the aperture of the picture; with reduced motion both change at once and the pictures do not cycle.
 - A field chosen on the home page reorders and highlights, never hides: every page stays complete for search engines, the AI copies and shared links. A page that puts a field first says so in the bar under the header and offers Show everything.
 - The three illustrations follow the record band as Three scenes from my work, with the same notes and controls.
+
+## Field pages (v85)
+
+- One page per field reads the whole record through that field. It opens with the door's question and a short answer in her voice, then argues: what she contributed, her role in each, and the records behind each, before any list.
+- The evidence map is the page's own table, contributions against kinds of record. A mark is a link to its record; pointing at it names the record, and Highlight marks one contribution's records on the page. Marking highlights, never hides or filters.
+- Colors follow the doors: teal for Architecture, ochre for Business, copper for Construction, on the ring, the scope line, the timeline bars and the marks. Text stays in the page's inks.
+- The lens opens once, on arrival, like an aperture; it is the page's only motion, and with reduced motion the picture is simply shown.
+- The section bar stays under the header only on screens wider than 75em, where it fits on one line; below that it scrolls with the page.
+- No counts that compare the fields, on the doors or on the pages; a field page may list amounts and citations for its own records.
+- Each record appears once on a page, in the section of its kind, with a “Part of” link to its contribution when it has one; papers sit under their contribution’s heading instead. Its small label names what it is (Honor, Licensing, Training), not the section it sits in.
+- The evidence map counts the marks in each cell. Highlight tints its row and says how many records it marked; on narrow screens a contribution lists only the kinds of record it has.
+- On a field page the bar under the header reads “Reading my record through …”, with the other two fields and All fields: nothing on the page is filtered.
+- The scope under the field’s name is a line of text, not a row of buttons; chips would look like filters.

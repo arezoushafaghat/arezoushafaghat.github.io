@@ -26,11 +26,11 @@ import publication_records
 BASE = 'https://arezoushafaghat.github.io/'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
-ORDER = ['index.html', 'about.html', 'projects.html', 'research.html', 'fields.html', 'publications.html', 'special-issues.html',
+ORDER = ['index.html', 'about.html', 'projects.html', 'research.html', 'fields.html', 'architecture.html', 'business.html', 'construction.html', 'publications.html', 'special-issues.html',
          'inventions.html', 'atlanta-playgrounds.html', 'platforms.html', 'teaching.html', 'scales.html', 'accessibility.html']
 GUIDE_HEAD = """# Arezou Shafaghat, Ph.D.
 
-> Research Scientist at Kennesaw State University in Georgia, USA. Trained as an architect and urban designer, she studies the sustainable built environment at every scale, from self-healing concrete to the AI data centers behind today's digital infrastructure.
+> Research Scientist at Kennesaw State University in Georgia, USA. Trained in architecture and urban design, she studies the sustainable built environment at every scale, from self-healing concrete to the AI data centers behind today's digital infrastructure.
 
 This file guides AI assistants and other automated readers through her personal academic website. It is not an official Kennesaw State University website; the views are her own. Each link below points to a plain Markdown copy of a page; the page itself is at the same address without ".md". The facts come from her CV, her papers, and Google Scholar and Scopus (all December 2026); each page names the source of its numbers.
 

@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
+> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 # Teaching
 
@@ -250,7 +250,7 @@ Co-developed with Dr. Ali Keyvanfar; EVNN-DC and NanoLCA-DT also with Dr. Da Hu.
 
 BuildSim, NEXUS-DC, EVNN-DC, Project Risk Log and Pecan Grove run in the studio.
 
-[Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [About the studio](https://arezoushafaghat.github.io/platforms.html#a2)
+[Open studio](https://alikeyvanfar-source.github.io/a2-learning-studio/) [About the studio](https://arezoushafaghat.github.io/platforms.html#a2) [Ventures](https://arezoushafaghat.github.io/platforms.html#ventures)
 
 [### BuildSim](https://alikeyvanfar-source.github.io/a2-learning-studio/buildsim.html)
 

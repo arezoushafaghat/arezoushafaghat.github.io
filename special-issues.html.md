@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/special-issues.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
+> Markdown copy of https://arezoushafaghat.github.io/special-issues.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 # Special issues
 
@@ -156,17 +156,12 @@ I sit on six editorial boards. In some of these journals I am editor, guest edit
 
   My papers here:
 
-  - [Lipid Production by Microalgae Chlorella Pyrenoidosa Cultivated in Palm Oil Mill Effluent (POME)](https://arezoushafaghat.github.io/publications.html#pub-77) (2015)
   - [Application of a Grounded Group Decision-Making (GGDM) Model: A Case of Micro-Organism Optimal Inoculation Method in Biological Self-Healing Concrete](https://arezoushafaghat.github.io/publications.html#pub-17) (2014)
   - [Application of Proteus Mirabilis and Proteus Vulgaris Mixture to Design Self-Healing Concrete](https://arezoushafaghat.github.io/publications.html#pub-74) (2014)
 
 ### I review manuscripts for these journals, among others
 
 - *Clean Technologies and Environmental Policy* (Springer Nature)
-
-  My papers here:
-
-  - [Optimum Lipid Production using Agro Industrial Wastewater Treated Microalgae as Biofuel Substrate](https://arezoushafaghat.github.io/publications.html#pub-76) (2016)
 - *Engineering, Construction and Architectural Management*
 - *Journal of Architectural Engineering* (ASCE)
 - *International Journal of Sustainability in Higher Education*

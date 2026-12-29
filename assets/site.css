@@ -4051,3 +4051,255 @@ figure.lc { container: lc / inline-size; }
   .finder-tabs { grid-template-columns:minmax(0,1fr) }
   .finder-tab { white-space:normal }
 }
+/* v85 · One page per field (architecture.html, business.html, construction.html) and the Fields
+   overview. A field page reads her whole record through one field: the door's question and its
+   answer, the contributions with her role, the evidence map, then the records. Field colors
+   follow the doors: teal, ochre, copper. Nothing here hides content; marking only highlights. */
+.nav__list a[aria-current="true"] { color: var(--blue-deep); box-shadow: inset 0 -2px 0 var(--blue); }
+@media (max-width: 71.25em) { .js .nav__list a[aria-current="true"] { box-shadow: none; color: var(--ink); font-weight: 600; } }
+.atlas-links { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+@media (max-width: 71.25em) { .atlas-links { grid-template-columns: none; } }
+
+.p-lens, .fov__item--architecture, .also .is-architecture, .related .is-architecture { --lc: var(--blue); --lct: var(--blue-deep); --lsoft: #e6f0ea; }
+.p-lens--business, .fov__item--business, .also .is-business, .related .is-business { --lc: #c4892e; --lct: var(--ochre-text); --lsoft: #f6eddc; }
+.p-lens--construction, .fov__item--construction, .also .is-construction, .related .is-construction { --lc: var(--red); --lct: var(--red-text); --lsoft: #f6e8e1; }
+
+/* The head: name, scope, the door's question and its answer; the lens opens on arrival. */
+.lenshead { background: var(--ivory); border-bottom: 1px solid var(--hair); }
+.lenshead__in { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(14rem, .7fr); gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; max-width: var(--max-wide); margin: 0 auto; padding: clamp(1.4rem, 3.6vw, 3.2rem) var(--edge) clamp(2rem, 4.2vw, 3.6rem); }
+.lenshead h1 { margin: 0; font: 400 max(1rem, min(4.25rem, 9vw))/1 var(--title); letter-spacing: -.02em; color: var(--ink); }
+.lenshead__scope { margin: .85rem 0 0; max-width: 44rem; color: var(--lct); font: 600 .95rem/1.5 var(--f); text-wrap: balance; }
+.lenshead__scope { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; list-style: none; font-size: .88rem; }
+.lenshead__scope li { padding: .22rem .7rem; border-radius: 999px; background: var(--lsoft); line-height: 1.35; }
+.lenshead__q { margin: 1.5rem 0 0; max-width: 30ch; font: italic 400 clamp(1.3rem, 2.2vw, 1.85rem)/1.3 var(--title); color: var(--ink); text-wrap: balance; }
+.lenshead__a { margin: .75rem 0 0; max-width: var(--measure); color: var(--ink-2); font-size: 1.06rem; line-height: 1.55; }
+.lenshead__years { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; margin: 1.4rem 0 0; padding: .85rem 0 0; border-top: 1px solid var(--hair); list-style: none; color: var(--ink-2); font-size: .9rem; line-height: 1.4; }
+.lfig { position: relative; justify-self: center; width: min(100%, 21rem); aspect-ratio: 1; margin: 0; }
+.lfig__ring { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--lc); overflow: visible; }
+.lfig__ring circle { fill: none; stroke: currentColor; }
+.lfig__glass { position: absolute; inset: 9.5%; overflow: hidden; border-radius: 50%; background: var(--lsoft); box-shadow: inset 0 0 0 1px rgba(19, 47, 44, .16), 0 18px 38px -24px rgba(19, 47, 44, .5); }
+.lfig__glass img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.js .lfig .lfig__glass img { clip-path: circle(22% at 50% 50%); filter: saturate(.85); transition: clip-path 1.1s var(--ease-out) .12s, filter 1.1s var(--ease-out) .12s; }
+.js .lfig.is-open .lfig__glass img { clip-path: circle(72% at 50% 50%); filter: none; }
+@media (max-width: 56em) {
+  .lenshead__in { grid-template-columns: minmax(0, 1fr); }
+  .lfig { grid-row: 1; justify-self: start; width: min(46vw, 11rem); }
+}
+
+/* The section bar: part of the page, under the header on wide screens; it wraps, never scrolls. */
+.lbar { position: sticky; top: var(--top-h); z-index: 20; background: var(--paper); border-bottom: 1px solid var(--hair); }
+.lbar ol { display: flex; flex-wrap: wrap; gap: 0 1.15rem; max-width: var(--max-wide); margin: 0 auto; padding: 0 var(--edge); list-style: none; }
+.lbar a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-2); font: 600 .875rem/1.2 var(--f); text-decoration: none; border-bottom: 2px solid transparent; }
+.lbar a:hover { color: var(--ink); }
+.lbar a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--lc); }
+@media (max-width: 75em) { .lbar { position: static; } .lbar ol { gap: 0 .9rem; } }
+
+.lmain { max-width: var(--max-wide); margin: 0 auto; padding: 0 var(--edge) clamp(3rem, 6vw, 5rem); }
+.lsec { padding-top: clamp(2.2rem, 4.4vw, 3.4rem); scroll-margin-top: calc(var(--top-h) + 3.6rem); }
+.lsec > h2 { margin: 0; padding-top: .55em; border-top: 1px solid var(--ink); font: 400 clamp(1.55rem, 2.4vw, 2.15rem)/1.15 var(--title); letter-spacing: -.01em; }
+.lsec__intro { margin: .7rem 0 0; max-width: var(--measure); color: var(--ink-2); line-height: 1.55; }
+.lstatement p { margin: .9rem 0 0; max-width: var(--measure); font-size: 1.08rem; line-height: 1.62; color: var(--ink); }
+
+/* Contributions: the argued claims, each with her role and the evidence it rests on. */
+.contribs { margin: 1rem 0 0; padding: 0; list-style: none; }
+.contrib { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 25rem); gap: .9rem clamp(1.5rem, 4vw, 3.5rem); padding: 1.5rem 0; border-top: 1px solid var(--hair); scroll-margin-top: calc(var(--top-h) + 3.6rem); transition: background-color .25s; }
+.contrib:first-child { border-top: 0; }
+.contrib h3 { margin: 0; font: 400 clamp(1.28rem, 1.9vw, 1.58rem)/1.3 var(--title); color: var(--ink); text-wrap: balance; }
+.contrib p { margin: .55rem 0 0; max-width: var(--measure); line-height: 1.55; }
+.contrib__role { color: var(--ink-2); }
+.contrib__role b { color: var(--lct); font-weight: 650; }
+.contrib__ev { display: grid; align-content: start; gap: .35rem; margin: 0; padding: 0; list-style: none; }
+.contrib__ev a { display: grid; grid-template-columns: 1.35rem minmax(0, 1fr); gap: .55rem; align-items: start; padding: .45rem .6rem; border-radius: 8px; background: var(--wash); color: var(--ink); font-size: .9rem; line-height: 1.35; text-decoration: none; }
+.contrib__ev a:hover { background: var(--lsoft); }
+.contrib__ev svg { width: 1.2rem; height: 1.2rem; margin-top: .05rem; color: var(--lct); }
+.contrib__ev small { display: block; margin-top: .1rem; color: var(--ink-3); font-size: .78rem; }
+.contrib.is-marked { background: linear-gradient(var(--mark), var(--mark)) 0 0 / 100% 100% no-repeat; box-shadow: 0 0 0 .6rem var(--mark); }
+@media (max-width: 56em) { .contrib { grid-template-columns: minmax(0, 1fr); } }
+
+/* The evidence map is the page's own table: contributions against kinds of evidence. Each mark
+   is a link to its record below; a row's Mark button highlights that contribution's records. */
+.emap { margin: 1.2rem 0 0; }
+.emap table { width: 100%; border-collapse: collapse; }
+.emap th, .emap td { padding: .65rem .55rem; border-bottom: 1px solid var(--hair); text-align: left; vertical-align: middle; }
+.emap thead th { border-bottom-color: var(--ink); color: var(--ink-2); font: 650 .8rem/1.25 var(--f); vertical-align: bottom; }
+.emap thead svg { display: block; width: 1.15rem; height: 1.15rem; margin-bottom: .3rem; color: var(--lct); }
+.emap tbody th { width: 28%; padding-right: 1rem; }
+.emap__name { display: block; color: var(--ink); font-weight: 650; line-height: 1.3; text-decoration: none; }
+.emap__name:hover { text-decoration: underline; text-underline-offset: .18em; }
+.emap__mark { margin-top: .4rem; padding: .3rem .7rem; min-height: 32px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--ink-2); font: 600 .8rem/1 var(--f); cursor: pointer; }
+.emap__mark:hover { border-color: var(--lc); color: var(--ink); }
+.emap__mark[aria-pressed="true"] { border-color: var(--ink); background: var(--mark); color: var(--ink); }
+.emap__marks { display: flex; flex-wrap: wrap; gap: 4px; }
+.emap__m { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--lsoft); color: var(--lct); text-decoration: none; transition: background-color .15s, color .15s; }
+.emap__m svg { width: 16px; height: 16px; }
+.emap__m:hover, .emap__m:focus-visible { background: var(--lc); color: #fff; }
+.emap td.is-empty::after { content: "–"; color: var(--ink-3); }
+.emap__cap { min-height: 2.9em; margin: .7rem 0 0; color: var(--ink-2); font-size: .92rem; line-height: 1.45; }
+@media (max-width: 56em) {
+  .emap table, .emap tbody, .emap tr, .emap th, .emap td { display: block; width: auto; }
+  .emap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .emap tbody tr { padding: .9rem 0 .6rem; border-bottom: 1px solid var(--hair); }
+  .emap tbody th, .emap td { padding: 0; border: 0; }
+  .emap tbody th { margin-bottom: .5rem; }
+  .emap td { display: grid; grid-template-columns: 6.6rem minmax(0, 1fr); gap: .5rem; align-items: center; padding: .2rem 0; }
+  .emap td::before { content: attr(data-label); color: var(--ink-3); font-size: .8rem; font-weight: 600; }
+  .emap td.is-empty::after { justify-self: start; }
+}
+
+/* The records: lists read through the field. */
+.dlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 0 clamp(1.5rem, 3.4vw, 3rem); margin: .9rem 0 0; padding: 0; list-style: none; }
+.dlist > li { padding: .85rem 0 .9rem; border-top: 1px solid var(--hair); scroll-margin-top: calc(var(--top-h) + 3.6rem); transition: background-color .25s, box-shadow .25s; }
+.dlist__t { color: var(--ink); font-weight: 650; line-height: 1.35; text-decoration: none; }
+a.dlist__t:hover { text-decoration: underline; text-underline-offset: .18em; }
+.dlist__m { display: block; margin-top: .2rem; color: var(--ink-3); font-size: .85rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.dlist__r { margin: .35rem 0 0; color: var(--ink-2); font-size: .95rem; line-height: 1.5; }
+.dlist__p { display: inline-block; margin-top: .35rem; color: var(--lct); font-size: .8rem; font-weight: 600; text-decoration: none; }
+.dlist__p:hover { text-decoration: underline; }
+.dlist > li:target, .dlist > li.is-marked, .ctl__row.is-marked, .ftable tr.is-marked { background: var(--mark); box-shadow: 0 0 0 .55rem var(--mark); }
+.lsub { margin: 1.6rem 0 0; color: var(--ink); font: 650 1rem/1.3 var(--f); }
+.lsub + .dlist { margin-top: .4rem; }
+.lmore { margin: 1.1rem 0 0; }
+.lmore a { display: inline-flex; align-items: center; gap: .4rem; color: var(--blue-deep); font-weight: 600; }
+.lmore svg { width: 1.1rem; height: 1.1rem; }
+
+.p-lens .ctl { margin-top: 1.1rem; }
+.p-lens .ctl__bar { background: var(--lc); }
+.ctl__read { margin: .3rem 0 0; color: var(--ink-2); font-size: .9rem; line-height: 1.45; }
+.p-lens .ctl__row { scroll-margin-top: calc(var(--top-h) + 3.6rem); }
+
+.cbadges { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.1rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.cbadges img { display: block; width: auto; height: 64px; }
+.cbadges img.is-wide { height: 52px; }
+
+.ftable { width: 100%; margin: 1rem 0 0; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.ftable th, .ftable td { padding: .65rem .55rem; border-bottom: 1px solid var(--hair); text-align: left; vertical-align: top; }
+.ftable thead th { border-bottom-color: var(--ink); color: var(--ink-2); font: 650 .8rem/1.25 var(--f); }
+.ftable td:first-child a { color: var(--ink); font-weight: 600; }
+.ftable .amt { text-align: right; white-space: nowrap; }
+.ftable .tag { display: inline-block; margin-left: .35rem; padding: .1rem .45rem; border-radius: 999px; background: var(--mark); color: var(--ink); font-size: .78rem; font-weight: 650; white-space: nowrap; }
+.ftable tr { scroll-margin-top: calc(var(--top-h) + 3.6rem); }
+@media (max-width: 46em) {
+  .ftable, .ftable tbody, .ftable tr, .ftable td { display: block; width: auto; }
+  .ftable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .ftable tr { padding: .75rem 0; border-bottom: 1px solid var(--hair); }
+  .ftable td { padding: .1rem 0; border: 0; }
+  .ftable td:not(:first-child) { display: grid; grid-template-columns: 6.6rem minmax(0, 1fr); gap: .5rem; }
+  .ftable td:not(:first-child)::before { content: attr(data-label); color: var(--ink-3); font-size: .8rem; font-weight: 600; }
+  .ftable .amt { text-align: left; }
+}
+
+.lcols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 4vw, 3.5rem); }
+.lcols .dlist { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 56em) { .lcols { grid-template-columns: minmax(0, 1fr); } }
+
+.also { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 0 clamp(1.5rem, 4vw, 3rem); margin: 1rem 0 0; padding: 0; list-style: none; }
+.also a { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: 1rem; align-items: center; padding: 1rem 0; border-top: 1px solid var(--hair); color: var(--ink); text-decoration: none; }
+.also img { width: 4.25rem; height: 4.25rem; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--lc); }
+.also b { display: block; font: 400 1.45rem/1.1 var(--title); }
+.also span { display: block; margin-top: .25rem; color: var(--ink-2); font-size: .95rem; line-height: 1.45; }
+.also a:hover b { text-decoration: underline; text-underline-offset: .15em; text-decoration-thickness: 1px; }
+.lcv { margin: 1.6rem 0 0; }
+
+/* The Fields overview: three fields, each a lens onto the same body of work. */
+.fov { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.4rem, 3.4vw, 3rem); max-width: var(--max-wide); margin: 0 auto; padding: clamp(2rem, 4vw, 3.4rem) var(--edge) 1rem; list-style: none; }
+.fov__item { display: grid; align-content: start; gap: .6rem; scroll-margin-top: calc(var(--top-h) + 1rem); }
+.fov__lens { position: relative; width: min(100%, 13rem); aspect-ratio: 1; margin: 0 0 .5rem; }
+.fov__lens .lfig__ring { color: var(--lc); }
+.fov__lens .lfig__glass { inset: 9.5%; }
+.fov__item h2 { margin: 0; font: 400 clamp(1.8rem, 3vw, 2.45rem)/1.05 var(--title); }
+.fov__item h2 a { color: var(--ink); text-decoration: none; }
+.fov__item h2 a:hover { text-decoration: underline; text-underline-offset: .12em; text-decoration-thickness: 1px; }
+.fov__scope { margin: 0; color: var(--lct); font: 600 .92rem/1.5 var(--f); }
+.fov__q { margin: 0; font: italic 400 1.18rem/1.35 var(--title); color: var(--ink); }
+.fov__inc { margin: 0; color: var(--ink-2); font-size: .95rem; line-height: 1.5; }
+.fov__go { display: inline-flex; align-items: center; gap: .4rem; margin-top: .3rem; color: var(--blue-deep); font-weight: 600; }
+.fov__go svg { width: 1.1rem; height: 1.1rem; }
+@media (max-width: 56em) { .fov { grid-template-columns: minmax(0, 1fr); } .fov__lens { width: min(42vw, 10rem); } }
+.fds { max-width: var(--max-wide); margin: 0 auto; padding: 1.5rem var(--edge) clamp(2.5rem, 5vw, 4rem); scroll-margin-top: calc(var(--top-h) + 1rem); }
+.fds h2 { margin: 0; padding-top: .55em; border-top: 1px solid var(--ink); font: 400 clamp(1.45rem, 2.2vw, 1.9rem)/1.2 var(--title); }
+.fds p { margin: .8rem 0 0; max-width: var(--measure); line-height: 1.6; }
+
+.lico { fill: currentColor; flex: none; }
+.p-lens .ctl__row:target { background: var(--mark); box-shadow: 0 0 0 .55rem var(--mark); }
+.contrib h3[id] { scroll-margin-top: calc(var(--top-h) + 3.6rem); }
+.ctl__part { margin-top: .3rem; }
+/* The positions timeline on a field page (the About page scopes these to its own main column) */
+.p-lens .ctl--roles .ctl__axis, .p-lens .ctl--roles .ctl__row { grid-template-columns: minmax(15rem, 25rem) minmax(0, 1fr); }
+.p-lens .ctl--roles .ctl__row { grid-template-areas: "label track"; align-items: center; margin: 0; padding: .75rem .3rem .6rem; border-bottom: 1px solid var(--hair); }
+.p-lens .ctl--roles .entry h3 { display: block; margin: 0; color: var(--ink); font: 400 1.14rem/1.3 var(--title); letter-spacing: -.015em; }
+.p-lens .ctl--roles .entry h3 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .16em; }
+.p-lens .ctl--roles .entry .meta { margin: .28rem 0 0; color: var(--ink-3); font-size: .86rem; }
+@media (max-width: 40em) { .p-lens .ctl--roles .ctl__axis, .p-lens .ctl--roles .ctl__row { grid-template-columns: minmax(0, 1fr); } .p-lens .ctl--roles .ctl__row { grid-template-areas: "label" "track"; } }
+@media (min-width: 40.0625em) { @container ctl (max-width: 33.5em) { .p-lens .ctl--roles .ctl__axis, .p-lens .ctl--roles .ctl__row { grid-template-columns: minmax(0, 1fr); } .p-lens .ctl--roles .ctl__row { grid-template-areas: "label" "track"; } } }
+.lenshead .trail { padding: 0 0 1rem; }
+.fov__item h2 a { display: inline-flex; align-items: center; gap: .45rem; }
+.fov__item h2 svg { width: .62em; height: .62em; flex: none; }
+.p-lens .ctl--roles .ctl__row { grid-template-areas: "label track" "duties duties"; }
+.ctl__duties { grid-area: duties; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0 1.6rem; margin: .55rem 0 .1rem; padding: 0 0 0 .9rem; list-style: none; border-left: 1px solid var(--hair); }
+.ctl__duties > li { padding: .4rem 0; scroll-margin-top: calc(var(--top-h) + 3.6rem); transition: background-color .25s, box-shadow .25s; }
+.ctl__duties .dlist__t { color: var(--ink); font-size: .95rem; font-weight: 600; }
+.ctl__duties > li:target, .ctl__duties > li.is-marked { background: var(--mark); box-shadow: 0 0 0 .45rem var(--mark); }
+@media (max-width: 40em) { .p-lens .ctl--roles .ctl__row { grid-template-areas: "label" "track" "duties"; } }
+@media (min-width: 40.0625em) { @container ctl (max-width: 33.5em) { .p-lens .ctl--roles .ctl__row { grid-template-areas: "label" "track" "duties"; } } }
+/* Words stay whole in the field pages' tables and headings (the site breaks long strings anywhere, which lets table
+   columns shrink below a word): table cells keep words, years and amounts stay on one line, and the headings shrink
+   with the window just enough for their longest word, never below the size of normal text. */
+.emap th, .emap td, .ftable th, .ftable td { overflow-wrap: normal; }
+.ftable td[data-label="Years"], .ftable td.amt, .ftable thead th { white-space: nowrap; }
+.lsec > h2 { font-size: max(1rem, min(clamp(1.55rem, 2.4vw, 2.15rem), 8.5vw)); }
+.contrib h3 { font-size: max(1rem, min(clamp(1.28rem, 1.9vw, 1.58rem), 7.2vw)); }
+.lenshead__q { font-size: max(1rem, min(clamp(1.3rem, 2.2vw, 1.85rem), 7.5vw)); }
+.fov__item h2 { font-size: max(1rem, min(clamp(1.8rem, 3vw, 2.45rem), 9vw)); }
+.also b { font-size: max(1rem, min(1.45rem, 7vw)); }
+@media (max-width: 56em) { .emap tbody th { width: auto; } .emap th, .emap td { overflow-wrap: break-word; } }
+@media (max-width: 46em) {
+  .ftable th, .ftable td { overflow-wrap: break-word; }
+  .ftable td[data-label="Years"], .ftable td.amt { white-space: normal; }
+}
+@media (max-width: 20em) { .also a { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 30em) { .ftable td:not(:first-child) { grid-template-columns: minmax(0, 1fr); gap: .1rem; } }
+@media (max-width: 20em) { .contrib__ev a { grid-template-columns: minmax(0, 1fr); gap: .3rem; } }
+/* Review fixes (v85). The scope reads as a line of text, not as buttons. */
+.lenshead__scope { display: block; font-size: .95rem; }
+.lenshead__scope li { display: inline; padding: 0; border-radius: 0; background: none; line-height: 1.5; }
+.lenshead__scope li:not(:last-child)::after { content: "\00a0· "; color: var(--ink-3); font-weight: 400; }
+/* The present arrow in the bar's own color. */
+.p-lens .ctl__bar.is-now::after { border-left-color: var(--lc); }
+/* Evidence map: a count per cell, and the highlighted row tinted with a note under its button. */
+.emap__n { display: inline-flex; align-items: center; min-width: 1.6rem; height: 28px; margin-right: 2px; color: var(--ink-2); font: 650 .82rem/1 var(--f); font-variant-numeric: tabular-nums; }
+.emap tbody tr { scroll-margin-top: calc(var(--top-h) + 4.5rem); }
+.emap tbody tr.is-on > th, .emap tbody tr.is-on > td { background: var(--lsoft); }
+.emap tbody tr.is-on .emap__m { background: var(--paper); box-shadow: inset 0 0 0 1px var(--lc); }
+.emap__note { display: block; margin-top: .45rem; color: var(--ink-2); font: 500 .82rem/1.35 var(--f); }
+@media (max-width: 56em) { .emap td.is-empty { display: none; } .emap tbody tr.is-on { background: var(--lsoft); } }
+/* Contributions: the way to every record behind one. */
+.contrib__ev .contrib__all a { display: inline-block; padding: .4rem .1rem 0; background: none; color: var(--lct); font-weight: 600; text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.contrib__ev .contrib__all a:hover { background: none; color: var(--ink); }
+/* Papers: the group headings read as headings; a manuscript's status shows as a tag. */
+#papers .lsub { margin-top: 2.4rem; padding-top: .85rem; border-top: 1px solid var(--lc); font: 400 max(1rem, min(1.32rem, 6.6vw))/1.3 var(--title); }
+#papers h2 + .lsub { margin-top: 1.1rem; }
+.dlist .tag { display: inline-block; margin-left: .35rem; padding: .1rem .45rem; border-radius: 999px; background: var(--mark); color: var(--ink); font-size: .78rem; font-weight: 650; white-space: nowrap; vertical-align: .08em; }
+/* The fields strip at the foot of each page shows the field pictures, ringed in each field's color. */
+.crop.has-pic { background: var(--paper); box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--lc, var(--blue)); }
+.crop.has-pic::before { display: none; }
+.crop.has-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease-out); }
+a:is(:hover, :focus-visible) .crop.has-pic img { transform: scale(1.06); }
+@media (prefers-reduced-motion: reduce) { .crop.has-pic img { transition: none !important; } }
+/* The foot-of-page fields nav now has three fields: three columns, or one when the labels need it. */
+.related--fields > div { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@container related (max-width: 36em) { .related--fields > div { grid-template-columns: minmax(0, 1fr); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .lfig .lfig__glass img { transition: none; }
+  .contrib, .dlist > li, .emap__m { transition: none; }
+}
+@media (forced-colors: active) {
+  .emap__m { border: 1px solid CanvasText; }
+  .emap__mark[aria-pressed="true"], .dlist > li.is-marked, .contrib.is-marked { outline: 2px solid Highlight; }
+  .p-lens .ctl__bar { background: CanvasText !important; forced-color-adjust: none; }
+}
+@media print {
+  .lbar, .emap__mark, .emap__cap, .lfig { display: none !important; }
+  .lsec { break-inside: auto; }
+  .contrib, .dlist > li { break-inside: avoid; }
+}

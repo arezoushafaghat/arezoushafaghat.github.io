@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
+> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 # From material *to planet*
 
@@ -36,7 +36,7 @@ Nano-silicon particles under the electron microscope, from our 2025 study of wat
 
 ## Component
 
-The Zero Energy Cooling panel: three patent filings and three honors at iCAN 2017.
+The Zero Energy Cooling panel: three patent filings and a Special Award at iCAN 2017.
 
 We developed the ZEC panel and its cooling-wall method, system and material with partners at Universiti Teknologi Malaysia (UTM), Universidad UTE in Quito, IUST and Qatar University. My research on dynamic facades extends this work to the building envelope.
 
@@ -44,7 +44,7 @@ Projects at this scale [Zero Energy Cooling panel](https://arezoushafaghat.githu
 
 3 Malaysian patent filings, 2015 one symbol = one filing
 
-3 honors at iCAN 2017, Canada: International Gold Medal, Best Invention, Special Award one symbol = one honor
+1 honor at iCAN 2017, Canada: Special Award one symbol = one honor
 
 2 papers on dynamic facades one symbol = one paper: 1 in Digital & data centers, 1 in Conference papers
 

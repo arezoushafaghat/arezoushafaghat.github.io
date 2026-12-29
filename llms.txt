@@ -1,6 +1,6 @@
 # Arezou Shafaghat, Ph.D.
 
-> Research Scientist at Kennesaw State University in Georgia, USA. Trained as an architect and urban designer, she studies the sustainable built environment at every scale, from self-healing concrete to the AI data centers behind today's digital infrastructure.
+> Research Scientist at Kennesaw State University in Georgia, USA. Trained in architecture and urban design, she studies the sustainable built environment at every scale, from self-healing concrete to the AI data centers behind today's digital infrastructure.
 
 This file guides AI assistants and other automated readers through her personal academic website. It is not an official Kennesaw State University website; the views are her own. Each link below points to a plain Markdown copy of a page; the page itself is at the same address without ".md". The facts come from her CV, her papers, and Google Scholar and Scopus (all December 2026); each page names the source of its numbers.
 
@@ -28,7 +28,10 @@ This file guides AI assistants and other automated readers through her personal 
 - [About Arezou Shafaghat, Ph.D., Research Scientist](https://arezoushafaghat.github.io/about.html.md): Profile, education, certifications, professional development, positions, honors and service of Arezou Shafaghat, Ph.D.
 - [Project portfolio: Arezou Shafaghat](https://arezoushafaghat.github.io/projects.html.md): Arezou Shafaghat’s research projects in architecture, urban design, construction and accessibility, shown as illustrations, 3D models and paper figures.
 - [Research: Arezou Shafaghat](https://arezoushafaghat.github.io/research.html.md): Arezou Shafaghat’s research program: follow one AI data center from site to household bill, then see her methods, citations, funding and papers by theme.
-- [Fields of work: Arezou Shafaghat](https://arezoushafaghat.github.io/fields.html.md): Arezou Shafaghat’s six fields: business, data science, construction, architecture, urban planning and urban design, with credentials and work in each.
+- [Fields: Arezou Shafaghat](https://arezoushafaghat.github.io/fields.html.md): Arezou Shafaghat’s three fields, architecture, business and construction, each with her contributions, role and the records behind them.
+- [Architecture: Arezou Shafaghat](https://arezoushafaghat.github.io/architecture.html.md): Arezou Shafaghat’s work in architecture: dynamic façades and comfort, urban design and microclimate, walkability, inclusive public space and heritage.
+- [Business: Arezou Shafaghat](https://arezoushafaghat.github.io/business.html.md): Arezou Shafaghat’s work in business: the economics of AI-era data centers, technology management and strategy, technology transfer and ventures.
+- [Construction: Arezou Shafaghat](https://arezoushafaghat.github.io/construction.html.md): Arezou Shafaghat’s work in construction: project change, cost and risk, durable concrete, drone progress monitoring and infrastructure.
 - [Publications: Arezou Shafaghat](https://arezoushafaghat.github.io/publications.html.md): Publication list of Arezou Shafaghat with Google Scholar citation counts, searchable and sortable by citations or year, from AI data centers to materials.
 - [Special issues: Arezou Shafaghat](https://arezoushafaghat.github.io/special-issues.html.md): Open calls for papers and completed special issues guest-edited by Arezou Shafaghat, with her editorial boards and review panels.
 - [Inventions and patent filings: Arezou Shafaghat](https://arezoushafaghat.github.io/inventions.html.md): Patent filings, invention medals and product teams of Arezou Shafaghat: cooling walls, sustainable concrete, walkability index and drones.

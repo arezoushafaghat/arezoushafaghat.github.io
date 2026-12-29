@@ -1,8 +1,8 @@
-> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
+> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-29.
 
 # About
 
-I am a Research Scientist at Kennesaw State University. Trained as an architect and urban designer, I hold a Ph.D. in planning and an Executive MBA in Management of Technology.
+I am a Research Scientist at Kennesaw State University. Trained in architecture and urban design, I hold a Ph.D. in planning and an Executive MBA in Management of Technology.
 
 ## International footprint
 
@@ -30,7 +30,7 @@ Select a place for details.
    Visiting Professor and international jury, Korea Invention Academy (2016–2017); gold medals at the Seoul International Invention Fair (2015) and the Korea Cyber International Genius Inventor Fair (2016); World Scientist Award (2016).
 5. **Canada** iCAN 2017 gold medal and Best Invention (event or award)
 
-   International Gold Medal and Best Invention Award, iCAN 2017, for the Zero Energy Cooling panel (with UTM, UTE, IUST and Qatar University).
+   International Gold Medal and Best Invention Award at iCAN 2017, and a Special Award there for the Zero Energy Cooling panel, all with UTM, UTE, IUST and Qatar University.
 6. **Ecuador** UTE: iCAN 2017 partner; REDU keynote (event or award)
 
    Universidad UTE, Quito: partner on the iCAN 2017 Zero Energy Cooling panel; keynote speaker, XIII REDU International Congress (November 2026).
@@ -56,9 +56,9 @@ Position or study  Collaboration or program  Event or award
 
 My current research focuses on the operations, economics and strategy of AI-era data centers and technology-intensive infrastructure.
 
-I trained as an architect and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
+I trained in architecture and worked at an architecture firm (2004–2007) before moving to Malaysia, where I earned an M.Sc. in urban design (2007–2009) and a Ph.D. in planning (2013) at Universiti Teknologi Malaysia (UTM) and became a tenured Senior Lecturer. I later completed an Executive MBA in Management of Technology at Georgia Tech (2025). My work has taken me from Malaysia to Qatar, Vietnam, Korea and the United States.
 
-With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a book that has run to five printings. My architecture books in Persian have sold more than 20,000 copies.
+With Kourosh Mahmoudi, I also translated John Montague’s [*Basic Perspective Drawing*](https://arezoushafaghat.github.io/publications.html#persian-translation) into Persian, a book that has run to five printings.
 
 I am a Research Scientist in the Department of Civil and Environmental Engineering at Kennesaw State University (2026–present) and was a Sustain-X Scale Lab Fellow at Georgia Tech’s Scheller College of Business (2025–2026).
 
@@ -296,7 +296,7 @@ Universiti Teknologi Malaysia · 2014–2017
 
 Responsibilities
 
-- Won about $900k in competitive grants; founded more than 20 award-winning product teams; filed six patents and licensed three technologies to industry
+- Won about $900k in competitive grants; founded more than 20 award-winning product teams; made [six Malaysian patent filings (2015–2016)](https://arezoushafaghat.github.io/inventions.html#patents) and licensed three technologies to industry
 
 ### Postdoctoral Researcher, Smart Infrastructure Management
 
