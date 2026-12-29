@@ -7,7 +7,7 @@
    5. the "On this page" index marks the section being read
    6. research page: a paper's symbol and its reference light up together */
 /* 0. The field a visitor chose on the home page ------------------------------------
-   The doors of the home page open fields.html?focus=architecture, business or construction.
+   The doors of the home page open the field pages (architecture.html, business.html, construction.html), which set it.
    The choice lasts for the visit, in this browser only (sessionStorage), and ?focus=all or
    "Show everything" clears it. <html data-focus> carries it to the styles; the pages that put
    the field first read window.siteFocus and listen for the "sitefocus" event (section 7). */
@@ -3452,6 +3452,8 @@
   var kind = $(".rp-list") ? "projects" : doc.getElementById("order") ? "papers" : $("[data-cdz]") ? "course" : PAGE ? "profile"
     : $("[data-field-item]") ? "order" : $("[data-fields]") ? "mark" : "";   /* v87: Inventions, Games & platforms; About, Research, Special issues */
   function owns(f) { return !!f && !!$('[data-fields~="' + f + '"]'); }
+  /* v89: on Teaching, a field with no course design of its own (Business) marks its items instead. */
+  function kindFor(f) { return kind === "course" && !!f && !COURSE[f] && owns(f) ? "mark" : kind; }
   var SVG = "http://www.w3.org/2000/svg";
   function lensMark() {
     var s = doc.createElementNS(SVG, "svg");
@@ -3472,9 +3474,10 @@
     var bar = null, note = el("p", "visually-hidden");
     note.setAttribute("role", "status");
     main.appendChild(note);
-    function applies(f) { return !!f && (kind !== "course" || !!COURSE[f]) && (kind !== "profile" || f === PAGE) && ((kind !== "order" && kind !== "mark") || owns(f)); }
+    function applies(f) { var k = kindFor(f); return !!f && (k !== "course" || !!COURSE[f]) && (k !== "profile" || f === PAGE) && ((k !== "order" && k !== "mark") || owns(f)); }
     /* The sentence, as [before, field, after]. */
     function says(f) {
+      var kind = kindFor(f);
       return kind === "projects" ? ["Showing ", f, " projects first"]
         : kind === "papers" ? ["Showing ", f, " papers first"]
         : kind === "course" ? ["Showing my ", f, " course, " + COURSE[f] + ", first"]
@@ -3530,7 +3533,7 @@
      within their group (data-field-item), in place, keeping the rest in their order; on About,
      Research and Special issues, which are timelines and ranked or grouped lists, its items keep
      their place and carry a small label with the field's name. Nothing is hidden. */
-  if (kind === "order" || kind === "mark") (function () {
+  if (kind === "order" || kind === "mark" || (kind === "course" && $("[data-fields]"))) (function () {
     function has(n, f) { return !!f && (" " + (n.getAttribute("data-fields") || "") + " ").indexOf(" " + f + " ") > -1; }
     var groups = [];
     if (kind === "order") {
@@ -3555,8 +3558,8 @@
       });
     }
     function label(f) {
-      $$(".fchip").forEach(function (c) { c.parentNode.removeChild(c); });
-      if (kind !== "mark" || !owns(f)) return;
+      $$(".fchip, .ftab").forEach(function (c) { c.parentNode.removeChild(c); });
+      if (kindFor(f) !== "mark" || !owns(f)) return;
       $$("[data-fields]").forEach(function (n) {
         if (!has(n, f)) return;
         var c = el("span", "fchip");
@@ -3567,6 +3570,16 @@
         if (t) { t.insertBefore(c, t.firstChild); return; }
         var h = $("h3, h4", n);
         if (h) h.parentNode.insertBefore(c, h); else n.insertBefore(c, n.firstChild);
+      });
+      /* v89: a tab (About) whose panel holds marked items carries the mark too, as its panel may be closed. */
+      $$(".ptab").forEach(function (p) {
+        var b = p.id && doc.getElementById(p.id + "-tab");
+        if (!b || !$(".fchip", p)) return;
+        var m = el("span", "ftab");
+        m.setAttribute("data-door", f);
+        m.appendChild(lensMark());
+        m.appendChild(el("span", "visually-hidden", ", has my " + f + " work"));
+        b.appendChild(m);
       });
     }
     arrange(F.get()); label(F.get());

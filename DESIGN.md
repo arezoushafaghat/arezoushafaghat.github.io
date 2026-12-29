@@ -68,8 +68,8 @@ Building architecture and Construction management hold five and six projects, ea
 
 ## Entrance and field focus (v83)
 
-- The home page opens with the lens: one beam of light, her work, enters a lens and splits into three rays, one for each door. Three columns on wide screens (name, lens, doors); on narrower screens the doors stand in three columns under the lens, and below 22em they stack one under the other without rays.
-- The doors are Architecture, Business and Construction, in that order, in teal, ochre and copper. Each asks its field's question and ends with what the field holds, three short phrases. Never put counts on the doors: they would suggest she works mostly in one field.
+- The home page opens with the lens: one beam of light, her work, enters a lens and splits into three rays, one for each door. Three columns on wide screens (name, lens, doors); on narrower screens the doors stand in three columns under the lens, and below 22em they stack one under the other without rays. From about 1180px wide the lens is the largest thing on the first screen (v89): up to 34rem and never taller than the first screen leaves, its column taking the width the name and the doors leave. The name keeps its words whole and its degree on its line; the doors keep at least 16.25rem, which holds two topics a line. Below the three columns the lens is decoration sized in pixels (360px on tablets, 340px on phones), so larger text never enlarges it, and it is never taller than the screen leaves.
+- The doors are Architecture, Business and Construction, in that order, in teal, ochre and copper. Each names the profile it opens ("See my architecture profile") and ends with what the field holds, three short phrases that never break inside a phrase. One line above the doors says what the choice does ("Choose the profile you came for. Other pages then highlight it."), each sentence on a line of its own; under 56em it stands below the doors, clear of the rays. Say only what the pages do: they put the field first or mark it; Teaching opens its course (Architecture, Construction) or marks its items (Business); About also marks the tabs that hold the field's items. On phones the door reads "See my profile" under the field's name; the whole line is still read out. Never call her an architect on a door: the profile is in architecture. Never put counts on the doors: they would suggest she works mostly in one field.
 - Pointing at a door, or tabbing to it, turns the focus ring to its name, sharpens its picture and lights its ray; the other rays dim, the doors never do. The chosen field stays lit when the visitor comes back.
 - The ring's words are 12px or larger at every size of the lens. Motion is the turn of the ring and the aperture of the picture; with reduced motion both change at once and the pictures do not cycle.
 - A field chosen on the home page reorders and highlights, never hides: every page stays complete for search engines, the AI copies and shared links. A page that puts a field first says so in the bar under the header and offers Show everything.
@@ -77,7 +77,7 @@ Building architecture and Construction management hold five and six projects, ea
 
 ## Field pages (v85)
 
-- One page per field reads the whole record through that field. It opens with the door's question and a short answer in her voice, then argues: what she contributed, her role in each, and the records behind each, before any list.
+- One page per field reads the whole record through that field. It opens with the field's question and a short answer in her voice, then argues: what she contributed, her role in each, and the records behind each, before any list.
 - The evidence map is the page's own table, contributions against kinds of record. A mark is a link to its record; pointing at it names the record, and Highlight marks one contribution's records on the page. Marking highlights, never hides or filters.
 - Colors follow the doors: teal for Architecture, ochre for Business, copper for Construction, on the ring, the scope line, the timeline bars and the marks. Text stays in the page's inks.
 - The lens opens once, on arrival, like an aperture; it is the page's only motion, and with reduced motion the picture is simply shown.
@@ -91,7 +91,7 @@ Building architecture and Construction management hold five and six projects, ea
 ## Field pages, Visual view (v86)
 
 - A field page opens on pictures and interaction: five contribution cards, then one timeline of every record. The full record is one click away under List and is never cut.
-- Each card repeats the lens in small: an isometric illustration of her own project in the ring, or an icon where no illustration fits; never a dark platform screenshot.
+- Each card repeats the lens in small: an isometric illustration in the ring, of her own project where one fits, otherwise a picture drawn for the card with the site's own isometric kit (`tools/inventions-scene`, through `tools/card-scenes/cards.py`, v89) in the grass, tree and paper colors of the project illustrations; Technology transfer reuses the product-team figure of the inventions page. Each shows only what its card's text says. Never an icon alone or a dark platform screenshot.
 - On the timeline the row is the contribution, the column the year and the icon the kind of record; a mark carries its count. Kind buttons dim, never hide.
 - One panel under the timeline shows what was selected: a card's summary, role and records, or a mark's records, with a link to each record in the List.
 - The lens opening stays the page's only motion; the Visual view adds only color changes on hover and selection.

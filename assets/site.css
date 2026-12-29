@@ -3959,7 +3959,7 @@ figure.lc { container: lc / inline-size; }
 .lens__coat--in { inset:25%; opacity:.55; background:conic-gradient(from 32deg, transparent 0 4%, rgb(160 100 190 / .55) 9%, rgb(40 170 150 / .6) 15%, transparent 22% 100%) }
 .lens__index { position:absolute; top:-17px; left:50%; width:14px; height:12px; transform:translateX(-50%); background:var(--red); clip-path:polygon(0 0, 100% 0, 50% 100%) }
 
-/* The three doors. Each names its field, asks its question, and says what is behind it. */
+/* The three doors. Each names its field and the profile it opens, and says what is behind it. */
 .entrance__doors { grid-area:doors; position:relative; z-index:2 }
 .entrance__doors ul { display:grid; gap:clamp(.875rem,2.6vh,1.875rem); margin:0; padding:0; list-style:none }
 .field-door { --c:var(--blue); --ct:var(--blue-deep); position:relative; display:block; padding:.75rem 0 1rem; color:inherit; text-decoration:none }
@@ -4052,7 +4052,7 @@ figure.lc { container: lc / inline-size; }
   .finder-tab { white-space:normal }
 }
 /* v85 · One page per field (architecture.html, business.html, construction.html) and the Fields
-   overview. A field page reads her whole record through one field: the door's question and its
+   overview. A field page reads her whole record through one field: the field's question and its
    answer, the contributions with her role, the evidence map, then the records. Field colors
    follow the doors: teal, ochre, copper. Nothing here hides content; marking only highlights. */
 .nav__list a[aria-current="true"] { color: var(--blue-deep); box-shadow: inset 0 -2px 0 var(--blue); }
@@ -4064,7 +4064,7 @@ figure.lc { container: lc / inline-size; }
 .p-lens--business, .fov__item--business, .also .is-business, .related .is-business { --lc: #c4892e; --lct: var(--ochre-text); --lsoft: #f6eddc; }
 .p-lens--construction, .fov__item--construction, .also .is-construction, .related .is-construction { --lc: var(--red); --lct: var(--red-text); --lsoft: #f6e8e1; }
 
-/* The head: name, scope, the door's question and its answer; the lens opens on arrival. */
+/* The head: name, scope, the field's question and its answer; the lens opens on arrival. */
 .lenshead { background: var(--ivory); border-bottom: 1px solid var(--hair); }
 .lenshead__in { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(14rem, .7fr); gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; max-width: var(--max-wide); margin: 0 auto; padding: clamp(1.4rem, 3.6vw, 3.2rem) var(--edge) clamp(2rem, 4.2vw, 3.6rem); }
 .lenshead h1 { margin: 0; font: 400 max(1rem, min(4.25rem, 9vw))/1 var(--title); letter-spacing: -.02em; color: var(--ink); }
@@ -4407,3 +4407,45 @@ h3 + .fchip, .fchip + h3, .fchip + h4 { margin-top: 0; }
 :is(.ctl__label, .dated__what, .cited__t, .rpaper__t, td, figcaption) > .fchip { display: inline-flex; width: auto; max-width: max-content; align-self: flex-start; }
 .fchip > .focusbar__lens { display: inline-block; flex: none; }
 @media (forced-colors: active) { .fchip { border: 1px solid CanvasText; } }
+
+/* v89: a larger lens, and doors that name a profile.
+   One line beside the doors says what choosing one does; each of its two sentences starts a line on wide screens. */
+.entrance__ask { margin:0 0 .5rem; max-width:20em; font:italic 400 clamp(1rem,1.05vw,1.125rem)/1.4 var(--title); color:var(--ink-2); text-wrap:pretty }
+/* Above the tablet layout the name keeps its degree on its line and its column is never narrower than that line;
+   the doors keep 16.25rem, which holds two topics a line; the lens takes the rest, up to 34rem and no taller than
+   the first screen leaves. */
+@media (min-width:56.001em) {
+  .entrance__in { grid-template-columns:minmax(min-content,1fr) minmax(0,1.25fr) minmax(16.25rem,.66fr); column-gap:clamp(1.5rem,3.1vw,3.25rem) }
+  .entrance__name { flex-wrap:nowrap }
+  /* The page lets words break anywhere, which would let this column shrink to one letter: here a word stays whole. */
+  .entrance__who { overflow-wrap:break-word }
+  .lens { width:min(100%, 34rem, calc(100svh - var(--top-h) - 7.5rem)) }
+  .entrance__ask span { display:block }
+}
+/* Below the three columns the lens is decoration sized in pixels, so larger text does not enlarge it, and it is never
+   taller than the screen leaves. Below the lens the rays fall on the doors, so the line moves under them. */
+@media (max-width:56em) {
+  .lens { width:min(84vw, 360px, max(200px, calc(100svh - var(--top-h) - 2rem))) }
+  .entrance__doors { display:flex; flex-direction:column }
+  .entrance__ask { order:1; max-width:none; margin:1rem 0 0 }
+}
+@media (max-width:37.5em) {
+  .lens { width:min(84vw, 340px, max(200px, calc(100svh - var(--top-h) - 2rem))) }
+  /* The field's name stands right above, so on a phone the line reads "See my profile"; the whole is still read out. */
+  .field-door__f { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+}
+/* Very narrow screens and very large text: the doors stand one under the other, so the field word returns, and the
+   phrases kept whole elsewhere may wrap at their spaces rather than break inside a word. */
+@media (max-width:22em) {
+  .field-door__f { position:static; width:auto; height:auto; overflow:visible; clip-path:none; white-space:normal }
+  .entrance .nw { white-space:normal }
+}
+@media print { .entrance__ask { display:none } }
+
+/* v89: on About a tab whose panel holds items of the chosen field carries the field's mark; on Teaching, Business
+   marks its items as the pages that mark do. */
+.ftab { display:inline-flex; margin-left:.35em; vertical-align:-.12em; color:var(--blue-deep) }
+.ftab[data-door="business"] { color:var(--ochre-text) }
+.ftab[data-door="construction"] { color:var(--red-text) }
+.ftab .focusbar__lens { width:.8rem; height:.8rem; color:currentColor }
+@media (forced-colors: active) { .ftab { color:CanvasText } }
