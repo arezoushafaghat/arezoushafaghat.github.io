@@ -1,33 +1,35 @@
 # Arezou Shafaghat, Ph.D.: all pages
 
-> Every page of https://arezoushafaghat.github.io/ as Markdown, joined. Updated 2026-12-23.
+> Every page of https://arezoushafaghat.github.io/ as Markdown, joined. Updated 2026-12-28.
 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
-
-[![Portrait of Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
-**Research Scientist** Kennesaw State University](https://arezoushafaghat.github.io/about.html#profile)
+> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Arezou *Shafaghat*
 
 Ph.D.
 
+[![Portrait of Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)**Research Scientist**, Kennesaw State University](https://arezoushafaghat.github.io/about.html#profile)
+
 Trained in architecture, planning and business, I study sustainability at every scale of the built environment, from the concrete in a wall to the data centers behind AI.
 
-[Explore my work](https://arezoushafaghat.github.io/#selected)
- [Publications](https://arezoushafaghat.github.io/publications.html)
+[See all my work](https://arezoushafaghat.github.io/#selected)
+
+[In brief](https://arezoushafaghat.github.io/#brief)
+
+[**93** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+
+## Three scenes from my work
+
+The built environment, an AI data center and a construction site. Each note opens the study, paper or project behind it.
 
 ![Architectural illustration of a terraced building and tree-lined streets](https://arezoushafaghat.github.io/images/architecture.webp)
 
 [Sketchbook](https://arezoushafaghat.github.io/#sketchbook)
 
 AI-generated illustration.
-
-[In brief](https://arezoushafaghat.github.io/#brief)
-
-[**93** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
 
 Research and teaching
 
@@ -206,7 +208,7 @@ For research collaborations, editorial inquiries or speaking invitations, email 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/about.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # About
 
@@ -660,7 +662,7 @@ Each bar runs from the first to the last year of service.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/projects.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/projects.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Project portfolio
 
@@ -1268,7 +1270,7 @@ My professional certifications support this work.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/research.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Research program
 
@@ -1773,7 +1775,7 @@ For research collaborations, editorial inquiries or speaking invitations, email 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/fields.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Fields of work
 
@@ -2007,7 +2009,7 @@ My M.Sc. is in urban design. I study streets, plazas and public space: microclim
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/publications.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/publications.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Publications
 
@@ -2217,7 +2219,7 @@ For current citation data, see [Google Scholar](https://scholar.google.com/citat
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/special-issues.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/special-issues.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Special issues
 
@@ -2414,7 +2416,7 @@ ABET commended my assessment reports as exemplary twice, in 2020 and 2023.
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/inventions.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Inventions
 
@@ -2596,7 +2598,7 @@ I have also studied how university research reaches the market: [Enhancing Comme
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/atlanta-playgrounds.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Ten Atlanta playgrounds
 
@@ -2709,7 +2711,7 @@ Drawn with [Pocket City](https://april-zhu.com/pocketcity/) by April Zhu, used u
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/platforms.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Games & platforms
 
@@ -2917,7 +2919,7 @@ A consultancy framework for sustainable business models and market-entry strateg
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/teaching.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Teaching
 
@@ -3304,7 +3306,7 @@ Kennesaw State University  Universiti Teknologi Malaysia  Georgia Tech Each dot 
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/scales.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # From material *to planet*
 
@@ -3489,7 +3491,7 @@ My positions, partnerships and awards by country are on my [international footpr
 
 ---
 
-> Markdown copy of https://arezoushafaghat.github.io/accessibility.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/accessibility.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Accessibility and privacy
 
@@ -3532,6 +3534,7 @@ If something here is hard to read or use, please write to [arezou.shafaghat@gmai
 - **No tracking.** This site has no cookies, no ads, no visitor statistics, no accounts and no contact form.
 - **Nothing from other companies.** The fonts, pictures and scripts of these pages all come from this site.
 - **Saved papers.** On the [Publications](https://arezoushafaghat.github.io/publications.html) page you can save papers to a list. The list stays in your own browser and is not sent to me. To take a paper off the list, select its bookmark again. To delete the whole list, clear the data of this site in your browser.
+- **Your field.** If you open Architecture, Business or Construction on the [home page](https://arezoushafaghat.github.io/), your browser keeps that choice until you close the tab, so the next pages can put that field first. It is not sent to me. **Show everything** clears it.
 - **Hosting.** The site runs on GitHub Pages. [GitHub records the IP address of every visitor](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) for security.
 - **Other websites.** When you follow a link to another website, its rules apply. The game Risk Hunter and the waiting list of Conitage ask you to sign in with a Google account.
 - **Students.** Survey and course-evaluation results are shown only as totals and averages.

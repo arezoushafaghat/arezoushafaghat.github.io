@@ -6,6 +6,44 @@
    4. publication filters (theme, role, year, bookmarks, search, publications.html#theme-X opens a theme)
    5. the "On this page" index marks the section being read
    6. research page: a paper's symbol and its reference light up together */
+/* 0. The field a visitor chose on the home page ------------------------------------
+   The doors of the home page open fields.html?focus=architecture, business or construction.
+   The choice lasts for the visit, in this browser only (sessionStorage), and ?focus=all or
+   "Show everything" clears it. <html data-focus> carries it to the styles; the pages that put
+   the field first read window.siteFocus and listen for the "sitefocus" event (section 7). */
+(function () {
+  "use strict";
+  var FIELDS = ["architecture", "business", "construction"], KEY = "shafaghat-focus";
+  var root = document.documentElement, current = null, asked = null;
+  function ok(f) { return FIELDS.indexOf(f) > -1 ? f : null; }
+  function keep(f) { try { if (f) sessionStorage.setItem(KEY, f); else sessionStorage.removeItem(KEY); } catch (e) {} }
+  function mark() { if (current) root.setAttribute("data-focus", current); else root.removeAttribute("data-focus"); }
+  try { asked = new URLSearchParams(location.search).get("focus"); } catch (e) {}
+  if (asked === "all") keep(null);
+  else if (ok(asked)) { current = asked; keep(asked); }
+  else { try { current = ok(sessionStorage.getItem(KEY)); } catch (e) {} }
+  mark();
+  window.siteFocus = {
+    fields: FIELDS.slice(),
+    get: function () { return current; },
+    set: function (f) {
+      current = ok(f); keep(current); mark();
+      /* An address that names a field keeps naming the one shown, so a reload or a copied link agrees. */
+      try {
+        var u = new URL(location.href);
+        if (u.searchParams.has("focus")) {
+          if (current) u.searchParams.set("focus", current); else u.searchParams.delete("focus");
+          history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+        }
+      } catch (e) {}
+      var ev;
+      try { ev = new CustomEvent("sitefocus", { detail: { field: current } }); }
+      catch (e) { ev = document.createEvent("CustomEvent"); ev.initCustomEvent("sitefocus", false, false, { field: current }); }
+      document.dispatchEvent(ev);
+    }
+  };
+})();
+
 (function () {
   "use strict";
   var doc = document, root = doc.documentElement;
@@ -252,8 +290,17 @@
       });
     });
     setField(0,false);
+    // v83: a field chosen on the home page opens its profile, unless the address names another.
+    function chosen(f){return f?tiles.findIndex(function(a){return a.hash==="#"+f;}):-1;}
+    if(chosen(root.getAttribute("data-focus"))>=0)setField(chosen(root.getAttribute("data-focus")),false);
     fromLocation();
     window.addEventListener("hashchange",fromLocation);
+    doc.addEventListener("sitefocus",function(e){
+      var i=chosen(e.detail.field);
+      if(i<0)return;
+      history.replaceState(history.state,"",tiles[i].hash);
+      fromLocation();
+    });
     window.addEventListener("load",function(){requestAnimationFrame(fromLocation);});
   }
   function revealPosition(){
@@ -1556,16 +1603,34 @@
     groups[0].parentNode.insertBefore(flat, groups[0]);
     function year(li) { return parseInt(($(".yr", li) || {}).textContent, 10) || 0; }
     function cites(li) { return +li.getAttribute("data-cites") || 0; }
+    /* v83: a field chosen on the home page puts its papers first, in whichever order is chosen.
+       The papers of each field are those of the Research projects fields, from the diagram's data. */
+    var AREAS = { architecture: ["architecture", "urban", "accessibility"], business: ["business"], construction: ["construction-management"] };
+    var areas = null, linksEl = doc.getElementById("connections");
+    try { areas = JSON.parse((linksEl && linksEl.getAttribute("data-areas")) || "null"); } catch (e) { areas = null; }
+    function chosen() {
+      var f = doc.documentElement.getAttribute("data-focus"), set = null;
+      if (!f || !areas || !areas.fields) return null;
+      (AREAS[f] || []).forEach(function (k) {
+        var d = areas.fields[k];
+        if (d && d.ids) d.ids.forEach(function (id) { (set = set || {})[id] = 1; });
+      });
+      return set ? { name: f, set: set } : null;
+    }
     function arrange(v, quiet) {
+      var c = chosen();
+      function lead(li) { return c && c.set[li.id] ? 1 : 0; }
       if (v === "theme") {
         items.forEach(function (li, i) { homes[i].appendChild(li); });
+        if (c) items.forEach(function (li, i) { if (!lead(li)) homes[i].appendChild(li); });
         flat.hidden = true;
         groups.forEach(function (g) { g.classList.remove("is-emptied"); });
       } else {
-        var sorted = items.slice().sort(v === "cited"
-          ? function (a, b) { return cites(b) - cites(a) || year(b) - year(a); }
-          : function (a, b) { return year(b) - year(a) || cites(b) - cites(a); });
-        head.textContent = v === "cited" ? "Most cited first (Google Scholar, December 2026)" : "Newest first";
+        var sorted = items.slice().sort(function (a, b) {
+          return lead(b) - lead(a) || (v === "cited" ? cites(b) - cites(a) || year(b) - year(a) : year(b) - year(a) || cites(b) - cites(a));
+        });
+        head.textContent = (c ? c.name.charAt(0).toUpperCase() + c.name.slice(1) + " papers first, then the " + (v === "cited" ? "most cited" : "newest")
+          : (v === "cited" ? "Most cited first" : "Newest first")) + (v === "cited" ? " (Google Scholar, December 2026)" : "");
         sorted.forEach(function (li) { ol.appendChild(li); });
         flat.hidden = false;
       }
@@ -1573,8 +1638,9 @@
       if (q) q.dispatchEvent(new Event(quiet ? "refresh" : "input"));
     }
     order.addEventListener("change", function () { arrange(order.value); });
+    doc.addEventListener("sitefocus", function () { arrange(order.value, true); });
     var wanted = new URLSearchParams(location.search).get("order") || order.value;
-    if (["theme", "cited", "new"].indexOf(wanted) > -1) { order.value = wanted; if (wanted !== "theme") arrange(wanted, true); }
+    if (["theme", "cited", "new"].indexOf(wanted) > -1) { order.value = wanted; if (wanted !== "theme" || chosen()) arrange(wanted, true); }
   }
 })();
 
@@ -3151,8 +3217,15 @@
   }
   outer.show(0, false);
   if (inner) inner.show(0, false);
-  route(true);
+  /* v83: a visitor who chose architecture on the home page starts at ARCH 2311, construction at CM 3400. */
+  var COURSE = { architecture: "arch2311", construction: "cm3400" };
+  function chosen(f) {
+    var i = panels.findIndex(function (p) { return p && p.id === COURSE[f]; });
+    if (i > -1) outer.show(i, false);
+  }
+  if (!route(true)) chosen(document.documentElement.getAttribute("data-focus"));
   window.addEventListener("hashchange", function () { route(true); });
+  document.addEventListener("sitefocus", function (e) { chosen(e.detail.field); });
 })();
 
 (function () {
@@ -3213,5 +3286,234 @@
     el.addEventListener('pointerleave', off);
     el.addEventListener('focus', on);
     el.addEventListener('blur', off);
+  });
+})();
+/* 7. The lens on the home page, and the field a visitor opens there -----------------
+   The doors are plain links. This adds the light, the turning focus ring and the focused
+   picture, and on the pages that follow it puts the chosen field (section 0) first under a bar
+   that names it, with a switch and "Show everything". Nothing is hidden or filtered. */
+(function () {
+  "use strict";
+  var doc = document, F = window.siteFocus;
+  if (!F) return;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var CAP = { architecture: "Architecture", business: "Business", construction: "Construction" };
+  /* The fields of the Research projects page that belong to each door. */
+  var AREAS = { architecture: ["architecture", "urban", "accessibility"], business: ["business"], construction: ["construction-management"] };
+  function $(s, c) { return (c || doc).querySelector(s); }
+  function $$(s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); }
+  function listen(mq, fn) { if (mq.addEventListener) mq.addEventListener("change", fn); else if (mq.addListener) mq.addListener(fn); }
+
+  /* 7a. The lens. Idle, the three pictures pass slowly out of focus and the ring reads
+     "Everything"; a door that is pointed at or focused turns the ring to its name, sharpens its
+     picture and lights its ray. The chosen field, if there is one, stays lit. */
+  var hero = $("[data-entrance]");
+  if (hero) (function () {
+    var svg = $(".entrance__light", hero), lens = $(".lens", hero), glass = $(".lens__glass", lens), ring = $(".lens__ring", lens);
+    var list = $(".entrance__doors", hero), doors = $$(".field-door", hero), imgs = $$("img", glass), words = $$("text", ring);
+    var beam = $(".beam", svg), beamGlow = $(".beam-glow", svg), core = $(".beam-core", svg);
+    var ANG = { all: 315, architecture: 45, business: 135, construction: 225 };
+    var ORDER = ["architecture", "business", "construction"];
+    var single = window.matchMedia("(max-width: 56em)"), narrow = window.matchMedia("(max-width: 22em)");
+    var turn = 0, shown = "architecture", cycle = null, seen = true, queued = 0;
+
+    function box(el) { var H = hero.getBoundingClientRect(), r = el.getBoundingClientRect(); return { x: r.left - H.left, y: r.top - H.top, w: r.width, h: r.height }; }
+    function poly(pts) {
+      var cx = 0, cy = 0;
+      pts.forEach(function (p) { cx += p[0] / pts.length; cy += p[1] / pts.length; });
+      return pts.sort(function (a, b) { return Math.atan2(a[1] - cy, a[0] - cx) - Math.atan2(b[1] - cy, b[0] - cx); })
+        .map(function (p) { return p[0].toFixed(1) + "," + p[1].toFixed(1); }).join(" ");
+    }
+    function grad(id, x1, y1, x2, y2) {
+      var g = doc.getElementById(id); if (!g) return;
+      g.setAttribute("x1", x1.toFixed(1)); g.setAttribute("y1", y1.toFixed(1)); g.setAttribute("x2", x2.toFixed(1)); g.setAttribute("y2", y2.toFixed(1));
+    }
+    function draw() {
+      var H = hero.getBoundingClientRect();
+      if (!H.width || !H.height) return;
+      svg.setAttribute("viewBox", "0 0 " + Math.round(H.width) + " " + Math.round(H.height));
+      /* The ring's words never render smaller than 12px, whatever the size of the lens. */
+      var lw = lens.getBoundingClientRect().width || 400, fs = Math.max(14, 12 * 500 / lw);
+      words.forEach(function (t) { t.style.fontSize = fs.toFixed(1) + "px"; });
+      var g = box(glass), cx = g.x + g.w / 2, cy = g.y + g.h / 2, R = g.w / 2;
+      /* The beam falls from above, a little from the left. */
+      var sx = cx - Math.min(150, R * 1.05), sy = -40;
+      var a = Math.atan2(cy - sy, cx - sx), nx = -Math.sin(a), ny = Math.cos(a), ws = R * 1.05, wl = R * .66, cs = ws * .42, cl = wl * .5;
+      var bp = poly([[sx + nx * ws, sy + ny * ws], [sx - nx * ws, sy - ny * ws], [cx - nx * wl, cy - ny * wl], [cx + nx * wl, cy + ny * wl]]);
+      beam.setAttribute("points", bp); beamGlow.setAttribute("points", bp); grad("ent-beam", sx, sy, cx, cy);
+      core.setAttribute("points", poly([[sx + nx * cs, sy + ny * cs], [sx - nx * cs, sy - ny * cs], [cx - nx * cl, cy - ny * cl], [cx + nx * cl, cy + ny * cl]]));
+      /* One ray of color from the lens to each door: to its left edge beside the lens, to its top below it. */
+      doors.forEach(function (d) {
+        var f = d.getAttribute("data-door"), ray = $(".ray[data-door='" + f + "']", svg), glow = $(".ray-glow[data-door='" + f + "']", svg);
+        if (!ray || !glow) return;
+        if (narrow.matches) { ray.removeAttribute("points"); glow.removeAttribute("points"); return; }
+        var r = box(d), below = single.matches;
+        var p1 = below ? [r.x + 4, r.y - 4] : [r.x - 20, r.y + 6], p2 = below ? [r.x + r.w - 4, r.y - 4] : [r.x - 20, r.y + r.h - 6];
+        var tx = (p1[0] + p2[0]) / 2, ty = (p1[1] + p2[1]) / 2, b = Math.atan2(ty - cy, tx - cx), mx = -Math.sin(b), my = Math.cos(b), we = R * .2;
+        var pts = poly([[cx + mx * we, cy + my * we], [cx - mx * we, cy - my * we], p1, p2]);
+        ray.setAttribute("points", pts); glow.setAttribute("points", pts);
+        grad("ent-ray-" + f, cx, cy, tx, ty);
+      });
+    }
+    function redraw() { if (!queued) queued = requestAnimationFrame(function () { queued = 0; draw(); }); }
+    /* The second and third pictures load when they are first needed, as the scenes further down do. */
+    function ready(f) {
+      var im = imgs.filter(function (x) { return x.getAttribute("data-door") === f; })[0], src = im && im.getAttribute("data-src");
+      if (!im) return Promise.resolve();
+      if (src) { im.removeAttribute("data-src"); im.src = src; }
+      return im.decode ? im.decode().catch(function () {}) : Promise.resolve();
+    }
+    function warm() { ORDER.forEach(ready); }
+
+    function show(field, lit) {
+      if (lit) hero.setAttribute("data-lit", field); else hero.removeAttribute("data-lit");
+      if (field !== "all") { shown = field; ready(shown); }
+      imgs.forEach(function (im) { im.classList.toggle("is-on", im.getAttribute("data-door") === shown); });
+      doors.forEach(function (d) { d.classList.toggle("is-on", !!lit && d.getAttribute("data-door") === field); });
+      $$(".ray, .ray-glow", svg).forEach(function (p) { p.classList.toggle("is-on", !!lit && p.getAttribute("data-door") === field); });
+      /* The ring turns the short way round to the field's name under the index. */
+      var key = lit ? field : "all", rot = -ANG[key];
+      while (rot - turn > 180) rot -= 360;
+      while (rot - turn < -180) rot += 360;
+      turn = rot;
+      ring.style.transform = "rotate(" + rot + "deg)";
+      words.forEach(function (t) { t.classList.toggle("is-on", t.getAttribute("data-door") === key); });
+    }
+    function stop() { clearInterval(cycle); cycle = null; }
+    function start() {
+      if (cycle || reduce.matches || !seen || doc.hidden || F.get()) return;
+      cycle = setInterval(function () {
+        var next = ORDER[(ORDER.indexOf(shown) + 1) % ORDER.length];
+        ready(next).then(function () { if (cycle && !hero.hasAttribute("data-lit")) show(next, false); });
+      }, 3800);
+    }
+    function rest() { var f = F.get(); stop(); if (f) show(f, true); else { show(shown, false); start(); } }
+
+    doors.forEach(function (d) {
+      function on() { stop(); show(d.getAttribute("data-door"), true); }
+      d.addEventListener("mouseenter", on);
+      d.addEventListener("focus", on);
+    });
+    list.addEventListener("pointerenter", warm);
+    list.addEventListener("focusin", warm);
+    list.addEventListener("mouseleave", rest);
+    list.addEventListener("focusout", function (e) { if (!list.contains(e.relatedTarget)) rest(); });
+    doc.addEventListener("sitefocus", rest);
+    doc.addEventListener("visibilitychange", function () { if (doc.hidden) stop(); else start(); });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; if (seen) start(); else stop(); }).observe(hero);
+    }
+    listen(reduce, rest);
+    listen(single, redraw);
+    listen(narrow, redraw);
+    window.addEventListener("resize", redraw);
+    if (window.ResizeObserver) new ResizeObserver(redraw).observe(hero);
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(redraw);
+    draw();
+    /* The first state is set without motion. */
+    hero.classList.add("is-settling");
+    rest();
+    requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.remove("is-settling"); }); });
+  })();
+
+  /* 7b. Research projects: the rows of the chosen field come first, in their own order. */
+  var rowList = $(".rp-list");
+  if (rowList) (function () {
+    var rows = $$(".rp-row", rowList).filter(function (r) { return r.parentNode === rowList; });
+    function fits(r, f) {
+      var a = (r.getAttribute("data-area") || "").split(/\s+/);
+      return (AREAS[f] || []).some(function (k) { return a.indexOf(k) > -1; });
+    }
+    function arrange(f) {
+      var lead = [], rest = [];
+      rows.forEach(function (r) { (f && fits(r, f) ? lead : rest).push(r); });
+      lead.concat(rest).forEach(function (r) { rowList.appendChild(r); });
+    }
+    if (F.get()) arrange(F.get());
+    doc.addEventListener("sitefocus", function (e) { arrange(e.detail.field); });
+  })();
+
+  /* 7c. The bar under the header of the pages that put the field first: Research projects,
+     Publications, Teaching (a field with a course design of its own) and Fields. */
+  var COURSE = { architecture: "ARCH 2311", construction: "CM 3400" };
+  var kind = $(".rp-list") ? "projects" : doc.getElementById("order") ? "papers" : $("[data-cdz]") ? "course" : $("#fields .dossier") ? "profile" : "";
+  var SVG = "http://www.w3.org/2000/svg";
+  function lensMark() {
+    var s = doc.createElementNS(SVG, "svg");
+    s.setAttribute("class", "focusbar__lens"); s.setAttribute("viewBox", "0 0 24 24");
+    s.setAttribute("aria-hidden", "true"); s.setAttribute("focusable", "false");
+    [["9.2", "none", "1.6"], ["5.4", "currentColor", "0"]].forEach(function (c) {
+      var e = doc.createElementNS(SVG, "circle");
+      e.setAttribute("cx", "12"); e.setAttribute("cy", "12"); e.setAttribute("r", c[0]); e.setAttribute("fill", c[1]);
+      if (c[2] !== "0") { e.setAttribute("stroke", "currentColor"); e.setAttribute("stroke-width", c[2]); }
+      s.appendChild(e);
+    });
+    return s;
+  }
+  function el(tag, cls, text) { var e = doc.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  if (kind) (function () {
+    var main = doc.getElementById("main") || $("main");
+    if (!main) return;
+    var bar = null, note = el("p", "visually-hidden");
+    note.setAttribute("role", "status");
+    main.appendChild(note);
+    function applies(f) { return !!f && (kind !== "course" || !!COURSE[f]); }
+    /* The sentence, as [before, field, after]. */
+    function says(f) {
+      return kind === "projects" ? ["Showing ", f, " projects first"]
+        : kind === "papers" ? ["Showing ", f, " papers first"]
+        : kind === "course" ? ["Showing my ", f, " course, " + COURSE[f] + ", first"]
+        : ["Showing my ", f, " profile"];
+    }
+    function link(f) {
+      var u = new URL(location.href);
+      u.searchParams.set("focus", f || "all");
+      if (kind === "profile" && f) u.hash = f;
+      return u.pathname.replace(/^.*\//, "") + u.search + u.hash;
+    }
+    function choice(f, text, cls) {
+      var a = el("a", cls, text);
+      a.href = link(f);
+      a.setAttribute("data-focus-set", f || "all");
+      return a;
+    }
+    function render(f) {
+      if (!applies(f)) { if (bar) { bar.parentNode.removeChild(bar); bar = null; } return; }
+      if (!bar) {
+        bar = el("nav", "focusbar");
+        bar.setAttribute("aria-label", "The field you chose");
+        main.insertBefore(bar, main.firstChild);
+      }
+      bar.setAttribute("data-door", f);
+      var s = says(f), inner = el("div", "focusbar__in"), now = el("p", "focusbar__now"), line = el("span"), links = el("p", "focusbar__links");
+      now.tabIndex = -1;
+      line.appendChild(doc.createTextNode(s[0])); line.appendChild(el("b", null, s[1])); line.appendChild(doc.createTextNode(s[2]));
+      now.appendChild(lensMark()); now.appendChild(line);
+      var others = F.fields.filter(function (o) { return o !== f && applies(o); });
+      if (others.length) links.appendChild(el("span", null, "Switch to"));
+      others.forEach(function (o) { links.appendChild(choice(o, CAP[o])); });
+      links.appendChild(choice(null, "Show everything", "focusbar__all"));
+      inner.appendChild(now); inner.appendChild(links);
+      while (bar.firstChild) bar.removeChild(bar.firstChild);
+      bar.appendChild(inner);
+    }
+    render(F.get());
+    doc.addEventListener("sitefocus", function (e) {
+      var f = e.detail.field, had = !!bar && bar.contains(doc.activeElement);
+      render(f);
+      note.textContent = "";
+      setTimeout(function () { note.textContent = applies(f) ? says(f).join("") : "Showing everything in its usual order"; }, 40);
+      if (had) { var now = bar && $(".focusbar__now", bar); try { (now || main).focus({ preventScroll: true }); } catch (x) { (now || main).focus(); } }
+    });
+  })();
+
+  /* 7d. Links that choose a field or clear it. In the bar they act in place; "See all my work"
+     on the home page clears the choice and goes on to its section. */
+  doc.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[data-focus-set]") : null;
+    if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var f = a.getAttribute("data-focus-set");
+    if (a.closest(".focusbar")) e.preventDefault();
+    F.set(f === "all" ? null : f);
   });
 })();

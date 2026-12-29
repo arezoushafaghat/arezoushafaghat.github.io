@@ -1,4 +1,4 @@
-> Markdown copy of https://arezoushafaghat.github.io/accessibility.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
+> Markdown copy of https://arezoushafaghat.github.io/accessibility.html, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Accessibility and privacy
 
@@ -41,6 +41,7 @@ If something here is hard to read or use, please write to [arezou.shafaghat@gmai
 - **No tracking.** This site has no cookies, no ads, no visitor statistics, no accounts and no contact form.
 - **Nothing from other companies.** The fonts, pictures and scripts of these pages all come from this site.
 - **Saved papers.** On the [Publications](https://arezoushafaghat.github.io/publications.html) page you can save papers to a list. The list stays in your own browser and is not sent to me. To take a paper off the list, select its bookmark again. To delete the whole list, clear the data of this site in your browser.
+- **Your field.** If you open Architecture, Business or Construction on the [home page](https://arezoushafaghat.github.io/), your browser keeps that choice until you close the tab, so the next pages can put that field first. It is not sent to me. **Show everything** clears it.
 - **Hosting.** The site runs on GitHub Pages. [GitHub records the IP address of every visitor](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) for security.
 - **Other websites.** When you follow a link to another website, its rules apply. The game Risk Hunter and the waiting list of Conitage ask you to sign in with a Google account.
 - **Students.** Survey and course-evaluation results are shown only as totals and averages.

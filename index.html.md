@@ -1,26 +1,28 @@
-> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-23.
-
-[![Portrait of Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)
-**Research Scientist** Kennesaw State University](https://arezoushafaghat.github.io/about.html#profile)
+> Markdown copy of https://arezoushafaghat.github.io/, from the website of Arezou Shafaghat, Ph.D. Updated 2026-12-28.
 
 # Arezou *Shafaghat*
 
 Ph.D.
 
+[![Portrait of Dr. Arezou Shafaghat](https://arezoushafaghat.github.io/images/headshot.jpg)**Research Scientist**, Kennesaw State University](https://arezoushafaghat.github.io/about.html#profile)
+
 Trained in architecture, planning and business, I study sustainability at every scale of the built environment, from the concrete in a wall to the data centers behind AI.
 
-[Explore my work](https://arezoushafaghat.github.io/#selected)
- [Publications](https://arezoushafaghat.github.io/publications.html)
+[See all my work](https://arezoushafaghat.github.io/#selected)
+
+[In brief](https://arezoushafaghat.github.io/#brief)
+
+[**93** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
+
+## Three scenes from my work
+
+The built environment, an AI data center and a construction site. Each note opens the study, paper or project behind it.
 
 ![Architectural illustration of a terraced building and tree-lined streets](https://arezoushafaghat.github.io/images/architecture.webp)
 
 [Sketchbook](https://arezoushafaghat.github.io/#sketchbook)
 
 AI-generated illustration.
-
-[In brief](https://arezoushafaghat.github.io/#brief)
-
-[**93** journal and conference papers](https://arezoushafaghat.github.io/publications.html)  [**3,000+** citations](https://arezoushafaghat.github.io/research.html#reach)  [**8** patents filed](https://arezoushafaghat.github.io/inventions.html#patents) [**≈ $4.4M** in grants I worked on](https://arezoushafaghat.github.io/research.html#funding)  [**28** h-index (i10-⁠index 53)](https://arezoushafaghat.github.io/research.html#reach)  [**12** countries in my record](https://arezoushafaghat.github.io/about.html#footprint)
 
 Research and teaching
 

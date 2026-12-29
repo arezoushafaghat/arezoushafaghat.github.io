@@ -65,3 +65,12 @@ Building architecture and Construction management hold five and six projects, ea
 ## Accessibility and privacy page
 
 - Plain text in two columns (`.acc` in `assets/site.css`): the heading on the left, the words on the right; on a phone the heading stands above. No pictures, no cards.
+
+## Entrance and field focus (v83)
+
+- The home page opens with the lens: one beam of light, her work, enters a lens and splits into three rays, one for each door. Three columns on wide screens (name, lens, doors); on narrower screens the doors stand in three columns under the lens, and below 22em they stack one under the other without rays.
+- The doors are Architecture, Business and Construction, in that order, in teal, ochre and copper. Each asks its Fields question and ends with the same line, Credentials, papers and teaching. Never put counts on the doors: they would suggest she works mostly in one field.
+- Pointing at a door, or tabbing to it, turns the focus ring to its name, sharpens its picture and lights its ray; the other rays dim, the doors never do. The chosen field stays lit when the visitor comes back.
+- The ring's words are 12px or larger at every size of the lens. Motion is the turn of the ring and the aperture of the picture; with reduced motion both change at once and the pictures do not cycle.
+- A field chosen on the home page reorders and highlights, never hides: every page stays complete for search engines, the AI copies and shared links. A page that puts a field first says so in the bar under the header and offers Show everything.
+- The three illustrations follow the record band as Three scenes from my work, with the same notes and controls.
